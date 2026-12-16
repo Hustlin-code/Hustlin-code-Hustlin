@@ -753,13 +753,25 @@ function keepFooter(out, prev) {
   return out.replace(FOOTER_RE, existing[0]);
 }
 
+/* IMPORT GUARD (2026-12-16). This module used to rewrite all 26 pages the
+   moment anything imported it, so `import { CALCS } from` in a one-off script
+   silently regenerated the site. sync-hub-sections.mjs imports SECTIONS and
+   sidebar from here and never wanted the writes. The pages are now written
+   only when this file is the script node was asked to run. */
+/* Matched on the file name, case-insensitively, so it holds on Windows and
+   under any shell or path spelling. An importer is always some other script. */
+const IS_MAIN = /(^|[\\/])build-calculators\.mjs$/i.test(process.argv[1] || "");
+if (IS_MAIN) {
 let written = 0, same = 0;
 const results = [];
 for (const c of CALCS) {
   const path = join(ROOT, c.slug + '.html');
   const prev = existsSync(path) ? readFileSync(path, 'utf8') : null;
   const out = keepFooter(page(c), prev);
-  if (prev === out) { same++; results.push(['=', c.slug]); continue; }
+  /* Same cache-bust normalization as every other generator: deploy step 6
+     rewrites ?v=DEPLOYSTAMP to the build stamp, which is not a real change. */
+  const norm = (x) => x === null ? null : x.replace(/\.(js|css)\?v=[^"']*/g, '.$1?v=X');
+  if (norm(prev) === norm(out)) { same++; results.push(['=', c.slug]); continue; }
   if (!CHECK) writeFileSync(path, out, 'utf8');
   written++; results.push([prev === null ? '+' : '~', c.slug]);
 }
@@ -767,5 +779,6 @@ for (const [m, s] of results) console.log(`  ${m} ${s}.html`);
 console.log(`\n  ${written} written, ${same} unchanged${CHECK ? '  (--check: nothing written)' : ''}`);
 console.log(`  Rates baked: 30yr ${RATES.mortgage30.value}% (${RATES.mortgage30.date}), auto ${RATES.auto60.value}% (${RATES.auto60.date})`);
 console.log(`\n  NEXT: node tools/stamp-footers.mjs`);
+}
 
 export { CALCS, SECTIONS, sidebar, RATES };

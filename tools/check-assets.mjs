@@ -50,7 +50,7 @@ const SKIP_DIRS = new Set(['node_modules', '.git', '_seo-backup', '_refactor-bac
 
 // Build output and timestamped backups are not part of the site. Walking them
 // makes this report thousands of files and flags stale copies that never ship.
-const SKIP_DIR_RE = /^_(deploy|backup|refactor|seo)/i;
+const SKIP_DIR_RE = /^_(deploy|backup|refactor|seo|to_delete)/i;   // _to_delete-*: parked for Adam to delete (2026-12-16)
 
 /* A *.template.html is a FRAGMENT, not a page, and checking it here is a
    category error that produces a guaranteed false failure.
@@ -154,7 +154,7 @@ if (warnings.length) {
 if (errors.length) {
   console.error(`\n  ${errors.length} MISSING ASSET(S) — these would 404 on the live site:\n`);
   for (const e of errors) console.error(`    ${e.rel}\n      ${e.kind}: ${e.target}`);
-  console.error(`\n  Add the file to $Files (or $Folders) in supabase/deploy-site.ps1, then re-run.\n`);
+  console.error(`\n  Add the file or its folder to the step-10 allowlist in deploy-site.ps1 (the $files globs or the folder list), then re-run.\n`);
   process.exit(1);
 }
 

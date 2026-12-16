@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1230">
+<link rel="stylesheet" href="styles.css?v=20261216-1557">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -109,6 +109,16 @@
   .email-row{flex-direction:column;padding:10px;gap:8px}
   .email-row .nav-cta{width:100%;padding:12px;text-align:center}
 }
+/* FAQ (matches the other three course pages, TA blue accent) - 2026-12-16 */
+.faq{max-width:800px;margin:34px auto 0}
+.faq details{background:#fffdf7;border:1px solid #e6dcc6;border-radius:12px;margin-bottom:11px;padding:0}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;color:#1c1c1c;font-size:.93rem;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:#0d6fc4;font-size:1.3rem;font-weight:400;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq-body{padding:0 20px 18px;font-size:.87rem;color:#5a544a;line-height:1.75}
+.faq-body a{color:#0d6fc4;text-decoration:underline}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
@@ -690,6 +700,28 @@
 </section>
 
 
+<!-- FAQ -->
+<section class="sec">
+  <div class="sec-inner">
+    <p class="sec-eye">Questions</p>
+    <h2 class="sec-h2">Straight Answers.</h2>
+    <div class="faq">
+      <details>
+        <summary>Do I need any trading experience?</summary>
+        <div class="faq-body">No. Stage 1 starts with what a price chart actually shows and how to read a single candlestick, and builds from there. You do not need a brokerage account or any paid software to follow along.</div>
+      </details>
+      <details>
+        <summary>Will this tell me what to buy or sell?</summary>
+        <div class="faq-body">No. It teaches you how to read charts, trends, patterns and indicators, and how to build a routine of your own. It makes no recommendations, and no chart pattern or indicator predicts prices with certainty. Treat every signal as a probability, not a promise.</div>
+      </details>
+      <details>
+        <summary>Is it really free?</summary>
+        <div class="faq-body">Yes. All five stages, no account, no card, no renewal, no upsell and no tier above this one. A free account is optional and only saves your progress across devices. Any revisions we make to the existing modules are included at no extra cost, though we don&#39;t commit to a particular update schedule.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
 <!-- EMAIL -->
 
 <section class="sec" style="background:var(--dark)">
@@ -803,10 +835,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261216-1230"></script>
-<script src="app.js?v=20261216-1230"></script>
-<script src="rewards.js?v=20261216-1230"></script>
-<script src="auth.js?v=20261216-1230"></script>
+<script src="supabase-config.js?v=20261216-1557"></script>
+<script src="app.js?v=20261216-1557"></script>
+<script src="rewards.js?v=20261216-1557"></script>
+<script src="auth.js?v=20261216-1557"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
