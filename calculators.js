@@ -98,11 +98,21 @@
   window.CYH = { $: $, num: num, money: money, months: months, show: show,
                  solve: solve, sumRows: sumRows, EMDASH: EMDASH };
 
+  /* Escape anything interpolated into an HTML attribute below. The row
+     builders put labels and amounts into value="" via innerHTML; today every
+     caller passes a fixed string, but a label containing a quote would break
+     the markup, and any future caller that passes reader text would be an XSS
+     hole. (2026-12-16) */
+  function escA(v) {
+    return v === undefined || v === null ? "" : String(v)
+      .replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+
   window.cyhAdd = function (host, ph, label, amt) {
     var d = document.createElement('div');
     d.className = 'cyh-row';
-    d.innerHTML = '<input type="text" placeholder="' + ph + '" value="' + (label || '') + '">' +
-                  '<input type="number" placeholder="0" value="' + (amt === undefined ? '' : amt) + '">' +
+    d.innerHTML = '<input type="text" placeholder="' + escA(ph) + '" value="' + escA(label) + '">' +
+                  '<input type="number" placeholder="0" value="' + escA(amt) + '">' +
                   '<button class="cyh-x" title="Remove">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });
@@ -185,8 +195,8 @@
   window.cyhAddSF = function (label, amt) {
     var host = $('cyh-sf'), d = document.createElement('div');
     d.className = 'cyh-row';
-    d.innerHTML = '<input type="text" placeholder="Annual expense" value="' + (label || '') + '">' +
-                  '<input type="number" placeholder="0" value="' + (amt === undefined ? '' : amt) + '">' +
+    d.innerHTML = '<input type="text" placeholder="Annual expense" value="' + escA(label) + '">' +
+                  '<input type="number" placeholder="0" value="' + escA(amt) + '">' +
                   '<button class="cyh-x" title="Remove">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });
@@ -206,10 +216,10 @@
     var host = $('cyh-debt'), d = document.createElement('div');
     d.className = 'cyh-row';
     d.style.gridTemplateColumns = '1fr 100px 76px 88px 34px';
-    d.innerHTML = '<input type="text" placeholder="Debt name" value="' + (name || '') + '">' +
-                  '<input type="number" placeholder="Balance" value="' + (bal === undefined ? '' : bal) + '">' +
-                  '<input type="number" placeholder="APR%" step="0.1" value="' + (apr === undefined ? '' : apr) + '">' +
-                  '<input type="number" placeholder="Min pay" value="' + (min === undefined ? '' : min) + '">' +
+    d.innerHTML = '<input type="text" placeholder="Debt name" value="' + escA(name) + '">' +
+                  '<input type="number" placeholder="Balance" value="' + escA(bal) + '">' +
+                  '<input type="number" placeholder="APR%" step="0.1" value="' + escA(apr) + '">' +
+                  '<input type="number" placeholder="Min pay" value="' + escA(min) + '">' +
                   '<button class="cyh-x" title="Remove">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });

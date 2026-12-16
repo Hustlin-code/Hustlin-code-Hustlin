@@ -118,6 +118,8 @@ const NO_NAV_BY_DESIGN = new Set([
   'Markets/screeners.html', 'Markets/calendar.html', 'Markets/heatmaps.html',
   'Markets/news.html',
   'symbol-check.html',
+  // noindex,follow since 2026-12-16 (Adam): an unlinked reading list, not a public page.
+  'library.html',
 ]);
 
 if (!existsSync(TEMPLATE)) {
