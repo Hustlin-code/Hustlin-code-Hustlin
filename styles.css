@@ -3460,3 +3460,19 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .sh-back p{margin:0;color:#493F2B;line-height:1.6}
 .sh-back a{font-weight:700;color:#251F13;text-decoration:underline;text-decoration-color:#B3810F;text-underline-offset:3px}
 @media(max-width:600px){.sh-hub{padding:48px 18px}.sh-back{margin:28px 16px;padding:18px 18px}}
+/* "First things first" at the top of each guide (SITUATION-FIRST, 2026-12-16).
+   Three time-ordered columns; each item opens the section that explains it. */
+.sf-first{background:#FFFFFF;border:1px solid #E6DCC2;border-radius:20px;padding:28px 28px 24px;margin:0 0 32px}
+.sf-first h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:0 0 8px;color:#251F13}
+.sf-lede{color:#493F2B;margin:0 0 22px;font-size:.95rem}
+.sf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.sf-col{background:#FBF7EC;border:1px solid #E6DCC2;border-radius:14px;padding:18px 18px 16px}
+.sf-col h3{font-family:'Space Mono',monospace;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7A4E00;margin:0 0 12px}
+.sf-col ol{list-style:none;margin:0;padding:0;counter-reset:sf}
+.sf-col li{counter-increment:sf;position:relative;padding-left:32px;margin:0 0 14px;line-height:1.45}
+.sf-col li:last-child{margin-bottom:0}
+.sf-col li::before{content:counter(sf);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:#F0C030;color:#251F13;font-size:.75rem;font-weight:800;display:flex;align-items:center;justify-content:center}
+.sf-col a{font-weight:600;color:#251F13;text-decoration:underline;text-decoration-color:#B3810F;text-underline-offset:3px}
+.sf-col a:hover{color:#7A4E00}
+.sf-col li span{display:block;font-size:.8rem;color:#6B6047;margin-top:3px}
+@media(max-width:600px){.sf-first{padding:20px 16px 18px;border-radius:16px}}

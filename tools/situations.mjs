@@ -106,3 +106,145 @@ export function backIndex(kind) {
   }
   return out;
 }
+
+/* FIRST - the "First things first" block at the top of each guide, stamped by
+   tools/stamp-situation-hubs.mjs as SITUATION-FIRST (2026-12-16). Every guide
+   opens the same way: three columns in time order, then the sections, then
+   the SITUATION-HUB toolkit ("Where to go next") at the end.
+   RULE: every item restates something the guide itself already says, and
+   links to the section that says it ('m3' -> #m3). No new claims here - if a
+   fact is not in the guide, it does not go in this list. The stamper fails if
+   a linked section does not exist. Column titles vary by guide on purpose:
+   a crisis guide runs this week / this month; a planning guide does not. */
+export const FIRST = {
+  'starting-over-after-prison': [
+    ['This week', [
+      ['File to change your child support order. Arrears that build up can never be erased later.', 'm5'],
+      ['Freeze your credit at all three bureaus.', 'm7'],
+      ['Move your release money off the prepaid card.', 'm2'],
+      ['Start the document chain: birth certificate, then Social Security card, then state ID.', 'm1'],
+    ]],
+    ['This month', [
+      ['Ask whether your Medicaid was suspended rather than ended, and check SNAP.', 'm3'],
+      ['Call 211 and your local reentry program.', 'm1'],
+      ['Open a real bank account.', 'm2'],
+      ['Ask your state workforce agency about free federal bonding.', 'm4'],
+    ]],
+    ['Once things settle', [
+      ['Pull all three credit reports.', 'm7'],
+      ['Ask the court about an ability-to-pay hearing on fines and fees.', 'm5'],
+      ['Ask legal aid whether your record can be cleared.', 'm4'],
+      ['Open a secured card and start a written budget.', 'm7'],
+    ]],
+  ],
+  'after-financial-collapse': [
+    ['This week', [
+      ['Cover housing, utilities, food and the car you need for work first.', 'm1'],
+      ['Call 211.', 'm1'],
+      ['Answer every court summons. Never ignore one.', 'm2'],
+    ]],
+    ['This month', [
+      ['Write down every debt.', 'm6'],
+      ['Ask collectors for written validation.', 'm2'],
+      ['Before paying an old debt, check your state’s statute of limitations.', 'm2'],
+      ['Apply for hospital charity care on medical bills.', 'm3'],
+      ['Take one free bankruptcy consultation.', 'm4'],
+    ]],
+    ['Once things settle', [
+      ['Pull all three credit reports and dispute every error.', 'm5'],
+      ['Open a secured card and never miss a payment.', 'm5'],
+      ['Build a cash buffer before investing.', 'm6'],
+    ]],
+  ],
+  'recovering-from-divorce': [
+    ['Right away', [
+      ['Copy every financial record before anything moves.', 'm1'],
+      ['Pull your own credit report.', 'm1'],
+      ['Open an account in your own name.', 'm1'],
+      ['Don’t empty the joint account.', 'm1'],
+    ]],
+    ['Before the settlement', [
+      ['Write down what the household actually costs.', 'm1'],
+      ['Split retirement accounts with the right court order (QDRO), never the decree alone.', 'm2'],
+      ['Close or refinance joint debts and remove authorized users.', 'm3'],
+      ['Ask whether you can really carry the house on one income.', 'm4'],
+    ]],
+    ['After it’s final', [
+      ['Update every beneficiary and your will.', 'm6'],
+      ['Rebuild the budget from zero, then the emergency fund.', 'm6'],
+      ['Restart retirement contributions.', 'm6'],
+      ['Keep the decree and the QDRO permanently.', 'm6'],
+    ]],
+  ],
+  'death-of-a-spouse': [
+    ['The first two weeks', [
+      ['Order 10 to 15 certified death certificates.', 'm1'],
+      ['Confirm Social Security has been told, and don’t spend the last payment.', 'm1'],
+      ['Find the will and check the beneficiary forms.', 'm1'],
+      ['Make sure this month’s bills can be paid.', 'm1'],
+    ]],
+    ['The first months', [
+      ['Apply for survivor benefits. They are claimed, not granted.', 'm2'],
+      ['Don’t roll an inherited IRA into your own automatically if you are under 59½.', 'm3'],
+      ['Take life insurance as a lump sum, not a "retained asset account".', 'm3'],
+      ['Ask collectors for written validation. Most debts belong to the estate, not you.', 'm4'],
+    ]],
+    ['When you’re ready', [
+      ['Make no major, permanent money decision for six to twelve months if you can.', 'm6'],
+      ['Rebuild the budget from what is coming in now.', 'm7'],
+      ['Update your own will, beneficiaries and directives.', 'm7'],
+      ['Plan for the tax change once you file as single.', 'm5'],
+    ]],
+  ],
+  'starting-late': [
+    ['This week', [
+      ['Find out your employer match.', 'm3'],
+      ['Create an account at ssa.gov and check your earnings record.', 'm4'],
+      ['Write down what you actually spend.', 'm6'],
+    ]],
+    ['This month', [
+      ['Automate a contribution at an amount you can keep up.', 'm6'],
+      ['Clear high-interest debt next.', 'm3'],
+      ['Don’t try to make up lost time with extra risk.', 'm5'],
+    ]],
+    ['This year', [
+      ['Use the catch-up contribution limits.', 'm2'],
+      ['Plan around delaying Social Security.', 'm4'],
+      ['Raise your contribution with every raise.', 'm6'],
+    ]],
+  ],
+  'disability-wealth-guide': [
+    ['This week', [
+      ['Find out whether you get SSDI or SSI. The rules are completely different.', 'm1'],
+      ['If you get SSI, know the $2,000 resource limit.', 'm1'],
+    ]],
+    ['This month', [
+      ['Open an ABLE account and automate a monthly contribution.', 'm2'],
+      ['Contact a free WIPA benefits counselor.', 'm6'],
+      ['Apply for every benefit you qualify for.', 'm8'],
+    ]],
+    ['This year', [
+      ['If you have earned income, open a Roth IRA.', 'm5'],
+      ['Settlement or inheritance coming? Talk to a Special Needs Trust attorney before you deposit it.', 'm3'],
+      ['If you get SSI, track your countable resources every month.', 'm8'],
+    ]],
+  ],
+  'retirement-withdrawal': [
+    ['Before you retire', [
+      ['Write down what a year of your life costs.', 'm7'],
+      ['List your guaranteed income and get your real Social Security numbers.', 'm7'],
+      ['Work out your RMD age from your birth year.', 'm5'],
+    ]],
+    ['The first year', [
+      ['Divide the year-one withdrawal by the balance.', 'm2'],
+      ['Keep one to two years of spending somewhere that cannot fall.', 'm1'],
+      ['Run the plan again with a bad first year in it.', 'm6'],
+      ['Check the IRMAA threshold before any large Roth conversion.', 'm6'],
+    ]],
+    ['Every year', [
+      ['Take each RMD on time.', 'm5'],
+      ['Name a beneficiary on every account, and check it.', 'm7'],
+      ['Review the plan on a date you set.', 'm7'],
+    ]],
+  ],
+};
