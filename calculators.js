@@ -447,7 +447,8 @@
 
      ACCURACY BOUNDARY - stated on the page too, not just here:
        · Federal brackets, standard deduction, Social Security wage
-         base and Medicare thresholds are the real 2026 figures.
+         base and Medicare thresholds are the real 2027 figures
+         (2026 still selectable for December 2026 paychecks).
        · State tax uses each state's own brackets and standard
          deduction. It does NOT model state credits, exemptions
          taken as credits, or LOCAL income tax (NYC, Philadelphia,
@@ -467,6 +468,23 @@
   };
   var STD_2026  = { single: 16100, joint: 32200, hoh: 24150 };
   var SS_WAGE_BASE_2026 = 184500;   // 6.2% stops above this
+
+  /* 2027 federal figures, used ONLY by the paycheck calculator (its
+     tax-year select defaults to 2027). Brackets and standard deduction:
+     IRS Rev. Proc. 2026-35 sections 3.01 (Tables 1-3) and 3.15, released
+     2026-11-05. Wage base: SSA 2027 COLA fact sheet ($192,300).
+     The Roth, step-up and retirement tools keep FED_2026 on purpose. */
+  var FED_2027 = {
+    single: [[0.10,0],[0.12,12800],[0.22,52025],[0.24,109125],[0.32,208325],[0.35,264550],[0.37,661375]],
+    joint:  [[0.10,0],[0.12,25600],[0.22,104050],[0.24,218250],[0.32,416650],[0.35,529100],[0.37,793650]],
+    hoh:    [[0.10,0],[0.12,18250],[0.22,69650],[0.24,109100],[0.32,208300],[0.35,264550],[0.37,661350]]
+  };
+  var STD_2027  = { single: 16600, joint: 33200, hoh: 24925 };
+  var SS_WAGE_BASE_2027 = 192300;
+  var PAY_YEAR = {
+    '2026': { fed: FED_2026, std: STD_2026, ss: SS_WAGE_BASE_2026 },
+    '2027': { fed: FED_2027, std: STD_2027, ss: SS_WAGE_BASE_2027 }
+  };
   var SS_RATE = 0.062, MED_RATE = 0.0145, ADDL_MED_RATE = 0.009;
   var ADDL_MED_FLOOR = { single: 200000, joint: 250000, hoh: 200000 };
 
@@ -485,9 +503,9 @@
     }
     return tax;
   }
-  function fedTax(taxable, status) {
+  function fedTax(taxable, status, table) {
     if (taxable <= 0) return 0;
-    var b = FED_2026[status], tax = 0;
+    var b = (table || FED_2026)[status], tax = 0;
     for (var i = 0; i < b.length; i++) {
       var lo = b[i][1];
       if (taxable <= lo) break;
@@ -1014,6 +1032,8 @@
     var pretaxPct = num($('cyh-wh401k'));           // % of gross to 401(k)
     var healthPP  = num($('cyh-whHealth'));         // $ per PERIOD, Sec-125
     var extraPP   = num($('cyh-whExtra'));          // extra federal per PERIOD
+    var yrSel     = $('cyh-whYear');
+    var Y         = PAY_YEAR[(yrSel && yrSel.value) || '2027'] || PAY_YEAR['2027'];
 
     var annualGross = gross * per;
     if (annualGross <= 0) {
@@ -1029,13 +1049,13 @@
        NOT - they dodge income tax only. Getting this backwards is the single
        most common error in a homemade paycheck calculator. */
     var ficaWages = Math.max(0, annualGross - annualHealth);
-    var ss  = Math.min(ficaWages, SS_WAGE_BASE_2026) * SS_RATE;
+    var ss  = Math.min(ficaWages, Y.ss) * SS_RATE;
     var med = ficaWages * MED_RATE;
     var addl = Math.max(0, ficaWages - ADDL_MED_FLOOR[status]) * ADDL_MED_RATE;
     var fica = ss + med + addl;
 
-    var fedTaxable = Math.max(0, annualGross - annual401k - annualHealth - STD_2026[status]);
-    var fed = fedTax(fedTaxable, status) + (extraPP * per);
+    var fedTaxable = Math.max(0, annualGross - annual401k - annualHealth - Y.std[status]);
+    var fed = fedTax(fedTaxable, status, Y.fed) + (extraPP * per);
 
     var st = STATE_TAX[stateNm];
     var stateTax = 0, stateNote = '';
@@ -1070,7 +1090,7 @@
             '.</b> That is ' + takeHomePct.toFixed(0) + '% of what you earn. ';
     if (stateNote) m += stateNote + ' ';
     if (pretaxPct > 0) {
-      var costOfSaving = annual401k - (annual401k * (fedTax(fedTaxable + annual401k, status) - fedTax(fedTaxable, status)) / Math.max(annual401k, 1));
+      var costOfSaving = annual401k - (annual401k * (fedTax(fedTaxable + annual401k, status, Y.fed) - fedTax(fedTaxable, status, Y.fed)) / Math.max(annual401k, 1));
       m += 'Your ' + money(annual401k) + ' a year into the 401(k) only reduced your take-home by about ' +
            money(costOfSaving) + ', because the contribution comes out before income tax. ';
     }

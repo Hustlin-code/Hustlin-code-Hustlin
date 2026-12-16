@@ -8,18 +8,18 @@
      ===================================================================== -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paycheck Calculator 2026 — Take-Home Pay After Taxes | Hustlin'</title>
-<meta name="description" content="Free 2026 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
+<title>Paycheck Calculator 2027 — Take-Home Pay After Taxes | Hustlin'</title>
+<meta name="description" content="Free 2027 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
 <link rel="canonical" href="https://hustlin.org/paycheck-calculator.html">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hustlin.org/paycheck-calculator.html">
-<meta property="og:title" content="Paycheck Calculator 2026 — Take-Home Pay After Taxes | Hustlin'">
-<meta property="og:description" content="Free 2026 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
+<meta property="og:title" content="Paycheck Calculator 2027 — Take-Home Pay After Taxes | Hustlin'">
+<meta property="og:description" content="Free 2027 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
 <meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Paycheck Calculator 2026 — Take-Home Pay After Taxes | Hustlin'">
-<meta name="twitter:description" content="Free 2026 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
+<meta name="twitter:title" content="Paycheck Calculator 2027 — Take-Home Pay After Taxes | Hustlin'">
+<meta name="twitter:description" content="Free 2027 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
 
 <script type="application/ld+json">
@@ -36,7 +36,7 @@
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript",
-      "description": "Free 2026 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.",
+      "description": "Free 2027 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.",
       "isAccessibleForFree": true,
       "learningResourceType": "Interactive Resource",
       "educationalLevel": "Beginner",
@@ -132,8 +132,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1621">
-<link rel="stylesheet" href="calculators.css?v=20261216-1621">
+<link rel="stylesheet" href="styles.css?v=20261216-1626">
+<link rel="stylesheet" href="calculators.css?v=20261216-1626">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -492,7 +492,7 @@
   <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculate Your Hustle</a> / Paycheck Calculator</p>
   <p class="cyh-eye">Free &middot; No Account &middot; Nothing Saved to a Server</p>
   <h1 class="cyh-h1">Paycheck <em>Calculator.</em></h1>
-  <p class="cyh-lede">What actually lands in your account after federal tax, FICA and state tax — using the real 2026 brackets.</p>
+  <p class="cyh-lede">What actually lands in your account after federal tax, FICA and state tax — using the real 2027 federal brackets.</p>
   <div class="cyh-badges">
     <span class="cyh-badge">$0 Forever</span>
     <span class="cyh-badge">No Signup</span>
@@ -561,9 +561,17 @@
 <section class="cyh-tool" id="withhold">
   <span class="cyh-num">Calculator 02</span>
   <h2>Paycheck Calculator</h2>
-  <p class="cyh-sub">What actually lands in your account. Real 2026 federal brackets, the real Social Security wage base, and your state's own rates.</p>
+  <p class="cyh-sub">What actually lands in your account. Real 2027 federal brackets, the real Social Security wage base, and your state's own rates.</p>
   <div class="cyh-grid">
     <div>
+      <div class="cyh-field">
+        <label for="cyh-whYear">Tax year</label>
+        <select id="cyh-whYear" onchange="cyhWithhold()">
+          <option value="2027" selected>2027 (paychecks from January 2027)</option>
+          <option value="2026">2026</option>
+        </select>
+        <div class="cyh-hint">Federal brackets, standard deduction and Social Security wage base for that year.</div>
+      </div>
       <div class="cyh-field">
         <label for="cyh-whGross">Gross pay per period</label>
         <input type="number" id="cyh-whGross" value="2308" oninput="cyhWithhold()">
@@ -644,7 +652,7 @@
           <option value="Wisconsin">Wisconsin</option>
           <option value="Wyoming">Wyoming</option>
         </select>
-        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included.</div>
+        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included. State tables have not been updated for 2027 yet.</div>
       </div>
       <div class="cyh-field">
         <label for="cyh-wh401k">401(k) contribution (% of pay)</label>
@@ -677,12 +685,12 @@
   <div class="cyh-formula">Annual gross      = pay per period × periods per year
 
 FICA wages        = gross − Section-125 health premiums
-Social Security   = 6.2%  × min(FICA wages, $184,500)
+Social Security   = 6.2%  × min(FICA wages, $192,300)
 Medicare          = 1.45% × FICA wages
                   + 0.9%  × amount over $200k single / $250k joint
 
 Federal taxable   = gross − 401(k) − health − standard deduction
-Federal tax       = 2026 brackets applied to that
+Federal tax       = 2027 brackets applied to that
 
 Take-home         = gross − 401(k) − health − all tax</div>
 
@@ -696,7 +704,7 @@ Take-home         = gross − 401(k) − health − all tax</div>
   </ol>
 
   <h3>A worked example</h3>
-  <div class="cyh-example"><p>A <b>$60,000</b> salary in a state with no income tax, single, paid biweekly: federal income tax is about <b>$5,018</b> a year, FICA is <b>$4,590</b>, and the state takes nothing from wages. Take-home is roughly <b>$50,392</b> a year — <b>$1,938</b> per check. The gap between the $60,000 on the offer letter and the $50,392 that exists is <b>$9,608</b>. Budgeting against the salary rather than the take-home is a $9,608 planning error.</p></div>
+  <div class="cyh-example"><p>A <b>$60,000</b> salary in a state with no income tax, single, paid biweekly: federal income tax is about <b>$4,952</b> a year in 2027, FICA is <b>$4,590</b>, and the state takes nothing from wages. Take-home is roughly <b>$50,458</b> a year — <b>$1,941</b> per check. The gap between the $60,000 on the offer letter and the $50,458 that exists is <b>$9,542</b>. Budgeting against the salary rather than the take-home is a $9,542 planning error.</p></div>
 
   <h3>Where this sits in the Financial Literacy resource</h3>
   <p>A calculator tells you where you are. It does not tell you what to do next, and a number without a plan behind it tends to produce anxiety rather than progress. These stages are free, need no account, and cover the decision this calculator is measuring.</p>
@@ -853,6 +861,6 @@ Take-home         = gross − 401(k) − health − all tax</div>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="calculators.js?v=20261216-1621"></script>
+<script src="calculators.js?v=20261216-1626"></script>
 </body>
 </html>

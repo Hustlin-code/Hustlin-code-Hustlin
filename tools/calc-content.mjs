@@ -62,19 +62,19 @@ Savings Rate  = Breathing Room ÷ Total Income × 100`,
 },
 {
   id:'withhold', slug:'paycheck-calculator', num:'02', group:'Start here',
-  title:"Paycheck Calculator 2026 — Take-Home Pay After Taxes | Hustlin'",
-  desc:"Free 2026 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.",
+  title:"Paycheck Calculator 2027 — Take-Home Pay After Taxes | Hustlin'",
+  desc:"Free 2027 paycheck calculator. Enter gross pay, filing status and state to estimate federal tax, FICA, state tax and your actual take-home pay per period.",
   h1:'Paycheck Calculator',
-  lede:'What actually lands in your account after federal tax, FICA and state tax — using the real 2026 brackets.',
+  lede:'What actually lands in your account after federal tax, FICA and state tax — using the real 2027 federal brackets.',
   formula:`Annual gross      = pay per period × periods per year
 
 FICA wages        = gross − Section-125 health premiums
-Social Security   = 6.2%  × min(FICA wages, $184,500)
+Social Security   = 6.2%  × min(FICA wages, $192,300)
 Medicare          = 1.45% × FICA wages
                   + 0.9%  × amount over $200k single / $250k joint
 
 Federal taxable   = gross − 401(k) − health − standard deduction
-Federal tax       = 2026 brackets applied to that
+Federal tax       = 2027 brackets applied to that
 
 Take-home         = gross − 401(k) − health − all tax`,
   how:[
@@ -84,7 +84,7 @@ Take-home         = gross − 401(k) − health − all tax`,
     'Add pre-tax deductions. 401(k) is entered as a percentage; health premiums as dollars per period.',
     'Read the take-home figure — then budget from <em>that</em> number, never from your salary.'
   ],
-  example:`A <b>$60,000</b> salary in a state with no income tax, single, paid biweekly: federal income tax is about <b>$5,018</b> a year, FICA is <b>$4,590</b>, and the state takes nothing from wages. Take-home is roughly <b>$50,392</b> a year — <b>$1,938</b> per check. The gap between the $60,000 on the offer letter and the $50,392 that exists is <b>$9,608</b>. Budgeting against the salary rather than the take-home is a $9,608 planning error.`,
+  example:`A <b>$60,000</b> salary in a state with no income tax, single, paid biweekly: federal income tax is about <b>$4,952</b> a year in 2027, FICA is <b>$4,590</b>, and the state takes nothing from wages. Take-home is roughly <b>$50,458</b> a year — <b>$1,941</b> per check. The gap between the $60,000 on the offer letter and the $50,458 that exists is <b>$9,542</b>. Budgeting against the salary rather than the take-home is a $9,542 planning error.`,
   faq:[
     {q:'How much of my paycheck goes to taxes?',a:'For most middle-income earners the combined bite is roughly 20–30% of gross once federal income tax, Social Security, Medicare and state tax are counted. The single largest variable is your state: nine states take nothing from wages, while California’s top rates run into double digits. The calculator shows the split so you can see which piece is which.'},
     {q:'Does contributing to a 401(k) reduce my taxes?',a:'It reduces your federal and state income tax, but not your FICA tax. Social Security and Medicare are calculated on your pay before 401(k) deferrals come out. This means $100 into a traditional 401(k) typically costs you around $78 of take-home rather than the full $100 — but it is not free, and this calculator shows the real difference.'},

@@ -108,9 +108,17 @@ const NEW_SECTIONS = {
 withhold: `<section class="cyh-tool" id="withhold">
   <span class="cyh-num">Calculator 02</span>
   <h2>Paycheck Calculator</h2>
-  <p class="cyh-sub">What actually lands in your account. Real 2026 federal brackets, the real Social Security wage base, and your state's own rates.</p>
+  <p class="cyh-sub">What actually lands in your account. Real 2027 federal brackets, the real Social Security wage base, and your state's own rates.</p>
   <div class="cyh-grid">
     <div>
+      <div class="cyh-field">
+        <label for="cyh-whYear">Tax year</label>
+        <select id="cyh-whYear" onchange="cyhWithhold()">
+          <option value="2027" selected>2027 (paychecks from January 2027)</option>
+          <option value="2026">2026</option>
+        </select>
+        <div class="cyh-hint">Federal brackets, standard deduction and Social Security wage base for that year.</div>
+      </div>
       <div class="cyh-field">
         <label for="cyh-whGross">Gross pay per period</label>
         <input type="number" id="cyh-whGross" value="2308" oninput="cyhWithhold()">
@@ -141,7 +149,7 @@ withhold: `<section class="cyh-tool" id="withhold">
         <select id="cyh-whState" onchange="cyhWithhold()">
 ${STATES.map(s => `          <option value="${s}"${s === 'Tennessee' ? ' selected' : ''}>${s}</option>`).join('\n')}
         </select>
-        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included.</div>
+        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included. State tables have not been updated for 2027 yet.</div>
       </div>
       <div class="cyh-field">
         <label for="cyh-wh401k">401(k) contribution (% of pay)</label>
