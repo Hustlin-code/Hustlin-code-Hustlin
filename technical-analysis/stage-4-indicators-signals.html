@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "TA Course/stage-4-indicators-signals.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: MACD, RSI, stochastics, Bollinger Bands and on-balance volume, how to combine them without clutter, and stop-loss sizing.">
+<meta name="keywords" content="MACD, RSI, stochastic oscillator, Bollinger Bands, trading indicators, risk management, position sizing">
+<title>MACD, RSI &amp; Bollinger Bands: How to Use Indicators | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="MACD, RSI &amp; Bollinger Bands: How to Use Indicators | Hustlin'">
+<meta property="og:description" content="Free, no account: MACD, RSI, stochastics, Bollinger Bands and on-balance volume, how to combine them without clutter, and stop-loss sizing.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/technical-analysis/stage-4-indicators-signals.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MACD, RSI &amp; Bollinger Bands: How to Use Indicators | Hustlin'">
+<meta name="twitter:description" content="Free, no account: MACD, RSI, stochastics, Bollinger Bands and on-balance volume, how to combine them without clutter, and stop-loss sizing.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/technical-analysis/stage-4-indicators-signals.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "MACD, RSI & Bollinger Bands: How to Use Indicators",
+      "description": "Free, no account: MACD, RSI, stochastics, Bollinger Bands and on-balance volume, how to combine them without clutter, and stop-loss sizing.",
+      "url": "https://hustlin.org/technical-analysis/stage-4-indicators-signals.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Technical Analysis", "url": "https://hustlin.org/technical-analysis.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/technical-analysis/stage-4-indicators-signals.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Technical Analysis", "item": "https://hustlin.org/technical-analysis.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 4: Indicators & Signals", "item": "https://hustlin.org/technical-analysis/stage-4-indicators-signals.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
+     crossorigin="anonymous"></script>
+<style>
+/* ─── TA COURSE — BLUE THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #2FA7FF;
+  --amber-lt: #7DD8FF;
+}
+.nav{border-bottom-color:rgba(47,167,255,.45)}
+.hfy-account-btn:hover{border-color:rgba(47,167,255,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(47,167,255,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #007cd6,2px 2px 0 #0064ad,3px 3px 0 #004c85,4px 4px 0 #00355c,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(47,167,255,.55),0 0 50px rgba(47,167,255,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(47,167,255,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(47,167,255,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(47,167,255,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(45,160,45,.14),rgba(47,167,255,.10))}
+.hfy-gate-notice{background:rgba(47,167,255,.1);border-color:rgba(47,167,255,.35)}
+.hfy-gate-card{border-color:rgba(47,167,255,.25)}
+.email-row:focus-within{border-color:rgba(47,167,255,.35);background:rgba(47,167,255,.03);box-shadow:0 0 16px rgba(47,167,255,.1)}
+.stat-highlight{background:rgba(47,167,255,.08);border-color:rgba(47,167,255,.4);box-shadow:0 0 20px rgba(47,167,255,.1)}
+.stat-highlight .stat-lbl{color:rgba(47,167,255,.7)}
+.stat-bar-track{background:rgba(47,167,255,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#0d6fc4,var(--amber))}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<style>
+/* ─ Video Section ─ */
+.vid-section { margin: 20px 0 8px }
+.vid-section h4 { font-size: .9rem; font-weight: 700; color: var(--text-dark); margin-bottom: 6px }
+/* ─ Worked Example blocks ─ */
+.example {
+  background: rgba(34,197,94,.06);
+  border: 1px solid rgba(34,197,94,.22);
+  border-radius: var(--r-md, 10px);
+  padding: 18px 20px 20px;
+  margin: 18px 0;
+}
+.example-lbl {
+  font-size: .76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #22c55e;
+  margin-bottom: 10px;
+  font-family: var(--f-body, 'Segoe UI', sans-serif);
+}
+.example-txt {
+  font-size: .85rem;
+  color: var(--text-muted, rgba(255,255,255,.65));
+  line-height: 1.75;
+}
+.example-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 4px 0 14px;
+  border-radius: 8px;
+  background: #0a0e13;
+  border: 1px solid rgba(255,255,255,.06);
+}
+.example-cap {
+  font-size: .74rem;
+  color: rgba(255,255,255,.35);
+  text-align: center;
+  margin-top: -6px;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+/* ─ Text-based stage nav pills (TA course has no custom PNG icons) ─ */
+.ta-nav-pill{text-decoration:none}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+
+<section class="sec stage-content" id="ta4">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 4: Indicators & Signals</h1>
+        <p>Indicators don't predict the future — they organize what the price is already telling you. Eight modules on the tools traders actually use, and how to combine them without the noise.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ta4');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Technical Analysis stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../technical-analysis.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Technical Analysis: all 5 stages, free</a>
+      <a href="stage-1-chart-basics.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">1. Chart Basics</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-trend-volume.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">2. Trend &amp; Volume</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-chart-patterns.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">3. Chart Patterns</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">4. Indicators &amp; Signals</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-advanced-methods.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">5. Advanced Methods</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 4 complete</strong>You've got a signal toolkit and a risk plan. Stage 5: Advanced Methods is ready when you are.</div>
+      <a class="scb-next" href="stage-5-advanced-methods.html">Start Stage 5: Advanced Methods →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">📶</span><span class="cs-txt">Moving Average Convergence Divergence (MACD)</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🌡️</span><span class="cs-txt">Relative Strength Index (RSI)</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🎯</span><span class="cs-txt">Stochastic Oscillator</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">📏</span><span class="cs-txt">Bollinger Bands</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🔊</span><span class="cs-txt">On-Balance Volume &amp; Volume Indicators</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🧩</span><span class="cs-txt">Combining Indicators Without Overloading Your Chart</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">✅</span><span class="cs-txt">Building a Trading Signal Checklist</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🛡️</span><span class="cs-txt">Risk Management — Stop-Losses and Position Sizing</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+<!-- MODULE 1 -->
+<div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">📶</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">Moving Average Convergence Divergence (MACD)</h2>
+          <div class="mod-sub">The MACD line, signal line, and histogram — and how their crossovers signal buying and selling cycles</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The Moving Average Convergence Divergence indicator, or MACD ("mac-dee"), is one of the most widely used tools in a trader's toolkit. It's essentially two moving averages compressed into a single visual so you don't have to squint at a chart comparing them yourself. Gerald Appel, who invented MACD in the late 1970s, built it to help traders identify buying and selling cycles at a glance — and it has since become one of the most followed market-forecasting tools among both private and professional technical analysts.</p>
+        <p>The math is simpler than it looks. The <strong>MACD line</strong> is the 12-day exponential moving average (EMA) minus the 26-day EMA. The <strong>signal line</strong> is a 9-day EMA of the MACD line itself. The <strong>histogram</strong> — the bars usually plotted below the MACD line — is simply the difference between the MACD line and the signal line. When you see "12, 26, 9" next to an indicator name on a chart, that's the standard MACD calculation almost every platform defaults to.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Reading the Histogram</div>
+          <div class="tip-txt">When the histogram bars sit above the zero line, price is generally in a buying cycle — demand is winning. When the bars drop below zero, you're in a selling cycle, and supply is winning. Watching the bars grow taller or shrink tells you whether that cycle is gaining or losing strength, often before price itself confirms the shift.</div>
+        </div>
+        <h3>Crossovers and What They Mean</h3>
+        <p>The most common MACD signal is the crossover: when the MACD line crosses above the signal line, it's read as bullish; when it crosses below, it's read as bearish. Some traders also watch for the MACD line crossing the zero line itself — that reflects whether the shorter-term average has moved entirely above or below the longer-term one, which is a broader statement about the underlying trend rather than a short-term timing signal.</p>
+        <p>Divergence is arguably the most valuable MACD signal of all. If price makes a new low but the MACD does not make a correspondingly lower low, that's a sign selling pressure may be fading even though price hasn't turned yet — strong demand showing up in the indicator before it shows up on the price chart. The same logic applies in reverse at market tops: price grinding to new highs while the MACD fails to confirm is an early warning that the rally may be running out of gas.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ MACD Lags — It Doesn't Predict</div>
+          <div class="warn-txt">Because MACD is built entirely from moving averages, it's a lagging indicator: it confirms what price has already started doing rather than predicting what comes next. In a choppy, sideways market, MACD crossovers can whipsaw back and forth and trigger false signals. It works best when there's an actual trend underway — pair it with a trend or price-action read before acting on a crossover alone.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price rallies to a high and then rolls over. Right as that rollover gets underway, the MACD line — which had been running above its signal line through the whole climb — crosses back below it, and the histogram bars flip from green to red. The crossover doesn't call the top in advance; it confirms the shift only after price has already turned, which is exactly the "lagging" tradeoff described above.</div>
+          <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><text x="40" y="12" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">PRICE</text><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="55.0" x2="600" y2="55.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="90.0" x2="600" y2="90.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 74.4 L 102.2 66.7 L 164.4 51.1 L 226.7 58.9 L 288.9 43.3 L 351.1 27.8 L 413.3 35.6 L 475.6 51.1 L 537.8 66.7 L 600.0 82.2" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="40" y="104" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">MACD</text><line x1="40" y1="112.0" x2="600" y2="112.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="146.0" x2="600" y2="146.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="147.2" x2="600" y2="147.2" stroke="rgba(255,255,255,.2)" stroke-width="1"/><rect x="24.4" y="138.3" width="31.1" height="8.8" fill="#22c55e" opacity=".55" rx="1"/><rect x="86.7" y="138.3" width="31.1" height="8.8" fill="#22c55e" opacity=".55" rx="1"/><rect x="148.9" y="133.9" width="31.1" height="13.2" fill="#22c55e" opacity=".55" rx="1"/><rect x="211.1" y="147.2" width="31.1" height="0.0" fill="#22c55e" opacity=".55" rx="1"/><rect x="273.3" y="138.3" width="31.1" height="8.8" fill="#22c55e" opacity=".55" rx="1"/><rect x="335.6" y="136.1" width="31.1" height="11.0" fill="#22c55e" opacity=".55" rx="1"/><rect x="397.8" y="147.2" width="31.1" height="13.2" fill="#ef4444" opacity=".55" rx="1"/><rect x="460.0" y="147.2" width="31.1" height="30.9" fill="#ef4444" opacity=".55" rx="1"/><rect x="522.2" y="147.2" width="31.1" height="30.9" fill="#ef4444" opacity=".55" rx="1"/><rect x="584.4" y="147.2" width="31.1" height="22.1" fill="#ef4444" opacity=".55" rx="1"/><path d="M 40.0 142.5 L 102.2 135.4 L 164.4 126.1 L 226.7 130.8 L 288.9 123.7 L 351.1 119.0 L 413.3 133.1 L 475.6 151.9 L 537.8 165.9 L 600.0 173.0" fill="none" stroke="#f5c520" stroke-width="2"/><path d="M 40.0 147.2 L 102.2 140.1 L 164.4 133.1 L 226.7 130.8 L 288.9 128.4 L 351.1 124.9 L 413.3 126.1 L 475.6 135.4 L 537.8 149.5 L 600.0 161.2" fill="none" stroke="#a78bfa" stroke-width="2"/><circle cx="413.3" cy="133.1" r="4.5" fill="#ef4444"/><text x="413.3" y="151.1" fill="#ef4444" font-size="11" text-anchor="middle" font-family="monospace">bearish cross</text><text x="500" y="122" fill="#f5c520" font-size="11" font-family="monospace">MACD</text><text x="500" y="138" fill="#a78bfa" font-size="11" font-family="monospace">signal</text><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Price rolls over right as the MACD line crosses below its signal line — histogram flips negative</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add MACD (12, 26, 9) to a chart you follow and watch the histogram for a full week before trading off it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one recent MACD line/signal line crossover on a stock you know and note whether price followed through</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look for a divergence — price making a new high or low that the MACD doesn't confirm — and mark it on the chart</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note whether the market you're watching is trending or choppy right now — MACD signals are far less reliable in the latter</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: MACD Indicator Explained Simply</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Covers the MACD line, signal line, histogram, crossovers, and the zero line in plain terms with chart examples.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=HZtJCCRvgJo" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/m/macd.asp" target="_blank">📊 Investopedia: MACD</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📈 StockCharts School: MACD</a>
+          <a rel="noopener" class="res-link" href="https://www.tradingview.com/support/solutions/43000502344-moving-average-convergence-divergence-macd-indicator/" target="_blank">📉 TradingView: MACD Guide</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.1)">🌡️</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Relative Strength Index (RSI)</h2>
+          <div class="mod-sub">Measuring momentum, spotting overbought/oversold conditions, and reading divergence</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The Relative Strength Index, or RSI, was introduced by J. Welles Wilder in 1978, in his book New Concepts in Technical Trading Systems and has been a staple of technical analysis ever since. It measures a security's strength against its <em>own</em> price history — not against other stocks or the broader market — by comparing the size of recent up days to recent down days. RSI oscillates on a fixed scale from 0 to 100, plotted as a single line beneath the price chart.</p>
+        <p>The calculation compares average gains to average losses over a lookback period — Wilder used 14 days, and that remains the standard on nearly every platform. You don't need to run this math by hand, but understanding what's underneath it helps you trust the signal: RSI is asking "how much of recent price action has been up days versus down days," not "is this a good company."</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Overbought and Oversold — the Classic Levels</div>
+          <div class="tip-txt">Wilder's original rule: RSI above 70 signals overbought conditions, and below 30 signals oversold. When RSI sits above 50, the midpoint of its range, the underlying trend in prices is usually upward; below 50, it's usually downward. Watch the 50 line as a quick trend-direction check, not just the extremes.</div>
+        </div>
+        <h3>Different Traders, Different Thresholds</h3>
+        <p>The 70/30 levels aren't universal law — plenty of experienced analysts adjust them based on the trend already in place, since RSI can stay pinned near an extreme for a long stretch during a strong move.</p>
+        <table class="cat-table">
+          <thead><tr><th>Approach</th><th>Overbought</th><th>Oversold</th><th>Best Used When</th></tr></thead>
+          <tbody>
+            <tr><td>Wilder (classic)</td><td class="cat-pct">70</td><td class="cat-pct">30</td><td class="cat-note">General purpose, range-bound markets</td></tr>
+            <tr><td>Chuck LeBeau</td><td class="cat-pct">75</td><td class="cat-pct">25</td><td class="cat-note">Slightly wider bands to reduce false signals</td></tr>
+            <tr><td>Brown — uptrend</td><td class="cat-pct">90</td><td class="cat-pct">40</td><td class="cat-note">Strongly trending markets ("trend ids")</td></tr>
+            <tr><td>Brown — downtrend</td><td class="cat-pct">60</td><td class="cat-pct">10</td><td class="cat-note">Strongly trending markets, downside</td></tr>
+          </tbody>
+        </table>
+        <h3>Divergence — RSI's Most Useful Signal</h3>
+        <p>Like MACD, RSI divergences with price often warn of a coming reversal: price pushing to a new high while RSI fails to make a new high of its own is a classic warning sign, and the reverse is true at bottoms. RSI can also form chart-pattern-like shapes of its own — triangles, flags, even head-and-shoulders — and traders sometimes draw trendlines directly on the RSI line to catch a break before price confirms it.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ "Overbought" Doesn't Mean "Sell Now"</div>
+          <div class="warn-txt">During a genuinely strong trend, RSI can sit above 70 for weeks while price keeps climbing — traders who short the first overbought reading get run over. Some analysts even trade the opposite: buying strength when RSI pushes past 75 in an uptrend rather than assuming a top is in. Treat overbought/oversold as a caution flag, not an automatic signal, and never use it alone.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price pushes to a new high, and RSI climbs above 70 with it — overbought, but nothing unusual for a strong move. Weeks later, price grinds out an even higher high. RSI reaches a high again too, but this time it's lower than the previous RSI peak, even though both readings sit above 70. That's bearish divergence: price still climbing, momentum quietly fading underneath it.</div>
+          <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><text x="40" y="12" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">PRICE — higher highs</text><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="52.5" x2="600" y2="52.5" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="85.0" x2="600" y2="85.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 77.8 L 133.3 63.3 L 226.7 70.6 L 320.0 48.9 L 413.3 56.1 L 506.7 34.4 L 600.0 27.2" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="320.0" cy="48.9" r="3.5" fill="#38bdf8"/><circle cx="506.7" cy="34.4" r="3.5" fill="#38bdf8"/><text x="40" y="102" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">RSI (14) — lower high</text><line x1="40" y1="110.0" x2="600" y2="110.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="145.0" x2="600" y2="145.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="131.0" x2="600" y2="131.0" stroke="#f5c520" stroke-width="1" stroke-dasharray="4,4"/><text x="596" y="127.0" fill="#f5c520" font-size="10" text-anchor="end" font-family="monospace">70</text><line x1="40" y1="159.0" x2="600" y2="159.0" stroke="#f5c520" stroke-width="1" stroke-dasharray="4,4"/><text x="596" y="171.0" fill="#f5c520" font-size="10" text-anchor="end" font-family="monospace">30</text><path d="M 40.0 141.5 L 133.3 132.4 L 226.7 138.0 L 320.0 128.2 L 413.3 133.8 L 506.7 130.3 L 600.0 135.2" fill="none" stroke="#a78bfa" stroke-width="2"/><circle cx="320.0" cy="128.2" r="3.5" fill="none" stroke="#ef4444" stroke-width="1.4"/><circle cx="506.7" cy="130.3" r="3.5" fill="none" stroke="#ef4444" stroke-width="1.4"/><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Price sets a higher high, but RSI sets a lower high — bearish divergence, both readings above 70</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add the 14-day RSI to a chart and identify the last time it crossed above 70 or below 30</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether RSI was above or below 50 during the last major trend move on that chart</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look for one instance of RSI divergence — price and RSI disagreeing on direction — and mark it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down which overbought/oversold levels you'll use as your personal default and why</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: RSI Indicator — 3 Easy Ways to Use It More Effectively</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Rayner Teo (TradingwithRayner) breaks down practical ways to apply RSI beyond the basic 70/30 overbought/oversold rule.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=SoANvrNy0yY" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/r/rsi.asp" target="_blank">📊 Investopedia: RSI</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📈 StockCharts School: RSI</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/relative-strength-index" target="_blank">📘 BabyPips: RSI</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">🎯</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Stochastic Oscillator</h2>
+          <div class="mod-sub">%K, %D, overbought/oversold zones, and how it differs from RSI</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The stochastic oscillator takes a different approach than RSI. Instead of comparing average gains to average losses over time, it looks at where the most recent closing price sits within the high-low range of a set lookback window — usually 14 periods. That makes it very sensitive to the most recent price action, which is exactly the point: stochastic assumes the newest close is the most important piece of information on the chart.</p>
+        <p>The core formula is <strong>%K = [(Close − Low) / (High − Low)] × 100</strong>, measured over the lookback window. <strong>%D</strong> is simply a 3-period moving average of %K, smoothing it out. The "fast" stochastic uses the raw %K against that first %D; the "slow" stochastic smooths it again, trading a bit of sensitivity for fewer false signals. Most charting platforms default to the slow version for exactly that reason.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Crossovers and Extremes</div>
+          <div class="tip-txt">Traditional overbought/oversold levels for stochastic are 80 and 20 — tighter than RSI's 70/30. A crossover signal happens when the fast line crosses the slow line, but taking every crossover at face value in a choppy market is a fast way to get whipsawed. Stochastic tends to work best in a trading-range market and needs extra confirmation in a trending one.</div>
+        </div>
+        <h3>Stochastic vs. RSI — Quick Comparison</h3>
+        <table class="cat-table">
+          <thead><tr><th>Feature</th><th>RSI</th><th>Stochastic Oscillator</th></tr></thead>
+          <tbody>
+            <tr><td>What it measures</td><td class="cat-note">Average gains vs. average losses</td><td class="cat-note">Close's position within the recent high-low range</td></tr>
+            <tr><td>Typical lookback</td><td class="cat-note">14 periods</td><td class="cat-note">14 periods (%K), smoothed by %D</td></tr>
+            <tr><td>Overbought / Oversold</td><td class="cat-note">70 / 30</td><td class="cat-note">80 / 20</td></tr>
+            <tr><td>Sensitivity</td><td class="cat-note">Smoother, slower to react</td><td class="cat-note">Faster, more reactive to recent closes</td></tr>
+          </tbody>
+        </table>
+        <p>Both are overbought/oversold oscillators, which is exactly why using them together doesn't add much — they tend to agree with each other most of the time. Where stochastic earns its place on a chart is when it's paired with a <em>different type</em> of signal, like a momentum tool such as MACD. When two genuinely different signal types agree, that agreement means more than two similar oscillators nodding along together.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Trade Every Crossover</div>
+          <div class="warn-txt">Stochastic is one of the more erratic oscillators precisely because it's so sensitive to the latest close. Following every %K/%D crossover without confirming against price action or another indicator type is a reliable way to rack up false signals and small losses.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">%K, the faster line, dives below the 20 level — oversold territory. A few periods later it curls back up and crosses above %D, the slower line, while both are still down near the 20 line. That combination — a crossover happening in oversold territory, not just anywhere on the chart — is the textbook stochastic buy signal referenced above.</div>
+          <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><line x1="40" y1="24.0" x2="600" y2="24.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="99.5" x2="600" y2="99.5" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="175.0" x2="600" y2="175.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="54.2" x2="600" y2="54.2" stroke="#f5c520" stroke-width="1" stroke-dasharray="4,4"/><text x="596" y="50.2" fill="#f5c520" font-size="10" text-anchor="end" font-family="monospace">80</text><line x1="40" y1="144.8" x2="600" y2="144.8" stroke="#f5c520" stroke-width="1" stroke-dasharray="4,4"/><text x="596" y="156.8" fill="#f5c520" font-size="10" text-anchor="end" font-family="monospace">20</text><path d="M 40.0 122.2 L 133.3 141.8 L 226.7 153.9 L 320.0 159.9 L 413.3 147.8 L 506.7 126.7 L 600.0 107.0" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="M 40.0 114.6 L 133.3 129.7 L 226.7 144.8 L 320.0 153.9 L 413.3 153.9 L 506.7 144.8 L 600.0 126.7" fill="none" stroke="#f5c520" stroke-width="2"/><text x="500" y="34" fill="#38bdf8" font-size="11" font-family="monospace">%K (fast)</text><text x="500" y="50" fill="#f5c520" font-size="11" font-family="monospace">%D (slow)</text><circle cx="320.0" cy="159.9" r="5" fill="#22c55e"/><text x="320.0" y="179.9" fill="#22c55e" font-size="11" text-anchor="middle" font-family="monospace">bullish cross, below 20</text><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">%K dips below 20, then crosses back above %D — a textbook oversold bullish signal</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add the stochastic oscillator to a chart alongside RSI and compare how closely they track each other</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify the last %K/%D crossover on a chart you follow and note whether it happened above 80, below 20, or in between</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note whether the market is trading in a range or trending right now — write down which condition stochastic favors</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Stochastic Oscillator — Identifying Momentum Shifts</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A walkthrough of how the stochastic oscillator measures a closing price's position in its recent range and what that tells you about shifting momentum.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=WGLIiLU-CWE" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/s/stochasticoscillator.asp" target="_blank">📊 Investopedia: Stochastic Oscillator</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📈 StockCharts School: Stochastic</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/stochastic" target="_blank">📘 BabyPips: Stochastic</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(16,185,129,.1)">📏</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Bollinger Bands</h2>
+          <div class="mod-sub">Volatility bands, the squeeze, and what it means when price touches or breaks a band</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Bollinger Bands, named after John Bollinger, wrap a price chart in a channel that expands and contracts with volatility instead of staying a fixed width. To build them, start with a 20-day simple moving average (SMA) of price. The upper band is plotted two standard deviations above that average; the lower band is two standard deviations below it. Because standard deviation rises when price swings widen and falls when things calm down, the bands automatically breathe with the market — tightening during quiet stretches and flaring out during volatile ones.</p>
+        <p>In theory, roughly 95% of price action should fall inside two standard deviations. In practice, real price movement doesn't perfectly follow that statistical assumption, but the bands still do a solid job of framing a security's normal trading range given its current volatility. Watching price oscillate between the bands — and occasionally push outside them — is one of the more visually intuitive tools in technical analysis.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Squeeze</div>
+          <div class="tip-txt">When the bands pull in tight, that's a volatility squeeze — the market has gone quiet, and quiet periods are frequently followed by a sharp expansion in one direction or the other. Traders watch for a squeeze as a heads-up that a bigger move may be coming, even though the squeeze itself doesn't say which direction.</div>
+        </div>
+        <h3>Touching the Band Isn't Automatically a Signal</h3>
+        <p>A common beginner mistake is treating a touch of the upper band as an automatic "sell" and the lower band as an automatic "buy." In a strong uptrend, price can walk right along the upper band for an extended stretch — that's strength, not exhaustion. The more useful read is context: is price touching the band while momentum indicators like RSI or MACD are also flashing warning signs, or is it just riding a healthy trend? A band touch means more paired with a second, different type of signal than it does on its own.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Fade the Band Blindly</div>
+          <div class="warn-txt">Selling every upper-band touch or buying every lower-band touch, with no other confirmation, will get you run over in a trending market. Bollinger Bands describe the normal range around a moving average — they don't predict reversals by themselves. Combine a band signal with a trend read or a momentum divergence before acting on it.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price drifts nearly flat for a stretch, and the upper and lower bands pull in tight around it — a squeeze, the market gone quiet. A few bars later, price breaks above the upper band and the bands themselves flare back open, tracking the sudden jump in volatility. The squeeze didn't say which direction the move would go, only that one was coming.</div>
+          <svg class="example-chart" viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="210" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="70.0" x2="600" y2="70.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="120.0" x2="600" y2="120.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="170.0" x2="600" y2="170.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 115.2 L 86.7 113.0 L 133.3 113.0 L 180.0 113.0 L 226.7 113.0 L 273.3 113.7 L 320.0 113.9 L 366.7 112.9 L 413.3 112.9 L 460.0 104.0 L 506.7 82.0 L 553.3 51.1 L 600.0 24.8" fill="none" stroke="#f5c520" stroke-width="1.6" stroke-dasharray="5,3"/><path d="M 40.0 118.1 L 86.7 118.8 L 133.3 119.9 L 180.0 119.5 L 226.7 119.8 L 273.3 119.6 L 320.0 118.9 L 366.7 119.4 L 413.3 118.6 L 460.0 124.2 L 506.7 137.8 L 553.3 156.4 L 600.0 165.2" fill="none" stroke="#f5c520" stroke-width="1.6" stroke-dasharray="5,3"/><path d="M 40.0 116.6 L 86.7 115.2 L 133.3 117.6 L 180.0 115.7 L 226.7 117.1 L 273.3 116.1 L 320.0 116.6 L 366.7 114.7 L 413.3 115.7 L 460.0 109.4 L 506.7 99.8 L 553.3 90.2 L 600.0 80.6" fill="none" stroke="#38bdf8" stroke-width="2.2"/><text x="273.3" y="34" fill="#f5c520" font-size="11" text-anchor="middle" font-family="monospace">squeeze</text><text x="596.0" y="68.6" fill="#22c55e" font-size="11" text-anchor="end" font-family="monospace">expansion — price rides the band</text><text x="40" y="198" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Bands pinch tight during the quiet stretch, then flare out as price breaks above the upper band</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add 20-day Bollinger Bands (2 standard deviations) to a chart you follow</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a recent squeeze — where the bands pulled in tight — and note what happened afterward</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find an example of price "walking" the upper or lower band during a trend, rather than reversing immediately</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pair a band touch with RSI or MACD on the same chart and see whether they agree or disagree</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Beginners Guide to Bollinger Bands</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A beginner-friendly walkthrough of how Bollinger Bands are built and how traders read the squeeze and band touches.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=HGrwded1rqM" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/b/bollingerbands.asp" target="_blank">📊 Investopedia: Bollinger Bands</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📈 StockCharts School: Bollinger Bands</a>
+          <a rel="noopener" class="res-link" href="https://www.bollingerbands.com" target="_blank">📏 BollingerBands.com</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(245,158,11,.1)">🔊</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">On-Balance Volume and Volume Indicators</h2>
+          <div class="mod-sub">How OBV works, and how volume-based indicators confirm — or contradict — a price move</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>On-Balance Volume, or OBV, is a running total: it adds the day's volume when price closes higher than the prior close, and subtracts it when price closes lower. Plotted as a single cumulative line, OBV is one of the oldest and simplest volume-based tools in technical analysis. The idea behind it is straightforward — heavy volume in the direction of the price trend should confirm that trend, while light volume in the trend's direction paired with heavy volume against it is a warning sign.</p>
+        <p>Observing the raw OBV number by itself tells you almost nothing — what matters is its trend and how it behaves relative to price. In a genuine uptrend, each new high in price should be accompanied by a new high in OBV. If price pushes to a new high but OBV does not confirm it, that's negative divergence: volume isn't backing up the move, and the advance may be running out of real demand behind it.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 OBV in a Trading Range</div>
+          <div class="tip-txt">When price is stuck in a sideways range, OBV can still be useful: if OBV breaks above or below its own recent range before price does, that break often hints at which direction the eventual price breakout will go. It's an early warning system for the direction of a range breakout, not just a trend confirmation tool.</div>
+        </div>
+        <h3>Why Volume Confirms Price</h3>
+        <p>Price movement alone tells you what happened; volume tells you how much conviction was behind it. A breakout on heavy volume is a far stronger signal than the same breakout on thin volume, because heavy volume means many participants agreed with the move. When volume leads price — building up before a breakout actually happens — that's often the "seeds" of the next real move being sown before it's visible on the price chart alone.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Read OBV in Isolation</div>
+          <div class="warn-txt">OBV is a confirmation tool, not a standalone entry signal. Use it to validate — or question — what price is already telling you, not as the sole reason to buy or sell. And remember daily gaps can distort volume-based indicators on a daily chart, since a big overnight gap doesn't reflect actual intraday trading volume in the same way a normal session does.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price is stuck chopping sideways in a tight range, going nowhere in particular. OBV, plotted underneath it, is already doing something different — it quietly pushes above its own recent range well before price does the same. By the time price finally breaks out of its sideways range, OBV had already tipped you off which direction to expect.</div>
+          <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><text x="40" y="16" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">PRICE — still range-bound</text><line x1="40" y1="24.0" x2="600" y2="24.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="59.5" x2="600" y2="59.5" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="95.0" x2="600" y2="95.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 80.4 L 102.2 71.3 L 164.4 84.1 L 226.7 75.0 L 288.9 80.4 L 351.1 69.5 L 413.3 82.3 L 475.6 73.2 L 537.8 58.6 L 600.0 34.9" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="40" y="110" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">OBV — already breaking out</text><line x1="40" y1="118.0" x2="600" y2="118.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="149.0" x2="600" y2="149.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 174.8 L 102.2 169.7 L 164.4 172.2 L 226.7 164.5 L 288.9 159.3 L 351.1 161.9 L 413.3 151.6 L 475.6 141.2 L 537.8 130.9 L 600.0 123.2" fill="none" stroke="#22c55e" stroke-width="2"/><circle cx="413.3" cy="151.6" r="4.5" fill="#22c55e"/><text x="413.3" y="141.6" fill="#22c55e" font-size="11" text-anchor="middle" font-family="monospace">OBV breaks its range first</text><circle cx="600.0" cy="34.9" r="4.5" fill="#f5c520"/><text x="600.0" y="22.9" fill="#f5c520" font-size="11" text-anchor="end" font-family="monospace">price catches up</text><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Price is still stuck sideways while OBV quietly clears its own recent range — a heads-up before the breakout</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add OBV to a chart you follow and compare its recent highs/lows to price's recent highs/lows</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look for one instance where OBV diverged from price — confirming or contradicting the move</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a breakout on your chart and check whether volume was heavier than the recent average that day</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: On-Balance Volume (OBV) Explained Step by Step</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A step-by-step breakdown of how OBV is calculated and how to read its trend against price on a real chart.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=mIkq18O2HSg" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/o/onbalancevolume.asp" target="_blank">📊 Investopedia: On-Balance Volume</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📈 StockCharts School: OBV</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/volume" target="_blank">📘 BabyPips: Volume</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🧩</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Combining Indicators Without Overloading Your Chart</h2>
+          <div class="mod-sub">Avoiding redundant tools, picking complementary indicators, and steering clear of "analysis paralysis"</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Once you know a handful of indicators, the instinct is to load your chart with all of them. Resist it. RSI, the stochastic oscillator, and the Commodity Channel Index (CCI) are all overbought/oversold oscillators built on similar logic, and when you plot them together they tend to move in nearly identical paths. Running several tools that essentially tell you the same story isn't extra confirmation — it's redundant, and it can create false confidence that you've "checked more boxes" than you actually have.</p>
+        <p>The more useful approach is to pick indicators from <em>different categories</em> so each one is telling you something the others can't. A trend tool (like a moving average), a momentum/oscillator tool (like RSI or MACD), and a volume tool (like OBV) each look at the market through a different lens. When two genuinely different types of signals agree — say, a moving average confirms an uptrend while OBV confirms the volume behind it — that agreement means far more than three overbought/oversold oscillators nodding along in unison.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 One Tool Per Category, Learned Well</div>
+          <div class="tip-txt">Most experienced analysts settle on just one, or at most two, oscillators and learn their quirks deeply rather than running five mediocre-understood ones simultaneously. Pick one indicator per category — trend, momentum, volume — and actually study how it behaves on the charts you trade before adding anything else.</div>
+        </div>
+        <h3>When More Signals Become a Problem</h3>
+        <p>Anxiety in decision-making is closely linked to what's often called "analysis paralysis" — being overwhelmed by too much conflicting information to actually act. A chart crowded with eight indicators, several of which disagree with each other, doesn't give you more clarity; it gives you more reasons to freeze or second-guess a decision you'd otherwise have made confidently. A clean chart with two or three well-understood, complementary tools will serve you better than a cluttered one.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Watch for Redundant Confirmation</div>
+          <div class="warn-txt">Before adding a new indicator to your chart, ask what category it falls into — trend, momentum/oscillator, or volume — and whether you already have a tool covering that category. If you do, the new indicator is very likely just duplicating a signal you're already getting, dressed up differently.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Plot RSI, stochastic, and CCI on the same chart and their lines practically trace each other — three "confirmations" that are really just one oscillator opinion repeated three times. Now swap two of those out for a trend tool and a volume tool instead: the moving average confirms direction, OBV confirms participation, and each line is telling you something the others structurally can't.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><text x="170.0" y="14" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)">REDUNDANT</text><text x="470.0" y="14" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)">COMPLEMENTARY</text><line x1="40" y1="34.0" x2="300" y2="34.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="67.0" x2="300" y2="67.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="100.0" x2="300" y2="100.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 80.2 L 83.3 67.0 L 126.7 73.6 L 170.0 57.8 L 213.3 63.0 L 256.7 49.8 L 300.0 56.4" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity=".85"/><path d="M 40.0 86.8 L 83.3 63.0 L 126.7 76.2 L 170.0 52.5 L 213.3 60.4 L 256.7 44.6 L 300.0 52.5" fill="none" stroke="#f5c520" stroke-width="1.8" opacity=".85"/><path d="M 40.0 84.2 L 83.3 65.7 L 126.7 74.9 L 170.0 55.1 L 213.3 61.7 L 256.7 47.2 L 300.0 55.1" fill="none" stroke="#a78bfa" stroke-width="1.8" opacity=".85"/><text x="40" y="26" fill="rgba(255,255,255,.32)" font-size="10" font-family="monospace">RSI / Stoch / CCI — same story 3x</text><line x1="340" y1="34.0" x2="600" y2="34.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="340" y1="67.0" x2="600" y2="67.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="340" y1="100.0" x2="600" y2="100.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 340.0 94.0 L 383.3 88.0 L 426.7 82.0 L 470.0 70.0 L 513.3 64.0 L 556.7 52.0 L 600.0 40.0" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="340" y="26" fill="rgba(255,255,255,.32)" font-size="10" font-family="monospace">Trend (moving average)</text><line x1="340" y1="124.0" x2="600" y2="124.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="340" y1="152.0" x2="600" y2="152.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="340" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 340.0 173.0 L 383.3 169.5 L 426.7 166.0 L 470.0 159.0 L 513.3 155.5 L 556.7 145.0 L 600.0 131.0" fill="none" stroke="#22c55e" stroke-width="2"/><text x="340" y="116" fill="rgba(255,255,255,.32)" font-size="10" font-family="monospace">Volume (OBV) — independent evidence</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Left: three oscillators nodding in unison. Right: trend and volume tell two genuinely different stories</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">List every indicator currently on your chart and sort each into trend, momentum/oscillator, or volume</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Remove any indicator that duplicates a category you already have covered</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pick one indicator per category to be your "core three" and commit to studying them, not swapping them weekly</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Avoid This Beginner Trading Mistake — Analysis Paralysis Explained</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Richard Krugel (Hola Prime) explains how overloading a chart with indicators leads to analysis paralysis and how to simplify your setup.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=Xqwbi-XJ8nI" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/articles/active-trading/041814/four-most-commonlyused-indicators-trend-trading.asp" target="_blank">📊 Investopedia: Commonly Used Trend Indicators</a>
+          <a rel="noopener" class="res-link" href="https://cmtassociation.org" target="_blank">🎓 CMT Association</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/combining-indicators" target="_blank">📘 BabyPips: Combining Indicators</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(34,197,94,.1)">✅</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Building a Trading Signal Checklist</h2>
+          <div class="mod-sub">Turning several confirming signals into a consistent, repeatable entry checklist</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Everything you've learned in this stage — MACD, RSI, stochastic, Bollinger Bands, OBV — is only useful if it gets turned into a repeatable process. A trading checklist is exactly that: a short, consistent set of questions you run through before every entry, so decisions aren't made on gut feeling or FOMO in the moment. The goal isn't to find a "perfect" setup where everything lines up flawlessly — it's to make sure you're only acting when enough of your criteria genuinely agree.</p>
+        <p>This idea is often called <strong>confluence</strong>: when two or more of your tools point to the same conclusion at the same time. A reasonable checklist has somewhere between two and four confluence factors. Fewer than that and you're basically trading on a hunch; more than that and you'll rarely find a setup that checks every box, which either freezes you out of good trades or tempts you to lower your standards to force one.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 A Simple Four-Part Checklist</div>
+          <div class="tip-txt">1) <strong>Trend:</strong> what's the higher-timeframe direction? 2) <strong>Momentum:</strong> does an oscillator (RSI, MACD, or stochastic) support that direction? 3) <strong>Volume:</strong> does OBV or another volume tool confirm real participation? 4) <strong>Risk:</strong> where exactly is your stop, and what's your risk/reward on this specific setup? If you can answer all four clearly, you have a real signal — not just a hopeful guess.</div>
+        </div>
+        <h3>Don't Have More Than One Signal Per Category</h3>
+        <p>A checklist gets weaker, not stronger, if you stack multiple similar tools into the same category — using RSI, stochastic, and CCI together isn't three confirmations, it's one signal wearing three costumes. Keep one tool per category (trend, momentum, volume, risk) so each checkmark on your list is actually independent information, not the same story told three different ways.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Force a Trade to Fit the Checklist</div>
+          <div class="warn-txt">The entire point of a checklist is to say "not yet" more often than "go." If a setup is missing two of your four criteria, the discipline move is to wait — not to talk yourself into the trade because you're bored or afraid of missing out. A checklist only protects you if you actually let it say no.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Before pulling the trigger, run the setup through all four categories: is the higher-timeframe trend actually up, does an oscillator support that direction, does OBV confirm real volume behind the move, and is the stop and risk/reward already defined? All four checked is confluence — a real signal built from independent evidence, not a single hopeful indicator.</div>
+          <svg class="example-chart" viewBox="0 0 640 235" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="235" fill="#0a0e13"/><rect x="40" y="18" width="560" height="36" fill="rgba(255,255,255,.04)"/><text x="54" y="40" fill="rgba(255,255,255,.32)" font-size="12" font-weight="700" font-family="var(--f-body,sans-serif)">CATEGORY</text><text x="190" y="40" fill="rgba(255,255,255,.32)" font-size="12" font-weight="700" font-family="var(--f-body,sans-serif)">CONFLUENCE CHECK</text><text x="570" y="40" fill="rgba(255,255,255,.32)" font-size="12" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)">✓</text><line x1="40" y1="90" x2="600" y2="90" stroke="rgba(255,255,255,.06)" stroke-width="1"/><text x="54" y="77" fill="#fff" font-size="13" font-weight="700" font-family="monospace">Trend</text><text x="190" y="77" fill="rgba(255,255,255,.7)" font-size="12" font-family="var(--f-body,sans-serif)">Weekly + daily both up</text><circle cx="570" cy="72" r="9" fill="none" stroke="#22c55e" stroke-width="1.6"/><text x="570" y="76" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="monospace">✓</text><line x1="40" y1="126" x2="600" y2="126" stroke="rgba(255,255,255,.06)" stroke-width="1"/><text x="54" y="113" fill="#fff" font-size="13" font-weight="700" font-family="monospace">Momentum</text><text x="190" y="113" fill="rgba(255,255,255,.7)" font-size="12" font-family="var(--f-body,sans-serif)">RSI above 50, rising</text><circle cx="570" cy="108" r="9" fill="none" stroke="#22c55e" stroke-width="1.6"/><text x="570" y="112" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="monospace">✓</text><line x1="40" y1="162" x2="600" y2="162" stroke="rgba(255,255,255,.06)" stroke-width="1"/><text x="54" y="149" fill="#fff" font-size="13" font-weight="700" font-family="monospace">Volume</text><text x="190" y="149" fill="rgba(255,255,255,.7)" font-size="12" font-family="var(--f-body,sans-serif)">OBV confirms the breakout</text><circle cx="570" cy="144" r="9" fill="none" stroke="#22c55e" stroke-width="1.6"/><text x="570" y="148" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="monospace">✓</text><line x1="40" y1="198" x2="600" y2="198" stroke="rgba(255,255,255,.06)" stroke-width="1"/><text x="54" y="185" fill="#fff" font-size="13" font-weight="700" font-family="monospace">Risk</text><text x="190" y="185" fill="rgba(255,255,255,.7)" font-size="12" font-family="var(--f-body,sans-serif)">Stop set, 1:2 reward defined</text><circle cx="570" cy="180" r="9" fill="none" stroke="#22c55e" stroke-width="1.6"/><text x="570" y="184" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="monospace">✓</text><text x="40" y="220" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Four confluence factors, one per category, all checked — a real signal, not a hunch</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write out your own personal checklist with 2–4 confluence factors, one per category (trend, momentum, volume, risk)</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Test the checklist against a past trade or a chart you know well — would it have said "go" or "not yet"?</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Keep the checklist somewhere visible (notes app, sticky note, spreadsheet) so it's not just a mental exercise</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Commit to reviewing one real or paper trade against your checklist this week before entering</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: How to Enter a Trade the Right Way (Entry Confirmations)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Warrior Trading walks through entry confirmation models and how to combine signals before pulling the trigger on a trade.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=QAb-VGnycVY" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          📊 Investopedia: Trading Plan
+          <a rel="noopener" class="res-link" href="https://www.finra.org/investors/investing/investing-basics" target="_blank">🏛️ FINRA: Investing Basics</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/creating-a-trading-plan" target="_blank">📘 BabyPips: Creating a Trading Plan</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(220,38,38,.1)">🛡️</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Risk Management — Stop-Losses and Position Sizing</h2>
+          <div class="mod-sub">Setting stops, the 2% rule, position sizing math, and thinking in risk/reward ratios</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Every indicator in this stage exists to help you make a decision — but none of them protect your capital if you don't have a risk plan. Losses are inevitable in trading; the professionals who last are the ones who keep losses small and controlled, not the ones who never lose. That starts with a stop-loss strategy decided <em>before</em> you enter, not improvised after the trade turns against you. A common rule of thumb is to risk no more than about 2% of your total capital on any single trade — that 2% being the dollar difference between your entry price and your stop price, not your entire position.</p>
+        <p>Once you know your dollar risk limit, position sizing is just arithmetic: <strong>position size = the amount you're willing to risk ÷ the per-share risk (entry price minus stop price)</strong>. This is what actually determines how many shares you buy — not how much cash you happen to have sitting in the account, and not how "confident" you feel about the trade.</p>
+        <h3>A Worked Example</h3>
+        <p>Say you're willing to risk $500 on a trade. You plan to buy a stock at $50 and place your protective stop at $45. That's a $5 per-share risk. Divide your $500 risk limit by that $5 per-share risk, and you get 100 shares — that's your full position size for this trade, regardless of how much money you have left in the account. If the stop is hit, you lose close to $500, not your entire account, because the position was liquidated at a predetermined level.</p>
+        <table class="cat-table">
+          <thead><tr><th>Account Size</th><th>Risk % Per Trade</th><th>Max $ Risk</th><th>Entry / Stop</th><th>Per-Share Risk</th><th>Shares to Buy</th></tr></thead>
+          <tbody>
+            <tr><td>$10,000</td><td class="cat-pct">2%</td><td class="cat-pct">$200</td><td class="cat-note">$50 / $45</td><td class="cat-note">$5</td><td class="cat-pct">40 shares</td></tr>
+            <tr><td>$25,000</td><td class="cat-pct">2%</td><td class="cat-pct">$500</td><td class="cat-note">$50 / $45</td><td class="cat-note">$5</td><td class="cat-pct">100 shares</td></tr>
+            <tr><td>$25,000</td><td class="cat-pct">1%</td><td class="cat-pct">$250</td><td class="cat-note">$80 / $76</td><td class="cat-note">$4</td><td class="cat-pct">62 shares</td></tr>
+          </tbody>
+        </table>
+        <div class="tip">
+          <div class="tip-lbl">💡 Think in Risk/Reward, Not Just Win Rate</div>
+          <div class="tip-txt">A risk/reward ratio compares what you stand to lose against what you stand to gain if the trade works. A 1:2 risk/reward means you're risking $1 to potentially make $2 — which means you can be right less than half the time and still come out ahead over a large number of trades. Before entering, know both your stop (risk) and your target (reward), and check that the ratio actually makes the trade worth taking.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Common Beginner Mistakes</div>
+          <div class="warn-txt">Trading without a stop-loss at all — "hoping" a losing position turns around — is how small losses become account-ending ones. Moving a stop further away after the trade goes against you (rather than accepting the loss) is one of the fastest ways to turn a controlled 2% loss into a much bigger one. And sizing a position based on excitement about a setup, rather than the math above, is how one bad trade can undo weeks of careful gains.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Buy at $50, stop at $45 — a $5-per-share risk. Risking $500 total on the trade means $500 ÷ $5 = 100 shares, full stop, regardless of how much cash sits in the account. With a target that makes the reward twice the risk, the trade only needs to work less than half the time to be profitable over a large enough sample, which is exactly why the stop-and-target distance matters more than any single feeling about the setup.</div>
+          <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="70.0" x2="600" y2="70.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="120.0" x2="600" y2="120.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="170.0" x2="600" y2="170.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><rect x="40" y="95.0" width="560" height="46.9" fill="#ef4444" opacity=".12"/><rect x="40" y="20.0" width="560" height="75.0" fill="#22c55e" opacity=".12"/><line x1="40" y1="95.0" x2="600" y2="95.0" stroke="#38bdf8" stroke-width="2"/><text x="44" y="89.0" fill="#38bdf8" font-size="12" font-family="monospace">Entry $50</text><line x1="40" y1="141.9" x2="600" y2="141.9" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,4"/><text x="44" y="157.9" fill="#ef4444" font-size="12" font-family="monospace">Stop $45 (risk $5/share)</text><text x="596" y="118.4" fill="#ef4444" font-size="12" text-anchor="end" font-family="monospace">Risk</text><text x="596" y="57.5" fill="#22c55e" font-size="12" text-anchor="end" font-family="monospace">Reward (1:2)</text><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">$500 risk ÷ $5 per-share risk = 100 shares — the stop defines the size, not how confident you feel</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Decide your personal max risk per trade as a percentage (1–2% is a common, conservative starting point)</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Practice the position sizing formula on a real or hypothetical trade: risk ÷ (entry − stop) = shares</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For your next trade idea, write down both your stop and your target before entering, and calculate the risk/reward ratio</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Commit to never moving a stop-loss further away from your entry once it's placed</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Stock Risk Management — How to Calculate Your Position Size</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Rayner Teo walks through the exact math of calculating position size from your entry, stop, and account risk so you never oversize a trade.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=RE9tk78ALd0" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/r/riskrewardratio.asp" target="_blank">📊 Investopedia: Risk/Reward Ratio</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/s/stop-lossorder.asp" target="_blank">🛑 Investopedia: Stop-Loss Orders</a>
+          <a rel="noopener" class="res-link" href="https://www.sec.gov/investor" target="_blank">🏛️ SEC: Investor.gov</a>
+          <a rel="noopener" class="res-link" href="https://www.finra.org/investors" target="_blank">⚖️ FINRA: Investor Education</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="../supabase-config.js?v=20261216-1203"></script>
+<script src="../auth.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "ta4",
+      "next": {
+          "href": "stage-5-advanced-methods.html",
+          "img": "../assets/TA Buttons/Advanced-cropped.png",
+          "alt": "Stage 5: Advanced Methods"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+<script>
+
+// ─── NEXT MODULE / NEXT STAGE BUTTON (auto-injected) ───
+
+</script>
+</body>
+</html>

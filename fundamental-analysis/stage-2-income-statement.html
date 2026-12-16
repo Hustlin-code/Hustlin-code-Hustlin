@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "Fundemental Course/stage-2-income-statement.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: revenue, gross profit, operating expenses, operating income, EPS and share count, margin analysis, and non-GAAP adjustments.">
+<meta name="keywords" content="income statement, revenue recognition, gross margin, operating margin, EBIT, earnings per share, share dilution, non-GAAP, adjusted EBITDA">
+<title>How to Read an Income Statement, Line by Line | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="How to Read an Income Statement, Line by Line | Hustlin'">
+<meta property="og:description" content="Free, no account: revenue, gross profit, operating expenses, operating income, EPS and share count, margin analysis, and non-GAAP adjustments.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/fundamental-analysis/stage-2-income-statement.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Read an Income Statement, Line by Line | Hustlin'">
+<meta name="twitter:description" content="Free, no account: revenue, gross profit, operating expenses, operating income, EPS and share count, margin analysis, and non-GAAP adjustments.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/fundamental-analysis/stage-2-income-statement.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Read an Income Statement, Line by Line",
+      "description": "Free, no account: revenue, gross profit, operating expenses, operating income, EPS and share count, margin analysis, and non-GAAP adjustments.",
+      "url": "https://hustlin.org/fundamental-analysis/stage-2-income-statement.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Fundamental Analysis", "url": "https://hustlin.org/fundamental-analysis.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/fundamental-analysis/stage-2-income-statement.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Fundamental Analysis", "item": "https://hustlin.org/fundamental-analysis.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 2: The Income Statement", "item": "https://hustlin.org/fundamental-analysis/stage-2-income-statement.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #2DA02D;
+  --amber-lt: #6EDB72;
+}
+.nav{border-bottom-color:rgba(45,160,45,.45)}
+.hfy-account-btn:hover{border-color:rgba(45,160,45,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(45,160,45,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #1f7a1f,2px 2px 0 #175c17,3px 3px 0 #0f3d0f,4px 4px 0 #082408,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(45,160,45,.55),0 0 50px rgba(45,160,45,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(45,160,45,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(45,160,45,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(45,160,45,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(45,160,45,.14),rgba(110,219,114,.10))}
+.hfy-gate-notice{background:rgba(45,160,45,.1);border-color:rgba(45,160,45,.35)}
+.hfy-gate-card{border-color:rgba(45,160,45,.25)}
+.email-row:focus-within{border-color:rgba(45,160,45,.35);background:rgba(45,160,45,.03);box-shadow:0 0 16px rgba(45,160,45,.1)}
+.stat-highlight{background:rgba(45,160,45,.08);border-color:rgba(45,160,45,.4);box-shadow:0 0 20px rgba(45,160,45,.1)}
+.stat-highlight .stat-lbl{color:rgba(45,160,45,.75)}
+.stat-bar-track{background:rgba(45,160,45,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#1f7a1f,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (FA course has no custom PNG icons) ─ */
+.fa-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(45,160,45,.32);background:rgba(45,160,45,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#c9f2cb;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.fa-pill:hover{border-color:rgba(45,160,45,.7);background:rgba(45,160,45,.14);color:#eafaea}
+.fa-pill .fa-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.fa-pill[aria-current="page"]{border-color:#2DA02D;background:rgba(45,160,45,.2);color:#fff}
+@media(max-width:640px){.fa-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#1a8f3c;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#0f1410;border:1px solid rgba(45,160,45,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#d6f5d8;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#6EDB72;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#2DA02D;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#1f7a1f}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="fa2">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 2: The Income Statement</h1>
+        <p>The income statement is a story told top to bottom: what customers paid, what it cost to serve them, and what survived to the bottom line. Eight modules on reading every line honestly — including the ones management would rather you read their way.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('fa2');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Fundamental Analysis stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../fundamental-analysis.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Fundamental Analysis: all 5 stages, free</a>
+      <a href="stage-1-foundations.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. Foundations</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">2. The Income Statement</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-balance-sheet-cash-flow.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">3. Balance Sheet &amp; Cash Flow</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-valuation.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Valuation</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-moats-management-process.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. Moats, Management &amp; Process</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 2 complete</strong>You can take an income statement apart and tell where the profit really comes from. Stage 3 moves to the balance sheet and cash flow.</div>
+      <a class="scb-next" href="stage-3-balance-sheet-cash-flow.html">Start Stage 3: Balance Sheet &amp; Cash Flow →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">💵</span><span class="cs-txt">Revenue — Reading the Top Line</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🏭</span><span class="cs-txt">Cost of Revenue and Gross Profit</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🧾</span><span class="cs-txt">Operating Expenses and Leverage</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">⚙️</span><span class="cs-txt">Operating Income and EBIT</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🏦</span><span class="cs-txt">Below the Line — Interest, Taxes, One-Offs</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🍰</span><span class="cs-txt">Net Income, EPS, and Dilution</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">📐</span><span class="cs-txt">Margin Analysis Across Time</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🎭</span><span class="cs-txt">Non-GAAP and Adjusted EBITDA</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(45,160,45,.12)">💵</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">Revenue — Reading the Top Line Honestly</h2>
+          <div class="mod-sub">Recognition timing, gross vs. net, organic vs. acquired, and what makes revenue high quality</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Revenue is the amount a company earned from selling its goods or services during the period — the top line, before any cost is subtracted. It sounds like the simplest number on the statement. It is one of the most judgment-laden, and it is where a surprising amount of analytical work belongs.</p>
+        <h3>Not All Revenue Is Equally Good</h3>
+        <p>Two companies can report identical revenue and have wildly different businesses. What separates them is <strong>revenue quality</strong>, and it comes down to a handful of characteristics you can usually assess from the filings.</p>
+        <p><strong>Recurring versus one-time.</strong> A subscription that renews automatically is worth more per dollar than a one-off project sale, because it requires less selling effort next year and is more predictable. <strong>Concentration.</strong> If one customer is 40% of revenue, that revenue carries the risk of a single relationship — companies must disclose customers above 10% of revenue. <strong>Pricing power versus volume.</strong> Growth from raising prices flows to profit far more efficiently than growth from selling more units at the same price. <strong>Organic versus acquired.</strong> A company that bought its growth has spent capital to get it; a company that grew from its existing base has not.</p>
+        <h3>Gross Versus Net — A Real Distinction</h3>
+        <p>When a company acts as an intermediary, it must decide whether to report the full transaction value (gross) or only its commission (net). A marketplace that connects a buyer and a seller and takes a 12% fee reports very different revenue depending on which treatment applies. The determining question is whether the company controls the good or service before it reaches the customer. Reporting gross when net is appropriate can multiply reported revenue several times over without changing a dollar of profit.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Read the Disaggregation Footnote</div>
+          <div class="tip-txt">Companies disclose revenue broken down by category, geography, product line, and timing of recognition in a footnote. This is where you find out that the impressive consolidated growth number came entirely from one region, or that the high-margin segment is shrinking while a low-margin one grows. The consolidated line hides mix; the footnote reveals it.</div>
+        </div>
+        <table class="fin-table">
+          <caption>Revenue quality checklist</caption>
+          <thead><tr><th>Question</th><th>Better answer</th><th>Where to check</th></tr></thead>
+          <tbody><tr><td>Is it recurring?</td><td>Subscription or contracted backlog</td><td>Revenue footnote, MD&amp;A</td></tr><tr><td>Customer concentration?</td><td>No customer above ~10%</td><td>10-K, concentration disclosure</td></tr><tr><td>Growth source?</td><td>Organic, with pricing contribution</td><td>MD&amp;A, segment footnote</td></tr><tr><td>Gross or net presentation?</td><td>Consistent and clearly explained</td><td>Revenue recognition policy</td></tr><tr><td>Geographic mix?</td><td>Diversified, or clearly understood</td><td>Disaggregation footnote</td></tr><tr><td>Deferred revenue trend?</td><td>Growing alongside revenue</td><td>Balance sheet</td></tr></tbody>
+        </table>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Smooth Revenue Growth Deserves More Scrutiny, Not Less</div>
+          <div class="warn-txt">Real businesses are lumpy. Contracts close late, a big customer delays an order, a quarter comes in soft. A company that hits its number by a hair every single quarter for years is either extraordinarily predictable or is managing the timing of recognition. Both happen. The way to tell them apart is to check whether receivables and deferred revenue are behaving consistently with the reported pattern.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 Same Revenue, Different Businesses</div>
+          <div class="example-txt">Two companies both report <strong>$400 million</strong> of annual revenue, up 15%.</div>
+          <div class="example-txt"><strong>Company A:</strong> 88% subscription revenue, largest customer is 3% of the total, deferred revenue up 18%, growth split roughly evenly between new customers and price increases.</div>
+          <div class="example-txt"><strong>Company B:</strong> project-based revenue, largest customer is 31% of the total, all of the 15% growth came from an acquisition completed mid-year, organic revenue was flat.</div>
+          <div class="example-txt">Identical top lines. Company A's next year is largely already sold. Company B starts from zero again and has a single relationship that could remove almost a third of the business. <strong>The income statement summary line does not distinguish them — the footnotes do.</strong></div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the revenue disaggregation footnote in a 10-K and note the largest category</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether any customer exceeds 10% of revenue and is separately disclosed</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Separate the last year's revenue growth into organic and acquisition-driven using the MD&amp;A</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare the growth rate of deferred revenue to the growth rate of revenue</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.fasb.org/" target="_blank" rel="noopener">🏛️ FASB — Revenue Recognition Standard</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/r/revenuerecognition.asp" target="_blank" rel="noopener">📚 Investopedia: Revenue Recognition</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🏭</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Cost of Revenue and Gross Profit</h2>
+          <div class="mod-sub">What sits above the gross profit line, why gross margin is the most structural number on the statement, and what moves it</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Cost of revenue</strong> — often labeled cost of goods sold — captures the direct costs of producing what the company sold: raw materials, manufacturing labor, freight, and for software or services businesses, hosting costs and the compensation of people who deliver the service. Subtract it from revenue and you get <strong>gross profit</strong>.</p>
+        <div class="formula"><span class="f-lbl">Gross Profit and Gross Margin</span>Gross Profit  =  Revenue  &minus;  Cost of Revenue<br>Gross Margin %  =  Gross Profit  ÷  Revenue  ×  100</div>
+        <p>Gross margin is arguably the most structural number on the income statement, because it describes the economics of the product itself, before any decision about how much to spend on sales, marketing, or research. A business with an 80% gross margin has $0.80 of every revenue dollar available to fund everything else. A business at 22% has $0.22. Those two companies face completely different strategic realities no matter how well they are run.</p>
+        <h3>What Actually Moves Gross Margin</h3>
+        <p><strong>Product mix</strong> is the most common driver and the most commonly overlooked. If a company sells a high-margin and a low-margin product and the low-margin one grows faster, consolidated gross margin falls even though neither product's economics changed. <strong>Input costs</strong> — commodities, wages, freight — move margin directly. <strong>Pricing</strong> moves it fastest of all, since a price increase is nearly pure gross profit. <strong>Scale</strong> matters when fixed production costs are inside cost of revenue, as higher volume spreads them thinner.</p>
+        <h3>The Classification Caveat</h3>
+        <p>Companies have real latitude in what they place in cost of revenue versus operating expenses. Two competitors can classify the same customer-support function differently, producing gross margins that are not directly comparable. Before comparing gross margins across companies, check what each one says it includes — the accounting policy footnote spells it out. Comparing a company to <em>its own history</em> is always safer than comparing across companies.</p>
+        <table class="fin-table">
+          <caption>Typical gross margin ranges by business model</caption>
+          <thead><tr><th>Business model</th><th class="num">Typical gross margin</th><th>Why</th></tr></thead>
+          <tbody><tr><td>Enterprise software</td><td class="num">70&ndash;90%</td><td>Near-zero marginal cost to serve one more customer</td></tr><tr><td>Branded consumer products</td><td class="num">40&ndash;60%</td><td>Manufacturing cost plus brand pricing power</td></tr><tr><td>Specialty retail</td><td class="num">25&ndash;45%</td><td>Buys goods, marks them up, absorbs shrink and markdowns</td></tr><tr><td>Grocery / distribution</td><td class="num">15&ndash;30%</td><td>Volume business on thin per-unit spread</td></tr><tr><td>Contract manufacturing</td><td class="num">5&ndash;15%</td><td>Competes largely on price for capacity</td></tr></tbody>
+        </table>
+        <div class="fin-note">Broad illustrative ranges, not rules. Always compare a company to its own history and to direct competitors using the same classification policy.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Watch the Direction More Than the Level</div>
+          <div class="tip-txt">A 30% gross margin is neither good nor bad in isolation — it depends entirely on the industry. What is always informative is the <em>trend</em>. Five years of gradually eroding gross margin usually means either competitive pricing pressure or an unfavorable mix shift, and both are structural stories that tend to continue. Five years of expansion usually means pricing power, scale advantages, or a mix shift toward better products.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Gross Margin Jump Deserves an Explanation</div>
+          <div class="warn-txt">Sudden gross margin improvement is sometimes genuine operating leverage and sometimes a reclassification, a change in how inventory is costed, a one-time supplier credit, or the capitalization of costs that used to be expensed. Management will explain the good version in the MD&amp;A enthusiastically. If a jump is not explained there, find out why before treating it as the new baseline.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 Mix Shift With No Change in Either Product</div>
+          <div class="example-txt">A company sells Product X at a 70% gross margin and Product Y at 30%. Neither product's margin changes at all between the two years.</div>
+        </div>
+        <table class="fin-table">
+          <caption>Consolidated margin falls anyway</caption>
+          <thead><tr><th>Year</th><th class="num">Product X rev.</th><th class="num">Product Y rev.</th><th class="num">Total rev.</th><th class="num">Gross profit</th><th class="num">Gross margin</th></tr></thead>
+          <tbody><tr><td>Year 1</td><td class="num">$60M</td><td class="num">$40M</td><td class="num">$100M</td><td class="num">$54.0M</td><td class="num">54.0%</td></tr><tr><td>Year 2</td><td class="num">$60M</td><td class="num">$80M</td><td class="num">$140M</td><td class="num">$66.0M</td><td class="num">47.1%</td></tr></tbody>
+        </table>
+        <div class="fin-note">Gross profit rose $12M and the business grew 40%, yet consolidated gross margin fell 6.9 points purely from mix. Reading the headline margin alone would suggest deterioration that did not happen.</div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate gross margin for one company for each of the last five years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Read the accounting policy footnote and note what the company includes in cost of revenue</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check the segment or product footnote to see whether a mix shift explains any margin move</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare that company's gross margin to one direct competitor and note whether classifications match</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/g/grossmargin.asp" target="_blank" rel="noopener">📚 Investopedia: Gross Margin</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">🧾</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Operating Expenses — SG&amp;A, R&amp;D, and Operating Leverage</h2>
+          <div class="mod-sub">The costs of running the company rather than making the product, and why fixed costs cut both ways</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Below gross profit sit the costs of running the business as opposed to producing the product. They generally fall into three buckets, and each tells you something different.</p>
+        <p><strong>Selling and marketing</strong> is what the company spends to acquire and keep customers. <strong>General and administrative</strong> covers the corporate overhead — finance, legal, human resources, executive compensation, the buildings they sit in. <strong>Research and development</strong> is spending on future products. Many companies combine the first two into a single SG&amp;A line.</p>
+        <h3>Read Each as a Percentage of Revenue</h3>
+        <p>Absolute expense growth is nearly meaningless — a growing company should be spending more. What matters is each line as a share of revenue, tracked over years. Sales and marketing falling as a percentage of revenue while revenue grows suggests the company is acquiring customers more efficiently, often a sign of a strengthening brand or improving product. The same ratio rising while growth slows is one of the more reliable warning signs there is: the company is buying growth at an increasing price.</p>
+        <p>G&amp;A should generally shrink as a percentage of revenue over time. It is largely fixed overhead, so a business that doubles revenue without doubling its finance department gets genuine leverage. G&amp;A rising as a share of revenue in a growing company suggests organizational bloat.</p>
+        <h3>R&amp;D Is an Expense That Behaves Like an Investment</h3>
+        <p>Under U.S. standards most research and development is expensed as incurred rather than capitalized, which creates an odd accounting effect: a company investing heavily in future products looks less profitable today than an otherwise identical company that has stopped investing. Cutting R&amp;D is one of the fastest ways to make current earnings look better and one of the more reliable ways to damage the business three years out. When you see a margin improvement, check whether R&amp;D funded it.</p>
+        <h3>Operating Leverage</h3>
+        <p><strong>Operating leverage</strong> is the amplification effect of fixed costs. When a large share of a company's costs do not move with volume, each additional dollar of revenue drops disproportionately to operating income — and each dollar of lost revenue is disproportionately painful. High operating leverage means both faster profit growth on the way up and a much harder landing on the way down.</p>
+        <div class="example">
+          <div class="example-lbl">🧮 Operating Leverage in Both Directions</div>
+          <div class="example-txt">A company has $100M revenue, a 60% gross margin, and $50M of operating expenses that are almost entirely fixed. Operating income is $60M &minus; $50M = <strong>$10M</strong>.</div>
+        </div>
+        <table class="fin-table">
+          <caption>A ±20% revenue move, with fixed operating expenses</caption>
+          <thead><tr><th>Scenario</th><th class="num">Revenue</th><th class="num">Gross profit (60%)</th><th class="num">Op. expenses</th><th class="num">Operating income</th><th class="num">Change</th></tr></thead>
+          <tbody><tr><td>Revenue &minus;20%</td><td class="num">$80M</td><td class="num">$48M</td><td class="num">$50M</td><td class="num"><span class="fin-neg">($2M)</span></td><td class="num">&minus;120%</td></tr><tr><td>Base year</td><td class="num">$100M</td><td class="num">$60M</td><td class="num">$50M</td><td class="num">$10M</td><td class="num">&mdash;</td></tr><tr><td>Revenue +20%</td><td class="num">$120M</td><td class="num">$72M</td><td class="num">$50M</td><td class="num"><span class="fin-pos">$22M</span></td><td class="num">+120%</td></tr></tbody>
+        </table>
+        <div class="fin-note">A 20% revenue swing produces a 120% swing in operating income. That is operating leverage: it is not a virtue or a flaw, it is a risk characteristic you need to know about before you own the business.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Split Costs Into Fixed and Variable Before You Forecast</div>
+          <div class="tip-txt">Before projecting a company's profits under any scenario, form a rough view of which costs move with revenue and which do not. It is an estimate — companies do not disclose the split directly — but even a rough one transforms your ability to reason about what happens in a downturn. Historical margins at different revenue levels are the best available evidence.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Expense Cuts Have a Half-Life</div>
+          <div class="warn-txt">A company that improves margins by cutting marketing, R&amp;D, or maintenance capital spending has borrowed from the future and booked it as current profit. That trade can be correct — sometimes spending really was wasteful — but it is not repeatable, and it should not be extrapolated into a forecast. Ask what was cut, and whether the business can grow without it.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate S&amp;M, G&amp;A, and R&amp;D each as a percentage of revenue for five years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note whether sales and marketing as a share of revenue is rising or falling, and what growth did</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether any margin improvement coincided with a drop in R&amp;D spending</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Estimate which of the company's operating costs are fixed and which scale with revenue</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/o/operatingleverage.asp" target="_blank" rel="noopener">📚 Investopedia: Operating Leverage</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">⚙️</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Operating Income — The Cleanest Measure of the Business</h2>
+          <div class="mod-sub">Why the middle of the income statement is often more informative than the bottom</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Operating income</strong> is gross profit minus operating expenses. It measures what the operating business itself produced, with the company's borrowing decisions and its tax position both stripped out. It is frequently called <strong>EBIT</strong> — earnings before interest and taxes — and while the two are not always identical in practice, they are close enough that people use the terms interchangeably.</p>
+        <div class="formula"><span class="f-lbl">Operating Income</span>Operating Income  =  Revenue  &minus;  Cost of Revenue  &minus;  Operating Expenses<br>Operating Margin %  =  Operating Income  ÷  Revenue  ×  100</div>
+        <h3>Why Analysts Often Prefer It to Net Income</h3>
+        <p>Net income is affected by three things that have nothing to do with how well the company runs its operations: its capital structure (a debt-heavy company pays more interest), its tax situation (which varies with jurisdiction, loss carryforwards, and one-off settlements), and non-operating items (gains on asset sales, investment income, currency effects). Two companies with identical operations can report very different net income purely from those three.</p>
+        <p>Operating income strips all of that away. That makes it the better line for comparing operating performance across companies and across time, and it is why enterprise-value based valuation multiples — which you will meet in Stage 4 — are built on operating measures rather than net income.</p>
+        <h3>What to Watch Inside It</h3>
+        <p>Operating income is cleaner, not clean. Restructuring charges, impairments, and legal settlements are typically included in operating expenses even though they are not recurring. Companies with a restructuring charge every single year are not really reporting non-recurring items — at that point it is a cost of doing business and should be treated as one. Look at how many of the last five years contained a &ldquo;one-time&rdquo; charge before deciding whether to exclude the latest one.</p>
+        <table class="fin-table">
+          <caption>Same operations, different net income</caption>
+          <thead><tr><th>Line</th><th class="num">Company A</th><th class="num">Company B</th></tr></thead>
+          <tbody><tr><td>Revenue</td><td class="num">$500M</td><td class="num">$500M</td></tr><tr><td>Operating income</td><td class="num">$75M</td><td class="num">$75M</td></tr><tr class="sub"><td>Interest expense</td><td class="num">($5M)</td><td class="num">($40M)</td></tr><tr><td>Pre-tax income</td><td class="num">$70M</td><td class="num">$35M</td></tr><tr class="sub"><td>Income tax</td><td class="num">($15M)</td><td class="num">($5M)</td></tr><tr class="tot"><td>Net income</td><td class="num">$55M</td><td class="num">$30M</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Identical operating businesses; Company B carries far more debt and has a lower effective tax rate. Net income differs by 83% while operating performance is identical — which is exactly why operating income is the better comparison line.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Track Operating Margin Across a Full Cycle</div>
+          <div class="tip-txt">A single year's operating margin tells you where the company sits today. The range across a full economic cycle — including the worst year you can find data for — tells you what the business is capable of and how badly it suffers when conditions turn. For cyclical industries that trough margin is often more decision-relevant than the current one.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Beware Operating Income That Excludes Real Costs</div>
+          <div class="warn-txt">Some companies present an operating income line that excludes stock-based compensation, amortization of acquired intangibles, or recurring restructuring. Stock-based compensation in particular is a genuine cost — it transfers ownership from existing shareholders to employees, and pretending otherwise flatters margins meaningfully at companies that lean on it. Use the GAAP operating income line as your default and treat any adjusted version as a claim to be examined, which is what Module 8 is about.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate operating margin for five years and note the range between best and worst</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Count how many of the last five years contained a 'one-time' restructuring or impairment charge</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare operating income to net income and identify what accounts for the gap</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the company's stock-based compensation figure and express it as a percentage of revenue</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/e/ebit.asp" target="_blank" rel="noopener">📚 Investopedia: EBIT</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(6,182,212,.1)">🏦</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Below the Line — Interest, Taxes, and One-Time Items</h2>
+          <div class="mod-sub">The gap between operating income and net income, and how much of it is repeatable</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Between operating income and net income sits a stretch of the statement most investors skim. It deserves attention, because it is where a great operating year can be quietly converted into a mediocre bottom line — or the reverse.</p>
+        <h3>Interest Expense</h3>
+        <p>Interest is the cost of the company's debt. Track it two ways. First, as a share of operating income — the <strong>interest coverage ratio</strong> tells you how much cushion exists before debt service becomes a problem. Second, watch the effective interest rate implied by dividing interest expense by average total debt, and compare it to the debt maturity schedule in the footnotes. A company with cheap fixed-rate debt maturing next year in a higher-rate environment has a repricing event coming that its current income statement does not show.</p>
+        <div class="formula"><span class="f-lbl">Interest Coverage Ratio</span>Interest Coverage  =  Operating Income (EBIT)  ÷  Interest Expense</div>
+        <p>As a rough orientation, coverage above roughly 5× is generally comfortable, 2&ndash;3× is tight, and below 1.5× means most of the operating profit is going to lenders. These are orientation points, not thresholds — a stable utility can carry far more debt safely than a cyclical manufacturer.</p>
+        <h3>Taxes and the Effective Rate</h3>
+        <p>The <strong>effective tax rate</strong> is income tax expense divided by pre-tax income, and it is often nowhere near the statutory rate. Foreign earnings taxed at different rates, prior-year loss carryforwards, tax credits, and one-time settlements all move it. A company whose effective rate jumped from 12% to 24% will report much lower net income with no change in operations at all.</p>
+        <p>The tax footnote reconciles the statutory rate to the effective rate line by line. If a company's earnings growth has been substantially helped by a falling tax rate, that is worth knowing, because a tax rate cannot fall forever.</p>
+        <h3>One-Time Items</h3>
+        <p>Gains on asset sales, litigation settlements, insurance recoveries, and impairment charges all land in this region. Each is real money, and each is generally not repeatable. When building a picture of normalized earnings power, identify them and consider what the year would have looked like without them — while remembering the caution from the previous module about &ldquo;one-time&rdquo; items that appear annually.</p>
+        <div class="example">
+          <div class="example-lbl">🧮 Where a Good Operating Year Went</div>
+          <div class="example-txt">A company grows operating income 14% year over year. Net income falls 9%. Nothing about the operating business deteriorated.</div>
+        </div>
+        <table class="fin-table">
+          <caption>Reconciling the gap</caption>
+          <thead><tr><th>Line</th><th class="num">Prior year</th><th class="num">Current year</th><th class="num">Change</th></tr></thead>
+          <tbody><tr><td>Operating income</td><td class="num">$210M</td><td class="num">$239M</td><td class="num"><span class="fin-pos">+14%</span></td></tr><tr class="sub"><td>Interest expense</td><td class="num">($18M)</td><td class="num">($34M)</td><td class="num">Refinanced at a higher rate</td></tr><tr class="sub"><td>Gain on sale of a division</td><td class="num">$25M</td><td class="num">&mdash;</td><td class="num">Did not repeat</td></tr><tr><td>Pre-tax income</td><td class="num">$217M</td><td class="num">$205M</td><td class="num">&minus;6%</td></tr><tr class="sub"><td>Income tax</td><td class="num">($41M)</td><td class="num">($52M)</td><td class="num">Effective rate 19% → 25%</td></tr><tr class="tot"><td>Net income</td><td class="num">$176M</td><td class="num">$153M</td><td class="num"><span class="fin-neg">&minus;13%</span></td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Three separate below-the-line effects — higher interest, a prior-year gain that did not repeat, and a higher tax rate — turned solid operating growth into a double-digit net income decline. An investor reading only the bottom line would draw the wrong conclusion about the business.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Rebuild Net Income From Operating Income Yourself</div>
+          <div class="tip-txt">Write out the bridge — operating income, then each item down to net income, for two or three years side by side. It takes about ten minutes and it makes obvious which year-over-year changes came from the business and which came from financing, taxes, or one-offs. This one exercise resolves most confusion about &ldquo;why did earnings fall when the business grew?&rdquo;</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Rising Interest Expense Can Outrun Operating Growth</div>
+          <div class="warn-txt">A leveraged company in a rising-rate environment can grow operating income respectably every year and still see net income shrink, because refinancing resets its debt at higher rates as maturities roll. The debt maturity schedule in the footnotes tells you when that repricing happens. It is one of the few genuinely forward-looking numbers disclosed in a filing.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate interest coverage (operating income ÷ interest expense) for the last three years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the debt maturity schedule in the footnotes and note when the next large maturity falls</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate the effective tax rate for five years and note any large moves</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a bridge from operating income to net income for two consecutive years</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/i/interestcoverageratio.asp" target="_blank" rel="noopener">📚 Investopedia: Interest Coverage Ratio</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.1)">🍰</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Net Income, EPS, and the Share Count Nobody Watches</h2>
+          <div class="mod-sub">Why per-share figures can move in the opposite direction from profit, and how dilution quietly transfers ownership</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Net income</strong> is what remains after every cost. <strong>Earnings per share</strong> divides that by the number of shares, converting a company-level number into an owner-level one. Because you own shares rather than the whole company, EPS is what actually accrues to you — and it can move differently from net income.</p>
+        <div class="formula"><span class="f-lbl">Basic and Diluted EPS</span>Basic EPS   =  Net Income  ÷  Weighted Average Shares Outstanding<br>Diluted EPS =  Net Income  ÷  (Weighted Average Shares  +  Potential Shares from options,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;restricted stock, and convertible securities)</div>
+        <p><strong>Always use diluted EPS.</strong> Basic EPS ignores the options and restricted stock units that will become real shares. Diluted EPS assumes they do. Since employees generally do exercise in-the-money options, diluted is the more honest figure and the one used for valuation.</p>
+        <h3>Dilution Is a Transfer of Ownership</h3>
+        <p>Every new share issued makes each existing share a smaller claim on the same business. When a company issues stock to employees as compensation, it is paying them with a slice of your ownership. That is not necessarily wrong — equity compensation aligns incentives and conserves cash — but it is a real cost, and it is a cost that does not appear anywhere obvious on the income statement's bottom line.</p>
+        <p>The way to see it is to track diluted share count over five to ten years. A share count growing 3&ndash;5% a year means the business must grow that much just to keep EPS flat. Compounded over a decade, that is a very large transfer.</p>
+        <h3>Buybacks Work in Reverse</h3>
+        <p>A company repurchasing its own shares reduces the count, so the same net income divides across fewer shares and EPS rises. This can make earnings growth look better than business growth. It is worth separating: how much of EPS growth came from the business earning more, and how much from the denominator shrinking? Both are real, but only one is repeatable indefinitely — and buybacks executed at high valuations destroy value even while raising EPS.</p>
+        <div class="example">
+          <div class="example-lbl">🧮 Profit Up, EPS Down</div>
+          <div class="example-txt">A company grows net income 6% but issues shares heavily for acquisitions and employee compensation.</div>
+        </div>
+        <table class="fin-table">
+          <caption>The denominator wins</caption>
+          <thead><tr><th>Line</th><th class="num">Year 1</th><th class="num">Year 2</th><th class="num">Change</th></tr></thead>
+          <tbody><tr><td>Net income</td><td class="num">$240M</td><td class="num">$254M</td><td class="num"><span class="fin-pos">+5.8%</span></td></tr><tr><td>Diluted shares outstanding</td><td class="num">180.0M</td><td class="num">199.0M</td><td class="num">+10.6%</td></tr><tr class="tot"><td>Diluted EPS</td><td class="num">$1.33</td><td class="num">$1.28</td><td class="num"><span class="fin-neg">&minus;4.4%</span></td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. The company earned more money and each owner's share of it shrank. Headlines reporting record profit would be accurate and, from a shareholder's perspective, misleading.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Chart Diluted Share Count Alongside Revenue</div>
+          <div class="tip-txt">Put diluted shares outstanding on the same chart as revenue for ten years. The shape of that comparison tells you a great deal about how management treats existing owners. Share count flat or falling while revenue compounds is one of the more reliable markers of a shareholder-friendly management team.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Stock Compensation Plus Buybacks Can Cancel Out</div>
+          <div class="warn-txt">Some companies repurchase shares in roughly the amount needed to offset the stock they issue to employees, then describe the buyback as returning capital to shareholders. Net share count stays flat, real cash left the company, and shareholders received nothing. To see whether a buyback actually benefited owners, ignore the dollars spent and look only at whether diluted share count genuinely declined.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart diluted shares outstanding for the last ten years alongside revenue</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate how much of the last five years' EPS growth came from net income vs. share count</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find stock-based compensation on the cash flow statement and compare it to buyback spending</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether the company uses basic or diluted EPS in its own press release headline</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/d/dilutedeps.asp" target="_blank" rel="noopener">📚 Investopedia: Diluted EPS</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(16,185,129,.1)">📐</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Margin Analysis — Reading the Whole Statement as Percentages</h2>
+          <div class="mod-sub">Common-size analysis, what each margin level tells you, and how to spot a structural change early</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The most efficient way to read an income statement is to stop reading dollars. Convert every line to a percentage of revenue and lay several years side by side. This is called <strong>common-size analysis</strong>, and it makes structural change visible in a way that dollar figures actively obscure — because in a growing company, every dollar figure goes up.</p>
+        <table class="fin-table">
+          <caption>Common-size income statement, five years</caption>
+          <thead><tr><th>% of revenue</th><th class="num">Y1</th><th class="num">Y2</th><th class="num">Y3</th><th class="num">Y4</th><th class="num">Y5</th></tr></thead>
+          <tbody><tr><td>Revenue</td><td class="num">100.0</td><td class="num">100.0</td><td class="num">100.0</td><td class="num">100.0</td><td class="num">100.0</td></tr><tr class="sub"><td>Cost of revenue</td><td class="num">41.0</td><td class="num">41.5</td><td class="num">42.8</td><td class="num">44.6</td><td class="num">46.9</td></tr><tr class="tot"><td>Gross margin</td><td class="num">59.0</td><td class="num">58.5</td><td class="num">57.2</td><td class="num">55.4</td><td class="num">53.1</td></tr><tr class="sub"><td>Sales &amp; marketing</td><td class="num">21.0</td><td class="num">21.4</td><td class="num">22.9</td><td class="num">24.1</td><td class="num">25.8</td></tr><tr class="sub"><td>Research &amp; development</td><td class="num">11.0</td><td class="num">10.8</td><td class="num">10.2</td><td class="num">9.4</td><td class="num">8.6</td></tr><tr class="sub"><td>General &amp; administrative</td><td class="num">8.0</td><td class="num">7.8</td><td class="num">7.6</td><td class="num">7.5</td><td class="num">7.4</td></tr><tr class="tot"><td>Operating margin</td><td class="num">19.0</td><td class="num">18.5</td><td class="num">16.5</td><td class="num">14.4</td><td class="num">11.3</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Revenue may well have doubled over this stretch while every one of these ratios deteriorated. Read in dollars, this looks like a growth story. Read as percentages, it is a company losing pricing power, spending more to acquire each customer, and funding the gap by cutting R&amp;D.</div>
+        <h3>What Each Level Isolates</h3>
+        <p><strong>Gross margin</strong> isolates the economics of the product — pricing power, input costs, mix. <strong>Operating margin</strong> adds the efficiency of running the company. <strong>Net margin</strong> adds financing and tax. Reading all three together tells you not just that profitability moved, but <em>where</em> in the statement it moved, which is the whole point.</p>
+        <p>If gross margin is stable but operating margin is falling, the product economics are fine and the cost structure is the problem — that is often fixable. If gross margin itself is eroding, the problem is competitive and structural, and it is much harder to fix.</p>
+        <h3>Comparing Across Companies</h3>
+        <p>Margins are only comparable within an industry, and only when classification policies match. A grocery chain at a 3% net margin may be a far better business than a software company at 12%, because the grocer turns its capital over many times a year. Stage 4 introduces return on capital, which is the measure that makes those comparisons meaningful.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Three-Line Summary</div>
+          <div class="tip-txt">For a fast read on any company, pull just three numbers for five years: revenue growth, gross margin, and operating margin. Growth with expanding margins is a strong business getting stronger. Growth with contracting margins is a company buying revenue. Flat revenue with expanding margins is a mature business being managed for profit. Declining revenue with contracting margins needs no interpretation.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ One Bad Quarter Is Noise; Four Is a Trend</div>
+          <div class="warn-txt">Margins move around quarter to quarter for reasons that mean nothing — seasonality, a shipment timing shift, an unusual legal expense. Do not build a thesis on one data point in either direction. Look at annual figures for the structural picture and use quarters to confirm whether a shift you identified annually is continuing.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a common-size income statement for one company covering five years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify which line moved most as a percentage of revenue and find management's explanation</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Determine whether any margin compression started at gross margin or below it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare your company's three margin levels to one direct competitor</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/c/commonsizefinancialstatement.asp" target="_blank" rel="noopener">📚 Investopedia: Common Size Analysis</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🎭</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Non-GAAP, Adjusted EBITDA, and Where Managements Hide</h2>
+          <div class="mod-sub">Why companies present their own metrics, which adjustments are defensible, and which are not</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Alongside the audited GAAP figures, most companies present their own <strong>non-GAAP</strong> metrics: adjusted earnings, adjusted EBITDA, adjusted operating margin. These are not inherently illegitimate — a genuinely unusual event can distort a period, and management often does have useful context. But every non-GAAP figure is a number the company chose how to construct, and the direction of the adjustment is almost never downward.</p>
+        <h3>What EBITDA Actually Is</h3>
+        <div class="formula"><span class="f-lbl">EBITDA</span>EBITDA  =  Net Income  +  Interest  +  Taxes  +  Depreciation  +  Amortization<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (often approximated as Operating Income + D&amp;A)</div>
+        <p>EBITDA has a legitimate use: it approximates operating cash generation before capital structure and accounting for past capital spending, which makes it useful for comparing companies with different debt loads or asset ages. Lenders and acquirers use it constantly.</p>
+        <p>Its weakness is equally real. Depreciation is a non-cash charge, but the capital spending it represents is very much a cash cost — equipment genuinely wears out and genuinely has to be replaced. For a capital-intensive business, EBITDA can describe a company as robustly profitable while it consumes cash every year replacing its asset base. EBITDA is a useful input; it is not a measure of profit and it is not cash flow.</p>
+        <h3>A Rough Ranking of Adjustments</h3>
+        <table class="fin-table">
+          <caption>Which adjustments hold up</caption>
+          <thead><tr><th>Adjustment</th><th>Verdict</th><th>Why</th></tr></thead>
+          <tbody><tr><td>Genuine one-time legal settlement</td><td>Usually reasonable</td><td>Truly non-recurring and quantifiable</td></tr><tr><td>Costs of a specific acquisition</td><td>Usually reasonable</td><td>Deal costs are discrete events</td></tr><tr><td>Natural disaster / plant fire loss</td><td>Usually reasonable</td><td>Non-operational and not repeatable</td></tr><tr><td>Amortization of acquired intangibles</td><td>Debatable</td><td>Non-cash, but reflects real purchase price paid</td></tr><tr><td>Restructuring, every year</td><td>Weak</td><td>Annual recurrence makes it an operating cost</td></tr><tr><td>Stock-based compensation</td><td>Weak</td><td>Real cost — transfers ownership away from shareholders</td></tr><tr><td>&ldquo;Growth investments&rdquo;</td><td>Very weak</td><td>Spending to grow is ordinary business, not an anomaly</td></tr></tbody>
+        </table>
+        <div class="fin-note">Judgment calls, not rules. The test is whether the excluded item is genuinely non-recurring and outside normal operations.</div>
+        <h3>How to Use Non-GAAP Without Being Led</h3>
+        <p>U.S. rules require companies to reconcile non-GAAP measures to the nearest GAAP measure and prohibit giving the non-GAAP figure undue prominence. That reconciliation table is the most useful part of the earnings release. Read it in reverse: rather than accepting the adjusted number, look at the list of what was excluded and decide for yourself, line by line, whether each exclusion is defensible.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Track the Gap Between GAAP and Adjusted Over Time</div>
+          <div class="tip-txt">The single most informative thing about a company's non-GAAP practice is the trend in the gap. A stable, modest difference is unremarkable. A gap that widens every year — especially one that widens precisely as the GAAP results weaken — tells you the adjustments are doing increasing work to maintain a narrative. That pattern deserves real skepticism.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Stock-Based Compensation Is Not a Non-Cash Freebie</div>
+          <div class="warn-txt">The most common and most consequential adjustment is excluding stock-based compensation on the grounds that it is non-cash. It is non-cash to the company and very much a cost to you: your ownership stake gets smaller. At companies where equity compensation runs 10&ndash;20% of revenue, adding it back is the difference between a business that is profitable and one that is not. Whenever you see adjusted profitability, check what it looks like with stock compensation put back in.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 Reading a Reconciliation Backwards</div>
+          <div class="example-txt">A company reports a GAAP operating loss of <strong>($40M)</strong> and &ldquo;adjusted EBITDA&rdquo; of <strong>$85M</strong> on $500M of revenue. The reconciliation shows the $125M bridge: <strong>$52M</strong> stock-based compensation, <strong>$38M</strong> depreciation and amortization, <strong>$21M</strong> restructuring (the fourth consecutive year of it), and <strong>$14M</strong> acquisition costs.</div>
+          <div class="example-txt">Only the $14M is clearly non-recurring. Stock compensation is real dilution, D&amp;A reflects assets that need replacing, and restructuring in its fourth straight year is an operating cost with a euphemism attached. Adjusted for what is actually defensible, the business is nowhere near $85M of profitability. <strong>The reconciliation table told you this — the headline did not.</strong></div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the GAAP-to-non-GAAP reconciliation in a company's latest earnings release</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">List every excluded item and judge each one as reasonable, debatable, or weak</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate the gap between GAAP and adjusted operating income for the last four years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Recalculate adjusted profitability with stock-based compensation added back in</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.sec.gov/rule-release/33-8176" target="_blank" rel="noopener">🏛️ SEC: Conditions for Use of Non-GAAP Measures</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/e/ebitda.asp" target="_blank" rel="noopener">📚 Investopedia: EBITDA</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "fa2",
+      "next": {
+          "href": "stage-3-balance-sheet-cash-flow.html",
+          "alt": "Stage 3: Balance Sheet & Cash Flow"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

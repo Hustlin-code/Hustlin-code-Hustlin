@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "EconomicsCourse/stage-2-inflation.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: how the CPI basket is built, CPI vs PCE, core vs headline, what causes inflation, real vs nominal returns, and asset class effects.">
+<meta name="keywords" content="inflation, CPI, PCE, core inflation, breakeven inflation, TIPS, real returns, demand-pull inflation, cost-push inflation, deflation, disinflation">
+<title>Inflation Explained: CPI vs PCE, Core vs Headline | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Inflation Explained: CPI vs PCE, Core vs Headline | Hustlin'">
+<meta property="og:description" content="Free, no account: how the CPI basket is built, CPI vs PCE, core vs headline, what causes inflation, real vs nominal returns, and asset class effects.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/economics/stage-2-inflation.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Inflation Explained: CPI vs PCE, Core vs Headline | Hustlin'">
+<meta name="twitter:description" content="Free, no account: how the CPI basket is built, CPI vs PCE, core vs headline, what causes inflation, real vs nominal returns, and asset class effects.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/economics/stage-2-inflation.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Inflation Explained: CPI vs PCE, Core vs Headline",
+      "description": "Free, no account: how the CPI basket is built, CPI vs PCE, core vs headline, what causes inflation, real vs nominal returns, and asset class effects.",
+      "url": "https://hustlin.org/economics/stage-2-inflation.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Economics for Traders", "url": "https://hustlin.org/economics.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/economics/stage-2-inflation.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Economics for Traders", "item": "https://hustlin.org/economics.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 2: Inflation", "item": "https://hustlin.org/economics/stage-2-inflation.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── ECON COURSE — COPPER THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #E07B39;
+  --amber-lt: #F2A76B;
+}
+.nav{border-bottom-color:rgba(224,123,57,.45)}
+.hfy-account-btn:hover{border-color:rgba(224,123,57,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(224,123,57,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #b45f26,2px 2px 0 #8f4a1d,3px 3px 0 #5e3113,4px 4px 0 #3a1e0b,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(224,123,57,.55),0 0 50px rgba(224,123,57,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(224,123,57,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(224,123,57,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(224,123,57,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(224,123,57,.14),rgba(242,167,107,.10))}
+.hfy-gate-notice{background:rgba(224,123,57,.1);border-color:rgba(224,123,57,.35)}
+.hfy-gate-card{border-color:rgba(224,123,57,.25)}
+.email-row:focus-within{border-color:rgba(224,123,57,.35);background:rgba(224,123,57,.03);box-shadow:0 0 16px rgba(224,123,57,.1)}
+.stat-highlight{background:rgba(224,123,57,.08);border-color:rgba(224,123,57,.4);box-shadow:0 0 20px rgba(224,123,57,.1)}
+.stat-highlight .stat-lbl{color:rgba(224,123,57,.75)}
+.stat-bar-track{background:rgba(224,123,57,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#b45f26,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (Econ course has no custom PNG icons) ─ */
+.ec-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(224,123,57,.32);background:rgba(224,123,57,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#f5d4b8;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.ec-pill:hover{border-color:rgba(224,123,57,.7);background:rgba(224,123,57,.14);color:#fdeee0}
+.ec-pill .ec-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.ec-pill[aria-current="page"]{border-color:#E07B39;background:rgba(224,123,57,.2);color:#fff}
+@media(max-width:640px){.ec-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(224,123,57,.06);border:1px solid rgba(224,123,57,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#a85a20;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#171008;border:1px solid rgba(224,123,57,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#f7dcc4;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#F2A76B;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#E07B39;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#b45f26}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="ec2">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 2: Inflation — The Silent Force Behind Every Market</h1>
+        <p>Inflation is the only economic variable that touches every asset you will ever own, including the cash you hold to avoid the others. Eight modules on how it is measured, why two official measures disagree, what actually causes it, and how to convert every return you earn into what it is really worth.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ec2');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Economics for Traders stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../economics.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Economics for Traders: all 5 stages, free</a>
+      <a href="stage-1-economics-101.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. Economics 101</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">2. Inflation</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-rates-central-banks-bonds.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">3. Rates, Central Banks &amp; Bonds</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-indicators-global.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Indicators &amp; Global Economy</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-sectors-strategy.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. Sectors &amp; Strategy</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 2 complete</strong>You can read an inflation print properly and think in real terms rather than nominal ones. Stage 3 turns to the institution that responds to it — and to the market that prices its every move.</div>
+      <a class="scb-next" href="stage-3-rates-central-banks-bonds.html">Start Stage 3: Rates, Central Banks &amp;amp; Bonds →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">💸</span><span class="cs-txt">What Inflation Actually Is</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🧺</span><span class="cs-txt">CPI — How the Basket Is Built</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">⚖️</span><span class="cs-txt">CPI vs. PCE — Why They Differ</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">🎯</span><span class="cs-txt">Core vs. Headline</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🔥</span><span class="cs-txt">What Actually Causes Inflation</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🔮</span><span class="cs-txt">Inflation Expectations</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">🧮</span><span class="cs-txt">Real vs. Nominal Returns</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🧭</span><span class="cs-txt">Inflation and Each Asset Class</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">💸</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">What Inflation Actually Is</h2>
+          <div class="mod-sub">A fall in the purchasing power of money — not a rise in the price of any one thing</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Inflation is a sustained increase in the general price level, which is the same statement as a sustained decline in the purchasing power of money.</strong> Those two descriptions are identical and it is worth holding both, because the second one explains why inflation matters to a portfolio in a way the first one does not.</p>
+        <p>The word &ldquo;general&rdquo; is carrying weight. If the price of one good rises because of something happening in that market — a bad harvest, a factory fire, a new tariff — that is a <em>relative price change</em>, and it is how a market economy signals where resources should go. Inflation is when the whole price level drifts up together, which is a statement about money rather than about any particular good.</p>
+        <h3>Why This Distinction Is Practical, Not Pedantic</h3>
+        <p>Relative price changes are self-correcting and informative: high prices attract supply, which brings prices back down. General inflation is neither. It does not tell you where to allocate anything, it does not correct itself, and it silently transfers wealth — from savers to borrowers, from fixed-income earners to those whose income adjusts, from holders of cash to holders of real assets.</p>
+        <p>That transfer is the reason inflation dominates central bank policy. It is not merely inconvenient. It reallocates purchasing power between people without anyone voting on it, and it does so continuously and invisibly.</p>
+        <div class="formula"><span class="f-lbl">Inflation Rate</span>Inflation rate  =  ( Price index now  −  Price index a year ago )  ÷  Price index a year ago  ×  100
+
+Reported as a percentage, almost always year-over-year.</div>
+        <h3>Year-over-Year vs. Month-over-Month</h3>
+        <p>Headlines quote the <strong>year-over-year</strong> rate: this month's index against the same month a year ago. It is smooth and comparable, but it carries a full year of history, which creates the phenomenon of <strong>base effects</strong> — the year-over-year figure can fall purely because the comparison month a year ago was unusually high, with nothing at all happening this month.</p>
+        <p>The <strong>month-over-month</strong> figure is the current signal. It is noisier, but it tells you what is happening now rather than what happened over the past twelve months. Professionals frequently annualize a three-month or six-month run rate to get something between the two — recent enough to be timely, smoothed enough to be readable.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 When the Rate Falls, Prices Are Still Rising</div>
+          <div class="tip-txt">This is the single most common misreading of inflation coverage, and it produces a lot of confused frustration. Inflation falling from 6% to 3% does not mean prices fell. It means prices are still rising, at half the previous pace. Prices only fall when inflation goes <em>negative</em>, which is deflation and is its own serious problem. A slowing rate of increase is called disinflation, and it is what successful central bank policy looks like.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Your Personal Inflation Rate Is Not the Published One</div>
+          <div class="warn-txt">The published index reflects the spending pattern of an average household. Yours is not average. If you rent in a city where rents are climbing fast, drive a great deal, or have children in childcare, your lived inflation rate can differ substantially from the headline — in either direction. This is not a flaw in the statistic; it is what an average is. But it explains why official inflation figures so often feel wrong to individual people, and why &ldquo;the numbers are fake&rdquo; is a less useful conclusion than &ldquo;my basket differs from the average basket.&rdquo;</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write in your own words the difference between a relative price change and general inflation</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the latest year-over-year and month-over-month inflation figures for your country and note the gap</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify three categories where your own spending is far above or below the average household's</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate what a 3% inflation rate does to the purchasing power of cash over ten years</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">🏛️ BLS — Consumer Price Index</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/CPIAUCSL" target="_blank" rel="noopener">📊 FRED — CPI All Items</a>
+          <a class="res-link" href="https://www.bls.gov/cpi/questions-and-answers.htm" target="_blank" rel="noopener">❓ BLS — CPI Questions and Answers</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🧺</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">CPI — How the Basket Is Actually Built</h2>
+          <div class="mod-sub">Weights, substitution, and the shelter component that dominates the index</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The Consumer Price Index measures the change in price of a fixed <strong>basket</strong> of goods and services bought by a typical urban household. Statisticians survey what households actually buy, assign each category a weight proportional to its share of spending, collect tens of thousands of price quotes, and track the weighted total over time.</p>
+        <p>The weights are the whole game. A category that is 30% of spending has thirty times the influence of one that is 1%. This is why a dramatic move in a small category barely registers in the headline, and why one large category can drive the entire index by itself.</p>
+        <h3>Shelter Is the Elephant</h3>
+        <p>In the U.S. CPI, <strong>shelter is by far the largest single component</strong> — around a third of the total index. Understanding how it is measured explains a lot of otherwise baffling behavior in the data.</p>
+        <p>The BLS does not use house prices, because buying a house is treated as an investment rather than consumption. Instead it uses rents — and for the roughly two thirds of households that own their home, it uses a measure called <strong>owners' equivalent rent</strong>: an estimate of what that home would rent for. This is a defensible methodological choice and it has a large practical consequence: <strong>the shelter component lags the actual housing market by many months</strong>, because it reflects the average across all existing leases rather than what a new tenant signing today would pay.</p>
+        <p>So when market rents turn, CPI shelter keeps moving in the old direction for a long time afterward. Traders who know this can read through a shelter-driven inflation print that is describing conditions from three quarters ago.</p>
+        <table class="fin-table">
+          <caption>Approximate CPI weight structure (U.S., illustrative)</caption>
+          <thead><tr><th>Category</th><th class="num">Rough weight</th><th>Notes</th></tr></thead>
+          <tbody><tr><td>Shelter</td><td class="num">~35.6% (Dec 2025)</td><td>Rent and owners' equivalent rent; lags market rents substantially</td></tr><tr><td>Food</td><td class="num">~13%</td><td>Split between food at home and food away from home</td></tr><tr><td>Transportation</td><td class="num">~16%</td><td>Vehicles, fuel, insurance, maintenance</td></tr><tr><td>Medical care</td><td class="num">~8%</td><td>Measured differently from PCE — a key source of divergence</td></tr><tr><td>Energy</td><td class="num">~7%</td><td>Volatile; stripped out of core</td></tr><tr><td>Apparel, recreation, education, other</td><td class="num">Remainder</td><td>Individually small weights</td></tr></tbody>
+        </table>
+        <div class="fin-note">Weights are updated periodically and differ by country. Always pull current weights from the BLS relative-importance tables rather than relying on any figure quoted here.</div>
+        <h3>The Substitution Problem</h3>
+        <p>A fixed basket has a known bias: when beef gets expensive, real households buy chicken. A rigidly fixed basket keeps pricing the beef and therefore overstates the cost-of-living increase. Statistical agencies correct for this with techniques that allow substitution within categories, and this is one of the technical adjustments that generates public suspicion — the correction is real, defensible, and also genuinely reduces the measured inflation rate relative to a naive fixed basket.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Read the Category Table, Not the Headline</div>
+          <div class="tip-txt">Every CPI release comes with a table showing the contribution of each category. That table answers the question that actually matters: is this broad or narrow? Inflation concentrated in one or two categories is a relative price story and often reverses. Inflation showing up across most categories at once is a monetary story and is much harder to unwind. The headline number cannot distinguish those two situations; the category table can.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Different Countries Measure This Differently</div>
+          <div class="warn-txt">CPI methodology is not internationally standardized. The euro area's HICP excludes owners' equivalent rent entirely, which makes euro-area and U.S. inflation figures genuinely non-comparable during a housing cycle. The UK, Canada, Japan and Australia each have their own conventions. Comparing headline inflation across countries without checking the methodology is one of the more common analytical errors in macro commentary.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Open the latest CPI release and find the relative importance table showing category weights</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify which two categories contributed most to the latest change</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up owners' equivalent rent in the release and compare its trend to current market rent data</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether the latest inflation was broad-based or concentrated in a few categories</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">🏛️ BLS — Consumer Price Index Home</a>
+          <a class="res-link" href="https://www.bls.gov/cpi/questions-and-answers.htm" target="_blank" rel="noopener">❓ BLS — How the CPI Is Calculated</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/CUSR0000SAH1" target="_blank" rel="noopener">📊 FRED — CPI Shelter</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">⚖️</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">CPI vs. PCE — Two Official Measures That Disagree</h2>
+          <div class="mod-sub">Different baskets, different weights, different publishers — and only one of them is the Fed's target</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The United States publishes two major inflation measures, and they routinely differ by several tenths of a percentage point — occasionally by more. <strong>CPI is published by the Bureau of Labor Statistics. PCE — the Personal Consumption Expenditures price index — is published by the Bureau of Economic Analysis</strong> as part of the personal income and outlays report.</p>
+        <p>Here is the fact that matters most and that most retail traders do not know: <strong>the Federal Reserve's inflation target is stated in terms of PCE, not CPI.</strong> CPI gets the headlines because it lands earlier in the month and is used to index Social Security — specifically CPI-W, the urban wage earner index, not the CPI-U everyone quotes — and inflation-protected bonds. But if you are trying to anticipate what the Fed will do, PCE — and specifically core PCE — is the series that governs.</p>
+        <h3>Three Reasons They Diverge</h3>
+        <p><strong>Scope.</strong> CPI covers what urban consumers pay out of pocket. PCE covers all consumption expenditure on households' behalf — which importantly includes medical care paid for by employers and government programs. Healthcare therefore has a much larger weight in PCE than in CPI, and it is measured using different price sources.</p>
+        <p><strong>Weights.</strong> CPI weights are updated once a year — annually since January 2023, every two years before that — and held constant in between. PCE weights update continuously with actual spending data, which means PCE automatically reflects consumers substituting away from things that got expensive. This is one of the main sources of the persistent gap, and it generally makes PCE run slightly below CPI.</p>
+        <p><strong>Formula.</strong> The two use different index formulas — CPI is built on a largely fixed-basket approach, PCE on a chain-weighted one. Over long stretches this compounds into a meaningful difference.</p>
+        <table class="fin-table">
+          <caption>CPI and PCE side by side</caption>
+          <thead><tr><th></th><th>CPI</th><th>PCE</th></tr></thead>
+          <tbody><tr><td>Publisher</td><td>Bureau of Labor Statistics</td><td>Bureau of Economic Analysis</td></tr><tr><td>Scope</td><td>Urban consumers' out-of-pocket spending</td><td>All consumption on households' behalf</td></tr><tr><td>Healthcare weight</td><td>Smaller</td><td>Much larger — includes employer and government-paid care</td></tr><tr><td>Shelter weight</td><td>Larger (~1/3 of index)</td><td>Smaller</td></tr><tr><td>Weight updates</td><td>Periodic, fixed in between</td><td>Continuous, reflects substitution</td></tr><tr><td>Timing</td><td>Released earlier in the month</td><td>Released later</td></tr><tr><td>Used to index</td><td>Social Security, TIPS, many contracts</td><td>Not used for indexation</td></tr><tr><td>Fed's stated target</td><td>No</td><td>Yes — 2% on headline PCE over the longer run</td></tr></tbody>
+        </table>
+        <div class="fin-note">Both are legitimate measures of different things. Neither is 'the real one' — but only one of them is what the policymaker has committed to.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Follow Core PCE If You Are Trading Rates</div>
+          <div class="tip-txt">The market's shorthand for &ldquo;what the Fed is actually looking at&rdquo; is core PCE — PCE excluding food and energy. The Fed's formal 2% goal is stated on headline PCE over the longer run, but core is what officials reference constantly in speeches as a guide to the underlying trend. If you follow one inflation series and you trade rates, follow that one. The next module explains why core exists at all.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Do Not Compare a CPI Print to a PCE Target</div>
+          <div class="warn-txt">Because the two series typically differ, comparing a CPI figure against the Fed's PCE-based 2% goal produces a systematically wrong conclusion about how far policy has to go. This mistake appears constantly in financial media and in retail commentary. When you read that inflation is 'still above the Fed's target,' check which series is being quoted before you accept the conclusion.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the latest CPI and core PCE figures and calculate the gap between them</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Read the Fed's statement on longer-run goals and confirm which measure the target references</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart CPI against PCE on FRED over the last twenty years and observe the persistent gap</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note the release dates of both series and add them to your calendar in the correct order</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.bea.gov/data/personal-consumption-expenditures-price-index" target="_blank" rel="noopener">🏛️ BEA — PCE Price Index</a>
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy/review-of-monetary-policy-strategy-tools-and-communications-2025.htm" target="_blank" rel="noopener">🏛️ Fed — Statement on Longer-Run Goals</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/PCEPILFE" target="_blank" rel="noopener">📊 FRED — Core PCE Price Index</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">🎯</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Core vs. Headline — Why Anyone Strips Out Food and Energy</h2>
+          <div class="mod-sub">Not a trick to hide inflation: a signal-extraction problem, with real limits</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Headline inflation</strong> includes everything. <strong>Core inflation</strong> excludes food and energy. This exclusion attracts more suspicion than any other feature of inflation statistics — people eat food and buy fuel, so removing them looks like hiding the parts that hurt.</p>
+        <p>The reasoning is worth stating fairly, because it is a genuine statistical argument rather than a public relations one. Food and energy prices are <strong>volatile and driven by supply shocks</strong> — weather, geopolitics, harvests, production quotas — that are largely unrelated to the state of domestic demand. They also mean-revert. A central bank raising interest rates cannot make it rain, and if it tightens policy in response to a drought that reverses next season, it will have damaged the economy for no reason.</p>
+        <p>Core is therefore an attempt to answer a specific question: <em>underneath the noise, what is the persistent trend that policy can actually influence?</em> It is a signal-extraction tool, not a claim that food is free.</p>
+        <h3>Where the Critique Has Force</h3>
+        <p>The honest counterargument is that persistent energy price increases feed into everything else — transport costs, plastics, fertilizer, and from there into food. If elevated energy prices last long enough, they stop being noise and become part of the trend, and core will systematically understate what is happening. Core is a useful lens over ordinary periods and it is least reliable exactly during sustained energy shocks, which are also the periods when people scrutinize inflation statistics most. Current CPI, core and PCE readings are published free on FRED, the St. Louis Fed's data site.</p>
+        <h3>The Other Cores</h3>
+        <p>Because both headline and core have failure modes, statisticians publish alternatives. <strong>Trimmed-mean</strong> measures discard the largest increases and decreases each month regardless of category, which handles the case where the outlier is not food or energy. The <strong>median</strong> CPI takes the middle category. <strong>Sticky-price</strong> measures track only categories whose prices change infrequently, on the theory that when those move, it reflects genuine expectations about the future.</p>
+        <table class="fin-table">
+          <caption>The inflation measures and what each is good for</caption>
+          <thead><tr><th>Measure</th><th>What it does</th><th>Best used for</th></tr></thead>
+          <tbody><tr><td>Headline</td><td>Everything in the basket</td><td>What households actually experience</td></tr><tr><td>Core</td><td>Excludes food and energy</td><td>Underlying trend in ordinary conditions</td></tr><tr><td>Trimmed mean</td><td>Discards the biggest movers each month</td><td>Trend when the outlier isn't food or energy</td></tr><tr><td>Median CPI</td><td>Takes the middle category</td><td>Robust to any single category going wild</td></tr><tr><td>Sticky-price CPI</td><td>Only infrequently-changing prices</td><td>Signal about expectations</td></tr><tr><td>Supercore</td><td>Core services excluding shelter</td><td>Domestic, wage-driven inflation pressure</td></tr></tbody>
+        </table>
+        <div class="fin-note">No single measure is correct. Reading two or three together is how you tell a supply shock from a demand problem.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Supercore Is Where Wage Pressure Shows Up</div>
+          <div class="tip-txt">Core services excluding shelter — informally called supercore — has become a closely watched measure because it isolates the part of inflation most driven by domestic labor costs. Goods prices reflect global supply chains; shelter lags by many months; but services like haircuts, repairs, dining and healthcare are mostly wages. When officials talk about inflation being 'sticky' they are usually pointing at this.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Headline Is What People Vote and Bargain On</div>
+          <div class="warn-txt">Core is the better analytical tool. Headline is the number that shapes public expectations, wage demands, and political pressure — and expectations, as the next module argues, are themselves a cause of inflation. Dismissing headline because core is lower is an analytical mistake with real consequences: a central bank that ignores a sustained headline gap risks the expectations channel doing the damage that core said was not there.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare the latest headline and core inflation figures and write down what the gap implies</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up a trimmed-mean or median CPI measure and see whether it agrees with core</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the supercore (core services ex-shelter) figure in the latest release</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify one period historically where core and headline diverged sharply, and what caused it</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/CPILFESL" target="_blank" rel="noopener">📊 FRED — Core CPI</a>
+          <a class="res-link" href="https://www.clevelandfed.org/indicators-and-data/median-cpi" target="_blank" rel="noopener">📊 Cleveland Fed — Median and Trimmed-Mean CPI</a>
+          <a class="res-link" href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">🏛️ BLS — CPI Overview</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">🔥</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">What Actually Causes Inflation</h2>
+          <div class="mod-sub">Demand-pull, cost-push, and the monetary view — and why the diagnosis determines the cure</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Inflation has more than one cause, and this is not an academic detail. <strong>The correct policy response depends entirely on which kind you are looking at</strong>, which means so does the correct market positioning.</p>
+        <h3>Demand-Pull — Too Much Money Chasing Too Few Goods</h3>
+        <p>This is inflation caused by demand running ahead of the economy's capacity to supply. Households have income and confidence, they spend, and producers cannot expand output fast enough, so prices rise instead of quantities. It typically appears late in an expansion when unemployment is low and factories are running near capacity.</p>
+        <p>Demand-pull inflation is the kind central banks can actually fix, because raising interest rates directly reduces demand — borrowing gets expensive, big purchases get deferred, hiring slows. The tool is matched to the problem.</p>
+        <h3>Cost-Push — The Supply Side Broke</h3>
+        <p>This is inflation caused by rising production costs with no increase in demand: an energy shock, a broken supply chain, a crop failure, a tariff, a currency collapse making imports expensive. Producers face higher costs and pass them on.</p>
+        <p>Cost-push inflation is the hard case, and it is where central banking becomes genuinely unpleasant. Raising rates does nothing about the cause — the constraint is physical, not monetary — but it does reduce demand and employment. A pure cost-push shock combined with weak growth produces <strong>stagflation</strong>: rising prices and a stalling economy at once, in which the two halves of a dual mandate demand opposite actions.</p>
+        <h3>The Monetary View</h3>
+        <p>A third framing holds that sustained inflation is fundamentally about the money supply growing faster than real output. The intuition is straightforward — if the quantity of money doubles and the quantity of goods does not, each unit of money buys less. The relationship holds reasonably well over long horizons and loosely over short ones, because how fast money circulates is itself unstable. Most practitioners treat this as a long-run constraint rather than a short-run trading signal.</p>
+        <table class="fin-table">
+          <caption>Diagnosing which inflation you are looking at</caption>
+          <thead><tr><th>Signal</th><th>Points to demand-pull</th><th>Points to cost-push</th></tr></thead>
+          <tbody><tr><td>Breadth across categories</td><td>Broad — most categories rising</td><td>Narrow — concentrated in a few</td></tr><tr><td>Labor market</td><td>Tight; wages accelerating</td><td>Can coexist with rising unemployment</td></tr><tr><td>Growth</td><td>Strong</td><td>Weak or falling</td></tr><tr><td>Capacity utilization</td><td>High</td><td>Not necessarily high</td></tr><tr><td>Services vs. goods</td><td>Services inflation rising</td><td>Goods and energy leading</td></tr><tr><td>Correct policy response</td><td>Tighten — the tool fits</td><td>No clean answer; tightening hurts output</td></tr></tbody>
+        </table>
+        <div class="fin-note">Real episodes are usually a mixture. The diagnostic value is in which side dominates.</div>
+        <h3>The Wage-Price Spiral</h3>
+        <p>The mechanism that turns a temporary shock into persistent inflation: prices rise, so workers negotiate higher wages to keep up, so firms face higher labor costs and raise prices, so workers ask again. Each round is individually rational and the loop is self-sustaining. Breaking it historically required policy severe enough to raise unemployment substantially, which is why central banks treat early evidence of a spiral with such urgency. Whether spirals are as common as the textbook suggests is genuinely debated among economists — but the fear of one drives real policy decisions, and that makes it tradable regardless.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ The Same Inflation Print Means Different Things in Different Regimes</div>
+          <div class="warn-txt">A 4% inflation reading driven by an energy spike, with soft wages and weakening growth, points toward a central bank that looks through it. The same 4% driven by broad services inflation with accelerating wages and a tight labor market points toward aggressive tightening. Identical headline, opposite policy implication, opposite trade. This is why you read composition rather than the headline.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For the latest inflation print, classify it as primarily demand-pull, cost-push, or mixed</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether services inflation or goods inflation is currently leading</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up wage growth alongside inflation and note whether wages are keeping pace, leading, or lagging</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down what policy response your diagnosis implies, then compare it to what the central bank actually said</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/ECIALLCIV" target="_blank" rel="noopener">📊 FRED — Employment Cost Index</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/TCU" target="_blank" rel="noopener">📊 FRED — Capacity Utilization</a>
+          <a class="res-link" href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">🏛️ BLS — CPI Detailed Report</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🔮</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Inflation Expectations — The Self-Fulfilling Variable</h2>
+          <div class="mod-sub">Why what people believe about future inflation becomes future inflation, and how markets price that belief</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Of everything in this stage, inflation expectations are the concept that most changes how you read central bank behavior. <strong>What people expect inflation to be is itself a cause of what inflation turns out to be</strong>, because expectations get built into decisions made today: wage negotiations, multi-year supply contracts, rent escalators, pricing plans, and long-term borrowing.</p>
+        <p>If everyone expects 5% inflation next year, workers ask for 5% raises, firms build 5% into price lists, and lenders demand 5% more in interest. Those decisions produce 5% inflation. The expectation manufactured the outcome.</p>
+        <h3>Anchored vs. Unanchored</h3>
+        <p>This is the piece of vocabulary that appears in nearly every central bank speech. Expectations are <strong>anchored</strong> when people continue to believe inflation will return to target over the medium term regardless of what the current print says. They are <strong>unanchored</strong> when a run of high inflation convinces people that high inflation is the new normal.</p>
+        <p>Anchored expectations are enormously valuable to a central bank, because they let a temporary shock pass through without triggering the wage-price loop. Unanchored expectations are extremely costly to fix — historically it has required deliberately inducing a recession, because the only way to reset the belief is to demonstrate willingness to accept the pain. <strong>This asymmetry is the whole reason central bankers sound so aggressive about inflation even when current data is improving.</strong> They are defending the anchor, not reacting to the print.</p>
+        <h3>How to See Expectations in Market Prices</h3>
+        <p>Expectations are measurable, and one of the cleanest measures comes straight from the bond market. Treasury Inflation-Protected Securities (TIPS) pay a return adjusted for realized inflation; ordinary Treasuries do not. The difference in yield between them is the <strong>breakeven inflation rate</strong> — the inflation rate at which an investor would be indifferent between the two.</p>
+        <div class="formula"><span class="f-lbl">Breakeven Inflation Rate</span>Breakeven  =  Nominal Treasury yield  −  TIPS yield  (same maturity)
+
+The market's implied expectation of average inflation over that horizon.</div>
+        <p>The 5-year and 10-year breakevens are published daily and are among the most useful single series a macro-aware trader can watch, because they update continuously rather than monthly. Survey-based measures — the University of Michigan consumer survey, the New York Fed's consumer expectations survey, and surveys of professional forecasters — give you the same variable from a different angle, and central banks watch all of them.</p>
+        <table class="fin-table">
+          <caption>Ways to measure inflation expectations</caption>
+          <thead><tr><th>Measure</th><th>Source</th><th>Frequency</th><th>What it captures</th></tr></thead>
+          <tbody><tr><td>5y / 10y breakeven</td><td>TIPS vs. nominal Treasury yields</td><td>Daily</td><td>Market-implied; includes a risk premium</td></tr><tr><td>5y5y forward breakeven</td><td>Derived from the yield curve</td><td>Daily</td><td>Expectations for years 5–10; the anchor measure</td></tr><tr><td>Michigan survey</td><td>University of Michigan</td><td>Monthly</td><td>Household expectations</td></tr><tr><td>NY Fed SCE</td><td>Federal Reserve Bank of New York</td><td>Monthly</td><td>Household expectations, detailed</td></tr><tr><td>SPF</td><td>Survey of Professional Forecasters</td><td>Quarterly</td><td>Economist consensus</td></tr></tbody>
+        </table>
+        <div class="fin-note">Breakevens embed a liquidity and risk premium, so they are not a pure expectation — but they move in real time, which surveys do not.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Watch the 5y5y Forward, Not the Spot Breakeven</div>
+          <div class="tip-txt">The 5-year-5-year-forward breakeven — expected average inflation for the five years beginning five years from now — is the market's cleanest read on whether the anchor is holding. It is far enough out that current shocks should have washed through entirely. If it stays near target while spot inflation is high, expectations are anchored and the central bank has room to be patient. If it starts drifting up, that is the signal that forces a hard response.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Breakevens Are Not a Pure Forecast</div>
+          <div class="warn-txt">The spread between nominal and inflation-protected bonds contains more than an inflation expectation: it includes compensation for inflation <em>uncertainty</em>, and TIPS are less liquid than nominal Treasuries, so the spread also reflects a liquidity premium that widens in stressed markets. Treat breakevens as an excellent high-frequency signal about the direction of expectations, not as a precise point forecast.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pull up the 10-year breakeven inflation rate on FRED and note its current level versus the target</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare the 5y5y forward breakeven to the spot breakeven and write down what the gap implies</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the latest Michigan consumer inflation expectations and compare to the market-implied figure</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Read one recent central bank speech and count how many times expectations or anchoring is mentioned</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10YIE" target="_blank" rel="noopener">📊 FRED — 10-Year Breakeven Inflation Rate</a>
+          <a class="res-link" href="https://www.treasurydirect.gov/marketable-securities/tips/" target="_blank" rel="noopener">🏛️ TreasuryDirect — About TIPS</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T5YIFR" target="_blank" rel="noopener">📊 FRED — 5y5y Forward Inflation Expectation</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">🧮</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Real vs. Nominal — Converting Returns Into What They Are Worth</h2>
+          <div class="mod-sub">The single most important arithmetic in this course, and the real interest rate that drives asset prices</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>If you take one operational habit from this entire course, take this one: <strong>every rate of return you ever see quoted is nominal until you subtract inflation from it.</strong> The nominal number is what the account statement says. The real number is whether you can buy more than you could before, and only the second one is a return in any meaningful sense.</p>
+        <div class="formula"><span class="f-lbl">Real Return (approximation and exact)</span>Approximate:   Real return  ≈  Nominal return  −  Inflation rate
+
+Exact:         Real return  =  ( 1 + Nominal ) ÷ ( 1 + Inflation )  −  1
+
+The approximation is fine at low rates and drifts at high ones.</div>
+        <p>A savings account paying 4% while inflation runs at 6% is losing you 2% of purchasing power a year, no matter how positive the statement looks. A bond yielding 2% when inflation is 1% is doing better in real terms than one yielding 5% when inflation is 6%. Nominal comparisons across different inflation environments are meaningless.</p>
+        <h3>The Real Interest Rate Is What Drives Markets</h3>
+        <p>Applied to interest rates rather than returns, the same arithmetic produces the <strong>real interest rate</strong>, and this — not the nominal policy rate — is what actually determines whether monetary policy is tight or loose. A 5% policy rate with 7% inflation is a <em>negative</em> real rate of −2%: borrowing is effectively free, and policy is stimulative despite the high headline number. A 2% policy rate with 0% inflation is a positive real rate and is genuinely restrictive.</p>
+        <p>This resolves a question that confuses a lot of people watching rate cycles: how can the central bank have raised rates a great deal and still describe policy as not yet restrictive? Because until the nominal rate exceeds inflation, the real rate is still negative.</p>
+        <table class="fin-table">
+          <caption>The same nominal rate in three inflation regimes</caption>
+          <thead><tr><th>Nominal rate</th><th class="num">Inflation</th><th class="num">Real rate</th><th>Policy stance</th></tr></thead>
+          <tbody><tr><td>5.0%</td><td class="num">7.0%</td><td class="num">−2.0%</td><td>Stimulative despite a high headline rate</td></tr><tr><td>5.0%</td><td class="num">3.0%</td><td class="num">+2.0%</td><td>Restrictive</td></tr><tr><td>2.0%</td><td class="num">0.0%</td><td class="num">+2.0%</td><td>Restrictive — identical to the row above</td></tr><tr><td>0.0%</td><td class="num">2.0%</td><td class="num">−2.0%</td><td>Stimulative</td></tr><tr><td>0.0%</td><td class="num">−1.0%</td><td class="num">+1.0%</td><td>Restrictive at a zero rate — the deflation trap</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Note that rows 2 and 3 have identical real rates and identical policy stances despite nominal rates differing by 3 percentage points.</div>
+        <h3>Why Deflation Is Worse Than It Sounds</h3>
+        <p>The last row of that table is the reason deflation frightens central banks. Nominal interest rates cannot fall far below zero — people would hold cash instead. So when inflation goes negative, the real interest rate is <em>forced</em> upward even with the policy rate at zero, and policy becomes restrictive precisely when the economy needs the opposite. Add the behavioral effect — if prices will be lower next month, why buy today? — and demand falls further, deepening the deflation. Stage 3 covers the tools invented specifically to escape this trap.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Convert Everything to Real Before You Compare Anything</div>
+          <div class="tip-txt">Historical comparisons of interest rates, returns, wages, house prices, or GDP across decades are close to meaningless in nominal terms. Do the conversion first, every time. FRED will do it for you — most major series are available in both nominal and inflation-adjusted form, and the real version is usually the one you want.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Taxes Are Charged on Nominal Gains</div>
+          <div class="warn-txt">This is the quiet cost that catches savers and it is worth doing the arithmetic on once. Tax is generally assessed on your <em>nominal</em> return, including the part that is purely inflation compensation. Earn 6% nominal with 4% inflation and a 25% tax rate: you pay 1.5% in tax, leaving 4.5% nominal and just 0.5% real. The effective tax rate on your actual gain was 75%, not 25%. Higher inflation raises real tax burdens without any change in tax law.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Convert your own savings or portfolio return over the past year into a real return</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate the current real policy rate for your central bank and decide whether policy is tight or loose</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a historical interest rate you thought was high and check what the real rate actually was</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Work out your real after-tax return using the example arithmetic above with your own tax rate</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/REAINTRATREARAT10Y" target="_blank" rel="noopener">📊 FRED — Real Federal Funds Rate</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DFII10" target="_blank" rel="noopener">📊 FRED — 10-Year Real Interest Rate</a>
+          <a class="res-link" href="https://www.treasurydirect.gov/marketable-securities/tips/" target="_blank" rel="noopener">🏛️ TreasuryDirect — TIPS</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🧭</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">What Inflation Does to Each Asset Class</h2>
+          <div class="mod-sub">Bonds, stocks, real assets, commodities and cash — and why the honest answer is 'it depends on the real rate'</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>This module ties the stage together. Each asset class responds to inflation through a specific mechanism, and once you know the mechanism you can reason about a new situation rather than memorizing a rule that will fail you.</p>
+        <h3>Bonds — The Clearest Case</h3>
+        <p>A conventional bond promises fixed nominal payments. Inflation reduces what those payments buy, so higher expected inflation lowers what the bond is worth — and because central banks respond to inflation by raising rates, newly issued bonds offer more, making existing lower-coupon bonds less attractive. Both forces push the same way. <strong>Longer maturities are hit hardest</strong>, because more of their value sits further in the future. Inflation-protected bonds are the direct hedge: their principal adjusts with the index.</p>
+        <h3>Stocks — Genuinely Ambiguous</h3>
+        <p>Equities are often described as an inflation hedge on the logic that companies raise prices, so revenues rise with inflation. That is true for firms with pricing power and false for firms without it. Meanwhile the discount rate applied to future earnings rises, which pushes valuations down. The net effect depends on which is larger.</p>
+        <p>The empirical pattern is that <strong>moderate, stable inflation is largely fine for equities, while high or volatile inflation is not</strong> — partly because volatility itself raises the risk premium investors demand. Within the market, the dispersion is large: companies with strong pricing power, short cost cycles and low capital intensity handle it far better than those with fixed long-term contracts and thin margins.</p>
+        <h3>Real Assets and Commodities</h3>
+        <p>Real estate, infrastructure, farmland and commodities have historically offered better inflation protection, because their value is tied to physical things whose prices rise with the general level. Real estate carries a second effect: a fixed-rate mortgage is a nominal liability that inflation erodes, so an inflationary period transfers value from the lender to the leveraged owner. But rate-sensitivity cuts the other way — higher nominal rates raise financing costs and can more than offset the hedge.</p>
+        <p>Gold is worth treating carefully because its reputation runs ahead of its record. Its behavior tracks <strong>real</strong> interest rates far more reliably than it tracks inflation itself: it pays no income, so when real yields rise, holding it costs more and it tends to fall — even during inflation. Over long horizons it has broadly preserved purchasing power; over any particular inflationary episode it has frequently disappointed.</p>
+        <table class="fin-table">
+          <caption>Inflation's effect by asset class</caption>
+          <thead><tr><th>Asset</th><th>Typical effect</th><th>Mechanism</th><th>Key caveat</th></tr></thead>
+          <tbody><tr><td>Cash</td><td>Clearly negative</td><td>Purchasing power erodes directly</td><td>Only cash rates above inflation protect you</td></tr><tr><td>Nominal bonds</td><td>Negative</td><td>Fixed payments worth less; rates rise</td><td>Long maturities hurt most</td></tr><tr><td>Inflation-linked bonds</td><td>Protective</td><td>Principal adjusts with the index</td><td>Still exposed to real-rate moves</td></tr><tr><td>Equities — pricing power</td><td>Mixed to positive</td><td>Revenues rise with prices</td><td>Valuation compresses as rates rise</td></tr><tr><td>Equities — no pricing power</td><td>Negative</td><td>Costs rise, prices can't follow</td><td>Margin squeeze compounds</td></tr><tr><td>Real estate</td><td>Often positive</td><td>Rents and values rise; debt erodes</td><td>Financing costs rise too</td></tr><tr><td>Commodities</td><td>Often positive</td><td>They are frequently the cause</td><td>Highly volatile; no income</td></tr><tr><td>Gold</td><td>Ambiguous</td><td>Tracks real rates more than inflation</td><td>No yield; long-run store of value at best</td></tr></tbody>
+        </table>
+        <div class="fin-note">These are tendencies drawn from historical episodes, not guarantees. Every inflationary period has had assets that behaved contrary to the pattern.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Ask About the Real Rate, Not the Inflation Rate</div>
+          <div class="tip-txt">The recurring theme across every asset in that table is that what matters is the real rate — the nominal rate minus inflation — rather than inflation alone. Inflation rising alongside nominal rates rising even faster is a <em>tightening</em> environment and behaves like one. Inflation rising while nominal rates lag is a loosening environment and behaves completely differently. Same inflation print, opposite regime. Check the real rate first.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Historical Patterns Are Drawn From Very Few Episodes</div>
+          <div class="warn-txt">Every claim about how assets behave during inflation rests on a small number of historical episodes, each with its own particular causes, policy responses and starting valuations. The sample is thin enough that confident quantitative claims about what any asset will do are not well supported. Use the mechanisms to reason about the situation in front of you. This is educational material, not investment advice — nothing here is a recommendation to buy or sell anything.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For each asset you currently hold, write down its inflation mechanism from the table above</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate the current real policy rate and classify the environment as tightening or loosening</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify one company you follow and assess honestly whether it has pricing power</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check how a broad commodity index and gold each performed during the last inflationary episode</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DFII10" target="_blank" rel="noopener">📊 FRED — Real Interest Rates</a>
+          <a class="res-link" href="https://www.treasurydirect.gov/marketable-securities/tips/" target="_blank" rel="noopener">🏛️ TreasuryDirect — TIPS</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">📚 Investor.gov — Investing Basics</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "ec2",
+      "next": {
+          "href": "stage-3-rates-central-banks-bonds.html",
+          "alt": "Stage 3: Rates, Central Banks &amp; Bonds"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

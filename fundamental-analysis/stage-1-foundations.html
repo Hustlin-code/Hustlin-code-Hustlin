@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "Fundemental Course/stage-1-foundations.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: price vs value, the 10-K, 10-Q and 8-K, using EDGAR, how the three financial statements connect, and accrual accounting.">
+<meta name="keywords" content="fundamental analysis basics, price vs value, SEC EDGAR, 10-K filing, financial statements, accrual accounting, intrinsic value">
+<title>How to Read a 10-K: Fundamental Analysis Basics | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="How to Read a 10-K: Fundamental Analysis Basics | Hustlin'">
+<meta property="og:description" content="Free, no account: price vs value, the 10-K, 10-Q and 8-K, using EDGAR, how the three financial statements connect, and accrual accounting.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/fundamental-analysis/stage-1-foundations.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Read a 10-K: Fundamental Analysis Basics | Hustlin'">
+<meta name="twitter:description" content="Free, no account: price vs value, the 10-K, 10-Q and 8-K, using EDGAR, how the three financial statements connect, and accrual accounting.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/fundamental-analysis/stage-1-foundations.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Read a 10-K: Fundamental Analysis Basics",
+      "description": "Free, no account: price vs value, the 10-K, 10-Q and 8-K, using EDGAR, how the three financial statements connect, and accrual accounting.",
+      "url": "https://hustlin.org/fundamental-analysis/stage-1-foundations.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Fundamental Analysis", "url": "https://hustlin.org/fundamental-analysis.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/fundamental-analysis/stage-1-foundations.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Fundamental Analysis", "item": "https://hustlin.org/fundamental-analysis.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 1: Foundations", "item": "https://hustlin.org/fundamental-analysis/stage-1-foundations.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #2DA02D;
+  --amber-lt: #6EDB72;
+}
+.nav{border-bottom-color:rgba(45,160,45,.45)}
+.hfy-account-btn:hover{border-color:rgba(45,160,45,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(45,160,45,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #1f7a1f,2px 2px 0 #175c17,3px 3px 0 #0f3d0f,4px 4px 0 #082408,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(45,160,45,.55),0 0 50px rgba(45,160,45,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(45,160,45,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(45,160,45,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(45,160,45,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(45,160,45,.14),rgba(110,219,114,.10))}
+.hfy-gate-notice{background:rgba(45,160,45,.1);border-color:rgba(45,160,45,.35)}
+.hfy-gate-card{border-color:rgba(45,160,45,.25)}
+.email-row:focus-within{border-color:rgba(45,160,45,.35);background:rgba(45,160,45,.03);box-shadow:0 0 16px rgba(45,160,45,.1)}
+.stat-highlight{background:rgba(45,160,45,.08);border-color:rgba(45,160,45,.4);box-shadow:0 0 20px rgba(45,160,45,.1)}
+.stat-highlight .stat-lbl{color:rgba(45,160,45,.75)}
+.stat-bar-track{background:rgba(45,160,45,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#1f7a1f,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (FA course has no custom PNG icons) ─ */
+.fa-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(45,160,45,.32);background:rgba(45,160,45,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#c9f2cb;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.fa-pill:hover{border-color:rgba(45,160,45,.7);background:rgba(45,160,45,.14);color:#eafaea}
+.fa-pill .fa-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.fa-pill[aria-current="page"]{border-color:#2DA02D;background:rgba(45,160,45,.2);color:#fff}
+@media(max-width:640px){.fa-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#1a8f3c;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#0f1410;border:1px solid rgba(45,160,45,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#d6f5d8;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#6EDB72;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#2DA02D;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#1f7a1f}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="fa1">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 1: Foundations</h1>
+        <p>Fundamental analysis starts with a boring superpower: knowing where the real numbers live and how to open them. Eight modules on what you are actually measuring, where companies are legally required to publish it, and how the three statements lock together.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('fa1');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Fundamental Analysis stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../fundamental-analysis.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Fundamental Analysis: all 5 stages, free</a>
+      <strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">1. Foundations</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-income-statement.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">2. The Income Statement</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-balance-sheet-cash-flow.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">3. Balance Sheet &amp; Cash Flow</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-valuation.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Valuation</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-moats-management-process.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. Moats, Management &amp; Process</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 1 complete</strong>You know where the numbers come from and how they connect. Stage 2 takes the income statement apart line by line.</div>
+      <a class="scb-next" href="stage-2-income-statement.html">Start Stage 2: The Income Statement →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">🧭</span><span class="cs-txt">What Fundamental Analysis Actually Is</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">⚖️</span><span class="cs-txt">Price vs. Value — The Core Distinction</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">📑</span><span class="cs-txt">Where the Numbers Come From</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">🔎</span><span class="cs-txt">Using EDGAR Without Getting Lost</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🔗</span><span class="cs-txt">How the Three Statements Connect</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">⏳</span><span class="cs-txt">Accrual Accounting vs. Cash</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">📅</span><span class="cs-txt">Fiscal Years, Restatements, Comparability</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🗂️</span><span class="cs-txt">Building Your Research Workflow</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(45,160,45,.12)">🧭</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">What Fundamental Analysis Actually Is</h2>
+          <div class="mod-sub">Valuing the business behind the ticker — and being honest about what the method can and cannot do</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A ticker symbol is a shipping label. Behind it sits an actual business: people who show up to work, contracts that get signed, machines that wear out, customers who renew or leave. <strong>Fundamental analysis is the practice of estimating what that business is worth by studying the business</strong> — its revenues, costs, assets, debts, competitive position and management — rather than by studying the price chart. The chart is the other half of the picture, and that is <a href="/technical-analysis.html">Technical Analysis</a>.</p>
+        <p>That is the whole distinction from technical analysis, and it is worth stating plainly because a lot of people muddle it. A technical analyst asks <em>what is price doing?</em> A fundamental analyst asks <em>what is this business worth, and is the market currently offering it to me for less than that?</em> Neither question is illegitimate. They are different questions, they run on different time horizons, and plenty of serious investors use both.</p>
+        <h3>The Three Things You Are Actually Estimating</h3>
+        <p>Strip away the jargon and every fundamental valuation is an attempt to answer three questions about a company's future cash: <strong>how much</strong>, <strong>when</strong>, and <strong>how certain</strong>. A business that will produce a lot of cash, soon, with high confidence, is worth more than one that might produce the same cash a decade from now if several things break its way. Every ratio and model you will learn in this course is a shortcut for reasoning about those three variables.</p>
+        <p>This is also why fundamental analysis is not a formula that spits out a number. The arithmetic is easy — a discounted cash flow model is a spreadsheet a beginner can build in an afternoon. The hard part is the judgment feeding it: will this company still have customers in seven years? Every serious analyst you will ever read is arguing about assumptions, not about arithmetic.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Analysis Is a Filter, Not a Crystal Ball</div>
+          <div class="tip-txt">The realistic goal is not to predict a stock price. It is to build a defensible estimate of value with a range around it, then act only when the market price sits far outside that range. Most of the time your honest answer will be &ldquo;this looks roughly fairly priced,&rdquo; and the correct response is to do nothing. Being willing to reach that conclusion is a skill, not a failure.</div>
+        </div>
+        <h3>What Fundamental Analysis Cannot Do</h3>
+        <p>It cannot tell you <strong>when</strong>. A company can be objectively cheap and stay cheap for years, because nothing forces the market to agree with you on any particular schedule. It cannot protect you from being wrong about the future — your estimate of next decade's cash flows is a guess wearing a spreadsheet. And it cannot detect outright fraud with certainty, because your inputs are numbers the company itself reported.</p>
+        <p>Those limits are not a reason to skip the work. They are a reason to size positions carefully, insist on a margin of safety between your estimate and the price you pay, and stay curious about what would prove you wrong. Stage 5 comes back to all three.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Being Right About a Business Is Not the Same as Making Money</div>
+          <div class="warn-txt">Plenty of correct analyses lose money — you identify a genuinely great company and pay a price so high that even good results disappoint. And plenty of sloppy analyses make money in a rising market. Over a single trade, outcome tells you almost nothing about process quality. Judge your process on whether the reasoning held up, not on whether the last position was green.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 Same Company, Two Questions</div>
+          <div class="example-txt">A company's stock has fallen from $80 to $46 over four months. The <strong>technical</strong> question is whether $46 is holding as support and whether volume confirms the selling is exhausted.</div>
+          <div class="example-txt">The <strong>fundamental</strong> question is entirely different: has anything about the business changed? If revenue is still growing, margins are stable, debt is unchanged, and the drop came from a broad market selloff, you now own the same business at 43% off. If instead the drop followed the loss of a customer worth a third of revenue, $46 might still be expensive. <strong>The chart looks identical in both cases.</strong> Only the filings tell you which one you are looking at.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down, in one sentence, the difference between the price of a stock and the value of the business behind it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pick one company whose product you personally use and describe how it makes money in plain language</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Name one thing that would have to be true in ten years for that company to still be worth owning</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Decide your honest time horizon — under a year, one to five years, or longer — and write it down</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ SEC Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.sec.gov/forms" target="_blank" rel="noopener">📄 SEC: Forms and What They're For</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/f/fundamentalanalysis.asp" target="_blank" rel="noopener">📚 Investopedia: Fundamental Analysis</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">⚖️</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Price vs. Value — The Core Distinction</h2>
+          <div class="mod-sub">Why the two numbers drift apart, what a margin of safety is, and how market capitalization actually works</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Price is what the last person paid. Value is what the business is worth.</strong> Those two numbers are related — over long stretches they tend to converge — but on any given Tuesday they can be very far apart, and the entire opportunity in fundamental investing lives in that gap.</p>
+        <p>Price is set by an auction between whoever happens to be trading today. That auction is influenced by earnings, sure, but also by index fund flows, tax-loss selling in December, a fund manager who needs cash for redemptions, an algorithm reacting to a headline, and the general mood. None of those things change how much cash the business will generate.</p>
+        <h3>Market Cap Is the Number That Matters, Not Share Price</h3>
+        <p>New investors instinctively compare share prices — a $12 stock feels cheaper than an $800 stock. It isn't. Share price on its own is meaningless, because a company chooses how many slices to cut the pie into. What matters is <strong>market capitalization</strong>: the price of one share multiplied by the number of shares outstanding. That is what the market says the whole equity is worth.</p>
+        <div class="formula"><span class="f-lbl">Market Capitalization</span>Market Cap  =  Share Price  ×  Shares Outstanding</div>
+        <p>A company at $12 a share with 4 billion shares outstanding is a $48 billion company. A company at $800 a share with 10 million shares is an $8 billion company. The $12 stock is six times larger. Any time you catch yourself calling a stock cheap because the share price is low, you have made this mistake.</p>
+        <table class="fin-table">
+          <caption>Share price tells you nothing on its own</caption>
+          <thead><tr><th>Company</th><th class="num">Share Price</th><th class="num">Shares Out.</th><th class="num">Market Cap</th><th class="num">Annual Earnings</th><th class="num">P/E</th></tr></thead>
+          <tbody><tr><td>Company A</td><td class="num">$12.00</td><td class="num">4.0B</td><td class="num">$48.0B</td><td class="num">$2.4B</td><td class="num">20.0×</td></tr><tr><td>Company B</td><td class="num">$800.00</td><td class="num">10.0M</td><td class="num">$8.0B</td><td class="num">$200M</td><td class="num">40.0×</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative figures. Company B has the higher share price and is the smaller, more expensive business.</div>
+        <h3>Margin of Safety</h3>
+        <p>Because your value estimate is an estimate, you do not buy when price equals value — you buy when price is meaningfully <em>below</em> value. That buffer is the <strong>margin of safety</strong>, and it is doing two jobs at once: it is your profit if you are right, and it is your protection if your assumptions were somewhat wrong.</p>
+        <p>How wide a buffer? That depends on how confident you are. A stable, predictable business with a long record might justify buying at a 20&ndash;25% discount to your estimate. A young company in a fast-changing industry, where your ten-year forecast is closer to fiction, deserves a far wider margin — or a pass.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Write the Number Before You Look at the Price</div>
+          <div class="tip-txt">Do your valuation work first and write down your estimate before checking the current quote. Anchoring is real and it is powerful: analysts who see the price first produce estimates that cluster suspiciously close to it. Working blind for the first pass keeps your reasoning honest.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Cheap and Undervalued Are Not Synonyms</div>
+          <div class="warn-txt">A stock trading at a low multiple is cheap. It is only <em>undervalued</em> if the low multiple is unjustified. Sometimes the market is right and the business really is melting — declining revenue, a product being replaced by something better, a balance sheet full of debt. Buying those is how people end up in what investors call a value trap. Low price is the start of the investigation, never the conclusion.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the market cap of two companies you know and rank them by size, not by share price</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate market cap yourself for one company: share price × shares outstanding from its latest filing</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down what margin of safety you'd personally require for a stable business vs. a speculative one</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one stock you assumed was 'cheap' and check whether that was based on share price or on a multiple</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/m/marketcapitalization.asp" target="_blank" rel="noopener">📚 Investopedia: Market Capitalization</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/m/marginofsafety.asp" target="_blank" rel="noopener">📚 Investopedia: Margin of Safety</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">📑</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Where the Numbers Come From — 10-K, 10-Q, 8-K, Proxy</h2>
+          <div class="mod-sub">The filings public companies are legally required to publish, what's in each, and which one answers which question</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Here is the part that surprises people new to this: the information professional analysts use is <strong>free, public, and legally required to be accurate</strong>. Companies listed on U.S. exchanges must file standardized reports with the Securities and Exchange Commission, and those filings are published to a public database the moment they land. You are not at an information disadvantage on the raw numbers. You are only at a disadvantage if you do not read them.</p>
+        <h3>The Four Filings That Matter Most</h3>
+        <p><strong>The 10-K</strong> is the annual report — the single most valuable document about any public company. It contains audited financial statements, a written description of the business, a risk factors section, and management's own narrative discussion of the year's results. If you read one document about a company, read this one.</p>
+        <p><strong>The 10-Q</strong> is the quarterly version. It is shorter, and importantly its financial statements are <em>reviewed</em> rather than fully audited — a lighter level of assurance. Use 10-Qs to track how a year is developing; use the 10-K for your foundational understanding.</p>
+        <p><strong>The 8-K</strong> is the &ldquo;something happened&rdquo; filing. Companies must file one to disclose material events between scheduled reports: an acquisition, a bankruptcy, the departure of a CEO, the resignation of an auditor, a material change to previously issued financials. Quarterly earnings releases usually arrive as 8-Ks too.</p>
+        <p><strong>The proxy statement (DEF 14A)</strong> is the one retail investors skip and professionals never do. It discloses executive compensation in detail, the structure of the board, related-party transactions, and the matters shareholders are being asked to vote on. Stage 5 spends a full module here, because how management is paid tells you what management is optimizing for.</p>
+        <table class="fin-table">
+          <caption>Which filing answers which question</caption>
+          <thead><tr><th>Filing</th><th>Cadence</th><th>What it's best for</th></tr></thead>
+          <tbody><tr><td>10-K</td><td>Annual</td><td>The complete picture: audited statements, business description, risk factors, MD&amp;A</td></tr><tr><td>10-Q</td><td>Quarterly</td><td>Tracking the year in progress; reviewed, not audited</td></tr><tr><td>8-K</td><td>As needed</td><td>Material events — M&amp;A, executive changes, auditor changes, earnings releases</td></tr><tr><td>DEF 14A</td><td>Annual</td><td>Executive pay, incentive structure, board composition, related-party deals</td></tr><tr><td>Forms 3/4/5</td><td>As needed</td><td>Insider buying and selling by officers, directors, and large holders</td></tr></tbody>
+        </table>
+        <div class="fin-note">Foreign private issuers file the 20-F annually and furnish the 6-K instead of the 10-K/10-Q/8-K set.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Read the Risk Factors, Then Read the Footnotes</div>
+          <div class="tip-txt">The risk factors section is partly boilerplate written by lawyers, but company-specific risks do get disclosed there and they are often the first place a real problem shows up in writing. The footnotes to the financial statements are even better: revenue recognition policies, debt maturity schedules, lease obligations, pending litigation and segment breakdowns all live there. The headline numbers are the summary; the footnotes are the actual document.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ An Audit Is Not a Guarantee</div>
+          <div class="warn-txt">Audited means an independent accounting firm tested the statements against accounting standards and issued an opinion. It does not mean the numbers are certified true, that the business is healthy, or that fraud is impossible — several of the largest accounting frauds on record passed audits for years. Treat an audit as a meaningful check, not as proof.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 Chasing One Question Through the Filings</div>
+          <div class="example-txt">You want to know why a company's profit margin dropped. Here is the path: the <strong>10-K income statement</strong> shows you gross margin fell from 42% to 35%. The <strong>MD&amp;A section</strong> of the same filing gives management's explanation — say, higher input costs and an unfavorable product mix. The <strong>segment footnote</strong> shows which business line actually caused it. An <strong>8-K</strong> from four months earlier discloses the supply agreement that changed. Four documents, all free, one coherent answer.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Open EDGAR full-text search and pull up the most recent 10-K for a company you're curious about</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Read that 10-K's business description section and summarize how the company makes money in three sentences</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Skim the risk factors and note any that are specific to this company rather than generic boilerplate</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the company's most recent 8-K and identify what event triggered it</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 SEC EDGAR Full-Text Search</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.sec.gov/forms" target="_blank" rel="noopener">📋 SEC: Forms Index</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">🔎</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Using EDGAR Without Getting Lost</h2>
+          <div class="mod-sub">Finding a company, filtering to the filing you want, and pulling clean data out of it</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>EDGAR is the SEC's public filing database. It is free, it has no account requirement, and it contains every filing every U.S. public company has submitted going back decades. It is also, to be blunt, an interface designed in a different era. Ten minutes of orientation saves you hours later.</p>
+        <h3>Two Ways In</h3>
+        <p><strong>Company search</strong> is what you want when you already know the company. Type the name or ticker, land on the company's filing history, then filter by form type — enter <code>10-K</code> in the filing type box and you get only annual reports, newest first. This is the everyday path.</p>
+        <p><strong>Full-text search</strong> is what you want when you are hunting a phrase across companies. It searches the actual text of filings from 2001 onward, so you can look for a specific accounting term, a named customer, a technology, or a risk disclosure and see which companies mention it. This is how you find comparable companies you did not already know about.</p>
+        <h3>Getting the Numbers Out</h3>
+        <p>Do not retype financial statements by hand — you will introduce errors and you will hate your life. Modern filings include a <strong>Financial Report</strong> view that renders the statements as structured tables you can export to a spreadsheet. Filings are also tagged in XBRL, a machine-readable format, and the SEC publishes a free API and bulk datasets built on those tags. If you are comfortable with a little scripting, that API will pull a decade of any line item in seconds.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Always Pull Multiple Years at Once</div>
+          <div class="tip-txt">A single year of financials is nearly useless — it gives you a snapshot with no trend. A 10-K conveniently includes multiple years of comparative data, and pulling five to ten years is where the real signal is. Is the margin trend improving or eroding? Is share count creeping up every year? Is debt growing faster than earnings? None of that is visible in one year.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Check Which Entity You're Reading</div>
+          <div class="warn-txt">Large companies file under multiple related entities — a parent holding company, financing subsidiaries, sometimes a separate operating company. It is easy to pull the financials of a financing subsidiary and think you are looking at the whole business. Confirm the filer name and the Central Index Key match the entity whose stock you would actually be buying.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 A Five-Minute EDGAR Routine</div>
+          <div class="example-txt"><strong>1.</strong> Search the company on EDGAR and open its filing history. <strong>2.</strong> Filter form type to <code>10-K</code> and open the most recent one. <strong>3.</strong> Jump to the financial statements and export the income statement, balance sheet, and cash flow statement to a spreadsheet. <strong>4.</strong> Repeat for the 10-K from four years ago so you now hold roughly eight years of data (each filing carries comparatives). <strong>5.</strong> Filter to <code>DEF 14A</code> and save the latest proxy for Stage 5.</div>
+          <div class="example-txt">That is the entire raw-data collection step for a company, and it costs nothing but time. Everything from here is analysis.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Run one company search and one full-text search on EDGAR and note how the results differ</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Filter a company's filing history to 10-K only and open the most recent annual report</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Export one financial statement to a spreadsheet rather than retyping it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Save the last two 10-Ks and the latest proxy for one company into a folder you'll reuse all course</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+          <a class="res-link" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany" target="_blank" rel="noopener">🏢 EDGAR Company Search</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/sec-api-documentation" target="_blank" rel="noopener">🔌 SEC EDGAR APIs (XBRL company facts)</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(16,185,129,.1)">🔗</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">The Three Financial Statements and How They Connect</h2>
+          <div class="mod-sub">Income statement, balance sheet, cash flow statement — and the two links that tie them into one system</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Companies publish three primary financial statements, and the single most useful thing you can understand early is that they are not three separate reports. They are three views of the same system, and they are mechanically linked. Once you see the links, the statements stop being a wall of numbers and start behaving like a model.</p>
+        <p><strong>The income statement</strong> covers a period of time — a quarter, a year — and answers <em>did we make a profit?</em> It starts at revenue and subtracts costs down to net income.</p>
+        <p><strong>The balance sheet</strong> is a snapshot at a single instant and answers <em>what do we own and what do we owe?</em> Assets on one side; liabilities and shareholders' equity on the other. The two sides are equal by construction — that is why it is called a balance sheet.</p>
+        <div class="formula"><span class="f-lbl">The Accounting Equation</span>Assets  =  Liabilities  +  Shareholders' Equity</div>
+        <p><strong>The cash flow statement</strong> covers a period and answers <em>where did the cash actually go?</em> It reconciles net income to the change in the cash balance, split into operating, investing, and financing activities.</p>
+        <h3>The Two Links</h3>
+        <p><strong>Link one:</strong> net income from the bottom of the income statement flows into retained earnings on the balance sheet. Whatever profit the company keeps rather than paying out as dividends increases equity. That is how a period of performance updates the snapshot of position.</p>
+        <p><strong>Link two:</strong> net income is also the starting line of the cash flow statement, which then adjusts for every non-cash item and every change in working capital to arrive at cash from operations. The bottom of the cash flow statement — the net change in cash — must equal the change in the cash line on the balance sheet between the two period ends. If it does not, something is wrong.</p>
+        <table class="fin-table">
+          <caption>One period, three views</caption>
+          <thead><tr><th>Statement</th><th>Covers</th><th>Answers</th><th>Key output</th></tr></thead>
+          <tbody><tr><td>Income statement</td><td>A period</td><td>Were we profitable?</td><td>Net income</td></tr><tr><td>Balance sheet</td><td>An instant</td><td>What do we own and owe?</td><td>Shareholders' equity</td></tr><tr><td>Cash flow statement</td><td>A period</td><td>Where did cash actually go?</td><td>Net change in cash</td></tr></tbody>
+        </table>
+        <div class="tip">
+          <div class="tip-lbl">💡 Trace One Number Through All Three</div>
+          <div class="tip-txt">The fastest way to make this click is mechanical. Open any 10-K, find net income on the income statement, then find that identical figure at the top of the cash flow statement. Then find the closing cash balance at the bottom of the cash flow statement and match it to the cash line on the balance sheet. Do that once on a real filing and the connection stops being abstract.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Profitable Company Can Run Out of Cash</div>
+          <div class="warn-txt">Profit and cash are different things, and the gap between them has killed genuinely growing businesses. A company that books a large sale on credit records revenue and profit immediately while collecting nothing — meanwhile it has already paid its suppliers and employees in cash. Grow fast enough that way and you can be profitable on paper and insolvent in the bank. This is exactly why the cash flow statement exists, and why Module 6 is about accrual accounting.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 A Simplified Set of Linked Statements</div>
+          <div class="example-txt">A small company earns <strong>$120</strong> of net income in the year and pays <strong>$30</strong> in dividends. It began the year with $500 of retained earnings and $200 of cash.</div>
+        </div>
+        <table class="fin-table">
+          <caption>How the $120 flows</caption>
+          <thead><tr><th>Line</th><th class="num">Amount</th><th>Where it lands</th></tr></thead>
+          <tbody><tr><td>Net income (income statement)</td><td class="num">$120</td><td>Top of the cash flow statement</td></tr><tr class="sub"><td>Less: dividends paid</td><td class="num">($30)</td><td>Financing activities</td></tr><tr class="tot"><td>Added to retained earnings</td><td class="num">$90</td><td>Balance sheet — equity rises from $500 to $590</td></tr></tbody>
+        </table>
+        <div class="fin-note">Simplified illustration; a real reconciliation also adjusts for depreciation, working capital, and other non-cash items.</div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Open a real 10-K and locate all three financial statements</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find net income on the income statement and match it to the top of the cash flow statement</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Match the closing cash balance on the cash flow statement to the cash line on the balance sheet</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Confirm that total assets equals total liabilities plus shareholders' equity on the balance sheet</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/f/financial-statements.asp" target="_blank" rel="noopener">📚 Investopedia: Financial Statements</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.1)">⏳</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Accrual Accounting — Why Profit Isn't Cash</h2>
+          <div class="mod-sub">Revenue recognition, matching, and the specific places the two numbers separate</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Under the accounting standards U.S. public companies follow, revenue is recorded when it is <strong>earned</strong>, not when the cash arrives, and expenses are recorded in the period they help generate that revenue, not when they are paid. That is accrual accounting, and understanding it is the difference between reading financial statements and merely looking at them.</p>
+        <p>The reasoning is sound. If a company signs a three-year service contract and collects the entire fee upfront, recording all of it as revenue on day one would badly misrepresent that year's performance — it still owes three years of service. Accrual accounting spreads the revenue across the periods in which the company actually delivers. It gives a truer picture of economic performance than raw cash movement would.</p>
+        <h3>Where Profit and Cash Separate</h3>
+        <p><strong>Accounts receivable.</strong> A sale on credit becomes revenue and profit immediately; the cash shows up in 30, 60 or 90 days. Growing receivables faster than revenue means profit is increasingly a promise.</p>
+        <p><strong>Inventory.</strong> Cash leaves when inventory is purchased, but the cost only hits the income statement when the item sells. Building inventory drains cash without touching profit.</p>
+        <p><strong>Depreciation and amortization.</strong> The mirror image. A company that spent $50 million on equipment three years ago is charging a slice of that against profit every year now, with no cash going out today. This is the single largest reason cash from operations usually exceeds net income for capital-intensive businesses.</p>
+        <p><strong>Deferred revenue.</strong> Cash collected before delivery. It arrives as cash and sits on the balance sheet as a liability — an obligation to deliver — converting to revenue over time. Subscription businesses run on this, and it is one of the healthier reasons cash can lead profit.</p>
+        <table class="fin-table">
+          <caption>Same transaction, two very different pictures</caption>
+          <thead><tr><th>Event</th><th class="num">Effect on profit</th><th class="num">Effect on cash</th></tr></thead>
+          <tbody><tr><td>Sell $100 of goods on 60-day credit</td><td class="num"><span class="fin-pos">+$100 revenue</span></td><td class="num">$0 today</td></tr><tr><td>Buy $60 of inventory for cash</td><td class="num">$0 until sold</td><td class="num"><span class="fin-neg">&minus;$60</span></td></tr><tr><td>Record $10 depreciation on old equipment</td><td class="num"><span class="fin-neg">&minus;$10</span></td><td class="num">$0</td></tr><tr><td>Collect $500 upfront on an annual subscription</td><td class="num">+$41.67 this month</td><td class="num"><span class="fin-pos">+$500</span></td></tr><tr><td>Repay $200 of principal on a loan</td><td class="num">$0</td><td class="num"><span class="fin-neg">&minus;$200</span></td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Note that two of these five hit profit and cash in opposite directions, and one hits neither together.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Compare Cash From Operations to Net Income Every Time</div>
+          <div class="tip-txt">This one comparison is among the highest-value habits in fundamental analysis. Over a multi-year stretch, cash from operations should broadly track net income for a healthy business. When net income keeps climbing while operating cash flow stagnates or falls, something is being recognized as profit that is not turning into money. That divergence is not automatically fraud — fast growth genuinely consumes working capital — but it always deserves an explanation you can find in the filing.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Revenue Recognition Is Where Aggressive Accounting Starts</div>
+          <div class="warn-txt">Because revenue timing involves judgment, it is the most common place for management to lean on the accounting. Pulling future sales into the current quarter, recognizing revenue before delivery obligations are met, or booking gross rather than net when acting as an intermediary all inflate the top line without changing the underlying business. The revenue recognition policy is disclosed in the footnotes. Read it, especially if the company's growth looks unusually smooth.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the revenue recognition policy in a company's 10-K footnotes and read it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare net income and cash from operations for the last five years and note whether they track</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether accounts receivable is growing faster or slower than revenue</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Locate deferred revenue on the balance sheet if the company has any, and note whether it's growing</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.fasb.org/" target="_blank" rel="noopener">🏛️ FASB — U.S. Accounting Standards</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/a/accrualaccounting.asp" target="_blank" rel="noopener">📚 Investopedia: Accrual Accounting</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(6,182,212,.1)">📅</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Fiscal Years, Restatements, and Comparability</h2>
+          <div class="mod-sub">The unglamorous traps that quietly ruin an otherwise careful comparison</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Most analytical mistakes are not exotic. They come from comparing two numbers that were never comparable in the first place. This module is a checklist for that.</p>
+        <h3>Fiscal Years Are Not Calendar Years</h3>
+        <p>A company's fiscal year can end in any month. Retailers commonly close at the end of January so the holiday season sits inside one clean year; other companies pick June or September for operational reasons. So &ldquo;fiscal 2025&rdquo; at one company may cover a materially different twelve months than at another. When comparing two companies across an economic shift, check the period end dates before concluding one outperformed.</p>
+        <p>Some companies also use a 52/53-week fiscal calendar, which means roughly every fifth or sixth year contains a 53rd week. That extra week inflates annual revenue by about 2% for no operational reason at all, and it will show up as a growth acceleration that reverses the following year.</p>
+        <h3>Restatements and Revisions</h3>
+        <p>When a company discovers a material error in previously issued financials, it must restate them — and it files an 8-K telling investors the old numbers can no longer be relied upon. If you built a five-year trend from filings issued at the time, a restatement silently invalidates part of it. Always take historical figures from the <em>most recent</em> filing that presents them, since prior periods are shown as restated there.</p>
+        <p>A restatement is also a signal in its own right. One narrow correction happens. A pattern of restatements, or a restatement combined with an auditor change and executive departures, is a cluster worth taking seriously.</p>
+        <h3>Accounting Changes and Segment Redefinitions</h3>
+        <p>Accounting standards evolve, and when a new standard takes effect, the way a line item is computed can change without anything happening in the business. The lease accounting change that brought most operating leases onto the balance sheet, for instance, made many companies' reported assets and liabilities jump overnight. Companies also redraw their reporting segments, which makes a segment's history discontinuous.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Build Your Own Spreadsheet From One Source Filing</div>
+          <div class="tip-txt">Rather than assembling a ten-year history from ten separate filings, pull the multi-year comparative data out of the two or three most recent 10-Ks. Those present prior periods on a consistent, restated basis. It is less work and structurally more accurate.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Watch for the Transition-Period Filing</div>
+          <div class="warn-txt">When a company changes its fiscal year end it files a short transition-period report covering the stub — sometimes only a few months. Drop that into a growth calculation unnoticed and your year-over-year figures become nonsense. If a period looks oddly small, check its length before assuming the business collapsed.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">🧮 The 53rd Week</div>
+          <div class="example-txt">A retailer on a 52/53-week calendar reports revenue of <strong>$5.20 billion</strong> in a 53-week fiscal year, up from <strong>$5.00 billion</strong> in the prior 52-week year — <strong>4.0% growth</strong>. Adjusting the current year to a comparable 52-week basis gives roughly $5.20B × 52/53 ≈ <strong>$5.10 billion</strong>, or about <strong>2.0% growth</strong>. Half the reported growth was the calendar. The following year, with no extra week, growth will look like it decelerated even if nothing changed operationally.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check the fiscal year end date for two companies you want to compare</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note whether either uses a 52/53-week calendar and whether the latest year had 53 weeks</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Search a company's 8-K history for the word 'restatement' or 'non-reliance'</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Rebuild any multi-year table you've made using the most recent filing as the source</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.sec.gov/forms" target="_blank" rel="noopener">📋 SEC: Forms Index</a>
+          <a class="res-link" href="https://www.fasb.org/" target="_blank" rel="noopener">🏛️ FASB — Accounting Standards Updates</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🗂️</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Building a Research Workflow You'll Actually Repeat</h2>
+          <div class="mod-sub">Free tools, a consistent file structure, and a first-pass routine that fits in an hour</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The analysts who do this well are not the ones with the most expensive terminal. They are the ones with a <strong>repeatable process</strong>, because a consistent process is what lets you compare company number nineteen against company number three fairly. Ad-hoc research produces ad-hoc conclusions.</p>
+        <h3>The Free Toolkit Is Genuinely Sufficient</h3>
+        <p>EDGAR gives you every filing. A spreadsheet gives you every calculation in this course — there is nothing here that needs specialized software. Company investor relations pages host earnings call transcripts and presentation decks. Most brokerages include screeners and basic financial data at no extra cost. You can do rigorous work with exactly this, and for a long time you should, because building the spreadsheet yourself is how the relationships between the numbers actually get learned.</p>
+        <h3>A One-Hour First Pass</h3>
+        <p>Your first pass on a company is a triage step, not a valuation. The goal is to decide whether this business deserves ten more hours. A workable sequence: read the business description, skim the risk factors, pull five years of revenue and margins, compare cash from operations to net income, check the debt load, and glance at the share count trend. If any of those raise something you cannot explain, that is your first research question.</p>
+        <table class="fin-table">
+          <caption>A repeatable first-pass checklist</caption>
+          <thead><tr><th>Step</th><th>What you're looking for</th><th>Where</th></tr></thead>
+          <tbody><tr><td>1. Business model</td><td>How does it actually make money? Who pays, and for what?</td><td>10-K, Item 1</td></tr><tr><td>2. Risk factors</td><td>Anything company-specific rather than boilerplate</td><td>10-K, Item 1A</td></tr><tr><td>3. Revenue trend</td><td>Five-year direction and consistency</td><td>Income statement</td></tr><tr><td>4. Margin trend</td><td>Gross and operating margin over five years</td><td>Income statement</td></tr><tr><td>5. Cash conversion</td><td>Does operating cash flow track net income?</td><td>Cash flow statement</td></tr><tr><td>6. Leverage</td><td>Total debt vs. equity and vs. operating cash flow</td><td>Balance sheet</td></tr><tr><td>7. Share count</td><td>Rising (dilution) or falling (buybacks)?</td><td>Income statement / equity note</td></tr><tr><td>8. Valuation sanity</td><td>Rough multiple vs. its own history and peers</td><td>Your spreadsheet</td></tr></tbody>
+        </table>
+        <div class="fin-note">Stages 2 through 5 give you the technique behind each of these steps. Keep the checklist and fill it in as you go.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Keep a Written Research File Per Company</div>
+          <div class="tip-txt">One document per company: what the business does in your own words, the numbers that matter, your valuation estimate and the assumptions behind it, and — critically — what would change your mind. Dated entries. Six months later, when the stock has moved and your memory has quietly rewritten what you originally believed, that file is the only honest record you have.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Do Not Outsource the Thesis to a Headline</div>
+          <div class="warn-txt">Financial media, message boards and social platforms are useful for finding out what happened. They are a poor basis for deciding what something is worth, and a good deal of what circulates is produced by people who already hold a position and benefit from your agreement. Use them to generate questions. Answer the questions from the filings.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Create a folder structure for company research and put your first company's filings in it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write a one-page research file for that company using the eight-step checklist above</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set up a blank spreadsheet with rows for revenue, gross profit, operating income, net income, and operating cash flow</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Bookmark EDGAR full-text search and one company's investor relations page</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/sec-api-documentation" target="_blank" rel="noopener">🔌 SEC EDGAR APIs (XBRL company facts)</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "fa1",
+      "next": {
+          "href": "stage-2-income-statement.html",
+          "alt": "Stage 2: The Income Statement"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

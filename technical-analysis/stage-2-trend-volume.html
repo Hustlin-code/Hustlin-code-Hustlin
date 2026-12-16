@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "TA Course/stage-2-trend-volume.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: what a trend actually is, simple vs exponential moving averages, trend channels, volume confirmation and multiple timeframes.">
+<meta name="keywords" content="trend analysis, moving averages, volume confirmation, trend channels, breakouts, technical analysis course">
+<title>Moving Averages, Trends &amp; Volume Explained | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Moving Averages, Trends &amp; Volume Explained | Hustlin'">
+<meta property="og:description" content="Free, no account: what a trend actually is, simple vs exponential moving averages, trend channels, volume confirmation and multiple timeframes.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/technical-analysis/stage-2-trend-volume.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Moving Averages, Trends &amp; Volume Explained | Hustlin'">
+<meta name="twitter:description" content="Free, no account: what a trend actually is, simple vs exponential moving averages, trend channels, volume confirmation and multiple timeframes.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/technical-analysis/stage-2-trend-volume.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Moving Averages, Trends & Volume Explained",
+      "description": "Free, no account: what a trend actually is, simple vs exponential moving averages, trend channels, volume confirmation and multiple timeframes.",
+      "url": "https://hustlin.org/technical-analysis/stage-2-trend-volume.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Technical Analysis", "url": "https://hustlin.org/technical-analysis.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/technical-analysis/stage-2-trend-volume.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Technical Analysis", "item": "https://hustlin.org/technical-analysis.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 2: Trend & Volume", "item": "https://hustlin.org/technical-analysis/stage-2-trend-volume.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
+     crossorigin="anonymous"></script>
+<style>
+/* ─── TA COURSE — BLUE THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #2FA7FF;
+  --amber-lt: #7DD8FF;
+}
+.nav{border-bottom-color:rgba(47,167,255,.45)}
+.hfy-account-btn:hover{border-color:rgba(47,167,255,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(47,167,255,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #007cd6,2px 2px 0 #0064ad,3px 3px 0 #004c85,4px 4px 0 #00355c,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(47,167,255,.55),0 0 50px rgba(47,167,255,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(47,167,255,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(47,167,255,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(47,167,255,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(45,160,45,.14),rgba(47,167,255,.10))}
+.hfy-gate-notice{background:rgba(47,167,255,.1);border-color:rgba(47,167,255,.35)}
+.hfy-gate-card{border-color:rgba(47,167,255,.25)}
+.email-row:focus-within{border-color:rgba(47,167,255,.35);background:rgba(47,167,255,.03);box-shadow:0 0 16px rgba(47,167,255,.1)}
+.stat-highlight{background:rgba(47,167,255,.08);border-color:rgba(47,167,255,.4);box-shadow:0 0 20px rgba(47,167,255,.1)}
+.stat-highlight .stat-lbl{color:rgba(47,167,255,.7)}
+.stat-bar-track{background:rgba(47,167,255,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#0d6fc4,var(--amber))}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<style>
+/* ─ Video Section ─ */
+.vid-section { margin: 20px 0 8px }
+.vid-section h4 { font-size: .9rem; font-weight: 700; color: var(--text-dark); margin-bottom: 6px }
+/* ─ Worked Example blocks ─ */
+.example {
+  background: rgba(34,197,94,.06);
+  border: 1px solid rgba(34,197,94,.22);
+  border-radius: var(--r-md, 10px);
+  padding: 18px 20px 20px;
+  margin: 18px 0;
+}
+.example-lbl {
+  font-size: .76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #22c55e;
+  margin-bottom: 10px;
+  font-family: var(--f-body, 'Segoe UI', sans-serif);
+}
+.example-txt {
+  font-size: .85rem;
+  color: var(--text-muted, rgba(255,255,255,.65));
+  line-height: 1.75;
+}
+.example-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 4px 0 14px;
+  border-radius: 8px;
+  background: #0a0e13;
+  border: 1px solid rgba(255,255,255,.06);
+}
+.example-cap {
+  font-size: .74rem;
+  color: rgba(255,255,255,.35);
+  text-align: center;
+  margin-top: -6px;
+  margin-bottom: 14px;
+  font-style: italic;
+}
+/* ─ Text-based stage nav pills (TA course has no custom PNG icons) ─ */
+.ta-nav-pill{text-decoration:none}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+
+<section class="sec stage-content" id="ta2">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 2: Trend & Volume Analysis</h1>
+        <p>The trend is the single most useful fact about any chart. Eight modules on identifying it, confirming it with volume, and knowing when it's about to end.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ta2');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Technical Analysis stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../technical-analysis.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Technical Analysis: all 5 stages, free</a>
+      <a href="stage-1-chart-basics.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">1. Chart Basics</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">2. Trend &amp; Volume</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-chart-patterns.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">3. Chart Patterns</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-indicators-signals.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">4. Indicators &amp; Signals</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-advanced-methods.html" style="color:#2FA7FF;text-decoration:none;white-space:nowrap">5. Advanced Methods</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 2 complete</strong>You can identify and confirm a trend. Stage 3: Chart Patterns is ready when you are.</div>
+      <a class="scb-next" href="stage-3-chart-patterns.html">Start Stage 3: Chart Patterns →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">📈</span><span class="cs-txt">What Is a Trend? Higher Highs and Higher Lows</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">〰️</span><span class="cs-txt">Moving Averages — Simple vs Exponential</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">✨</span><span class="cs-txt">Using Moving Averages to Confirm Trend Direction</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">📐</span><span class="cs-txt">Trend Channels and Breakouts</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🔊</span><span class="cs-txt">Volume Confirmation — Validating Price Moves</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🌊</span><span class="cs-txt">The Relationship Between Price and Volume</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">🔄</span><span class="cs-txt">Identifying Trend Reversals Early</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🔍</span><span class="cs-txt">Multiple Timeframe Analysis</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+<!-- MODULE 1 -->
+<div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(47,167,255,.1)">📈</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">What Is a Trend? Higher Highs and Higher Lows</h2>
+          <div class="mod-sub">The single most useful fact about any chart — and how to read it without guessing</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Every technique in this course sits on top of one idea: markets move in trends, and a trend is defined by the pattern of highs and lows it leaves behind — not by a feeling, not by a headline, and not by whether a stock "looks" like it's going up. Classic technical analysis defines an <strong>uptrend</strong> as a series of higher highs and higher lows — each rally peak tops the last one, and each pullback bottoms out higher than the pullback before it. A <strong>downtrend</strong> is the mirror image: lower highs and lower lows, each bounce failing to reach the previous high, each decline pushing to a new low.</p>
+        <p>This isn't a minor detail — it's the whole foundation. As long as a stock keeps printing higher highs and higher lows, the trend is up, full stop, regardless of how choppy the day-to-day price action feels. The moment that pattern breaks — a rally fails to make a new high, then the next pullback breaks below the prior low — that's your first objective signal the trend may be changing. A <strong>sideways market</strong> (also called a range or consolidation) is what's left over: price bounces between a ceiling and a floor without ever establishing a clean sequence of higher or lower swing points.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Why This Matters More Than Any Indicator</div>
+          <div class="tip-txt">Higher highs and higher lows are the bull trend. When that pattern breaks — a lower high followed by a lower low — the trend is changing, or has changed. This is the core logic behind Dow Theory, the foundation nearly all modern technical analysis is built on, and it works whether you're looking at a 5-minute chart or a 20-year one.</div>
+        </div>
+        <h3>How to Actually Mark Highs and Lows on a Chart</h3>
+        <p>A "high" is a point where price stops rising and reverses — no higher price is made for some time afterward. A "low" is the opposite: price stops falling and no lower price follows for some time. These pivot points (sometimes called swing points or basing points) are what you connect to judge the trend. You don't need every wiggle — you need the significant turning points where the market clearly changed direction for more than a candle or two.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Call a Trend from Two Candles</div>
+          <div class="warn-txt">A single up day doesn't make an uptrend, and a single red day doesn't break one. Wait for the pattern to actually establish itself — a genuine higher low needs to hold and then get taken out to the upside before you can call the trend intact. Jumping to conclusions from a handful of bars is one of the most common beginner mistakes in reading trend structure.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">A stock climbs from a low, forms a higher low, climbs again to a higher high, pulls back to a second higher low, and pushes to a third, even-higher high — two clean HH/HL steps, textbook uptrend. Then the next rally stalls below the last high (a <strong>failed higher high</strong>) and the following decline slices straight through the prior higher low. That single break is the objective, structural signal the uptrend has ended — no guessing, no indicator required.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="73.3" x2="600" y2="73.3" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="126.7" x2="600" y2="126.7" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 150.9 L 102.2 107.3 L 164.4 129.1 L 226.7 78.2 L 288.9 100.0 L 351.1 41.8 L 413.3 70.9 L 475.6 56.4" fill="none" stroke="#38bdf8" stroke-width="2"/><path d="M 475.6 56.4 L 537.8 85.5 L 600.0 121.8" fill="none" stroke="#ef4444" stroke-width="2" stroke-dasharray="0"/><circle cx="102.2" cy="107.3" r="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="102.2" y="97.3" fill="#fff" font-size="11" text-anchor="middle" font-family="monospace">HL 1</text><circle cx="226.7" cy="78.2" r="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="226.7" y="68.2" fill="#fff" font-size="11" text-anchor="middle" font-family="monospace">HL 2</text><circle cx="351.1" cy="41.8" r="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="351.1" y="31.8" fill="#fff" font-size="11" text-anchor="middle" font-family="monospace">HH</text><circle cx="475.6" cy="56.4" r="4" fill="none" stroke="#ef4444" stroke-width="1.5"/><text x="475.6" y="46.4" fill="#ef4444" font-size="11" text-anchor="middle" font-family="monospace">Failed HH</text><circle cx="600.0" cy="121.8" r="5" fill="#ef4444"/><text x="600.0" y="141.8" fill="#ef4444" font-size="12" text-anchor="middle" font-family="monospace">HL broken</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Two clean higher-high/higher-low steps, then a failed higher high and a broken low — the uptrend structure just ended</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pull up a daily chart of a stock or index you follow and mark the last 4-5 swing highs and swing lows by eye</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Decide: is it printing higher highs/higher lows, lower highs/lower lows, or neither (a range)?</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one recent example on that chart where the trend pattern broke (a failed higher high or higher low)</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Repeat on 2-3 other charts until spotting the pattern feels automatic, not effortful</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Explaining Trends and How to Draw Trendlines (Trading 212)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Trading 212 walks through how uptrends and downtrends actually look on a chart and how to draw trendlines around them.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=U1UhjFYdFo0" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/u/uptrend.asp" target="_blank">📈 Investopedia: Uptrend</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/d/downtrend.asp" target="_blank">📉 Investopedia: Downtrend</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/chart-analysis" target="_blank">📊 StockCharts ChartSchool: Chart Analysis</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.09)">〰️</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Moving Averages — Simple vs Exponential</h2>
+          <div class="mod-sub">The most widely used tool in technical analysis, and the two flavors you'll actually run into</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A <strong>moving average</strong> takes a stock's price over some number of recent periods and averages it, then plots that average as a smooth line that updates every day. Its entire purpose is to smooth out the day-to-day noise of price so you can more easily see the underlying trend. A short moving average (like 10 or 20 days) hugs price closely and reflects short-term trends; a longer one (50 or 200 days) is slower to turn and reflects the bigger, more important trend.</p>
+        <p>There are two main types you'll see on every charting platform. A <strong>Simple Moving Average (SMA)</strong> gives every day in the lookback period equal weight — a 50-day SMA is just the average of the last 50 closes, plain and simple. An <strong>Exponential Moving Average (EMA)</strong> instead assigns more weight to the most recent price data, so it reacts faster to new information than an SMA covering the same number of days. Technicians who believe recent price action matters more than older data tend to prefer EMAs; the math is also simpler to maintain day-to-day than other weighting schemes.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 How an EMA Is Actually Calculated</div>
+          <div class="tip-txt">An EMA uses a "smoothing constant" derived by dividing 2 by (the number of periods + 1). For a 10-day EMA that's 2 ÷ 11 = .18. The formula is: <em>New EMA = Smoothing Constant × (Today's Price − Yesterday's EMA) + Yesterday's EMA.</em> The shorter the period, the larger the constant, and the faster the average reacts to new prices.</div>
+        </div>
+        <h3>SMA vs EMA — Which One Should You Use?</h3>
+        <table class="cat-table">
+          <thead><tr><th>Trait</th><th>Simple Moving Average (SMA)</th><th>Exponential Moving Average (EMA)</th></tr></thead>
+          <tbody>
+            <tr><td>Weighting</td><td class="cat-note">Equal weight to every period</td><td class="cat-note">More weight on recent prices</td></tr>
+            <tr><td>Reaction speed</td><td class="cat-note">Slower to turn, smoother line</td><td class="cat-note">Faster to turn, more sensitive</td></tr>
+            <tr><td>Best for</td><td class="cat-note">Spotting the major, long-term trend</td><td class="cat-note">Catching trend changes earlier</td></tr>
+            <tr><td>Tradeoff</td><td class="cat-note">Can lag badly at turning points</td><td class="cat-note">More prone to false signals ("whipsaws")</td></tr>
+          </tbody>
+        </table>
+        <p>Neither version is objectively "better" — they're built for different jobs. Longer-term investors often lean on the 50-day and 200-day SMA to gauge the primary trend, while short-term traders frequently prefer EMAs (commonly 12-day and 26-day, the building blocks of the MACD indicator you'll meet in a later stage) because they respond faster to new price action.</p>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Plot a 50-day SMA and a 50-day EMA on the same rally-then-reversal. Through the climb, the two averages sit almost on top of each other. Once price rolls over, the EMA — weighting recent closes more heavily — starts bending down within a couple of bars. The SMA, treating every one of the last 50 days equally, keeps drifting higher for several more bars before it finally turns. Same underlying data, same lookback length, noticeably different reaction speed.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="66.7" x2="600" y2="66.7" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="113.3" x2="600" y2="113.3" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="160.0" x2="600" y2="160.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 97.8 L 83.1 82.2 L 126.2 66.7 L 169.2 74.4 L 212.3 51.1 L 255.4 35.6 L 298.5 43.3 L 341.5 66.7 L 384.6 97.8 L 427.7 121.1 L 470.8 136.7 L 513.8 144.4 L 556.9 136.7 L 600.0 121.1" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.4" stroke-dasharray="2,3"/><path d="M 40.0 97.8 L 83.1 90.0 L 126.2 82.2 L 169.2 80.3 L 212.3 74.4 L 255.4 62.0 L 298.5 54.2 L 341.5 54.2 L 384.6 58.9 L 427.7 72.9 L 470.8 93.1 L 513.8 113.3 L 556.9 127.3 L 600.0 132.0" fill="none" stroke="#f5c520" stroke-width="2.2"/><path d="M 40.0 97.8 L 83.1 92.6 L 126.2 84.0 L 169.2 80.8 L 212.3 70.9 L 255.4 59.1 L 298.5 53.9 L 341.5 58.1 L 384.6 71.3 L 427.7 87.9 L 470.8 104.2 L 513.8 117.6 L 556.9 124.0 L 600.0 123.0" fill="none" stroke="#38bdf8" stroke-width="2.2"/><text x="420" y="34" fill="#f5c520" font-size="12" font-family="monospace">SMA (slower)</text><text x="420" y="52" fill="#38bdf8" font-size="12" font-family="monospace">EMA (faster)</text><text x="420" y="16" fill="rgba(255,255,255,.45)" font-size="11" font-family="monospace">— price</text><line x1="298.5" y1="43.3" x2="298.5" y2="180" stroke="rgba(255,255,255,.15)" stroke-dasharray="3,3"/><text x="298.5" y="196" fill="rgba(255,255,255,.32)" font-size="11" text-anchor="middle" font-family="monospace">turn</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Same price, two averages — the EMA bends toward the turn noticeably sooner than the SMA</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add a 50-day SMA and a 50-day EMA to the same chart and compare how each one hugs price</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add a 200-day moving average and note how much slower it moves compared to the 50-day</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one spot on the chart where the EMA turned noticeably before the SMA did</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: EMA vs SMA — Moving Averages Explained (NetPicks)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A clear side-by-side breakdown of how simple and exponential moving averages are built and how they behave differently on a chart.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=COOgyG3hCTQ" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/m/movingaverage.asp" target="_blank">〰️ Investopedia: Moving Average</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/e/ema.asp" target="_blank">📐 Investopedia: EMA</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential" target="_blank">📊 StockCharts ChartSchool: Moving Averages</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.1)">✨</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Using Moving Averages to Confirm Trend Direction</h2>
+          <div class="mod-sub">Price-versus-MA position, and the golden cross / death cross signals every trader has heard of</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Once a moving average is on your chart, it becomes a simple trend filter: when price is trading above a rising moving average, the trend is generally considered up; when price is below a falling moving average, the trend is generally considered down. Many technicians use the 200-day moving average specifically as the dividing line between a long-term bull and bear market — price sustained above it is bullish, sustained below it is bearish.</p>
+        <p>The most famous confirmation signal comes from watching two moving averages of different lengths cross each other. When a shorter-term average (commonly the 50-day) crosses <em>above</em> a longer-term average (commonly the 200-day), that's called a <strong>golden cross</strong> — a classic bullish signal. When the 50-day crosses <em>below</em> the 200-day, that's a <strong>death cross</strong> — a classic bearish signal. Both are lagging signals by nature: because they're built from moving averages, they only confirm a trend change after it's already underway, never before.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 A Real Example: Google, 2012</div>
+          <div class="tip-txt">In mid-2012, Google's price broke below its 200-day moving average and the 50-day crossed below the 200-day — a confirmed death cross. Technically-minded portfolio managers began selling. After a strong earnings report, price reversed hard, climbed back above both averages, and months later the 50-day crossed back above the 200-day for a golden cross. The lesson: these crossovers describe what has already happened to the trend — they don't predict what happens next.</div>
+        </div>
+        <h3>Golden Cross vs Death Cross at a Glance</h3>
+        <table class="cat-table">
+          <thead><tr><th></th><th>Golden Cross</th><th>Death Cross</th></tr></thead>
+          <tbody>
+            <tr><td>What happens</td><td class="cat-note">Short-term MA crosses above long-term MA</td><td class="cat-note">Short-term MA crosses below long-term MA</td></tr>
+            <tr><td>Common pairing</td><td class="cat-note">50-day above 200-day</td><td class="cat-note">50-day below 200-day</td></tr>
+            <tr><td>Signal type</td><td class="cat-note">Bullish / trend confirmation up</td><td class="cat-note">Bearish / trend confirmation down</td></tr>
+            <tr><td>Nature</td><td class="cat-note">Lagging — confirms a move already in progress</td><td class="cat-note">Lagging — confirms a move already in progress</td></tr>
+          </tbody>
+        </table>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Crossovers Whipsaw in Choppy Markets</div>
+          <div class="warn-txt">Blindly buying every golden cross and selling every death cross performs poorly in sideways, choppy markets, where the two averages cross back and forth repeatedly with no real trend developing. Many traders only trust a crossover signal when the angle (slope) of both averages agrees with the direction of the cross — a flattening long-term average makes any cross far less reliable.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">The 50-day moving average has been grinding higher for weeks while the 200-day sat nearly flat. The two lines finally intersect, with the 50-day punching up through the 200-day — a golden cross. Notice the 50-day was already trending up well before the cross itself; the crossover is confirming a move that started earlier, not predicting one that's about to start. That lag is exactly the tradeoff described above.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="66.7" x2="600" y2="66.7" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="113.3" x2="600" y2="113.3" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="160.0" x2="600" y2="160.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 144.4 L 102.2 136.7 L 164.4 128.9 L 226.7 113.3 L 288.9 97.8 L 351.1 82.2 L 413.3 66.7 L 475.6 58.9 L 537.8 51.1 L 600.0 43.3" fill="none" stroke="#f5c520" stroke-width="2.2"/><path d="M 40.0 97.8 L 102.2 97.8 L 164.4 101.7 L 226.7 105.6 L 288.9 105.6 L 351.1 104.0 L 413.3 101.7 L 475.6 97.8 L 537.8 90.0 L 600.0 78.3" fill="none" stroke="#38bdf8" stroke-width="2.2"/><text x="500" y="35.3" fill="#f5c520" font-size="12" font-family="monospace">50-day</text><text x="500" y="94.3" fill="#38bdf8" font-size="12" font-family="monospace">200-day</text><circle cx="382.2" cy="74.4" r="5" fill="#22c55e"/><text x="382.2" y="60.4" fill="#22c55e" font-size="12" text-anchor="middle" font-weight="700" font-family="monospace">Golden Cross</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">The 50-day crosses above the 200-day — a lagging, but classic, bullish confirmation signal</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">On a chart with a 50-day and 200-day moving average, find the most recent golden cross or death cross</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether price was already trending in that direction before the crossover confirmed it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look for a period of sideways chop where the two averages crossed multiple times with no follow-through</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Golden Cross vs. Death Cross — How to Use These Technical Chart Patterns (Earn2Trade)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Earn2Trade explains how the golden cross and death cross form and how traders actually use them as trend-confirmation signals.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=jvKpfJQj6F0" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/g/goldencross.asp" target="_blank">✨ Investopedia: Golden Cross</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/d/deathcross.asp" target="_blank">💀 Investopedia: Death Cross</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/trading-strategies-and-models/trading-strategies/moving-average-trading-strategies" target="_blank">📊 StockCharts ChartSchool: MA Trading Strategies</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">📐</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Trend Channels and Breakouts</h2>
+          <div class="mod-sub">Parallel trendlines, channel trading, and telling a real breakout from a fakeout</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A trendline connects the swing lows of an uptrend (or the swing highs of a downtrend) into a single line — the "basic trendline." When rally tops in an uptrend also line up along their own line, roughly parallel to the basic trendline, that upper line is called the <strong>return line</strong>, and the space between the two is the <strong>trend channel</strong>. Well-defined channels tend to show up most often in actively traded stocks, and once one is established, it becomes a useful negative signal: if a rally fails to reach the return line, that's an early sign the trend is losing steam — often well before the basic trendline itself gets broken.</p>
+        <p>A <strong>breakout</strong> happens when price pushes decisively through the top of a channel, a trendline, or a well-established support/resistance level. A <strong>false breakout</strong> (or "fakeout") happens when price pokes through that level and then snaps back inside it, trapping everyone who jumped in on the move. False breakouts are extremely common — they're one of the main reasons traders use a "filter," such as requiring the close (not just an intraday poke) to clear the level by a meaningful margin, or measuring the move against the security's typical volatility (its Average True Range) before treating it as real.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Volatile Stocks Need a Wider Filter</div>
+          <div class="tip-txt">A highly volatile stock can drift a considerable distance past a trendline or breakout level on pure noise and still not be in a genuine breakout. A quiet, low-volatility stock, on the other hand, only needs to clear its usual range by a small amount to signal something real is happening. One filter size does not fit every security.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Getting Whipsawed</div>
+          <div class="warn-txt">Placing a stop or an entry trigger too close to current price action is a classic way to get "whipsawed" — stopped out or faked into a trade right before the market reverses in your original favor. Give price room to prove the breakout is real rather than reacting to the very first tick through a line.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">A stock's swing lows and swing highs both march upward at roughly the same angle — draw a line under the lows (the basic trendline) and a parallel one over the highs (the return line), and you've boxed in a clean rising channel. Price respects both edges for a while, then finally pushes above the return line and keeps going. That close above the channel, not just a brief poke through it, is what separates a real breakout from a fakeout.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="66.7" x2="600" y2="66.7" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="113.3" x2="600" y2="113.3" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="160.0" x2="600" y2="160.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 144.4 L 90.9 121.1 L 141.8 132.8 L 192.7 105.6 L 243.6 117.2 L 294.5 90.0 L 345.5 101.7 L 396.4 74.4 L 447.3 86.1 L 498.2 58.9 L 549.1 35.6 L 600.0 47.2" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="40.0" y1="144.4" x2="590" y2="65.7" stroke="#f5c520" stroke-width="1.8" stroke-dasharray="6,4"/><line x1="90.9" y1="121.1" x2="590" y2="44.9" stroke="#f5c520" stroke-width="1.8" stroke-dasharray="6,4"/><text x="300" y="123.2" fill="#f5c520" font-size="11" text-anchor="middle" font-family="monospace">basic trendline</text><text x="300" y="81.2" fill="#f5c520" font-size="11" text-anchor="middle" font-family="monospace">return line</text><circle cx="549.1" cy="35.6" r="5" fill="#22c55e"/><text x="549.1" y="21.6" fill="#22c55e" font-size="12" text-anchor="middle" font-family="monospace">Breakout</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Trendline under the lows, return line over the highs, then a breakout above the channel</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Draw a trendline under an uptrend's swing lows, then try drawing a parallel return line across the rally tops</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one example on a chart of a clean breakout that held, and one example of a false breakout that snapped back</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note what was different about the two — did volume, follow-through, or distance from the line differ?</div></div>
+        </div>
+        <div class="vid-section">
+          <h3>Watch: Trading 212 Trading Strategies — How to Trade Breakouts</h3>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A practical look at how breakout trading works and what separates a valid breakout from a trap.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=yGfAUia6b_g" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/t/trendline.asp" target="_blank">📐 Investopedia: Trendline</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/b/breakout.asp" target="_blank">🚀 Investopedia: Breakout</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/chart-analysis" target="_blank">📊 StockCharts ChartSchool: Chart Analysis</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.08)">🔊</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Volume Confirmation — Validating Price Moves</h2>
+          <div class="mod-sub">Why volume should back up a breakout or trend move — and what it means when it doesn't</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Volume — the number of shares traded in a given period — tells you how many market participants are actually behind a price move. A breakout on heavy volume shows that a large number of buyers or sellers are acting in the new direction with conviction; that's genuine evidence a real trend shift may be underway. A breakout on weak, below-average volume is a much shakier signal — it suggests only a handful of participants pushed price through the level, which makes the move far more vulnerable to snapping back.</p>
+        <p>As a rough rule of thumb, many traders look for volume to expand to somewhere around 1.5 to 2 times the security's average daily volume on a genuine breakout day. That said, the classic texts on this subject note an important exception: volume can occasionally decline sharply on the actual breakout bar and the breakout can still turn out to be valid, with volume picking back up as the new trend develops. Volume is a powerful confirming tool, but it is not an infallible one — it works best combined with the price structure itself, not read in isolation.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Compare to the Average, Not to Yesterday</div>
+          <div class="tip-txt">"High volume" only means something relative to that stock's own normal trading activity. A volume spike that looks huge on a thinly traded small-cap might be an ordinary day for a heavily traded large-cap. Always compare a day's volume to its own recent average (most charting platforms plot a volume moving average for exactly this reason) rather than judging the raw number in isolation.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Low-Volume Breakouts Are a Warning Sign</div>
+          <div class="warn-txt">If price clears a resistance level or trendline on noticeably light volume, treat it with suspicion rather than excitement. Thin participation means it doesn't take much selling (or buying) pressure to reverse the move and trap everyone who chased it.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">The same stock tests the same resistance level twice. At point <strong>A</strong>, it pokes slightly above resistance on a volume bar barely above its recent average — and slides right back below the level within a day. At point <strong>B</strong>, weeks later, it clears the same resistance on a volume bar roughly twice the average — and holds, going on to trend higher. Identical price level, opposite outcomes, and volume told you which one to trust in advance.</div>
+          <svg class="example-chart" viewBox="0 0 640 225" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="225" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="65.0" x2="600" y2="65.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="110.0" x2="600" y2="110.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 97.1 L 77.3 84.3 L 114.7 90.7 L 152.0 81.7 L 189.3 86.9 L 226.7 77.9 L 264.0 84.3 L 301.3 52.1 L 338.7 43.1 L 376.0 35.4 L 413.3 65.0 L 450.7 80.4 L 488.0 86.9 L 525.3 71.4 L 562.7 39.3 L 600.0 30.3" fill="none" stroke="#38bdf8" stroke-width="2"/><line x1="40" y1="48.3" x2="600" y2="48.3" stroke="#f5c520" stroke-width="1.6" stroke-dasharray="6,4"/><text x="44" y="42.3" fill="#f5c520" font-size="11" text-anchor="start" font-family="monospace">Resistance</text><line x1="40" y1="128.0" x2="600" y2="128.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="159.0" x2="600" y2="159.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="190.0" x2="600" y2="190.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><rect x="29.7" y="168.5" width="20.5" height="21.5" fill="rgba(255,255,255,.3)" rx="1"/><rect x="67.1" y="166.2" width="20.5" height="23.8" fill="rgba(255,255,255,.3)" rx="1"/><rect x="104.4" y="170.9" width="20.5" height="19.1" fill="rgba(255,255,255,.3)" rx="1"/><rect x="141.7" y="163.8" width="20.5" height="26.2" fill="rgba(255,255,255,.3)" rx="1"/><rect x="179.1" y="168.5" width="20.5" height="21.5" fill="rgba(255,255,255,.3)" rx="1"/><rect x="216.4" y="166.2" width="20.5" height="23.8" fill="rgba(255,255,255,.3)" rx="1"/><rect x="253.7" y="170.9" width="20.5" height="19.1" fill="rgba(255,255,255,.3)" rx="1"/><rect x="291.1" y="161.4" width="20.5" height="28.6" fill="rgba(255,255,255,.3)" rx="1"/><rect x="328.4" y="168.5" width="20.5" height="21.5" fill="rgba(255,255,255,.3)" rx="1"/><rect x="365.7" y="170.9" width="20.5" height="19.1" fill="rgba(255,255,255,.3)" rx="1"/><rect x="403.1" y="132.8" width="20.5" height="57.2" fill="#ef4444" rx="1"/><rect x="440.4" y="161.4" width="20.5" height="28.6" fill="rgba(255,255,255,.3)" rx="1"/><rect x="477.7" y="170.9" width="20.5" height="19.1" fill="rgba(255,255,255,.3)" rx="1"/><rect x="515.1" y="168.5" width="20.5" height="21.5" fill="rgba(255,255,255,.3)" rx="1"/><rect x="552.4" y="128.0" width="20.5" height="62.0" fill="#22c55e" rx="1"/><rect x="589.7" y="163.8" width="20.5" height="26.2" fill="rgba(255,255,255,.3)" rx="1"/><circle cx="413.3" cy="65.0" r="5" fill="none" stroke="#ef4444" stroke-width="1.6"/><text x="413.3" y="49.0" fill="#ef4444" font-size="12" text-anchor="middle" font-weight="700" font-family="monospace">A</text><circle cx="562.7" cy="39.3" r="5" fill="none" stroke="#22c55e" stroke-width="1.6"/><text x="562.7" y="23.3" fill="#22c55e" font-size="12" text-anchor="middle" font-weight="700" font-family="monospace">B</text><text x="40" y="212" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">A: weak poke, low volume, snaps back — B: real breakout, volume surges and holds</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Turn on the volume pane under a price chart if it isn't already visible</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a breakout on that chart and check whether volume expanded meaningfully above its recent average</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a separate move that happened on unusually light volume — did it hold or fail?</div></div>
+        </div>
+        <div class="vid-section">
+          <h3>Watch: Analysis of Volume Indicators and Interpreting Price Movements (Warrior Trading)</h3>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Warrior Trading breaks down how to read volume alongside price to judge whether a move has real conviction behind it.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=5DHO_ohjnC0" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/v/volume.asp" target="_blank">🔊 Investopedia: Volume</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays" target="_blank">📊 StockCharts ChartSchool: Indicators & Overlays</a>
+          <a rel="noopener" class="res-link" href="https://www.warriortrading.com/volume-analysis/" target="_blank">📘 Warrior Trading: Volume Analysis Guide</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(20,184,166,.1)">🌊</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">The Relationship Between Price and Volume</h2>
+          <div class="mod-sub">Volume climax, volume divergence, and the basics of accumulation and distribution</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Price and volume have a relationship, and reading it correctly tells you things price alone can't. A <strong>selling climax</strong> is a dramatic, high-volume washout at the end of a decline — a "clean-out day" where distressed sellers dump shares indiscriminately, often on volume that exceeds any single day during the prior decline. Because that selling has now exhausted itself, a selling climax frequently marks a turning point: shares have passed from weak, panicked hands into stronger ones at depressed prices. A <strong>buying climax</strong> is the mirror image at the top of an advance — a final, frantic volume surge that often marks exhaustion of buying demand rather than the start of something bigger.</p>
+        <p><strong>Volume divergence</strong> happens when price and volume-based indicators stop agreeing with each other. If price is grinding to new highs but volume-based measures like the Accumulation/Distribution line are trending down, that's a warning that underlying selling pressure may be building beneath the surface — a potential setup for a bearish reversal, even while price still looks strong on the surface. The reverse pattern (falling price, rising Accumulation/Distribution) can hint that selling pressure is fading and buyers are quietly stepping in.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 On-Balance Volume in One Sentence</div>
+          <div class="tip-txt">On-Balance Volume (OBV) simply adds a day's volume when price closes up and subtracts it when price closes down, creating a running total. A rising OBV during a trading range is read as quiet accumulation (bullish); it's one of the simplest tools for confirming whether a breakout has real volume support behind it.</div>
+        </div>
+        <h3>Reading Volume Signals</h3>
+        <table class="cat-table">
+          <thead><tr><th>Signal</th><th>What It Suggests</th></tr></thead>
+          <tbody>
+            <tr><td>🌊 Selling Climax</td><td class="cat-note">Panic, high-volume washout — often marks a bottom as forced selling exhausts itself</td></tr>
+            <tr><td>🎉 Buying Climax</td><td class="cat-note">Frantic high-volume buying surge — often marks exhaustion near a top</td></tr>
+            <tr><td>📉 Bearish Divergence</td><td class="cat-note">Price makes new highs, volume/AD line does not — hidden selling pressure</td></tr>
+            <tr><td>📈 Bullish Divergence</td><td class="cat-note">Price makes new lows, volume/AD line does not — hidden buying pressure</td></tr>
+            <tr><td>🏗️ Accumulation</td><td class="cat-note">Steady buying pressure builds quietly, often before a visible price rally</td></tr>
+            <tr><td>📦 Distribution</td><td class="cat-note">Steady selling pressure builds quietly, often before a visible price decline</td></tr>
+          </tbody>
+        </table>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price grinds out three progressively higher highs over a couple of months — on the surface, a healthy uptrend. Plot the Accumulation/Distribution line underneath it over the same stretch, though, and it's making progressively lower highs the entire time. That's <strong>bearish divergence</strong>: the price action looks strong, but the volume-weighted flow of money is quietly weakening beneath it, well before the price trend itself shows any cracks.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><text x="40" y="16" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">PRICE — higher highs</text><line x1="40" y1="24.0" x2="600" y2="24.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="57.0" x2="600" y2="57.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="90.0" x2="600" y2="90.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 83.4 L 90.9 76.8 L 141.8 70.2 L 192.7 73.5 L 243.6 63.6 L 294.5 57.0 L 345.5 60.3 L 396.4 50.4 L 447.3 43.8 L 498.2 47.1 L 549.1 37.2 L 600.0 30.6" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="40" y="110" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">A/D LINE — lower highs</text><line x1="40" y1="118.0" x2="600" y2="118.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="149.0" x2="600" y2="149.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 154.2 L 90.9 143.8 L 141.8 133.5 L 192.7 128.3 L 243.6 130.9 L 294.5 133.5 L 345.5 138.7 L 396.4 141.2 L 447.3 149.0 L 498.2 154.2 L 549.1 161.9 L 600.0 169.7" fill="none" stroke="#ef4444" stroke-width="2"/><circle cx="90.9" cy="76.8" r="3.5" fill="#38bdf8"/><circle cx="294.5" cy="57.0" r="3.5" fill="#38bdf8"/><circle cx="498.2" cy="47.1" r="3.5" fill="#38bdf8"/><circle cx="90.9" cy="143.8" r="3.5" fill="#ef4444"/><circle cx="294.5" cy="133.5" r="3.5" fill="#ef4444"/><circle cx="498.2" cy="154.2" r="3.5" fill="#ef4444"/><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Price grinds to new highs while the A/D line quietly makes lower highs — bearish divergence</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Add an On-Balance Volume or Accumulation/Distribution indicator to a chart you follow</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare its direction to price direction over the last few months — are they agreeing or diverging?</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look through a year of history for one unusually high-volume day and figure out what type of day it was</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Comparing On-Balance Volume, Money Flow Index, and Accumulation/Distribution (Darwinex)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Darwinex compares the major volume-based indicators and how each one reads the relationship between price and volume.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=xTGaAqbcQLg" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/a/accumulationdistribution.asp" target="_blank">🌊 Investopedia: Accumulation/Distribution</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/o/onbalancevolume.asp" target="_blank">📊 Investopedia: On-Balance Volume</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-indicators/accumulation-distribution-line" target="_blank">📘 StockCharts ChartSchool: A/D Line</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(249,115,22,.1)">🔄</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Identifying Trend Reversals Early</h2>
+          <div class="mod-sub">Momentum loss, failed higher highs, and the warning signs a trend is running out of road</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Momentum</strong> measures the rate at which price is changing — not just whether it's going up, but how fast. Think of a car: if it's traveling at a steady 30 mph, that's speed (trend). If it starts accelerating, that's rising momentum. But at some point acceleration itself slows down — the car is still speeding up, just more slowly than before — and that's <strong>momentum loss</strong>, even though the car (or the stock) hasn't actually reversed direction yet. A stock can keep making new highs while momentum quietly fades in the background, and that fade is one of the earliest tells that a trend is losing its underlying strength.</p>
+        <p>The most direct structural warning sign is a <strong>failed higher high</strong>: in a healthy uptrend, each rally should push to a new high above the last one. When a rally instead stalls below the previous high and then rolls over, that's the market telling you buyers couldn't extend the trend — often the first crack before a full reversal. This ties directly back to the higher-highs/higher-lows framework from Module 1: reversals are, structurally, nothing more than that pattern breaking down.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Watch for Divergence Between Price and Momentum Indicators</div>
+          <div class="tip-txt">When price makes a new high but a momentum indicator (like the Rate of Change or an oscillator you'll meet in a later stage) fails to make a corresponding new high, that's a negative divergence — a classic early warning that upward momentum is slowing even while price still looks strong. This is one of the most well-documented reversal warnings in technical analysis, precisely because it shows up before the price trend itself visibly breaks.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Confuse a Pullback With a Reversal</div>
+          <div class="warn-txt">Every trend has pullbacks — normal, temporary moves against the prevailing direction that don't break the higher-highs/higher-lows structure. Selling out of a healthy trend at the first hint of red is just as costly a mistake as ignoring real reversal warnings. The distinction is structural: did a swing low actually get broken, or did price just breathe?</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Price pushes to a new high three separate times, and each one is higher than the last — the price chart alone looks like a strong, healthy uptrend with no problems. Track a momentum indicator underneath it over those same three peaks, though, and it tells a different story: each successive peak is <em>lower</em> than the one before. That's negative divergence — price still climbing, but with steadily less force behind each push, exactly the kind of early warning covered in the tip above.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><text x="40" y="16" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">PRICE</text><line x1="40" y1="24.0" x2="600" y2="24.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="59.5" x2="600" y2="59.5" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="95.0" x2="600" y2="95.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 83.2 L 152.0 65.4 L 264.0 77.2 L 376.0 47.7 L 488.0 68.4 L 600.0 35.8" fill="none" stroke="#38bdf8" stroke-width="2"/><circle cx="152.0" cy="65.4" r="4" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="376.0" cy="47.7" r="4" fill="none" stroke="#fff" stroke-width="1.4"/><circle cx="600.0" cy="35.8" r="4" fill="none" stroke="#fff" stroke-width="1.4"/><text x="600.0" y="25.8" fill="#fff" font-size="11" text-anchor="middle" font-family="monospace">higher high</text><text x="40" y="112" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="monospace">MOMENTUM</text><line x1="40" y1="120.0" x2="600" y2="120.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="150.0" x2="600" y2="150.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="180.0" x2="600" y2="180.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 40.0 171.4 L 152.0 128.6 L 264.0 162.9 L 376.0 137.1 L 488.0 168.0 L 600.0 147.4" fill="none" stroke="#a78bfa" stroke-width="2"/><circle cx="152.0" cy="128.6" r="4" fill="none" stroke="#ef4444" stroke-width="1.4"/><circle cx="376.0" cy="137.1" r="4" fill="none" stroke="#ef4444" stroke-width="1.4"/><circle cx="600.0" cy="147.4" r="4" fill="none" stroke="#ef4444" stroke-width="1.4"/><text x="600.0" y="165.4" fill="#ef4444" font-size="11" text-anchor="middle" font-family="monospace">lower high</text><text x="40" y="205" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Price sets a fresh high, but momentum fails to match its prior peak — an early warning sign</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find a completed trend reversal on a chart and identify the failed higher high (or failed lower low) that kicked it off</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether volume was declining into that final push before the reversal</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Practice distinguishing one normal pullback from one genuine reversal on a chart you know well</div></div>
+        </div>
+        <div class="vid-section">
+          <h3>Watch: Reversal Trading — 3 Golden Rules You Can't Ignore (Rayner Teo)</h3>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">Rayner Teo covers the key things to watch for when a trend is genuinely turning versus just pulling back.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=KGxxXN5qCgg" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/r/reversal.asp" target="_blank">🔄 Investopedia: Reversal</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/d/divergence.asp" target="_blank">📉 Investopedia: Divergence</a>
+          <a rel="noopener" class="res-link" href="https://chartschool.stockcharts.com/table-of-contents/chart-analysis" target="_blank">📊 StockCharts ChartSchool: Chart Analysis</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(139,92,246,.1)">🔍</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Multiple Timeframe Analysis</h2>
+          <div class="mod-sub">Checking the same chart across daily, weekly, and monthly views to avoid conflicting signals</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The idea of looking at more than one timeframe isn't new — it's actually the core of Dow Theory, one of the oldest frameworks in technical analysis, which describes the market as moving in three simultaneous trends at once. The <strong>Primary Trend</strong> is the big picture: broad up or down movement that typically runs a year or more. <strong>Secondary Trends</strong> are the significant corrections that interrupt the primary trend — usually lasting three weeks to several months, and typically retracing somewhere between one-third and two-thirds of the prior primary move. <strong>Minor Trends</strong> are the day-to-day noise inside a secondary trend — mostly meaningless on their own, but they're what you actually see when you zoom into a short-term chart.</p>
+        <p>Multiple timeframe analysis applies this exact logic in modern form: check the monthly chart to see the primary trend, the weekly chart for the secondary trend, and the daily chart for the minor, short-term picture. The goal is alignment — a long entry taken on a daily chart carries far more weight when the weekly and monthly trends agree with it, and far more risk when they don't. Trading a short-term signal that directly contradicts the higher-timeframe trend is one of the most common ways beginners get chopped up, because they're effectively betting against the bigger, more dominant trend without realizing it.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 A Simple Top-Down Routine</div>
+          <div class="tip-txt">Start on the highest relevant timeframe first (monthly or weekly) to establish the dominant trend, then move down to the daily chart to look for entries in that same direction, and finally to a shorter timeframe only to fine-tune timing. Going the other way — spotting something exciting on a short-term chart and then checking longer timeframes to justify it — tends to produce biased, cherry-picked conclusions.</div>
+        </div>
+        <h3>Dow Theory's Three Trends</h3>
+        <table class="cat-table">
+          <thead><tr><th>Trend</th><th>Typical Duration</th><th>What It Reflects</th></tr></thead>
+          <tbody>
+            <tr><td>Primary</td><td class="cat-pct">1+ years</td><td class="cat-note">The dominant bull or bear market — what long-term investors care about most</td></tr>
+            <tr><td>Secondary</td><td class="cat-pct">3 weeks – several months</td><td class="cat-note">Significant corrections against the primary trend</td></tr>
+            <tr><td>Minor</td><td class="cat-pct">Under 3 weeks</td><td class="cat-note">Day-to-day fluctuations — mostly noise on their own</td></tr>
+          </tbody>
+        </table>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Conflicting Timeframes = Proceed With Caution</div>
+          <div class="warn-txt">If the daily chart looks bullish but the weekly chart is clearly still in a downtrend, that's a conflict, not a green light. Many experienced traders simply stand aside — or size down significantly — until the timeframes come back into agreement rather than betting on the shorter one winning the argument.</div>
+        </div>
+        <div class="example">
+          <div class="example-lbl">📊 Worked Example</div>
+          <div class="example-txt">Check the same stock on monthly, weekly, and daily charts. In the aligned scenario, all three are rising together — a long trade taken here has the primary, secondary, and minor trend all pulling the same direction. In the conflicted scenario, the monthly and weekly charts are still climbing, but the daily chart has quietly rolled over. That's not a green light to short; it's a signal to either wait for the daily chart to resolve back in line with the higher timeframes, or size down considerably.</div>
+          <svg class="example-chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="220" fill="#0a0e13"/><text x="20" y="24" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="var(--f-body,sans-serif)">MONTHLY</text><line x1="170" y1="30.0" x2="390" y2="30.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="170" y1="64.0" x2="390" y2="64.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 170.0 59.1 L 214.0 54.3 L 258.0 49.4 L 302.0 44.6 L 346.0 39.7 L 390.0 34.9" fill="none" stroke="#f5c520" stroke-width="2"/><text x="20" y="78" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="var(--f-body,sans-serif)">WEEKLY</text><line x1="170" y1="84.0" x2="390" y2="84.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="170" y1="118.0" x2="390" y2="118.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 170.0 113.1 L 214.0 105.0 L 258.0 107.7 L 302.0 97.0 L 346.0 99.7 L 390.0 88.9" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="20" y="132" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" font-family="var(--f-body,sans-serif)">DAILY (aligned)</text><line x1="170" y1="138.0" x2="390" y2="138.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="170" y1="172.0" x2="390" y2="172.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 170.0 167.1 L 214.0 157.4 L 258.0 162.3 L 302.0 149.7 L 346.0 154.5 L 390.0 142.9" fill="none" stroke="#22c55e" stroke-width="2"/><text x="170" y="20" fill="#22c55e" font-size="12" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)">ALIGNED</text><text x="500" y="24" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)"></text><line x1="430" y1="30.0" x2="600" y2="30.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="430" y1="64.0" x2="600" y2="64.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 430.0 59.1 L 464.0 54.3 L 498.0 49.4 L 532.0 44.6 L 566.0 39.7 L 600.0 34.9" fill="none" stroke="#f5c520" stroke-width="2"/><text x="500" y="78" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)"></text><line x1="430" y1="84.0" x2="600" y2="84.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="430" y1="118.0" x2="600" y2="118.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 430.0 113.1 L 464.0 105.0 L 498.0 107.7 L 532.0 97.0 L 566.0 99.7 L 600.0 88.9" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="500" y="132" fill="rgba(255,255,255,.32)" font-size="11" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)"></text><line x1="430" y1="138.0" x2="600" y2="138.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="430" y1="172.0" x2="600" y2="172.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><path d="M 430.0 142.9 L 464.0 147.7 L 498.0 144.9 L 532.0 156.7 L 566.0 153.3 L 600.0 167.1" fill="none" stroke="#ef4444" stroke-width="2"/><text x="515" y="20" fill="#ef4444" font-size="12" font-weight="700" text-anchor="middle" font-family="var(--f-body,sans-serif)">CONFLICT</text><text x="20" y="208" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">Left: all three timeframes agree. Right: daily rolls over while the others keep rising</text></svg>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pick one stock or index and check its trend on the monthly, weekly, and daily chart in that order</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note whether all three agree on direction, or whether you're seeing a conflict</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">If they conflict, write down which timeframe you'd trust more and why</div></div>
+        </div>
+        <div class="vid-section">
+          <h4>Watch: Multi Timeframe Trading Strategy (Mind Math Money)</h4>
+          <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:10px">A practical framework for stepping through higher and lower timeframes before taking a trade.</p>
+          <a class="vid-link" href="https://www.youtube.com/watch?v=BmY-yJc1jSk" target="_blank" rel="noopener noreferrer"><span class="vid-link-play" aria-hidden="true">&#9654;</span>Watch on YouTube<span class="vid-link-note">opens in a new tab</span></a>
+        </div>
+        <div class="res-links">
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/multiple-time-frame-analysis" target="_blank">🔍 BabyPips: What Is Multiple Time Frame Analysis?</a>
+          <a rel="noopener" class="res-link" href="https://www.babypips.com/learn/forex/time-frame-mashup" target="_blank">🧩 BabyPips: Better Entries and Exits With MTF Analysis</a>
+          <a rel="noopener" class="res-link" href="https://www.investopedia.com/terms/d/dowtheory.asp" target="_blank">📖 Investopedia: Dow Theory</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="../supabase-config.js?v=20261216-1203"></script>
+<script src="../auth.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "ta2",
+      "next": {
+          "href": "stage-3-chart-patterns.html",
+          "img": "../assets/TA Buttons/ChartPatterns-cropped.png",
+          "alt": "Stage 3: Chart Patterns"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+<script>
+
+// ─── NEXT MODULE / NEXT STAGE BUTTON (auto-injected) ───
+
+</script>
+</body>
+</html>

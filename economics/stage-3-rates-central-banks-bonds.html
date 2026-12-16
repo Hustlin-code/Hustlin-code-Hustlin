@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "EconomicsCourse/stage-3-rates-central-banks-bonds.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: how a central bank works, reading an FOMC decision, bond prices vs yields, the yield curve, credit spreads, QE and currencies.">
+<meta name="keywords" content="interest rates, federal reserve, FOMC, bond prices, bond yields, duration, yield curve, inverted yield curve, credit spreads, quantitative easing">
+<title>Interest Rates, the Fed &amp; Bonds: How They Connect | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Interest Rates, the Fed &amp; Bonds: How They Connect | Hustlin'">
+<meta property="og:description" content="Free, no account: how a central bank works, reading an FOMC decision, bond prices vs yields, the yield curve, credit spreads, QE and currencies.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/economics/stage-3-rates-central-banks-bonds.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Interest Rates, the Fed &amp; Bonds: How They Connect | Hustlin'">
+<meta name="twitter:description" content="Free, no account: how a central bank works, reading an FOMC decision, bond prices vs yields, the yield curve, credit spreads, QE and currencies.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/economics/stage-3-rates-central-banks-bonds.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Interest Rates, the Fed & Bonds: How They Connect",
+      "description": "Free, no account: how a central bank works, reading an FOMC decision, bond prices vs yields, the yield curve, credit spreads, QE and currencies.",
+      "url": "https://hustlin.org/economics/stage-3-rates-central-banks-bonds.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Economics for Traders", "url": "https://hustlin.org/economics.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/economics/stage-3-rates-central-banks-bonds.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Economics for Traders", "item": "https://hustlin.org/economics.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 3: Rates, Central Banks & Bonds", "item": "https://hustlin.org/economics/stage-3-rates-central-banks-bonds.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── ECON COURSE — COPPER THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #E07B39;
+  --amber-lt: #F2A76B;
+}
+.nav{border-bottom-color:rgba(224,123,57,.45)}
+.hfy-account-btn:hover{border-color:rgba(224,123,57,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(224,123,57,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #b45f26,2px 2px 0 #8f4a1d,3px 3px 0 #5e3113,4px 4px 0 #3a1e0b,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(224,123,57,.55),0 0 50px rgba(224,123,57,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(224,123,57,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(224,123,57,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(224,123,57,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(224,123,57,.14),rgba(242,167,107,.10))}
+.hfy-gate-notice{background:rgba(224,123,57,.1);border-color:rgba(224,123,57,.35)}
+.hfy-gate-card{border-color:rgba(224,123,57,.25)}
+.email-row:focus-within{border-color:rgba(224,123,57,.35);background:rgba(224,123,57,.03);box-shadow:0 0 16px rgba(224,123,57,.1)}
+.stat-highlight{background:rgba(224,123,57,.08);border-color:rgba(224,123,57,.4);box-shadow:0 0 20px rgba(224,123,57,.1)}
+.stat-highlight .stat-lbl{color:rgba(224,123,57,.75)}
+.stat-bar-track{background:rgba(224,123,57,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#b45f26,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (Econ course has no custom PNG icons) ─ */
+.ec-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(224,123,57,.32);background:rgba(224,123,57,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#f5d4b8;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.ec-pill:hover{border-color:rgba(224,123,57,.7);background:rgba(224,123,57,.14);color:#fdeee0}
+.ec-pill .ec-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.ec-pill[aria-current="page"]{border-color:#E07B39;background:rgba(224,123,57,.2);color:#fff}
+@media(max-width:640px){.ec-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(224,123,57,.06);border:1px solid rgba(224,123,57,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#a85a20;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#171008;border:1px solid rgba(224,123,57,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#f7dcc4;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#F2A76B;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#E07B39;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#b45f26}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="ec3">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 3: Interest Rates, Central Banks and the Bond Market</h1>
+        <p>The bond market is larger than the stock market, better informed about the economy, and almost entirely ignored by retail traders. Eight modules on who sets the policy rate, how every other rate is built on top of it, and how to read the curve that has preceded nearly every recession on record.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ec3');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Economics for Traders stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../economics.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Economics for Traders: all 5 stages, free</a>
+      <a href="stage-1-economics-101.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. Economics 101</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-inflation.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">2. Inflation</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">3. Rates, Central Banks &amp; Bonds</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-indicators-global.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Indicators &amp; Global Economy</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-sectors-strategy.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. Sectors &amp; Strategy</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 3 complete</strong>You can read the curve, price a bond in your head, and understand what the central bank is actually doing. Stage 4 turns to the data those decisions are made from — and to the rest of the world.</div>
+      <a class="scb-next" href="stage-4-indicators-global.html">Start Stage 4: Indicators &amp;amp; the Global Economy →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">🏦</span><span class="cs-txt">How a Central Bank Actually Works</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">📋</span><span class="cs-txt">Reading an FOMC Decision</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🔗</span><span class="cs-txt">How Bonds Are Priced</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">📉</span><span class="cs-txt">The Yield Curve</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🧯</span><span class="cs-txt">Credit Spreads and Risk Appetite</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🌊</span><span class="cs-txt">QE, QT and the Balance Sheet</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">💱</span><span class="cs-txt">Rates and Currencies</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🧠</span><span class="cs-txt">Reading the Bond Market</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">🏦</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">How a Central Bank Actually Works</h2>
+          <div class="mod-sub">Who decides, on what schedule, and what a policy rate physically is</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A central bank does not set the interest rate on your mortgage, your credit card or a corporate bond. <strong>It sets one very short-term rate and everything else in the economy is priced relative to it.</strong> Understanding that distinction is what lets you reason about why a rate cut sometimes fails to lower borrowing costs where it matters.</p>
+        <p>In the United States, the decision-making body is the <strong>Federal Open Market Committee</strong>. It has twelve voting members: the seven members of the Board of Governors, the president of the New York Fed permanently, and four of the remaining eleven regional bank presidents on an annual rotation. It meets eight times a year on a schedule published well in advance, and it can meet unscheduled in a crisis.</p>
+        <h3>What the Policy Rate Physically Is</h3>
+        <p>The federal funds rate is the rate at which banks lend reserve balances to each other overnight. The Fed does not decree it — it sets a <strong>target range</strong> and then uses administered rates and open market operations to keep the actual traded rate inside that range. The effective federal funds rate you see quoted is a volume-weighted median of actual transactions.</p>
+        <p>That overnight rate then anchors everything else through arbitrage: if you can lend overnight at a known rate, you will not lend for three months at less, and so on outward along the maturity spectrum. Longer rates are built from expectations of the future path of that overnight rate, plus compensation for uncertainty.</p>
+        <h3>The Other Tools</h3>
+        <p><strong>Quantitative easing</strong> is the large-scale purchase of longer-dated securities, used when the short rate is already at zero and cannot go lower. By buying duration out of the market the central bank pushes long-term yields down directly. <strong>Quantitative tightening</strong> is the reverse — allowing holdings to mature without reinvestment, or selling them.</p>
+        <p><strong>Forward guidance</strong> is communication about the expected future path. It works because long rates are built from expected future short rates, so credibly changing expectations changes long rates today without any transaction at all. It is the cheapest tool a central bank has, and it costs it dearly when its credibility is doubted.</p>
+        <table class="fin-table">
+          <caption>The major central banks</caption>
+          <thead><tr><th>Bank</th><th>Region</th><th>Mandate</th><th>Policy rate</th></tr></thead>
+          <tbody><tr><td>Federal Reserve</td><td>United States</td><td>Dual: maximum employment and stable prices</td><td>Fed funds target range</td></tr><tr><td>European Central Bank</td><td>Euro area</td><td>Primary: price stability</td><td>Deposit facility rate</td></tr><tr><td>Bank of England</td><td>United Kingdom</td><td>Price stability, subject to that growth and employment</td><td>Bank Rate</td></tr><tr><td>Bank of Japan</td><td>Japan</td><td>Price stability</td><td>Short-term policy rate</td></tr><tr><td>People's Bank of China</td><td>China</td><td>Multiple objectives, less independent</td><td>Loan prime rate and others</td></tr></tbody>
+        </table>
+        <div class="fin-note">Mandate differences are not cosmetic — they genuinely change how each bank responds to the same combination of rising inflation and weakening growth.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Central Bank Independence Is the Point</div>
+          <div class="tip-txt">Most major central banks are deliberately insulated from day-to-day political control, and the reason is inflation expectations. A central bank that can be ordered to cut rates before an election cannot credibly promise to defend price stability, so expectations unanchor and inflation gets built into contracts in advance. When you see market stress around threats to central bank independence, that is what is being priced: not the immediate rate decision, but the value of the promise.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ The Central Bank Controls the Short End Far Better Than the Long End</div>
+          <div class="warn-txt">The policy rate directly determines overnight rates. Ten-year and thirty-year yields are set by the market's view of the future — growth, inflation, and the risk premium demanded for holding duration. It is entirely possible for a central bank to cut aggressively while long-term yields <em>rise</em>, if the market reads the cuts as inflationary. Long rates are influenced by policy, not controlled by it, and mortgage rates track the long end.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the FOMC meeting calendar and put every date this year in your trading calendar</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up who currently sits on the FOMC and which regional presidents have a vote this year</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart the effective federal funds rate against the target range on FRED</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down in one sentence the difference between the policy rate and a mortgage rate</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.federalreserve.gov/aboutthefed.htm" target="_blank" rel="noopener">🏛️ Federal Reserve — About the Fed</a>
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">📅 FOMC Calendars and Statements</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank" rel="noopener">📊 FRED — Federal Funds Effective Rate</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">📋</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Reading an FOMC Decision — Statement, Projections, Press Conference</h2>
+          <div class="mod-sub">The four documents that come out of a meeting, and which one actually moves markets</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A rate decision is almost never the news. By meeting day the decision itself is usually well anticipated and largely priced. <strong>What is not priced is the guidance</strong> — and that arrives in several separate documents, on a schedule, each with its own market impact.</p>
+        <h3>The Sequence</h3>
+        <p><strong>The statement</strong> is released at the same moment as the decision. It is short, deliberately formulaic, and changes very little meeting to meeting — which is precisely what makes it readable. The market compares it word for word against the previous one, because a single changed adjective is a deliberate signal. Services publish redlined versions within seconds.</p>
+        <p><strong>The Summary of Economic Projections</strong> is published four times a year, at alternating meetings. It contains each participant's forecast for growth, unemployment, inflation and — most watched of all — the appropriate policy rate at the end of each of the next few years. Plotted as a scatter, those rate projections are the <strong>dot plot</strong>.</p>
+        <p><strong>The press conference</strong> begins half an hour after the statement. This is frequently the largest market-moving event of the day, because the chair answers unscripted questions and the nuance in those answers is not in any document. It is common for markets to move one direction on the statement and reverse during the Q&amp;A.</p>
+        <p><strong>The minutes</strong> arrive three weeks later with the detail of the discussion, including the range of views and what conditions would change members' minds. Less dramatic, often more informative.</p>
+        <table class="fin-table">
+          <caption>What comes out of an FOMC meeting</caption>
+          <thead><tr><th>Document</th><th>Timing</th><th>Frequency</th><th>Typical market impact</th></tr></thead>
+          <tbody><tr><td>Rate decision &amp; statement</td><td>2:00pm ET meeting day</td><td>8 per year</td><td>Moderate — decision usually priced</td></tr><tr><td>Summary of Economic Projections</td><td>With the statement</td><td>4 per year</td><td>High — the dot plot moves rate expectations</td></tr><tr><td>Press conference</td><td>2:30pm ET meeting day</td><td>8 per year</td><td>Often the highest of the day</td></tr><tr><td>Minutes</td><td>3 weeks later, 2:00pm ET</td><td>8 per year</td><td>Moderate — detail and dissent</td></tr><tr><td>Speeches by officials</td><td>Continuous</td><td>Ongoing</td><td>Variable; the chair's carry most weight</td></tr></tbody>
+        </table>
+        <div class="fin-note">Times are U.S. Eastern and have been stable for years, but confirm against the Fed's published calendar rather than relying on this table.</div>
+        <h3>How to Read the Dot Plot Properly</h3>
+        <p>Each dot is one participant's view of the appropriate rate at a future date. The dots are anonymous, they include non-voting participants, and critically <strong>they are not a commitment</strong> — they are a forecast conditional on the economy evolving as that person expects. The market watches the <em>median</em> dot and, more than the level, watches how the median has <em>shifted since the last projection</em>.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Dispersion Is as Informative as the Median</div>
+          <div class="tip-txt">A tightly clustered dot plot means the committee agrees, and its guidance is therefore more reliable. A widely dispersed one means genuine disagreement, which makes the median less meaningful and future decisions more data-dependent — and therefore makes upcoming data releases more market-moving than usual. The spread of the dots is a direct read on how much uncertainty to expect.</div>
+        </div>
+        <h3>Hawkish and Dovish</h3>
+        <p>The vocabulary is unavoidable so it is worth being exact. <strong>Hawkish</strong> means prioritizing fighting inflation, which implies higher rates or slower cuts. <strong>Dovish</strong> means prioritizing growth and employment, which implies lower rates or faster cuts. Both terms are always <em>relative to what was expected</em>: a central bank that cuts rates but signals fewer future cuts than the market anticipated has delivered a dovish action with a hawkish message, and markets will typically trade the message.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Do Not Trade the Statement in the First Minute</div>
+          <div class="warn-txt">The two minutes after 2:00pm are dominated by automated systems parsing the statement text, and markets frequently spike hard and reverse completely once humans have read the whole thing — and again half an hour later when the press conference contradicts the first impression. Meeting days routinely produce three distinct directional moves. If you have no specific edge in speed, the initial move is the worst-informed price available.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pull the last two FOMC statements and mark every word that changed between them</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the most recent dot plot and note both the median and how widely dispersed the dots are</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Watch or read a press conference transcript and identify where the chair softened or hardened the statement</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare a decision day's initial market move to where the market closed that afternoon</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">📅 FOMC Calendars, Statements and Minutes</a>
+          <a class="res-link" href="https://www.federalreserve.gov/faqs/summary-economic-projections-sep.htm" target="_blank" rel="noopener">📊 Summary of Economic Projections</a>
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy.htm" target="_blank" rel="noopener">🏛️ Federal Reserve — Monetary Policy</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">🔗</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">How Bonds Are Priced — Why Yields and Prices Move Inversely</h2>
+          <div class="mod-sub">The mechanical relationship that confuses every beginner, made obvious once</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A bond is a loan with a resale market. You lend a sum, receive fixed interest payments called <strong>coupons</strong>, and get the <strong>face value</strong> back at maturity. All of that is fixed at issue and never changes. What changes is what someone else will pay you for that stream of payments today.</p>
+        <h3>The Inverse Relationship, Concretely</h3>
+        <p><strong>Bond prices and yields move in opposite directions.</strong> This is not a convention or a market quirk — it is arithmetic, and one example makes it permanent.</p>
+        <p>You buy a bond at $1,000 paying a $50 annual coupon. Your yield is 5%. Now suppose prevailing rates rise and newly issued bonds of the same quality and maturity pay $70 a year. Nobody will pay you $1,000 for a bond paying $50 when they can get $70 for the same money. Your bond's price must fall until its $50 coupon represents a competitive return — roughly $714, at which point $50 on $714 is about 7%. <strong>The coupon never changed. The price fell so that the yield could rise.</strong></p>
+        <div class="formula"><span class="f-lbl">Current Yield and Price</span>Current yield  =  Annual coupon  ÷  Current price
+
+Coupon fixed  →  Price down  =  Yield up
+Coupon fixed  →  Price up    =  Yield down</div>
+        <p>Current yield is the simple version. The number actually quoted in markets is <strong>yield to maturity</strong>, which additionally accounts for the gain or loss between today's price and the face value received at maturity, and assumes coupons are reinvested. It is the internal rate of return on holding the bond to the end.</p>
+        <h3>Duration — How Much a Bond Moves</h3>
+        <p><strong>Duration</strong> measures a bond's price sensitivity to a change in yield. As a working approximation, a bond with a duration of 7 will lose roughly 7% of its price for a 1 percentage point rise in yields, and gain roughly 7% for a 1 point fall.</p>
+        <p>Longer maturities have higher duration, because more of the value sits further in the future where discounting bites harder. Lower coupons also mean higher duration, because more of the return is concentrated in the final principal payment. This is why a long-dated low-coupon bond can lose a startling share of its value in a rate cycle — a fact many investors discovered in 2022 with some surprise, having been told bonds were the safe part of the portfolio.</p>
+        <table class="fin-table">
+          <caption>Approximate price change for a 1 percentage point rise in yields</caption>
+          <thead><tr><th>Bond</th><th class="num">Duration</th><th class="num">Approx. price change</th><th>Note</th></tr></thead>
+          <tbody><tr><td>2-year Treasury</td><td class="num">~1.9</td><td class="num">−1.9%</td><td>Short duration; modest sensitivity</td></tr><tr><td>5-year Treasury</td><td class="num">~4.5</td><td class="num">−4.5%</td><td></td></tr><tr><td>10-year Treasury</td><td class="num">~8.5</td><td class="num">−8.5%</td><td>The benchmark most quoted</td></tr><tr><td>30-year Treasury</td><td class="num">~19</td><td class="num">−19%</td><td>Very high sensitivity</td></tr><tr><td>30-year zero-coupon</td><td class="num">~30</td><td class="num">−30%</td><td>No coupons — maximum duration for the maturity</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative durations at representative yield levels. Actual duration depends on the current yield and coupon, and the linear approximation understates gains and overstates losses for large moves — an effect called convexity.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Interest Rate Risk Is Not the Same as Credit Risk</div>
+          <div class="tip-txt">A government bond in its own currency carries minimal credit risk — the issuer can always pay — but substantial interest rate risk if you sell before maturity. A corporate bond carries both. Confusing the two is why people describe long-dated Treasuries as risk-free and are then shocked by the drawdown. Held to maturity you get your money back; sold in between, you get the market price.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ The Yield You Are Quoted Assumes You Hold to Maturity</div>
+          <div class="warn-txt">Yield to maturity is the return if you hold the bond to the end and reinvest every coupon at the same yield. Neither assumption is guaranteed. Sell early and you realize the market price, which may be well below what you paid. Reinvest coupons at lower rates and your realized return falls short of the quoted yield. The quoted number is a projection under stated assumptions, not a promise.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Work through the $1,000 / $50 coupon example on paper until the inverse relationship is obvious</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the current 2-year and 10-year Treasury yields and note which is higher</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Estimate what a 1 point rate rise would do to a 10-year bond's price using duration</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down the difference between interest rate risk and credit risk in your own words</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products" target="_blank" rel="noopener">🏛️ Investor.gov — Bonds and Fixed Income</a>
+          <a class="res-link" href="https://www.treasurydirect.gov/" target="_blank" rel="noopener">🏛️ TreasuryDirect</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener">📊 FRED — 10-Year Treasury Yield</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">📉</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">The Yield Curve — The Market's Own Economic Forecast</h2>
+          <div class="mod-sub">Normal, flat and inverted — what each shape means and why inversion has such a record</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Plot the yield of government bonds against their maturity — three months, two years, ten years, thirty years — and you get the <strong>yield curve</strong>. Its shape is one of the most closely watched objects in all of finance, because it is the bond market's collective statement about the future.</p>
+        <h3>Normal, Flat, Inverted</h3>
+        <p>A <strong>normal</strong> curve slopes upward: longer bonds yield more. This is the usual state and it makes intuitive sense — lending for thirty years involves more uncertainty than lending for three months, so investors demand extra compensation, called a <em>term premium</em>. A normal curve is consistent with an economy expected to keep growing.</p>
+        <p>A <strong>flat</strong> curve means short and long yields are similar. It typically appears at transition points, when the market is uncertain about direction.</p>
+        <p>An <strong>inverted</strong> curve means short-term yields exceed long-term ones — investors accept a lower rate to lend for ten years than for two. That is economically strange on its face, and it encodes a specific belief: <strong>the market expects the central bank to be cutting rates substantially in the future</strong>, which it would only do if the economy were weakening. Inversion is the bond market pricing a downturn.</p>
+        <table class="fin-table">
+          <caption>Yield curve shapes and what they encode</caption>
+          <thead><tr><th>Shape</th><th>Description</th><th>Market is saying</th><th>Typical context</th></tr></thead>
+          <tbody><tr><td>Normal / upward</td><td>Long yields above short</td><td>Growth continues; term premium is positive</td><td>Mid-expansion</td></tr><tr><td>Steepening (bull)</td><td>Short falling faster than long</td><td>Rate cuts coming</td><td>Early recovery or easing cycle</td></tr><tr><td>Steepening (bear)</td><td>Long rising faster than short</td><td>Growth or inflation expectations rising</td><td>Early expansion, or fiscal concern</td></tr><tr><td>Flat</td><td>Short and long similar</td><td>Transition; uncertainty</td><td>Late cycle</td></tr><tr><td>Inverted</td><td>Short yields above long</td><td>Cuts expected; slowdown priced</td><td>Late cycle; historically precedes recessions</td></tr></tbody>
+        </table>
+        <div class="fin-note">The most quoted spreads are 10-year minus 2-year and 10-year minus 3-month. They do not always invert at the same time, and the 3-month version has the stronger academic record.</div>
+        <h3>The Recession Record, Stated Carefully</h3>
+        <p>Yield curve inversion has preceded most U.S. recessions of recent decades, which is a genuinely remarkable record for any single indicator and is why it receives so much attention. It deserves three caveats stated just as plainly. Today's reading is published daily on FRED as the series T10Y2Y.</p>
+        <p>First, <strong>the lag is long and highly variable</strong> — historically anywhere from roughly six months to two years between inversion and recession. An indicator with that much timing uncertainty is not a trade. Second, <strong>the sample is small</strong>: a handful of episodes is not a large statistical base, however striking the pattern looks. Third, <strong>it has produced false signals</strong>, and there is legitimate argument that heavy central bank bond buying has distorted the term premium enough to weaken the signal's meaning.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Un-Inversion Is the Part That Matters</div>
+          <div class="tip-txt">A detail widely missed: historically, recessions have tended to begin <em>after</em> the curve un-inverts and returns to a normal slope, not while it is inverted. The un-inversion usually happens because short rates fall as the central bank starts cutting — which is to say, because the economy has already turned. Watching only for inversion means watching the wrong half of the signal.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ One Indicator Is Not a Strategy</div>
+          <div class="warn-txt">The yield curve is a genuinely useful input and a poor sole basis for positioning. Investors who moved defensively on the first day of an inversion have in past cycles waited a very long time — sometimes through substantial further equity gains — before being proven right, and being early is functionally the same as being wrong if you cannot hold the position. Use it as one input into a picture built from several.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pull up the current Treasury yield curve and describe its shape in one word</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart the 10-year minus 2-year spread on FRED over the last forty years and mark the recessions</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check the 10-year minus 3-month spread and note whether it agrees with the 10y-2y</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down what the current curve shape implies about expected policy over the next two years</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">🏛️ U.S. Treasury — Daily Yield Curve</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10Y2Y" target="_blank" rel="noopener">📊 FRED — 10Y minus 2Y Treasury Spread</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10Y3M" target="_blank" rel="noopener">📊 FRED — 10Y minus 3M Treasury Spread</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">🧯</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Credit Spreads — The Market's Fear Gauge</h2>
+          <div class="mod-sub">What corporations pay above governments, and why that gap leads equity markets</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A government borrowing in its own currency and a company borrowing in that same currency are not equally likely to repay. The company must pay more, and <strong>the extra yield it pays above the equivalent government bond is the credit spread</strong> — the market's price for the risk of not being paid back.</p>
+        <div class="formula"><span class="f-lbl">Credit Spread</span>Credit spread  =  Corporate bond yield  −  Government bond yield  (same maturity)
+
+Quoted in basis points. 100 basis points = 1 percentage point.</div>
+        <p>Spreads narrow when investors are confident — they demand less compensation for taking corporate risk. They widen when investors are worried. Because bond investors are structurally focused on downside (their upside is capped at getting paid back), <strong>credit markets frequently register deterioration before equity markets do</strong>. Widening spreads while stocks are still making highs is one of the more reliable warning configurations in macro.</p>
+        <h3>Investment Grade and High Yield</h3>
+        <p>Rating agencies sort corporate debt into <strong>investment grade</strong> — the higher tier, from AAA down to BBB− — and <strong>high yield</strong>, also called junk, below that. The boundary matters far more than one notch of credit quality should, because many institutional investors are mandated to hold only investment grade. A downgrade across that line forces selling regardless of the buyer's own view, which is why the downgrade of a large issuer from BBB− to BB+ can move a whole market.</p>
+        <p>High yield spreads are the more sensitive gauge. Those issuers have the least margin for error, so their spreads widen first and furthest when conditions deteriorate. Watching the high yield spread is close to watching a continuously priced measure of the market's assessment of default risk in the real economy.</p>
+        <table class="fin-table">
+          <caption>Credit quality tiers</caption>
+          <thead><tr><th>Tier</th><th>Ratings (S&amp;amp;P scale)</th><th>Character</th><th>Spread behavior</th></tr></thead>
+          <tbody><tr><td>Highest grade</td><td>AAA / AA</td><td>Governments, a very few corporates</td><td>Narrow and stable</td></tr><tr><td>Investment grade</td><td>A / BBB</td><td>Large established companies</td><td>Moderate; widens in stress</td></tr><tr><td>Crossover</td><td>BBB− / BB+</td><td>The mandate boundary</td><td>Sensitive — forced selling on downgrade</td></tr><tr><td>High yield</td><td>BB / B</td><td>Leveraged or cyclical businesses</td><td>Wide; widens sharply in stress</td></tr><tr><td>Distressed</td><td>CCC and below</td><td>Meaningful default probability</td><td>Very wide and volatile</td></tr></tbody>
+        </table>
+        <div class="fin-note">Moody's uses a different notation (Aaa, Aa, A, Baa...) for the same concept. Ratings are opinions, are frequently slow to change, and have been wrong at important moments.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Watch High Yield Spreads Alongside Equity Indices</div>
+          <div class="tip-txt">Put the high yield spread on the same screen as your equity index. When stocks rally and spreads narrow together, the move has credit confirmation. When stocks rally while spreads widen, the two markets disagree about the outlook — and historically the credit market has been the one worth listening to. This is a genuinely useful, entirely free confirmation signal that most equity traders never look at.</div>
+        </div>
+        <h3>Why Spreads Widen Faster Than They Narrow</h3>
+        <p>Spread behavior is asymmetric. Narrowing happens gradually as confidence rebuilds over months; widening happens in days. The reason is liquidity: corporate bonds trade far less frequently than stocks, so when many holders want out at once there is no depth on the other side, and prices gap. This makes credit stress arrive as a step function rather than a slope, and it is why bond market dysfunction gets central bank attention so quickly.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Ratings Lag Reality</div>
+          <div class="warn-txt">Credit ratings are assessments made periodically by agencies paid by the issuer, and they have historically been slow to downgrade deteriorating credits — sometimes remaining investment grade until shortly before default. The <em>market-implied</em> credit quality, visible in the spread itself, updates continuously and has generally been the earlier signal. When a bond's spread says high yield and its rating says investment grade, the spread is usually the one to believe.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart the high yield option-adjusted spread on FRED and mark the last three periods of stress</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare the investment grade and high yield spreads and note the ratio between them</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Put a credit spread series on the same chart as an equity index and look for divergences</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up what happens to an index fund's holdings when a bond is downgraded below investment grade</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2" target="_blank" rel="noopener">📊 FRED — High Yield Option-Adjusted Spread</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/BAMLC0A0CM" target="_blank" rel="noopener">📊 FRED — Investment Grade Spread</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products" target="_blank" rel="noopener">🏛️ Investor.gov — Bonds</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🌊</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Quantitative Easing, Tightening and the Central Bank Balance Sheet</h2>
+          <div class="mod-sub">What happens when the policy rate hits zero and the bank starts buying bonds instead</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The conventional tool runs out. Once the policy rate is at or near zero it cannot meaningfully go lower, because holders would prefer physical cash to a negative return — the <strong>zero lower bound</strong>. If the economy still needs support at that point, the central bank needs a different instrument.</p>
+        <p><strong>Quantitative easing</strong> is that instrument: the central bank creates reserves and uses them to buy longer-dated securities, typically government bonds and sometimes mortgage-backed securities. The mechanism has three parts worth separating.</p>
+        <h3>Three Channels of QE</h3>
+        <p><strong>Duration removal.</strong> By taking long-dated bonds out of private hands, the central bank reduces the amount of interest rate risk the market has to absorb, which compresses the term premium and lowers long-term yields directly.</p>
+        <p><strong>Portfolio rebalancing.</strong> Investors who sold those bonds hold cash yielding nothing, and many have mandates requiring them to be invested. They buy the next-riskiest thing — corporate bonds, then equities — pushing prices up across the risk spectrum. This is why QE has such a visible effect on asset prices generally, not only on bonds.</p>
+        <p><strong>Signalling.</strong> A commitment to buy bonds for an extended period is itself a statement that rates will stay low for an extended period, which lowers expected future short rates and therefore long rates today.</p>
+        <h3>Quantitative Tightening</h3>
+        <p>QT reverses the process. In practice central banks have generally preferred <strong>passive run-off</strong> — allowing bonds to mature without reinvesting the proceeds — over active selling, because run-off is predictable and does not require finding buyers on any particular day. The balance sheet shrinks, the private market has to absorb more duration again, and long yields face upward pressure.</p>
+        <table class="fin-table">
+          <caption>QE and QT compared</caption>
+          <thead><tr><th></th><th>Quantitative easing</th><th>Quantitative tightening</th></tr></thead>
+          <tbody><tr><td>Action</td><td>Buy longer-dated securities</td><td>Let holdings mature, or sell</td></tr><tr><td>Balance sheet</td><td>Expands</td><td>Contracts</td></tr><tr><td>Long-term yields</td><td>Pushed down</td><td>Pushed up</td></tr><tr><td>Risk assets</td><td>Supported via portfolio rebalancing</td><td>Pressured</td></tr><tr><td>Typical context</td><td>Recession, crisis, zero lower bound</td><td>Normalization after an easing cycle</td></tr><tr><td>Predictability</td><td>Announced in size and pace</td><td>Usually a monthly run-off cap</td></tr></tbody>
+        </table>
+        <div class="fin-note">The balance sheet's size and composition are published weekly, so the pace of QT is directly observable rather than something you have to infer.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Read the Balance Sheet as a Second Policy Rate</div>
+          <div class="tip-txt">During periods when the policy rate is unchanged, the balance sheet can still be doing significant work in either direction. A central bank holding rates steady while running off its balance sheet is tightening policy without touching the headline rate. Analysts sometimes express this as a 'shadow rate' — an estimate of the policy stance including balance sheet effects. Watching only the policy rate misses part of the stance.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ The Distributional and Exit Problems Are Real and Contested</div>
+          <div class="warn-txt">QE is genuinely debated among economists, not settled. Critics point out that its most reliable effect is raising asset prices, which benefits asset holders and therefore widens wealth inequality, and that the exit has proved harder than the entry — a large balance sheet is politically easy to build and difficult to unwind without disrupting markets. Supporters argue it prevented far worse outcomes in the crises it was deployed for. Both positions have serious economists behind them, and you should expect to encounter both.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart your central bank's total balance sheet over the last twenty years and mark the QE episodes</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the current pace of balance sheet run-off, if any, and note the monthly caps</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down the three channels through which QE affects long-term yields</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare a long-term yield series against the balance sheet size and look for the relationship</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/WALCL" target="_blank" rel="noopener">📊 FRED — Fed Total Assets</a>
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy/policytools.htm" target="_blank" rel="noopener">🏛️ Federal Reserve — Policy Tools</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener">📊 FRED — 10-Year Treasury Yield</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">💱</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Rates and Currencies — Why Money Chases Yield</h2>
+          <div class="mod-sub">Interest rate differentials, carry, and the reason a rate decision moves the exchange rate</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Currency markets are the largest markets in the world and they are driven, more than by anything else, by <strong>relative interest rates</strong>. Capital flows toward higher expected risk-adjusted returns, and the risk-free rate is the base of every expected return in a currency.</p>
+        <p>The core logic: if one country offers materially higher rates than another, holding the first currency pays better. Demand for it rises, and it appreciates. This is why a central bank surprising markets with a hawkish message typically strengthens its currency within seconds, before any capital has actually moved — the expectation is enough.</p>
+        <h3>It Is the Differential, and It Is the Expected One</h3>
+        <p>Two refinements make this usable. First, the level of rates in one country tells you nothing on its own; what matters is the <strong>differential</strong> against the other currency in the pair. Second, what matters is not today's differential but the <strong>expected future</strong> one — which is why currencies frequently move on guidance rather than on decisions, and why a rate hike that was fully expected can be followed by the currency weakening.</p>
+        <p>And the real rate matters more than the nominal one. A country with 12% rates and 15% inflation is offering a negative real return; capital is not attracted to that, however large the headline number looks.</p>
+        <h3>The Carry Trade</h3>
+        <p>The <strong>carry trade</strong> is the systematic version: borrow in a low-yielding currency, convert, and invest in a high-yielding one, collecting the differential. It works — often for extended periods — and then it stops working all at once. When risk sentiment turns, everyone unwinds simultaneously, which means everyone buys back the funding currency at the same time, and that currency spikes violently.</p>
+        <p>The pattern is memorably described as picking up pennies in front of a steamroller: a long run of small steady gains punctuated by rare, very large losses. The return distribution has a fat left tail, which means the strategy's average return badly understates its risk.</p>
+        <table class="fin-table">
+          <caption>What moves an exchange rate</caption>
+          <thead><tr><th>Driver</th><th>Effect on the currency</th><th>Notes</th></tr></thead>
+          <tbody><tr><td>Higher expected real rates</td><td>Strengthens</td><td>The dominant driver most of the time</td></tr><tr><td>Hawkish central bank guidance</td><td>Strengthens</td><td>Works on expectation alone</td></tr><tr><td>Higher inflation (rates unchanged)</td><td>Weakens</td><td>Erodes real return</td></tr><tr><td>Stronger growth</td><td>Usually strengthens</td><td>Attracts investment; also implies higher rates</td></tr><tr><td>Trade surplus</td><td>Supportive</td><td>Slow-moving structural force</td></tr><tr><td>Risk-off episodes</td><td>Safe havens strengthen</td><td>USD, CHF, JPY historically</td></tr><tr><td>Political or fiscal instability</td><td>Weakens</td><td>Raises the required risk premium</td></tr></tbody>
+        </table>
+        <div class="fin-note">These forces frequently conflict. When they do, expected real rate differentials have historically dominated over horizons of months.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 A Strong Currency Is Not the Same as a Strong Economy</div>
+          <div class="tip-txt">Currency strength is relative — every quote is a ratio between two currencies, so a currency can rise simply because the other one is falling. And a strong currency has real costs: it makes exports less competitive and imports cheaper, which is a headwind for domestic manufacturers and a tailwind for importers. For a company with substantial foreign revenue, a strengthening home currency mechanically reduces reported earnings when overseas sales are translated back.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Currency Effects Show Up in Equity Earnings</div>
+          <div class="warn-txt">This is the connection most equity traders miss. A multinational earning half its revenue abroad reports in its home currency, so a 10% currency appreciation cuts the translated value of that foreign revenue by roughly 10% before anything happens to the underlying business. Companies routinely attribute earnings misses to currency effects and they are frequently telling the truth. If you hold multinationals, the exchange rate is one of your inputs whether you follow it or not.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find the current policy rate differential between two currencies you follow</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Convert both to real rates using each country's inflation and see if the ranking changes</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up a historical carry trade unwind and note how fast the funding currency moved</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check one multinational's latest earnings report for currency effects on reported revenue</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DTWEXBGS" target="_blank" rel="noopener">📊 FRED — Trade Weighted U.S. Dollar Index</a>
+          <a class="res-link" href="https://www.federalreserve.gov/releases/h10/" target="_blank" rel="noopener">🏛️ Federal Reserve — Foreign Exchange Rates (H.10)</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">📊 FRED — Policy Rates by Country</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🧠</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Reading the Bond Market as an Economic Forecast</h2>
+          <div class="mod-sub">Assembling curve shape, breakevens, real yields and credit spreads into one coherent read</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>This module assembles the stage. The bond market is bigger than the equity market, dominated by institutions, and structurally focused on the downside — which is a decent argument for treating it as the better-informed forecaster. <strong>Four observable series, read together, give you a complete picture of what the bond market believes about the economy.</strong></p>
+        <h3>The Four Series</h3>
+        <p><strong>Curve shape</strong> — the 10-year minus 2-year and 10-year minus 3-month spreads — tells you the expected direction of policy, and therefore the market's growth expectation. <strong>Breakeven inflation</strong> tells you the expected inflation component. <strong>Real yields</strong>, from inflation-protected bonds, tell you the expected growth and policy stance stripped of inflation. <strong>Credit spreads</strong> tell you the perceived risk of corporate default.</p>
+        <p>Crucially, the nominal yield decomposes into the other two. This identity is the tool that turns a yield move into information.</p>
+        <div class="formula"><span class="f-lbl">Decomposing a Nominal Yield</span>Nominal yield  ≈  Real yield  +  Breakeven inflation
+
+So when a nominal yield rises, always ask which component moved.</div>
+        <p>This decomposition answers a question that otherwise has no answer. A 10-year yield rising 40 basis points means one thing if the entire move was in breakevens — the market raised its inflation expectation — and something completely different if it was all in real yields, which points to stronger expected growth or tighter expected policy. <strong>Same headline move, opposite implication for equities.</strong> Rising real yields are the configuration that historically pressures long-duration growth stocks hardest.</p>
+        <table class="fin-table">
+          <caption>Reading combinations of signals</caption>
+          <thead><tr><th>Configuration</th><th>Bond market is saying</th><th>Typical equity implication</th></tr></thead>
+          <tbody><tr><td>Curve steepening, breakevens rising</td><td>Reflation — growth and inflation both expected up</td><td>Supportive; cyclicals and value tend to lead</td></tr><tr><td>Curve flattening, real yields rising</td><td>Tightening expected to bite</td><td>Pressure on long-duration growth stocks</td></tr><tr><td>Curve inverting, credit spreads stable</td><td>Slowdown expected, no distress priced</td><td>Late cycle; caution without panic</td></tr><tr><td>Curve inverting, credit spreads widening</td><td>Slowdown plus rising default risk</td><td>The genuinely defensive configuration</td></tr><tr><td>Breakevens falling sharply, spreads widening</td><td>Demand destruction feared</td><td>Risk-off; classic recession pricing</td></tr><tr><td>Real yields falling, spreads narrowing</td><td>Easing into a recovery</td><td>Historically the most supportive</td></tr></tbody>
+        </table>
+        <div class="fin-note">These are interpretive frameworks for reading market-implied expectations, not predictions and not trading signals.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Build the Dashboard Once</div>
+          <div class="tip-txt">All four series are free on FRED and updated daily. Build one saved dashboard containing the 10y-2y spread, the 10y-3m spread, the 10-year breakeven, the 10-year real yield, and the high yield spread. Check it weekly. That is perhaps five minutes of work and it gives you the same macro read that professional desks are looking at — Stage 5 turns this into a full process.</div>
+        </div>
+        <h3>Why This Is Worth the Effort for an Equity Trader</h3>
+        <p>Equity indices are noisy, driven by sentiment and flows as much as by fundamentals, and dominated at times by a handful of large companies whose behavior says little about the economy. The bond market has less of that noise: it is institutional, it is enormous, and its participants are paid to think about downside. It is not always right — inversions have given false signals and breakevens embed premia that distort them. But as a second opinion on what the economy is doing, it is the best one freely available.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Market-Implied Is Not the Same as Correct</div>
+          <div class="warn-txt">Everything in this module reads what the market <em>expects</em>. Markets are frequently wrong, sometimes spectacularly, and every one of these measures contains premia — term, liquidity, inflation-risk — that contaminate the pure expectation. Reading the bond market tells you what is already priced, which is genuinely valuable because it tells you what would constitute a surprise. It does not tell you what will happen. Nothing in this course is investment advice.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a saved FRED dashboard with the five series listed in the tip above</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Decompose the last 50-basis-point move in the 10-year yield into real yield and breakeven components</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Match the current configuration of signals to a row in the table and write down your read</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set a weekly recurring reminder to check the dashboard and note what changed</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10Y2Y" target="_blank" rel="noopener">📊 FRED — 10Y minus 2Y Spread</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/DFII10" target="_blank" rel="noopener">📊 FRED — 10-Year Real Yield (TIPS)</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10YIE" target="_blank" rel="noopener">📊 FRED — 10-Year Breakeven</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "ec3",
+      "next": {
+          "href": "stage-4-indicators-global.html",
+          "alt": "Stage 4: Indicators &amp; the Global Economy"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "EconomicsCourse/stage-5-sectors-strategy.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: cyclicals vs defensives, rate-sensitive and commodity sectors, sector rotation and its limits, and a written macro process.">
+<meta name="keywords" content="sector rotation, cyclical stocks, defensive stocks, rate sensitive sectors, commodity sectors, macro strategy, position sizing, trading process, economic dashboard">
+<title>Sector Rotation: How the Economy Moves Each Sector | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Sector Rotation: How the Economy Moves Each Sector | Hustlin'">
+<meta property="og:description" content="Free, no account: cyclicals vs defensives, rate-sensitive and commodity sectors, sector rotation and its limits, and a written macro process.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/economics/stage-5-sectors-strategy.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sector Rotation: How the Economy Moves Each Sector | Hustlin'">
+<meta name="twitter:description" content="Free, no account: cyclicals vs defensives, rate-sensitive and commodity sectors, sector rotation and its limits, and a written macro process.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/economics/stage-5-sectors-strategy.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Sector Rotation: How the Economy Moves Each Sector",
+      "description": "Free, no account: cyclicals vs defensives, rate-sensitive and commodity sectors, sector rotation and its limits, and a written macro process.",
+      "url": "https://hustlin.org/economics/stage-5-sectors-strategy.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Economics for Traders", "url": "https://hustlin.org/economics.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/economics/stage-5-sectors-strategy.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Economics for Traders", "item": "https://hustlin.org/economics.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 5: Sectors & Strategy", "item": "https://hustlin.org/economics/stage-5-sectors-strategy.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── ECON COURSE — COPPER THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #E07B39;
+  --amber-lt: #F2A76B;
+}
+.nav{border-bottom-color:rgba(224,123,57,.45)}
+.hfy-account-btn:hover{border-color:rgba(224,123,57,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(224,123,57,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #b45f26,2px 2px 0 #8f4a1d,3px 3px 0 #5e3113,4px 4px 0 #3a1e0b,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(224,123,57,.55),0 0 50px rgba(224,123,57,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(224,123,57,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(224,123,57,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(224,123,57,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(224,123,57,.14),rgba(242,167,107,.10))}
+.hfy-gate-notice{background:rgba(224,123,57,.1);border-color:rgba(224,123,57,.35)}
+.hfy-gate-card{border-color:rgba(224,123,57,.25)}
+.email-row:focus-within{border-color:rgba(224,123,57,.35);background:rgba(224,123,57,.03);box-shadow:0 0 16px rgba(224,123,57,.1)}
+.stat-highlight{background:rgba(224,123,57,.08);border-color:rgba(224,123,57,.4);box-shadow:0 0 20px rgba(224,123,57,.1)}
+.stat-highlight .stat-lbl{color:rgba(224,123,57,.75)}
+.stat-bar-track{background:rgba(224,123,57,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#b45f26,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (Econ course has no custom PNG icons) ─ */
+.ec-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(224,123,57,.32);background:rgba(224,123,57,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#f5d4b8;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.ec-pill:hover{border-color:rgba(224,123,57,.7);background:rgba(224,123,57,.14);color:#fdeee0}
+.ec-pill .ec-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.ec-pill[aria-current="page"]{border-color:#E07B39;background:rgba(224,123,57,.2);color:#fff}
+@media(max-width:640px){.ec-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(224,123,57,.06);border:1px solid rgba(224,123,57,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#a85a20;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#171008;border:1px solid rgba(224,123,57,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#f7dcc4;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#F2A76B;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#E07B39;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#b45f26}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="ec5">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 5: Sector Economics and Building the Strategy</h1>
+        <p>Everything so far has been about reading the economy. This stage is about doing something with it. Eight modules on how the cycle reaches individual industries, how to translate a macro read into a position without overreaching, and how to write down a process you will actually repeat.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ec5');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Economics for Traders stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../economics.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Economics for Traders: all 5 stages, free</a>
+      <a href="stage-1-economics-101.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. Economics 101</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-inflation.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">2. Inflation</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-rates-central-banks-bonds.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">3. Rates, Central Banks &amp; Bonds</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-indicators-global.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Indicators &amp; Global Economy</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">5. Sectors &amp; Strategy</strong>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 5 complete</strong>You have a framework, a dashboard and a written process. The rest is repetition — and honest records.</div>
+      <a class="scb-next" href="../economics.html">Course Complete — Back to Overview →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">🏗️</span><span class="cs-txt">Why Sectors Respond Differently</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🔁</span><span class="cs-txt">Cyclicals and Defensives</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🏦</span><span class="cs-txt">Rate-Sensitive Sectors</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">🛢️</span><span class="cs-txt">Commodity-Linked Sectors</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🎡</span><span class="cs-txt">Sector Rotation</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">⚖️</span><span class="cs-txt">From Macro View to Position</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">📓</span><span class="cs-txt">The Written Macro Process</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🧰</span><span class="cs-txt">Your Dashboard and Toolkit</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">🏗️</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">Why Sectors Respond Differently to the Same Economy</h2>
+          <div class="mod-sub">Demand elasticity, cost structure, capital intensity and duration — the four things that determine sensitivity</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A single economic environment produces wildly different outcomes across industries. Rising rates devastate one sector and barely touch another; a consumer slowdown cripples one retailer and leaves its neighbor fine. <strong>Four structural characteristics explain most of that dispersion</strong>, and once you can identify them you can reason about any industry rather than memorizing a list.</p>
+        <h3>One — Demand Elasticity</h3>
+        <p>How easily can customers stop buying? This is Stage 1's elasticity concept applied to an industry. People defer a new car, a cruise, a kitchen renovation. They do not defer electricity, prescription medicine or groceries. <strong>Industries selling deferrable purchases are cyclical. Industries selling non-deferrable ones are defensive.</strong> That single distinction explains most of what people mean by those words.</p>
+        <h3>Two — Cost Structure: Fixed vs. Variable</h3>
+        <p>A business with high fixed costs — an airline, a semiconductor fab, a hotel chain — must cover those costs whether or not demand shows up. This produces <strong>operating leverage</strong>: profits swing far more than revenue does, in both directions. A 10% revenue decline can wipe out earnings entirely if most costs cannot be cut. A business whose costs scale with sales is far more stable.</p>
+        <h3>Three — Capital Intensity and Financing Need</h3>
+        <p>Some businesses need continuous external financing: utilities building infrastructure, real estate developers, capital-heavy manufacturers. For them, the cost of borrowing is an input cost, and rising rates hit the income statement directly. An asset-light business funding itself from operating cash is far less exposed.</p>
+        <h3>Four — Duration of Cash Flows</h3>
+        <p>The subtlest and, in rate cycles, frequently the largest effect. A company earning steady cash today has short-duration cash flows. A company whose value rests almost entirely on profits expected many years out has long-duration cash flows — and just like a long-dated bond, <strong>its present value is far more sensitive to the discount rate</strong>. This is the mathematical reason unprofitable high-growth companies fall hardest when rates rise, and it is a valuation effect rather than a business one: nothing about the underlying company changed. Telling a valuation effect apart from a business one is <a href="/fundamental-analysis.html">Fundamental Analysis</a> &mdash; free, like this course.</p>
+        <table class="fin-table">
+          <caption>The four sensitivities across sectors</caption>
+          <thead><tr><th>Sector</th><th>Demand elasticity</th><th>Operating leverage</th><th>Rate sensitivity</th><th>Cash flow duration</th></tr></thead>
+          <tbody><tr><td>Consumer staples</td><td>Low</td><td>Low</td><td>Low</td><td>Short</td></tr><tr><td>Utilities</td><td>Very low</td><td>Moderate</td><td>High — heavy debt</td><td>Long</td></tr><tr><td>Healthcare</td><td>Low</td><td>Varies</td><td>Low to moderate</td><td>Mixed</td></tr><tr><td>Consumer discretionary</td><td>High</td><td>Moderate to high</td><td>Moderate</td><td>Short</td></tr><tr><td>Industrials</td><td>High</td><td>High</td><td>Moderate</td><td>Short</td></tr><tr><td>Financials</td><td>Moderate</td><td>Moderate</td><td>High — but direction varies</td><td>Short</td></tr><tr><td>Real estate</td><td>Moderate</td><td>High</td><td>Very high</td><td>Long</td></tr><tr><td>Technology — profitable</td><td>Moderate</td><td>Low</td><td>Moderate</td><td>Medium</td></tr><tr><td>Technology — pre-profit</td><td>Moderate</td><td>Very high</td><td>Very high</td><td>Very long</td></tr><tr><td>Energy</td><td>Low (short run)</td><td>High</td><td>Moderate</td><td>Short</td></tr></tbody>
+        </table>
+        <div class="fin-note">Generalizations at the sector level. Individual companies within a sector can differ enormously — always check the specific business rather than assuming the sector average.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Score Any Company on the Four Factors</div>
+          <div class="tip-txt">Before you form a macro view about a holding, score it on all four: can its customers defer? Are its costs mostly fixed? Does it need to borrow? Are its profits now or later? Four quick answers tell you more about how it will behave in a given macro environment than any amount of sector-label reasoning. It also frequently reveals that two companies in the same sector belong in opposite buckets.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Sector Labels Hide Enormous Variation</div>
+          <div class="warn-txt">Classification systems put a discount grocer and a luxury goods maker in the same broad consumer bucket, and a profitable mature software firm alongside a cash-burning startup in technology. Those pairs behave in opposite directions in the same environment. If you position on sector labels alone you will regularly get the direction right and the instrument wrong.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Score three companies you follow on all four sensitivity factors</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify one pair of companies in the same sector that score oppositely</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For your largest holding, write down which factor dominates its macro behavior</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether your portfolio is concentrated in one duration bucket without you intending it</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">📚 Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 SEC EDGAR — Company Filings</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">📊 FRED — Sector Data</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🔁</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Cyclicals and Defensives — The Core Split</h2>
+          <div class="mod-sub">What each group does across the cycle, and why defensive does not mean safe</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The most useful single division of the equity market is between <strong>cyclicals</strong>, whose earnings swing with the economy, and <strong>defensives</strong>, whose earnings are relatively stable regardless. It maps directly onto demand elasticity from the previous module.</p>
+        <h3>Cyclicals</h3>
+        <p>Industrials, consumer discretionary, materials, energy, and much of financials. They sell things buyers can postpone — machinery, cars, vacations, construction materials. In an expansion their earnings grow faster than the economy; in a contraction they fall faster. High operating leverage amplifies both directions.</p>
+        <h3>Defensives</h3>
+        <p>Consumer staples, utilities, healthcare, and telecommunications. People buy toothpaste, electricity and medicine in any economy. Earnings are steadier, dividends more reliable, and these sectors typically outperform on a <em>relative</em> basis during downturns.</p>
+        <h3>The Word 'Relative' Is Doing Real Work</h3>
+        <p>Defensive does not mean it goes up. It means it falls less. In a broad market decline most defensive sectors decline too — they simply decline by less, which is a meaningful difference for a portfolio and not at all the same as protection. Anyone who bought defensives expecting positive returns in a bear market has generally been disappointed.</p>
+        <table class="fin-table">
+          <caption>Cyclicals and defensives compared</caption>
+          <thead><tr><th></th><th>Cyclicals</th><th>Defensives</th></tr></thead>
+          <tbody><tr><td>Sectors</td><td>Industrials, discretionary, materials, energy</td><td>Staples, utilities, healthcare, telecom</td></tr><tr><td>Earnings variability</td><td>High</td><td>Low</td></tr><tr><td>Expansion performance</td><td>Typically outperform</td><td>Typically lag</td></tr><tr><td>Contraction performance</td><td>Typically underperform</td><td>Typically outperform relatively</td></tr><tr><td>Dividend reliability</td><td>Lower — often cut in downturns</td><td>Higher</td></tr><tr><td>Typical valuation multiple</td><td>Lower, and lowest at peak earnings</td><td>Higher, more stable</td></tr><tr><td>Main risk</td><td>Earnings collapse</td><td>Rate sensitivity; overvaluation in a crowded rotation</td></tr></tbody>
+        </table>
+        <div class="fin-note">Relative performance patterns observed historically. They describe tendencies, not rules, and every cycle has produced exceptions.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Cyclicals Look Cheapest at Exactly the Wrong Moment</div>
+          <div class="tip-txt">This is the classic trap and it catches people who screen on valuation alone. A cyclical at peak earnings shows a low price-to-earnings ratio because the E is temporarily inflated — and that is precisely when the earnings are about to fall. Conversely, cyclicals often show very high or negative P/E ratios at the bottom, when earnings are depressed and the opportunity is best. <strong>For cyclicals, a low P/E is frequently a sell signal and a high one a buy signal</strong> — the inverse of the intuition that works for stable businesses. Analysts address this by valuing cyclicals on mid-cycle or normalized earnings instead.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Defensive Sectors Carry Their Own Distinct Risk</div>
+          <div class="warn-txt">Utilities and staples are frequently held for their dividends, which makes them compete directly with bonds — so when bond yields rise, these sectors become relatively less attractive and fall, even though their businesses are unaffected. Utilities also carry heavy debt loads that get more expensive to refinance. A 'defensive' portfolio in a rising-rate environment can perform surprisingly badly. Defensive against a growth shock is not the same as defensive against a rate shock, and knowing which risk you are defending against is the whole point.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Split your current holdings into cyclical and defensive buckets and note the balance</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up a cyclical company's P/E at its last earnings peak and its last trough</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check how defensive sectors performed during the last rising-rate period</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down which specific risk — growth or rates — your defensive allocation actually hedges</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/getting-started/asset-allocation" target="_blank" rel="noopener">📚 Investor.gov — Asset Allocation</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/release?rid=13" target="_blank" rel="noopener">📊 FRED — Industrial Production by Industry</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 SEC EDGAR</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">🏦</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Rate-Sensitive Sectors — Banks, Real Estate and Utilities</h2>
+          <div class="mod-sub">Three sectors that live on interest rates, in three completely different ways</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Interest rates touch every sector through the discount rate. Three sectors have rates embedded in their actual business model, and — importantly — <strong>they do not all respond in the same direction</strong>. Lumping them together as 'rate-sensitive' is the mistake this module exists to prevent.</p>
+        <h3>Banks — It Is the Curve, Not the Level</h3>
+        <p>A bank borrows short — deposits — and lends long — mortgages, business loans. Its core profit is the <strong>net interest margin</strong>, the spread between what it earns on loans and pays on funding. This means what matters to a bank is not the level of rates but <em>the shape of the curve</em>.</p>
+        <p>A steep curve is good: borrow cheap at the short end, lend dear at the long end. A flat or inverted curve compresses the margin and is bad, which is one reason bank stocks often struggle when the curve inverts — well before any recession arrives. Rising rates in isolation are usually positive for banks, up to the point where borrowers start defaulting, at which point credit losses overwhelm the margin benefit.</p>
+        <h3>Real Estate — Direct and Immediate</h3>
+        <p>Property is bought with debt and valued by capitalizing rental income. Higher rates raise financing costs and simultaneously raise the capitalization rate used to value the income, which pushes property values down. Both effects push the same way and the transmission is fast. Listed property companies typically carry substantial leverage, which amplifies it further.</p>
+        <h3>Utilities — Bond Proxies With Debt</h3>
+        <p>Utilities are hit twice. They carry heavy debt to fund infrastructure, so borrowing costs rise. And they are held largely for their dividends — which means when bond yields rise, a safe bond starts to out-compete the utility's dividend and money rotates out. The business itself may be entirely unaffected while the stock falls. This is the clearest case in the market of a <em>valuation</em> effect rather than a <em>business</em> effect.</p>
+        <table class="fin-table">
+          <caption>How rising rates reach three sectors</caption>
+          <thead><tr><th>Sector</th><th>Primary mechanism</th><th>Direction</th><th>The nuance</th></tr></thead>
+          <tbody><tr><td>Banks</td><td>Net interest margin</td><td>Usually positive</td><td>Depends on curve shape, not rate level; credit losses can reverse it</td></tr><tr><td>Real estate</td><td>Financing cost + cap rate</td><td>Negative</td><td>Fast and leveraged; both effects compound</td></tr><tr><td>Utilities</td><td>Debt cost + dividend competition</td><td>Negative</td><td>Business unaffected; it is a valuation effect</td></tr><tr><td>Insurance</td><td>Investment income on float</td><td>Often positive</td><td>Higher reinvestment yields on the bond portfolio</td></tr><tr><td>Homebuilders</td><td>Buyer affordability</td><td>Negative</td><td>Demand-side, not cost-side</td></tr><tr><td>Pre-profit growth</td><td>Discount rate on long-dated cash</td><td>Very negative</td><td>Pure duration effect</td></tr></tbody>
+        </table>
+        <div class="fin-note">Note that banks and insurers can benefit from the same rate rise that hurts real estate and utilities. 'Rate-sensitive' is not a direction.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Separate the Business Effect From the Valuation Effect</div>
+          <div class="tip-txt">For every rate-sensitive holding, ask two distinct questions: does this change what the company will earn, or only what people will pay for those earnings? A utility whose stock falls on rising yields is experiencing a pure valuation effect — its earnings are unchanged. A homebuilder facing collapsing demand is experiencing a business effect. Those are genuinely different situations with different time horizons for recovery, and conflating them leads to selling the wrong one.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Banks Have a Second, Larger Risk</div>
+          <div class="warn-txt">The net interest margin story is only half of bank exposure. The other half is <strong>credit</strong>: when the economy weakens, borrowers default, and loan losses can dwarf any margin benefit from higher rates. Banks are also exposed to the market value of the bonds they hold — a sharp rate rise creates losses on those portfolios, which under certain conditions becomes a solvency question rather than an earnings one. Rate exposure and credit exposure move on different triggers and can arrive together.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check the current curve shape and write down what it implies for bank margins</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For a listed property company you follow, find its average debt cost and maturity schedule</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare a utility index against the 10-year yield over the last three years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For one rate-sensitive holding, separate the business effect from the valuation effect in writing</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/series/T10Y2Y" target="_blank" rel="noopener">📊 FRED — 10Y minus 2Y Spread</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/release?rid=482" target="_blank" rel="noopener">📊 FRED — FDIC Quarterly Banking Profile (bank margins)</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/MORTGAGE30US" target="_blank" rel="noopener">📊 FRED — 30-Year Mortgage Rate</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">🛢️</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">Commodity-Linked Sectors — Where Input Costs Become the Story</h2>
+          <div class="mod-sub">Producers versus consumers of commodities, and why the same price move creates winners and losers</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Commodity prices are set globally and land on company income statements in one of two places: as revenue, or as cost. <strong>That single distinction determines whether a commodity move is a windfall or a crisis</strong>, and it cuts across conventional sector boundaries.</p>
+        <h3>Producers</h3>
+        <p>Energy companies, miners, and agricultural producers sell the commodity — its price <em>is</em> their revenue. Because their costs are largely fixed in the short run, profits are enormously levered to the price: a modest price rise can multiply earnings, and a fall can eliminate them. This is operating leverage in its most extreme form.</p>
+        <h3>Consumers</h3>
+        <p>Airlines buy fuel. Chemical manufacturers buy oil derivatives. Food producers buy agricultural inputs. Packaging buys aluminum and paper. For these businesses the commodity is a cost, and the critical question is whether they can pass it through to their own customers.</p>
+        <p>That pass-through ability is the whole story, and it is a pricing power question. A company with a strong brand and inelastic demand raises prices and protects its margin. A company in a commoditized industry absorbs the cost and watches its margin compress. <strong>Two companies facing the identical input cost increase can report completely different results</strong>, and the difference is pricing power.</p>
+        <table class="fin-table">
+          <caption>The same oil price rise across industries</caption>
+          <thead><tr><th>Industry</th><th>Commodity role</th><th>Effect</th><th>Deciding factor</th></tr></thead>
+          <tbody><tr><td>Oil &amp; gas producers</td><td>Revenue</td><td>Strongly positive</td><td>Leverage to price; hedging policy</td></tr><tr><td>Oilfield services</td><td>Derived demand</td><td>Positive with a lag</td><td>Follows producer capital spending</td></tr><tr><td>Airlines</td><td>Major cost</td><td>Strongly negative</td><td>Fuel hedges; ability to raise fares</td></tr><tr><td>Chemicals</td><td>Feedstock cost</td><td>Negative</td><td>Pass-through ability</td></tr><tr><td>Trucking &amp; logistics</td><td>Fuel cost</td><td>Negative</td><td>Fuel surcharge clauses in contracts</td></tr><tr><td>Retail</td><td>Indirect</td><td>Negative</td><td>Consumers spend on fuel instead</td></tr><tr><td>Renewables</td><td>Substitute</td><td>Often positive</td><td>Relative economics improve</td></tr></tbody>
+        </table>
+        <div class="fin-note">One commodity move, seven different outcomes. This is why commodity headlines are close to useless without knowing which side of the trade a company sits on.</div>
+        <h3>Hedging Changes the Timing, Not the Direction</h3>
+        <p>Many commodity-exposed companies hedge, which delays and smooths the impact rather than eliminating it. A producer with a large hedge book will not capture a price spike immediately; an airline with fuel hedges is protected for a period and then exposed when they roll off at the new higher price. <strong>Hedging is disclosed in the filings</strong> and is one of the highest-value pieces of information for anyone trading a commodity-linked equity — it tells you when the effect will actually arrive.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Commodity Equities Are Not the Commodity</div>
+          <div class="tip-txt">A commodity producer's stock and the commodity itself frequently diverge, sometimes for a long time. The equity carries company-specific factors the commodity does not: hedges, debt, management decisions, cost inflation on labor and equipment, reserve quality, and the market's willingness to pay a multiple for cyclical earnings. If you want exposure to the commodity, the equity is an imperfect and sometimes badly correlated proxy.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Commodity Cycles Punish Late Entrants Severely</div>
+          <div class="warn-txt">High prices attract investment, which eventually produces new supply, which brings prices back down — often years later, and usually just as the last wave of capacity comes online. This is the classic capital cycle, and it means commodity producer earnings tend to peak exactly when the sector looks most attractive and analyst forecasts are highest. Extrapolating a commodity price trend forward is one of the more reliably expensive errors in investing.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Pick a commodity and list three companies for which it is revenue and three for which it is cost</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up one company's hedging disclosure in its latest annual filing</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare a commodity's price against a producer equity index over three years and note divergences</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For one consumer-side company, assess whether it has the pricing power to pass costs through</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.eia.gov/" target="_blank" rel="noopener">🏛️ U.S. Energy Information Administration</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 SEC EDGAR — Find Hedging Disclosures</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">📊 FRED — Commodity Price Indices</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(224,123,57,.12)">🎡</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Sector Rotation — The Theory and Its Honest Limits</h2>
+          <div class="mod-sub">The classic cycle map, why it is useful, and why it is far harder to trade than it looks</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p><strong>Sector rotation</strong> is the observation that different sectors tend to lead at different points in the economic cycle, and the strategy of shifting allocation accordingly. It is one of the most intuitive ideas in macro investing and one of the hardest to execute, and this module gives you both halves honestly.</p>
+        <h3>The Classic Map</h3>
+        <p>The conventional framework runs roughly as follows. In <strong>early cycle</strong> — recession ending, rates low, credit reopening — rate-sensitive and deeply cyclical sectors lead: financials, consumer discretionary, real estate. In <strong>mid cycle</strong>, with growth established, industrials and technology tend to lead. In <strong>late cycle</strong>, with capacity tight and inflation building, energy and materials do well. In <strong>recession</strong>, defensives outperform relatively: staples, utilities, healthcare.</p>
+        <table class="fin-table">
+          <caption>The sector rotation map</caption>
+          <thead><tr><th>Cycle phase</th><th>Conditions</th><th>Sectors that have tended to lead</th></tr></thead>
+          <tbody><tr><td>Early cycle</td><td>Recovery beginning, rates low, credit easing</td><td>Financials, consumer discretionary, real estate</td></tr><tr><td>Mid cycle</td><td>Growth established, rates normalizing</td><td>Industrials, technology, materials</td></tr><tr><td>Late cycle</td><td>Capacity tight, inflation building, rates high</td><td>Energy, materials, staples beginning to lead</td></tr><tr><td>Recession</td><td>Contraction, rates falling</td><td>Utilities, staples, healthcare — relatively</td></tr></tbody>
+        </table>
+        <div class="fin-note">A widely used heuristic drawn from historical averages. Individual cycles have deviated from it substantially, and it is presented here as a framework for thinking, not a trading system.</div>
+        <h3>Four Honest Problems</h3>
+        <p><strong>You do not know which phase you are in.</strong> Cycle phases are dated in hindsight. Real time gives you ambiguous, conflicting, revised data. Rotating on a phase call is rotating on a guess.</p>
+        <p><strong>Markets move before the phase does.</strong> Equity markets are forward-looking, so by the time economic data confirms early cycle, the early-cycle rotation has largely happened. Rotating on confirmed data is rotating late by construction.</p>
+        <p><strong>The pattern is an average of few observations.</strong> A handful of cycles is a thin statistical base, and each was shaped by its own particular shocks and policy responses. Averages across four or five episodes are not robust.</p>
+        <p><strong>Rotation has costs.</strong> Every switch incurs transaction costs and, in a taxable account, realizes gains. A strategy that is modestly right before costs can be negative after them.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Use It to Understand, Not to Time</div>
+          <div class="tip-txt">The genuinely valuable use of the rotation framework is diagnostic rather than predictive. When you observe energy and materials leading while defensives quietly firm, the market is expressing a late-cycle view — that tells you what is being priced, which tells you what would be a surprise. Reading rotation as market-implied information is far more defensible than trying to front-run it, and it costs nothing in transaction fees.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Relative Performance Is Not Absolute Performance</div>
+          <div class="warn-txt">Every claim in the rotation map is about sectors performing better or worse than each other. In a broad bear market the leading sector can still lose money — it simply loses less. Rotation is a tool for relative allocation within an equity allocation you have already decided to hold. It is not a method for avoiding losses, and treating it as one leads to unpleasant surprises. Nothing in this module is investment advice.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify which cycle phase the current data best supports, and write down your confidence level</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check which sectors have actually led over the last six months</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare what the market is pricing to your own phase read and note the disagreement</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Estimate the transaction cost of a full rotation in your own account before considering one</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.nber.org/research/business-cycle-dating" target="_blank" rel="noopener">🏛️ NBER — Business Cycle Dating</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/getting-started/asset-allocation" target="_blank" rel="noopener">📚 Investor.gov — Asset Allocation</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/series/USREC" target="_blank" rel="noopener">📊 FRED — Recession Indicators</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">⚖️</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">From a Macro View to an Actual Position</h2>
+          <div class="mod-sub">Conviction, sizing, correlation and the discipline of knowing what would prove you wrong</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Having a macro view and acting on one are different skills, and the gap between them is where most macro-informed traders lose money. The core problem: <strong>macro views are low-confidence and slow to resolve</strong>, which means they justify far smaller positions and far longer horizons than they feel like they justify.</p>
+        <h3>Match Position Size to Actual Confidence</h3>
+        <p>A macro view is a probabilistic statement about an ambiguous, revised, lagging picture of a complex system. Honest confidence in one is rarely high. If your assessment is that a slowdown is somewhat more likely than not, the corresponding position is a modest tilt — not a wholesale repositioning of a portfolio. The most common failure is sizing a 55%-confidence view as though it were a 90% one.</p>
+        <h3>Watch Correlation Across Positions</h3>
+        <p>A macro view naturally produces multiple positions expressing the same idea, which concentrates risk while feeling like diversification. Short a cyclical, long a defensive, long bonds, short a rate-sensitive name — that is not four positions. <strong>It is one position in four instruments</strong>, and if the macro call is wrong, all four lose together. Count your positions by underlying bet, not by ticker.</p>
+        <h3>Define the Invalidation Before You Enter</h3>
+        <p>Write down, in advance, what specific observation would tell you the view is wrong. Not a price level — a piece of <em>evidence</em>: three consecutive months of a particular indicator moving the other way, a central bank explicitly shifting its framing, a credit spread breaking a level. Deciding this in advance is the only reliable defense against the natural tendency to reinterpret every new data point as confirming what you already believe.</p>
+        <table class="fin-table">
+          <caption>A pre-position checklist</caption>
+          <thead><tr><th>Question</th><th>Why it matters</th></tr></thead>
+          <tbody><tr><td>What exactly is the view, in one sentence?</td><td>If you can't state it plainly you don't have one</td></tr><tr><td>What is my honest confidence, as a number?</td><td>Position size should scale to this</td></tr><tr><td>What is already priced in?</td><td>You profit from the surprise, not from being correct</td></tr><tr><td>What specific evidence would prove me wrong?</td><td>Defined in advance or it will never be recognized</td></tr><tr><td>Over what horizon should this resolve?</td><td>Macro views take months; sizing must survive that</td></tr><tr><td>How correlated is this with my other positions?</td><td>Count bets, not tickers</td></tr><tr><td>What is the cost if I'm wrong and hold to invalidation?</td><td>The number that actually determines size</td></tr></tbody>
+        </table>
+        <div class="fin-note">Answer all seven in writing before entering. The written record is what lets you evaluate your process later rather than just your outcomes.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Ask What Is Already Priced Before Anything Else</div>
+          <div class="tip-txt">You do not profit from being right. You profit from being right about something the market has not already priced. If you conclude a recession is coming and the yield curve has been inverted for a year, credit spreads have widened and defensives have already outperformed, the market agrees with you — and there is no edge in agreeing. The relevant question is always whether your view differs from the consensus, and by how much. Stage 3's dashboard is how you read what is priced.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Being Early Is Operationally Identical to Being Wrong</div>
+          <div class="warn-txt">Macro views can take years to play out, and the market can move against a correct view for long enough to force you out before it resolves. This is the single most common way macro-informed traders lose: not by misreading the economy, but by holding a correct view in a size or timeframe they could not sustain. Size for the drawdown you will actually have to sit through, not for the outcome you expect. This is educational material and not investment advice — nothing here is a recommendation to take any position.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write out your current macro view in a single sentence with a numeric confidence level</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">List your positions grouped by underlying bet rather than by ticker</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For your largest position, write down the specific evidence that would invalidate the thesis</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check what the bond market has already priced and note whether your view differs from it</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">📚 Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/getting-started/asset-allocation" target="_blank" rel="noopener">📚 Investor.gov — Asset Allocation and Diversification</a>
+          <a class="res-link" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">📊 FRED — Market-Implied Expectations</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">📓</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">The Written Macro Process</h2>
+          <div class="mod-sub">A monthly framework document, a release log, and the review that makes the whole thing compound</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Everything in this course is worth very little without a record. <strong>Memory systematically rewrites what you believed to match what happened</strong> — this is hindsight bias, it is not a character flaw, and it is not something you can defeat by trying harder. The only defense is writing things down before you know the answer.</p>
+        <h3>The Monthly Framework Document</h3>
+        <p>One page, updated monthly, in a document you keep dated versions of. It states: <strong>where you think we are in the cycle</strong> and why, in two sentences; <strong>the growth, inflation and policy picture</strong> as you currently read it; <strong>what the market appears to have priced</strong>, from the dashboard; <strong>where your view differs</strong> from that; and <strong>what would change your mind</strong>.</p>
+        <p>Ten minutes a month. Its entire value is that six months later you can read what you actually believed rather than what you now remember believing.</p>
+        <h3>The Release Log</h3>
+        <p>For every Tier 1 release: consensus, your expected market reaction, the actual number, and what actually happened. Filled in <em>before</em> the release for the first two columns. This is the fastest way to find out whether your framework is working, because it produces a scoreboard on a monthly cadence rather than an annual one.</p>
+        <h3>The Quarterly Review</h3>
+        <p>Once a quarter, read your own framework documents and release log from the previous three months and answer three questions. What did I get right and was it for the reason I thought? What did I get wrong and was the error in the data, the reasoning, or the sizing? What will I do differently, stated specifically enough to check next quarter?</p>
+        <table class="fin-table">
+          <caption>The full process on a calendar</caption>
+          <thead><tr><th>Cadence</th><th>Activity</th><th>Time required</th></tr></thead>
+          <tbody><tr><td>Weekly — start</td><td>Look ahead: Tier 1 releases, write down consensus</td><td>5 minutes</td></tr><tr><td>Weekly — midweek</td><td>Check the macro dashboard; note what changed</td><td>5 minutes</td></tr><tr><td>Weekly — end</td><td>Log actual vs. expected for the week's releases</td><td>5 minutes</td></tr><tr><td>Monthly</td><td>Update the framework document; date and keep the old version</td><td>10 minutes</td></tr><tr><td>Quarterly</td><td>Review the log and framework history; write conclusions</td><td>45 minutes</td></tr><tr><td>Annually</td><td>Assess whether the whole framework is earning its keep</td><td>1–2 hours</td></tr></tbody>
+        </table>
+        <div class="fin-note">Roughly twenty minutes a week plus an hour a quarter. The cadence is chosen to be small enough that it survives busy periods — a process you abandon has no value.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Separate Process Quality From Outcome</div>
+          <div class="tip-txt">A good macro call can lose money and a careless one can make it, because a single outcome contains enormous randomness. If you evaluate yourself on outcomes you will learn the wrong lessons in both directions — reinforcing luck and abandoning sound reasoning after unlucky results. Grade the process: was the reasoning sound given what was knowable at the time, and was the sizing appropriate to the confidence? Over enough repetitions good process shows up in outcomes. Over any single one it does not.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Process You Do Not Follow Is Worse Than None</div>
+          <div class="warn-txt">An elaborate framework abandoned after three weeks provides nothing except the false confidence of having had a system. Build the smallest version you will actually maintain — if that is one paragraph a month and a five-line release log, that genuinely beats an ambitious template you fill in twice. You can always add to a habit that is already holding. You cannot add to one that collapsed.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write the first version of your monthly framework document today, even if it is rough</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set up the release log and fill in the consensus for the next Tier 1 release</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Put the weekly, monthly and quarterly blocks in your calendar as recurring events</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set a reminder ninety days out to run your first quarterly review</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.bls.gov/schedule/news_release/" target="_blank" rel="noopener">📅 BLS Release Calendar</a>
+          <a class="res-link" href="https://www.bea.gov/news/schedule" target="_blank" rel="noopener">📅 BEA Release Schedule</a>
+          <a class="res-link" href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">📅 FOMC Calendar</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">🧰</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Your Dashboard and Toolkit</h2>
+          <div class="mod-sub">The complete series list, the templates, and an honest statement of what this framework can and cannot do</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>This is the assembly point. Everything across the five stages reduces to a small number of series you can watch for free, a calendar you build once, and a written record. <strong>The entire professional macro toolkit for a retail trader costs nothing except the twenty minutes a week to use it.</strong></p>
+        <h3>The Dashboard — Eleven Series</h3>
+        <p>Build this once as a saved dashboard and check it weekly. Each entry answers a specific question, and together they cover growth, inflation, policy and risk appetite.</p>
+        <table class="fin-table">
+          <caption>The complete macro dashboard</caption>
+          <thead><tr><th>Series</th><th>Answers</th><th>Cadence</th></tr></thead>
+          <tbody><tr><td>10Y minus 2Y Treasury spread</td><td>What does the market expect policy to do?</td><td>Daily</td></tr><tr><td>10Y minus 3M Treasury spread</td><td>Same question, stronger historical record</td><td>Daily</td></tr><tr><td>10-year breakeven inflation</td><td>What inflation is priced in?</td><td>Daily</td></tr><tr><td>5y5y forward breakeven</td><td>Are expectations still anchored?</td><td>Daily</td></tr><tr><td>10-year real yield (TIPS)</td><td>Is policy actually tight?</td><td>Daily</td></tr><tr><td>High yield credit spread</td><td>Is credit stress building?</td><td>Daily</td></tr><tr><td>Trade-weighted dollar index</td><td>Are global conditions tightening?</td><td>Daily</td></tr><tr><td>Initial claims, 4-week average</td><td>Is the labor market turning?</td><td>Weekly</td></tr><tr><td>ISM new orders</td><td>Is forward demand building or fading?</td><td>Monthly</td></tr><tr><td>Core PCE inflation</td><td>What is the policy target doing?</td><td>Monthly</td></tr><tr><td>Real disposable income</td><td>Can the consumer keep spending?</td><td>Monthly</td></tr></tbody>
+        </table>
+        <div class="fin-note">All eleven are freely available from FRED and the underlying statistical agencies. No paid data service is required for anything in this course.</div>
+        <h3>Build It Yourself — It Takes Ten Minutes</h3>
+        <p>Deliberately no download here. Open FRED, add those eleven series to a saved dashboard, and set a weekly reminder. Building it yourself takes about ten minutes and it is the step where the series stop being a list and start being something you recognize. A spreadsheet somebody else laid out gets opened twice; the one you assembled gets used.</p>
+        <p>For the release log from Module 7, a plain document with five columns is enough: date, release, consensus, actual, and what you expected the market to do. Write the first three before the print lands. That constraint is the whole value — the format is incidental.</p>
+        <h3>What This Framework Actually Gives You</h3>
+        <p>It is worth being precise about the value, because overclaiming here is how people end up disappointed. <strong>Macro literacy is a context and risk tool, not a timing tool.</strong> It will not tell you what happens next week. Professional macro forecasters, with vastly more resources, have a poor record at short-horizon prediction, and there is no reason to expect a different result from a weekly dashboard.</p>
+        <p>What it does give you is real. You will understand <em>why</em> markets moved rather than being surprised by scheduled events. You will know which risks your positions actually carry — that a portfolio of growth stocks, long bonds and property is one concentrated bet on interest rates, not three diversified ones. You will read financial media critically instead of absorbing it. And you will have a written record that lets you improve, which is the part that compounds.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Habit Is the Product</div>
+          <div class="tip-txt">Nobody becomes macro-literate by finishing a course. It comes from twenty minutes a week for a year — watching the same eleven series, writing down expectations before releases, and reviewing quarterly. By the fourth or fifth month you will start recognizing configurations you have seen before, and that pattern library is the actual asset. Start the log this week while the material is fresh; the framework is worth nothing sitting unused.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Educational Content — Not Financial Advice</div>
+          <div class="warn-txt">Everything in this course is educational material about how economies and markets work. It is not personalized financial advice, not a recommendation to buy or sell any security, and not a prediction about any market. Every framework here describes tendencies drawn from limited historical samples, and every one of them has failed in some past episode. Markets involve real risk of loss. Consider your own circumstances and consult a licensed professional before making financial decisions.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build the eleven-series dashboard and save it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Download the three templates and set up your calendar and log</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your first monthly framework document</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Schedule the weekly twenty-minute blocks and the first quarterly review</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">📊 FRED — Build Your Dashboard</a>
+          <a class="res-link" href="https://www.bls.gov/schedule/news_release/" target="_blank" rel="noopener">📅 BLS Release Calendar</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">📚 Investor.gov — Investing Basics</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = { "stage": "ec5" };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

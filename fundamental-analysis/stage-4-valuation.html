@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "Fundemental Course/stage-4-valuation.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: P/E and PEG, price-to-book and price-to-sales, EV/EBITDA, discounted cash flow, WACC and terminal value, comps and dividends.">
+<meta name="keywords" content="stock valuation, P/E ratio, PEG ratio, price to book, EV/EBITDA, discounted cash flow, DCF model, terminal value, WACC, comparable company analysis, dividend yield">
+<title>Stock Valuation: P/E, EV/EBITDA &amp; DCF Explained | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Stock Valuation: P/E, EV/EBITDA &amp; DCF Explained | Hustlin'">
+<meta property="og:description" content="Free, no account: P/E and PEG, price-to-book and price-to-sales, EV/EBITDA, discounted cash flow, WACC and terminal value, comps and dividends.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/fundamental-analysis/stage-4-valuation.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stock Valuation: P/E, EV/EBITDA &amp; DCF Explained | Hustlin'">
+<meta name="twitter:description" content="Free, no account: P/E and PEG, price-to-book and price-to-sales, EV/EBITDA, discounted cash flow, WACC and terminal value, comps and dividends.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/fundamental-analysis/stage-4-valuation.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Stock Valuation: P/E, EV/EBITDA & DCF Explained",
+      "description": "Free, no account: P/E and PEG, price-to-book and price-to-sales, EV/EBITDA, discounted cash flow, WACC and terminal value, comps and dividends.",
+      "url": "https://hustlin.org/fundamental-analysis/stage-4-valuation.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Fundamental Analysis", "url": "https://hustlin.org/fundamental-analysis.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/fundamental-analysis/stage-4-valuation.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Fundamental Analysis", "item": "https://hustlin.org/fundamental-analysis.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 4: Valuation", "item": "https://hustlin.org/fundamental-analysis/stage-4-valuation.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #2DA02D;
+  --amber-lt: #6EDB72;
+}
+.nav{border-bottom-color:rgba(45,160,45,.45)}
+.hfy-account-btn:hover{border-color:rgba(45,160,45,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(45,160,45,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #1f7a1f,2px 2px 0 #175c17,3px 3px 0 #0f3d0f,4px 4px 0 #082408,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(45,160,45,.55),0 0 50px rgba(45,160,45,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(45,160,45,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(45,160,45,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(45,160,45,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(45,160,45,.14),rgba(110,219,114,.10))}
+.hfy-gate-notice{background:rgba(45,160,45,.1);border-color:rgba(45,160,45,.35)}
+.hfy-gate-card{border-color:rgba(45,160,45,.25)}
+.email-row:focus-within{border-color:rgba(45,160,45,.35);background:rgba(45,160,45,.03);box-shadow:0 0 16px rgba(45,160,45,.1)}
+.stat-highlight{background:rgba(45,160,45,.08);border-color:rgba(45,160,45,.4);box-shadow:0 0 20px rgba(45,160,45,.1)}
+.stat-highlight .stat-lbl{color:rgba(45,160,45,.75)}
+.stat-bar-track{background:rgba(45,160,45,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#1f7a1f,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (FA course has no custom PNG icons) ─ */
+.fa-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(45,160,45,.32);background:rgba(45,160,45,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#c9f2cb;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.fa-pill:hover{border-color:rgba(45,160,45,.7);background:rgba(45,160,45,.14);color:#eafaea}
+.fa-pill .fa-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.fa-pill[aria-current="page"]{border-color:#2DA02D;background:rgba(45,160,45,.2);color:#fff}
+@media(max-width:640px){.fa-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA course) ─ */
+.example{background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#1a8f3c;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Financial tables — explicit hex, cream surface ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#0f1410;border:1px solid rgba(45,160,45,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#d6f5d8;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#6EDB72;margin-bottom:7px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#2DA02D;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#1f7a1f}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="fa4">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 4: Valuation</h1>
+        <p>Everything so far was reading. This is where you produce a number. Eight modules on the multiples, the models, and — more importantly — the assumptions underneath them, because that is where every valuation actually lives or dies.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('fa4');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Fundamental Analysis stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../fundamental-analysis.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Fundamental Analysis: all 5 stages, free</a>
+      <a href="stage-1-foundations.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. Foundations</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-income-statement.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">2. The Income Statement</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-3-balance-sheet-cash-flow.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">3. Balance Sheet &amp; Cash Flow</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">4. Valuation</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-moats-management-process.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. Moats, Management &amp; Process</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 4 complete</strong>You can put a defensible range on what a business is worth. Stage 5 is about whether it deserves to keep earning it.</div>
+      <a class="scb-next" href="stage-5-moats-management-process.html">Start Stage 5: Moats, Management &amp; Process →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">🎯</span><span class="cs-txt">What Valuation Is Trying to Answer</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🔢</span><span class="cs-txt">P/E, Forward P/E, and PEG</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">📕</span><span class="cs-txt">Price-to-Book and Price-to-Sales</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">🏢</span><span class="cs-txt">Enterprise Value and EV/EBITDA</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🧮</span><span class="cs-txt">Discounted Cash Flow — Mechanics</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🎚️</span><span class="cs-txt">Discount Rates and Terminal Value</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">🧩</span><span class="cs-txt">Comparable Company Analysis</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">💰</span><span class="cs-txt">Dividends, Yield, and Total Return</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(45,160,45,.12)">🎯</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">What Valuation Is Actually Trying to Answer</h2>
+          <div class="mod-sub">Absolute vs. relative approaches, why a range beats a point estimate, and what a multiple really is</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Every valuation method in existence is a way of answering one question: <strong>what is a claim on this business's future cash worth today?</strong> The methods differ in how directly they attack it.</p>
+        <p><strong>Absolute valuation</strong> — principally discounted cash flow — attacks it head-on: forecast the cash, discount it back to today, sum it up. It is intellectually honest and extremely sensitive to assumptions. <strong>Relative valuation</strong> sidesteps the forecast by comparing the company to similar businesses: if comparable companies trade at 14 times earnings and this one trades at 9, why? It is faster and it inherits whatever mispricing exists across the whole comparison set.</p>
+        <p>Serious analysis uses both. The multiple gives you a market-anchored sanity check; the discounted model forces you to state explicitly what you believe about the future. When they disagree sharply, that disagreement is the most interesting output of the whole exercise.</p>
+        <h3>A Multiple Is a Compressed Assumption Set</h3>
+        <p>It is worth being clear about what a valuation multiple actually is. A price-to-earnings ratio of 20 is not an arbitrary label — it is the market's collapsed judgment about growth, risk, capital intensity, and durability, expressed as a single number. When you say a stock is &ldquo;cheap at 11 times,&rdquo; you are implicitly disagreeing with the market's view on at least one of those four things. Being able to name which one is the difference between analysis and pattern-matching.</p>
+        <h3>Produce a Range, Not a Number</h3>
+        <p>A valuation that outputs &ldquo;$67.43&rdquo; conveys a precision that does not exist. The honest output is a range built from a downside, base, and upside case, each with stated assumptions. That range then supports an actual decision: if the price sits below your downside case, the opportunity is interesting; if it sits above your upside case, it is not; if it sits in the middle, the honest answer is that you have no edge here.</p>
+        <table class="fin-table">
+          <caption>Which approach fits which situation</caption>
+          <thead><tr><th>Method</th><th>Works well when</th><th>Struggles when</th></tr></thead>
+          <tbody><tr><td>Discounted cash flow</td><td>Cash flows are stable and forecastable</td><td>The business is early-stage or highly cyclical</td></tr><tr><td>P/E and PEG</td><td>Earnings are positive and reasonably stable</td><td>Earnings are negative, volatile, or heavily adjusted</td></tr><tr><td>EV/EBITDA</td><td>Comparing across different capital structures</td><td>Capital intensity differs a lot between comparables</td></tr><tr><td>Price-to-book</td><td>Assets are financial and marked near fair value</td><td>The business is asset-light and brand-driven</td></tr><tr><td>Price-to-sales</td><td>The company is pre-profit but growing</td><td>Margins are unknowable or the model is unproven</td></tr><tr><td>Dividend discount</td><td>Payouts are stable and long-established</td><td>The company pays little or nothing</td></tr></tbody>
+        </table>
+        <div class="tip">
+          <div class="tip-lbl">💡 Write the Assumptions Before the Answer</div>
+          <div class="tip-txt">Before you build anything, write down in plain sentences what you believe: how fast revenue grows and for how long, where margins settle, how much capital the growth requires, and how confident you are in each. The model is just arithmetic applied to those sentences. If you cannot write the sentences, the model will simply hide the fact that you do not have a view.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Precision Is Not Accuracy</div>
+          <div class="warn-txt">A spreadsheet will happily return a value to the cent from inputs that are educated guesses. That precision is entirely false, and it is psychologically dangerous — a specific number feels more authoritative than it has any right to. Present your valuation as a range and state the two or three assumptions that drive most of it.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write down, in three plain sentences, what you believe about one company's next five years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify which valuation method best fits that company's business model and say why</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Note what the market's current multiple implies about growth expectations</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Decide in advance what price would make the stock clearly attractive and clearly unattractive</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Valuation Data and Tools</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/v/valuation.asp" target="_blank" rel="noopener">📚 Investopedia: Valuation</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">🔢</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">P/E, Forward P/E, and the PEG Ratio</h2>
+          <div class="mod-sub">The most used and most misused multiple in investing, and what actually justifies a high one</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The <strong>price-to-earnings ratio</strong> divides the share price by earnings per share. Read literally, it is the price of one dollar of annual earnings. A P/E of 18 means you are paying $18 for each $1 of current annual profit.</p>
+        <div class="formula"><span class="f-lbl">P/E and PEG</span>P/E          =  Share Price  ÷  Diluted EPS<br>Forward P/E  =  Share Price  ÷  Estimated Next-Year EPS<br>Earnings Yield  =  EPS  ÷  Share Price&nbsp;&nbsp;<em>(the inverse — comparable to a bond yield)</em><br><br>PEG  =  P/E  ÷  Expected Annual Earnings Growth Rate (%)</div>
+        <p><strong>Trailing P/E</strong> uses the last twelve months of actual reported earnings — real but backward-looking. <strong>Forward P/E</strong> uses estimated future earnings, which is more relevant and depends entirely on whose estimate you use and whether it turns out to be right. Analyst estimates are frequently too optimistic, particularly further out. Know which version you are looking at, because they can differ dramatically.</p>
+        <h3>What Justifies a High P/E</h3>
+        <p>A high multiple is not automatically expensive and a low one is not automatically cheap. Four things legitimately justify paying more per dollar of current earnings: <strong>growth</strong> (earnings will be much larger later), <strong>durability</strong> (the earnings will still be there in fifteen years), <strong>low capital intensity</strong> (growth doesn't require much reinvestment, so more of the profit is actually available), and <strong>low risk</strong> (the range of outcomes is narrow).</p>
+        <p>The corollary is that a low P/E is only an opportunity when the market has mispriced one of those four. Very often it hasn't — the company really is shrinking, or capital intensive, or facing an existential threat. Persistently cheap companies usually have a reason, and identifying whether the reason is valid <em>is</em> the analysis.</p>
+        <h3>PEG and Its Limits</h3>
+        <p>The PEG ratio divides P/E by the expected growth rate to compare companies growing at different speeds. A common rule of thumb treats a PEG near 1.0 as reasonable. Treat that rule with real skepticism: it is arbitrary, it ignores risk and capital intensity entirely, and it relies on a growth estimate that is itself a forecast. PEG is a rough screening tool, not a valuation.</p>
+        <table class="fin-table">
+          <caption>P/E in context — the multiple alone decides nothing</caption>
+          <thead><tr><th></th><th class="num">Company A</th><th class="num">Company B</th><th class="num">Company C</th></tr></thead>
+          <tbody><tr><td>P/E</td><td class="num">9×</td><td class="num">22×</td><td class="num">45×</td></tr><tr><td>Earnings growth (5-yr)</td><td class="num">&minus;3%/yr</td><td class="num">11%/yr</td><td class="num">34%/yr</td></tr><tr><td>FCF conversion</td><td class="num">0.55</td><td class="num">1.05</td><td class="num">0.90</td></tr><tr><td>Return on invested capital</td><td class="num">6%</td><td class="num">19%</td><td class="num">26%</td></tr><tr><td>Revenue durability</td><td class="num">Declining category</td><td class="num">Stable, contracted</td><td class="num">Rapid but unproven</td></tr><tr class="tot"><td>Honest read</td><td class="num">Cheap for a reason</td><td class="num">Reasonably priced</td><td class="num">Priced for execution</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Company A has the lowest multiple and is arguably the worst investment of the three. Company C is the most expensive and may well be justified — but leaves no room for disappointment.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Compare a Company's P/E to Its Own History First</div>
+          <div class="tip-txt">Cross-company multiple comparisons are noisy because business models differ. A company's multiple against its own five- or ten-year range is a much cleaner signal. Trading at 12× against a historical range of 15&ndash;25× raises a specific and answerable question: what changed? Sometimes the answer is nothing and the market overreacted. Sometimes the answer is that the business genuinely deteriorated and the old range no longer applies.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ P/E Breaks Completely at Low or Negative Earnings</div>
+          <div class="warn-txt">When earnings approach zero the ratio explodes toward infinity; when they turn negative it becomes meaningless. Cyclical companies produce the most confusing case of all: at the peak of a cycle, earnings are inflated and the P/E looks deceptively low right before earnings collapse. For cyclicals, a normalized multiple using average earnings across a full cycle is far more informative than the current-year figure.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate trailing and forward P/E for one company and note the difference</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart that company's P/E against its own ten-year range</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For a low-P/E company you find, write down the specific reason the market is discounting it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For a cyclical company, calculate P/E on average earnings across the last full cycle</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/p/price-earningsratio.asp" target="_blank" rel="noopener">📚 Investopedia: P/E Ratio</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Multiples by Industry</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">📕</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Price-to-Book, Price-to-Sales, and When Each Applies</h2>
+          <div class="mod-sub">Two multiples with narrow but genuine uses — and wide scope for misuse</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>P/E is not always usable. When earnings are negative, volatile, or not yet the point of the business, analysts fall back on multiples anchored to the balance sheet or the top line. Both have legitimate applications and both are frequently applied where they do not belong.</p>
+        <h3>Price-to-Book</h3>
+        <div class="formula"><span class="f-lbl">Price-to-Book</span>P/B  =  Market Capitalization  ÷  Shareholders' Equity<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=  Share Price  ÷  Book Value per Share<br><br>Tangible P/B  =  Market Cap  ÷  (Equity  &minus;  Goodwill  &minus;  Other Intangibles)</div>
+        <p>P/B compares market value to accounting net worth. It works genuinely well for <strong>banks, insurers and other financial institutions</strong>, because their assets are largely financial instruments carried at or near fair value — book value there is a reasonable approximation of liquidation value. It also has some use for asset-heavy industrials and real-estate-linked businesses.</p>
+        <p>It works badly for asset-light businesses. A software company, a consulting firm, or a consumer brand holds most of its value in things that never appear on the balance sheet: code written and expensed, brand built through expensed marketing, relationships held by employees. A P/B of 15 for such a business is not a signal of overvaluation — it is a signal that the metric does not apply.</p>
+        <p>The related measure <strong>return on equity</strong> is what justifies a P/B. A bank earning 18% on equity should trade at a higher multiple of book than one earning 7%, and the relationship between the two is one of the more reliable frameworks in financial-sector analysis.</p>
+        <h3>Price-to-Sales</h3>
+        <div class="formula"><span class="f-lbl">Price-to-Sales</span>P/S  =  Market Capitalization  ÷  Annual Revenue<br>EV/Sales  =  Enterprise Value  ÷  Annual Revenue&nbsp;&nbsp;<em>(preferred — accounts for debt)</em></div>
+        <p>P/S is used when a company has revenue but not yet meaningful profit. Its virtue is that revenue is harder to manipulate than earnings and always positive. Its fatal weakness is that <strong>it ignores whether the revenue can ever be profitable</strong>. A dollar of revenue at an 85% gross margin software company and a dollar at a 4% gross margin distributor are not remotely the same asset, yet P/S treats them identically.</p>
+        <table class="fin-table">
+          <caption>Where each multiple earns its keep</caption>
+          <thead><tr><th>Multiple</th><th>Fits</th><th>Fails</th></tr></thead>
+          <tbody><tr><td>Price-to-book</td><td>Banks, insurers, asset-heavy industrials</td><td>Software, brands, services — value is off-balance-sheet</td></tr><tr><td>Tangible P/B</td><td>Acquisition-heavy companies where goodwill distorts</td><td>Same asset-light limitation</td></tr><tr><td>Price-to-sales</td><td>Pre-profit companies with a credible margin path</td><td>Anywhere earnings exist and are usable</td></tr><tr><td>EV/Sales</td><td>Cross-company comparison at different debt levels</td><td>Same — margin structure still ignored</td></tr></tbody>
+        </table>
+        <div class="tip">
+          <div class="tip-lbl">💡 If You Use P/S, State the Margin You're Assuming</div>
+          <div class="tip-txt">P/S only becomes an argument when you attach a margin assumption to it. &ldquo;This trades at 4× sales, and at a mature 20% operating margin that implies 20× operating income&rdquo; is analysis. &ldquo;This trades at 4× sales, which is cheap for the sector&rdquo; is not — it is a comparison to other companies whose margin paths are equally unproven.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Low P/B Is Often Correct, Not Cheap</div>
+          <div class="warn-txt">Companies trading below book value are frequently trading there because the market believes the book value is overstated — assets that will be impaired, or a business earning returns below its cost of capital, where each additional year of operation destroys value. A bank at 0.5× book during a credit crisis is not obviously a bargain; the market may simply be pricing losses that have not yet been recognized on the balance sheet.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate P/B and tangible P/B for one financial company and one software company; note which is meaningful</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Chart return on equity against price-to-book for three banks and see whether the relationship holds</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For a pre-profit company, calculate P/S and state the mature margin you'd need to justify the price</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Find one company trading below book value and determine why the market is discounting it</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/p/price-to-bookratio.asp" target="_blank" rel="noopener">📚 Investopedia: Price-to-Book Ratio</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Data by Industry</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read" target="_blank" rel="noopener">📄 Investor.gov: How to Read a 10-K/10-Q</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.1)">🏢</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">EV/EBITDA and Why Enterprise Value Exists</h2>
+          <div class="mod-sub">Valuing the whole business rather than just the equity slice, and comparing across capital structures</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Market capitalization values the equity. But equity holders are only one set of claimants — lenders have a claim too, and if you were buying the entire company you would have to settle both. <strong>Enterprise value</strong> is the value of the whole business, independent of how it happens to be financed.</p>
+        <div class="formula"><span class="f-lbl">Enterprise Value</span>Enterprise Value  =  Market Capitalization<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+  Total Debt<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+  Preferred Stock  +  Minority Interest<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&minus;  Cash &amp; Equivalents</div>
+        <p>Cash is subtracted because if you bought the company you would acquire its cash — it offsets part of the purchase price. Debt is added because you would assume the obligation. The intuition: enterprise value is what it would actually cost to own the operating business outright and free of debt.</p>
+        <h3>Why This Matters for Comparison</h3>
+        <p>P/E is contaminated by capital structure. A company that borrows heavily pays more interest, reports lower net income, and shows a higher P/E — even if its operations are identical to a debt-free peer. EV/EBITDA removes that distortion by putting a capital-structure-neutral value over a capital-structure-neutral earnings measure.</p>
+        <div class="formula"><span class="f-lbl">The Enterprise Multiples</span>EV / EBITDA&nbsp;&nbsp;<em>most common; ignores capital intensity</em><br>EV / EBIT&nbsp;&nbsp;&nbsp;&nbsp;<em>better when depreciation differs materially</em><br>EV / FCF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>strictest; captures actual cash after capex</em></div>
+        <table class="fin-table">
+          <caption>Same operations, different financing — and what each multiple says</caption>
+          <thead><tr><th></th><th class="num">No-debt Co.</th><th class="num">Levered Co.</th></tr></thead>
+          <tbody><tr><td>Operating income (EBIT)</td><td class="num">$100M</td><td class="num">$100M</td></tr><tr><td>Interest expense</td><td class="num">$0</td><td class="num">($35M)</td></tr><tr><td>Net income (at 21% tax)</td><td class="num">$79M</td><td class="num">$51M</td></tr><tr><td>Market capitalization</td><td class="num">$1,200M</td><td class="num">$700M</td></tr><tr><td>Total debt</td><td class="num">$0</td><td class="num">$500M</td></tr><tr><td>Cash</td><td class="num">$100M</td><td class="num">$50M</td></tr><tr class="tot"><td>Enterprise value</td><td class="num">$1,100M</td><td class="num">$1,150M</td></tr><tr><td>P/E</td><td class="num">15.2×</td><td class="num">13.7×</td></tr><tr class="tot"><td>EV / EBIT</td><td class="num">11.0×</td><td class="num">11.5×</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. P/E suggests the levered company is 10% cheaper. EV/EBIT — which is what you'd actually pay to own the operating business — shows they are priced within a few percent of each other. The P/E gap was capital structure, not value.</div>
+        <h3>Where EV/EBITDA Misleads</h3>
+        <p>EBITDA excludes depreciation, which means it treats a business that must constantly replace expensive equipment as equivalent to one that needs almost no capital. It is not. Comparing a capital-intensive manufacturer to an asset-light software business on EV/EBITDA will systematically flatter the manufacturer. When capital intensity differs between the companies you are comparing, use EV/EBIT or EV/FCF instead.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Use the Most Recent Balance Sheet for the EV Components</div>
+          <div class="tip-txt">Market capitalization updates every second; debt and cash update only when the company files. Always pull debt and cash from the latest 10-Q or 10-K rather than a stale annual figure — for a company that has recently made a large acquisition or repaid debt, using year-old figures can throw enterprise value off substantially.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Forget Minority Interest and Preferred Stock</div>
+          <div class="warn-txt">If a company consolidates a subsidiary it does not fully own, its income statement includes 100% of that subsidiary's EBITDA while its market cap reflects only the portion it owns. Adding minority interest to enterprise value corrects the mismatch. Preferred stock works the same way — it is a claim ahead of common equity. Skipping either understates enterprise value and makes the company look cheaper than it is.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate enterprise value for one company using its most recent balance sheet</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compute EV/EBITDA, EV/EBIT, and EV/FCF for that company and note how they differ</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare a capital-intensive and an asset-light company on both EV/EBITDA and EV/FCF</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether the company has minority interest or preferred stock to include</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/e/enterprisevalue.asp" target="_blank" rel="noopener">📚 Investopedia: Enterprise Value</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Enterprise Multiples by Sector</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.1)">🧮</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Discounted Cash Flow — The Mechanics</h2>
+          <div class="mod-sub">Time value of money, projecting free cash flow, and building the model step by step</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A discounted cash flow model is the most direct expression of what a business is worth. It rests on one idea: <strong>a dollar received in the future is worth less than a dollar today</strong>, because today's dollar can be invested, and because a future dollar might not arrive at all. So you forecast the cash a business will produce, shrink each future year's figure to account for time and risk, and add them up.</p>
+        <div class="formula"><span class="f-lbl">Present Value</span>PV  =  Future Cash Flow  ÷  (1 + r)<sup>n</sup><br><br><em>r = discount rate&nbsp;&nbsp;·&nbsp;&nbsp;n = number of years out</em><br><br>Enterprise Value  =  Σ  [ FCF<sub>n</sub> ÷ (1 + r)<sup>n</sup> ]  +  PV of Terminal Value</div>
+        <h3>The Five Steps</h3>
+        <p><strong>1. Project free cash flow</strong> for an explicit forecast period, usually five to ten years. Build it from revenue growth, operating margin, taxes, capital expenditures and working capital changes — not by picking a growth rate for the cash flow line directly. Building it from the drivers is what forces you to be honest.</p>
+        <p><strong>2. Choose a discount rate.</strong> For an enterprise-level model this is the weighted average cost of capital. Module 6 covers this in detail; it is the single most consequential assumption in the model.</p>
+        <p><strong>3. Calculate a terminal value</strong> capturing everything beyond the forecast period. Also Module 6, and also enormously consequential.</p>
+        <p><strong>4. Discount everything to the present</strong> — each forecast year's cash flow and the terminal value — and sum them. That gives enterprise value.</p>
+        <p><strong>5. Bridge to per-share equity value:</strong> subtract net debt, subtract preferred and minority interest, divide by diluted shares outstanding.</p>
+        <div class="formula"><span class="f-lbl">From Enterprise Value to Value per Share</span>Equity Value  =  Enterprise Value  &minus;  Total Debt  +  Cash  &minus;  Preferred  &minus;  Minority Interest<br>Value per Share  =  Equity Value  ÷  Diluted Shares Outstanding</div>
+        <div class="example">
+          <div class="example-lbl">🧮 A Compressed Five-Year DCF</div>
+          <div class="example-txt">A company generates <strong>$100M</strong> of free cash flow today. You assume 8% annual growth for five years, a <strong>9%</strong> discount rate, and a terminal value at <strong>12×</strong> year-five free cash flow.</div>
+        </div>
+        <table class="fin-table">
+          <caption>Discounting the forecast</caption>
+          <thead><tr><th>Year</th><th class="num">Free cash flow</th><th class="num">Discount factor @9%</th><th class="num">Present value</th></tr></thead>
+          <tbody><tr><td>1</td><td class="num">$108.0M</td><td class="num">0.917</td><td class="num">$99.1M</td></tr><tr><td>2</td><td class="num">$116.6M</td><td class="num">0.842</td><td class="num">$98.2M</td></tr><tr><td>3</td><td class="num">$126.0M</td><td class="num">0.772</td><td class="num">$97.3M</td></tr><tr><td>4</td><td class="num">$136.0M</td><td class="num">0.708</td><td class="num">$96.3M</td></tr><tr><td>5</td><td class="num">$146.9M</td><td class="num">0.650</td><td class="num">$95.5M</td></tr><tr><td>Terminal value (12 × $146.9M)</td><td class="num">$1,763.0M</td><td class="num">0.650</td><td class="num">$1,145.9M</td></tr><tr class="tot"><td>Enterprise value</td><td class="num"></td><td class="num"></td><td class="num">!$1,632.3M</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative arithmetic only. Note that the terminal value contributes roughly 70% of the total — which is typical, and is precisely why Module 6 exists.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Build It From Drivers, Not From a Cash Flow Growth Rate</div>
+          <div class="tip-txt">Projecting &ldquo;free cash flow grows 8% a year&rdquo; hides every assumption inside one number. Projecting revenue, margin, tax, capex and working capital separately forces you to confront whether the margin you assumed is achievable and whether the growth requires capital you have not accounted for. It takes longer and it is the whole value of doing the exercise.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A DCF Is Extremely Sensitive to Small Input Changes</div>
+          <div class="warn-txt">Move the discount rate by one percentage point or the terminal growth rate by half a point and the output can shift 20&ndash;40%. This sensitivity is not a bug to be hidden — it is honest information about how uncertain the answer really is. Always run a sensitivity table across a range of discount rates and terminal assumptions, and present the resulting range rather than a single figure.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a five-year free cash flow projection from revenue, margin, tax, capex, and working capital</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Discount those cash flows at three different rates and note how much the answer moves</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Bridge from enterprise value to equity value per share for one company</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate what percentage of your total value comes from the terminal value</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/d/dcf.asp" target="_blank" rel="noopener">📚 Investopedia: Discounted Cash Flow</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Valuation Spreadsheets</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(6,182,212,.1)">🎚️</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Discount Rates, WACC, and Terminal Value</h2>
+          <div class="mod-sub">The two assumptions that drive most of a DCF's output, and how to set them without fooling yourself</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Most of the disagreement between two analysts' valuations of the same company traces back to two inputs. Get honest about these and the rest of the model largely takes care of itself.</p>
+        <h3>The Discount Rate</h3>
+        <p>The discount rate represents the return you require given the risk. Higher risk means a higher required return, which discounts future cash more heavily and produces a lower value. For an enterprise-level DCF the standard choice is the <strong>weighted average cost of capital</strong> — the blended cost of the company's debt and equity funding, weighted by how much of each it uses.</p>
+        <div class="formula"><span class="f-lbl">Weighted Average Cost of Capital</span>WACC  =  ( E/V × Re )  +  ( D/V × Rd × (1 &minus; Tax Rate) )<br><br><em>E = market value of equity&nbsp;·&nbsp;D = market value of debt&nbsp;·&nbsp;V = E + D</em><br><em>Re = cost of equity&nbsp;·&nbsp;Rd = cost of debt</em><br><br>Cost of Equity (CAPM)  =  Risk-Free Rate  +  Beta × Equity Risk Premium</div>
+        <p>Debt is multiplied by one minus the tax rate because interest is generally tax deductible, which makes debt cheaper than its stated rate. The cost of equity is usually estimated with the capital asset pricing model: a risk-free rate (typically a long-dated government bond yield), plus the stock's sensitivity to market movements (beta), times the premium investors demand for holding equities over bonds.</p>
+        <p>Be honest that beta is a backward-looking measure of price volatility, not a measure of business risk, and that the equity risk premium is estimated rather than observed. Many practitioners skip the machinery entirely and simply choose a required return that reflects the risk as they judge it — 8% for a very stable business, 12&ndash;15% for a speculative one. That is defensible, provided you state it.</p>
+        <h3>Terminal Value</h3>
+        <p>The forecast period ends but the business does not. Terminal value captures everything after it, and it typically accounts for 60&ndash;80% of the total valuation — which means this single assumption often matters more than every explicit forecast year combined.</p>
+        <div class="formula"><span class="f-lbl">Two Approaches to Terminal Value</span><strong>Perpetuity growth:</strong><br>TV  =  FCF<sub>final year</sub> × (1 + g)  ÷  (r &minus; g)<br><br><strong>Exit multiple:</strong><br>TV  =  Final-Year EBITDA (or FCF)  ×  a Justifiable Multiple<br><br><em>Then discount TV back to today: TV ÷ (1 + r)<sup>n</sup></em></div>
+        <p>For the perpetuity method, the growth rate <em>g</em> must be modest — no company can outgrow the economy forever, so a rate at or below long-run nominal GDP growth is the sensible ceiling. Setting g anywhere near r causes the denominator to collapse and the value to explode toward infinity, which is a mathematical artifact rather than a discovery. Where the discount rate itself comes from is the bond market, which is <a href="/economics.html">Economics for Traders</a>.</p>
+        <table class="fin-table">
+          <caption>Sensitivity — the honest output of any DCF</caption>
+          <thead><tr><th>Value per share</th><th class="num">WACC 8%</th><th class="num">WACC 9%</th><th class="num">WACC 10%</th><th class="num">WACC 11%</th></tr></thead>
+          <tbody><tr><td>Terminal growth 1.5%</td><td class="num">$76</td><td class="num">$64</td><td class="num">$55</td><td class="num">$48</td></tr><tr><td>Terminal growth 2.0%</td><td class="num">$84</td><td class="num">$69</td><td class="num">$59</td><td class="num">$51</td></tr><tr><td>Terminal growth 2.5%</td><td class="num">$94</td><td class="num">$76</td><td class="num">$63</td><td class="num">$54</td></tr><tr><td>Terminal growth 3.0%</td><td class="num">$108</td><td class="num">$84</td><td class="num">$69</td><td class="num">$58</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. Across a plausible range of two assumptions the value spans $48 to $108 — more than double. This table, not a single number, is the honest output of a DCF.</div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Sanity-Check Terminal Value Against a Multiple</div>
+          <div class="tip-txt">Whatever perpetuity growth rate you use, convert the resulting terminal value into an implied exit multiple and ask whether that multiple is plausible for a mature business in this industry. If your assumptions imply the company will still trade at 30× EBITDA in year ten, the assumptions are wrong. This cross-check catches more modeling errors than any other single habit.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Don't Reverse-Engineer the Answer You Wanted</div>
+          <div class="warn-txt">The most common failure in DCF work is not arithmetic — it is adjusting the discount rate or terminal growth until the output supports a conclusion already reached. It is easy to do, it feels like refining assumptions, and it converts the model from an analytical tool into an elaborate justification. Set your assumptions first, write them down, and then let the model tell you something you did not already believe.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate WACC for one company using its actual debt, equity, and interest cost</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a sensitivity table across four discount rates and four terminal growth rates</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Convert your terminal value into an implied exit multiple and judge whether it's plausible</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look up the current long-dated Treasury yield to use as your risk-free rate</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">🏛️ U.S. Treasury — Daily Yield Curve Rates</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Cost of Capital by Industry</a>
+          <a class="res-link" href="https://www.investopedia.com/terms/w/wacc.asp" target="_blank" rel="noopener">📚 Investopedia: WACC</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(16,185,129,.1)">🧩</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Relative Valuation — Comps and Precedent Transactions</h2>
+          <div class="mod-sub">Choosing a real peer set, normalizing for differences, and reading what the spread is telling you</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Comparable company analysis values a business by reference to what the market pays for similar ones. It is fast, it is market-anchored, and it is the most common valuation method in professional practice — partly because it is defensible in a room and partly because it requires far fewer explicit forecasts.</p>
+        <h3>Choosing the Peer Set Is Most of the Work</h3>
+        <p>The quality of a comps analysis is determined almost entirely by whether the peers are genuinely comparable. Sharing an industry label is not enough. The characteristics that actually matter are <strong>business model</strong> (how revenue is earned), <strong>growth rate</strong>, <strong>margin structure</strong>, <strong>capital intensity</strong>, and <strong>scale</strong>. A company growing 30% at a 25% margin has no business being compared to one growing 4% at a 9% margin, whatever sector code they share.</p>
+        <p>Five to eight well-chosen peers beats twenty loosely related ones. And a peer set that is too small has its own failure mode: if two of your five comps are themselves mispriced, your conclusion inherits that mispricing directly.</p>
+        <h3>Reading the Table</h3>
+        <p>Use the median rather than the mean — a single outlier can drag an average badly. Then the interesting work begins: your company will sit above or below the median on each multiple, and the question is always <em>why</em>. A discount is only an opportunity if the reason for it is invalid. A discount justified by slower growth, worse margins, higher leverage, or greater customer concentration is not a discount at all — it is correct pricing.</p>
+        <table class="fin-table">
+          <caption>A comparable company table</caption>
+          <thead><tr><th>Company</th><th class="num">Revenue growth</th><th class="num">Operating margin</th><th class="num">EV/EBITDA</th><th class="num">P/E</th><th class="num">FCF margin</th></tr></thead>
+          <tbody><tr><td>Peer 1</td><td class="num">9%</td><td class="num">21%</td><td class="num">13.1×</td><td class="num">19.4×</td><td class="num">16%</td></tr><tr><td>Peer 2</td><td class="num">12%</td><td class="num">24%</td><td class="num">15.8×</td><td class="num">23.0×</td><td class="num">19%</td></tr><tr><td>Peer 3</td><td class="num">7%</td><td class="num">19%</td><td class="num">11.2×</td><td class="num">17.1×</td><td class="num">14%</td></tr><tr><td>Peer 4</td><td class="num">14%</td><td class="num">26%</td><td class="num">17.4×</td><td class="num">26.2×</td><td class="num">21%</td></tr><tr><td>Peer 5</td><td class="num">8%</td><td class="num">20%</td><td class="num">12.0×</td><td class="num">18.3×</td><td class="num">15%</td></tr><tr class="tot"><td>Median</td><td class="num">!9%</td><td class="num">!21%</td><td class="num">!13.1×</td><td class="num">!19.4×</td><td class="num">!16%</td></tr><tr><td>Target company</td><td class="num">11%</td><td class="num">23%</td><td class="num">10.4×</td><td class="num">15.2×</td><td class="num">18%</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. The target grows faster and earns better margins than the median yet trades at a 21% discount on EV/EBITDA. That gap is the beginning of a thesis — but only after you establish why it exists. Check leverage, customer concentration, litigation, governance, and index membership before concluding the market is simply wrong.</div>
+        <h3>Precedent Transactions</h3>
+        <p>The same logic applied to acquisitions: what multiples were paid when similar companies were actually bought? Transaction multiples typically run above trading multiples because acquirers pay a control premium — the ability to direct the business is worth something. Deal terms are disclosed in merger filings and 8-Ks.</p>
+        <p>Precedent transactions are useful for establishing a floor in a company that might plausibly be acquired, but they carry a timing problem: deals done in a very different interest-rate or credit environment reflect that environment, not today's.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Let the Peer Set Argue With Your DCF</div>
+          <div class="tip-txt">When a discounted model and a comps analysis produce very different answers, resist the urge to pick the one you prefer. The gap is information. Either your DCF assumptions are out of line with what the market believes about the whole sector, or the sector is being repriced and your comps are stale. Working out which is happening is more valuable than either number.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Comps Inherit the Market's Mood Wholesale</div>
+          <div class="warn-txt">If an entire sector is overvalued, a comps analysis will conclude that a stock is fairly priced at an unsustainable multiple, because everything it is being measured against is equally stretched. Relative valuation tells you whether something is cheap <em>relative to peers</em>. It cannot tell you whether the peer group itself is reasonably priced. That is what absolute methods are for, and it is why you should never rely on comps alone.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Build a comps table of five to eight genuine peers with matched business models</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Use the median rather than the mean and note where your company sits on each multiple</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">For every multiple where your company trades at a discount, write down the possible reason</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare your comps conclusion to your DCF conclusion and explain any large gap</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/c/comparable-company-analysis-cca.asp" target="_blank" rel="noopener">📚 Investopedia: Comparable Company Analysis</a>
+          <a class="res-link" href="https://pages.stern.nyu.edu/~adamodar/" target="_blank" rel="noopener">📊 Damodaran — Industry Multiples</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(99,102,241,.1)">💰</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Dividends, Payout, and Total Shareholder Return</h2>
+          <div class="mod-sub">What a dividend actually signals, when a high yield is a warning, and how to assess sustainability</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A dividend is a distribution of profit to shareholders. Because dividends are paid in cash and cutting one is publicly embarrassing, a long record of maintained and rising dividends is one of the more credible signals a company can send about the durability of its cash generation.</p>
+        <div class="formula"><span class="f-lbl">Dividend Metrics</span>Dividend Yield  =  Annual Dividend per Share  ÷  Share Price  ×  100<br>Payout Ratio    =  Dividends per Share  ÷  Earnings per Share  ×  100<br>FCF Payout      =  Total Dividends Paid  ÷  Free Cash Flow  ×  100&nbsp;&nbsp;<em>(the better test)</em><br><br>Total Shareholder Return  =  Price Appreciation  +  Dividends Received</div>
+        <h3>Assessing Sustainability</h3>
+        <p>The payout ratio measured against earnings is the conventional check, but the more reliable one is <strong>dividends as a percentage of free cash flow</strong>, because dividends are paid in cash and earnings are an accounting figure. A company paying out 60% of earnings but 110% of free cash flow is funding its dividend from the balance sheet, and that has a time limit.</p>
+        <p>Payout ratios are also industry-dependent. Utilities and consumer staples with stable, regulated or contracted cash flows sustainably pay out a large share of earnings. A cyclical company doing the same is committing to a fixed cash outflow with a variable cash inflow, and that ends badly at the bottom of a cycle.</p>
+        <h3>When a High Yield Is a Warning</h3>
+        <p>Yield is dividend divided by price, so it rises when the price falls. An unusually high yield relative to a company's own history and its sector often means the market is anticipating a dividend cut — the price has already fallen because investors expect the numerator to shrink. Buying for a yield that is about to be cut is one of the more common income-investing mistakes, and the stock usually falls again when the cut is announced.</p>
+        <table class="fin-table">
+          <caption>Reading dividend signals</caption>
+          <thead><tr><th>Situation</th><th>Read</th></tr></thead>
+          <tbody><tr><td>Long record of increases, FCF payout under 60%</td><td><span class="fin-pos">Durable</span> — well covered</td></tr><tr><td>Yield roughly in line with sector and own history</td><td>Unremarkable; assess on other grounds</td></tr><tr><td>Yield far above sector and own history</td><td><span class="fin-neg">Investigate</span> — market may expect a cut</td></tr><tr><td>FCF payout above 100%</td><td><span class="fin-neg">Funded from the balance sheet</span> — not sustainable</td></tr><tr><td>Dividend maintained while debt rises</td><td><span class="fin-neg">Borrowing to pay owners</span></td></tr><tr><td>No dividend, high returns on capital</td><td>Often correct — reinvestment beats distribution</td></tr></tbody>
+        </table>
+        <h3>Dividends Versus Buybacks Versus Reinvestment</h3>
+        <p>Paying a dividend is not automatically virtuous. A company that can reinvest its profits at a high rate of return creates more value by doing so than by distributing cash. The right question is not whether a company pays a dividend but whether it has better uses for the money — which is a question about return on invested capital, the subject of Stage 5.</p>
+        <p>When you do evaluate returns, use <strong>total shareholder return</strong> — price change plus dividends received. Comparing a high-dividend stock to a non-payer on price appreciation alone systematically understates the first one's actual result.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Check the Dividend Against Free Cash Flow, Not Earnings</div>
+          <div class="tip-txt">This one substitution catches most unsustainable dividends before the cut. Pull total dividends paid from the financing section of the cash flow statement and divide by free cash flow, for five years. A ratio that has been drifting upward toward and past 100% is a dividend on borrowed time, regardless of what the earnings-based payout ratio says.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Dividend Cut Usually Arrives With a Price Drop, Not Instead of One</div>
+          <div class="warn-txt">Investors sometimes reason that a stock has already fallen so much that a cut is priced in. Often it isn't — announcements of cuts are frequently followed by further declines, because the cut confirms deterioration and forces selling by income-focused funds with mandates requiring a dividend. Do not treat a high yield as compensation for the risk of a cut.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate dividend yield, earnings payout ratio, and FCF payout ratio for one company</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Compare the current yield to that company's own ten-year yield range</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether dividends paid have been rising while free cash flow has not</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate total shareholder return over five years for a dividend payer you follow</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investopedia.com/terms/d/dividendpayoutratio.asp" target="_blank" rel="noopener">📚 Investopedia: Dividend Payout Ratio</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ Investor.gov — Investing Basics</a>
+          <a class="res-link" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">🔎 EDGAR Full-Text Search</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "fa4",
+      "next": {
+          "href": "stage-5-moats-management-process.html",
+          "alt": "Stage 5: Moats, Management & Process"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

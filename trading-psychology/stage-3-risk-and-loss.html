@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- ===================================================================
+     PUBLIC COPY - generated from "TradingPsycologycourse/stage-3-risk-and-loss.html"
+     Every course is free with no account (courses.anon_stages = 5), so this
+     ships as a static, indexable page one folder down, at the same depth as
+     its master. EDIT THE MASTER, then regenerate:
+       node tools/build-public-course-stages.mjs
+     =================================================================== -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free, no account: risk tolerance vs capacity, position sizing, risk of ruin, stop losses as commitments, averaging down, drawdowns and revenge trading.">
+<meta name="keywords" content="position sizing, risk of ruin, drawdown recovery, stop loss discipline, revenge trading, averaging down, sunk cost fallacy, risk management psychology">
+<title>Position Sizing, Drawdowns &amp; Revenge Trading | Hustlin'</title>
+
+<!-- Social Preview -->
+<meta property="og:title" content="Position Sizing, Drawdowns &amp; Revenge Trading | Hustlin'">
+<meta property="og:description" content="Free, no account: risk tolerance vs capacity, position sizing, risk of ruin, stop losses as commitments, averaging down, drawdowns and revenge trading.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/trading-psychology/stage-3-risk-and-loss.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Position Sizing, Drawdowns &amp; Revenge Trading | Hustlin'">
+<meta name="twitter:description" content="Free, no account: risk tolerance vs capacity, position sizing, risk of ruin, stop losses as commitments, averaging down, drawdowns and revenge trading.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="canonical" href="https://hustlin.org/trading-psychology/stage-3-risk-and-loss.html">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Position Sizing, Drawdowns & Revenge Trading",
+      "description": "Free, no account: risk tolerance vs capacity, position sizing, risk of ruin, stop losses as commitments, averaging down, drawdowns and revenge trading.",
+      "url": "https://hustlin.org/trading-psychology/stage-3-risk-and-loss.html",
+      "image": "https://hustlin.org/assets/social-preview.png",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true,
+      "isPartOf": { "@type": "Course", "name": "Trading Psychology", "url": "https://hustlin.org/trading-psychology.html" },
+      "author":    { "@id": "https://hustlin.org/about.html#author" },
+      "publisher": { "@id": "https://hustlin.org/#organization" },
+      "mainEntityOfPage": "https://hustlin.org/trading-psychology/stage-3-risk-and-loss.html"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://hustlin.org/about.html#author",
+      "name": "Adam",
+      "url": "https://hustlin.org/about.html#author",
+      "jobTitle": "Founder and Writer",
+      "worksFor": { "@id": "https://hustlin.org/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://hustlin.org/#organization",
+      "name": "Hustlin'",
+      "url": "https://hustlin.org/",
+      "logo": { "@type": "ImageObject", "url": "https://hustlin.org/assets/hustlin-logo.png" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Hustlin'", "item": "https://hustlin.org/" },
+        { "@type": "ListItem", "position": 2, "name": "Trading Psychology", "item": "https://hustlin.org/trading-psychology.html" },
+        { "@type": "ListItem", "position": 3, "name": "Stage 3: Risk & Loss", "item": "https://hustlin.org/trading-psychology/stage-3-risk-and-loss.html" }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<style>
+/* ─── PSYCH COURSE — VIOLET THEME OVERRIDE (chrome only, not lesson content) ─── */
+:root{
+  --amber: #7C5CE6;
+  --amber-lt: #A78BFA;
+}
+.nav{border-bottom-color:rgba(124,92,230,.45)}
+.hfy-account-btn:hover{border-color:rgba(124,92,230,.4)}
+.btn-a:hover{box-shadow:0 8px 24px rgba(124,92,230,.38)}
+.hero-h1 em{text-shadow:1px 1px 0 #5b3fb8,2px 2px 0 #452e8c,3px 3px 0 #2e1f5e,4px 4px 0 #1a1235,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(124,92,230,.55),0 0 50px rgba(124,92,230,.25)}
+.s-card.live:hover{box-shadow:0 10px 30px rgba(124,92,230,.18)}
+.s-card[data-stage-card].live:hover{box-shadow:0 8px 28px rgba(124,92,230,.15)}
+.callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(124,92,230,.08) 0%,transparent 60%)}
+.stage-complete-banner{background:linear-gradient(135deg,rgba(124,92,230,.14),rgba(167,139,250,.10))}
+.hfy-gate-notice{background:rgba(124,92,230,.1);border-color:rgba(124,92,230,.35)}
+.hfy-gate-card{border-color:rgba(124,92,230,.25)}
+.email-row:focus-within{border-color:rgba(124,92,230,.35);background:rgba(124,92,230,.03);box-shadow:0 0 16px rgba(124,92,230,.1)}
+.stat-highlight{background:rgba(124,92,230,.08);border-color:rgba(124,92,230,.4);box-shadow:0 0 20px rgba(124,92,230,.1)}
+.stat-highlight .stat-lbl{color:rgba(124,92,230,.75)}
+.stat-bar-track{background:rgba(124,92,230,.15)}
+.stat-bar-fill{background:linear-gradient(90deg,#5b3fb8,var(--amber))}
+</style>
+<style>
+/* ─ Text stage-nav pills (psych course has no custom PNG icons) ─ */
+.ps-pill{display:inline-flex;align-items:center;justify-content:center;text-align:center;
+  text-decoration:none;padding:12px 18px;min-width:150px;flex-shrink:0;border-radius:10px;
+  border:1px solid rgba(124,92,230,.32);background:rgba(124,92,230,.07);
+  font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:.74rem;
+  letter-spacing:.06em;text-transform:uppercase;color:#d8ccf7;line-height:1.25;
+  transition:border-color .18s,background .18s,color .18s}
+.ps-pill:hover{border-color:rgba(124,92,230,.7);background:rgba(124,92,230,.14);color:#f1ebff}
+.ps-pill .ps-pill-n{display:block;font-size:.62rem;opacity:.6;letter-spacing:.12em;margin-bottom:3px}
+.ps-pill[aria-current="page"]{border-color:#7C5CE6;background:rgba(124,92,230,.2);color:#fff}
+@media(max-width:640px){.ps-pill{min-width:118px;padding:10px 12px;font-size:.66rem}}
+
+/* ─ Worked Example blocks (same contract as the TA and FA courses) ─ */
+.example{background:rgba(124,92,230,.06);border:1px solid rgba(124,92,230,.22);
+  border-radius:var(--r-md,10px);padding:18px 20px 20px;margin:18px 0}
+.example-lbl{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;
+  color:#5b3fb8;margin-bottom:10px;font-family:var(--f-body,'Segoe UI',sans-serif)}
+.example-txt{font-size:.85rem;color:var(--text-body);line-height:1.75}
+.example-txt + .example-txt{margin-top:10px}
+
+/* ─ Tables — explicit hex, cream surface (matches FA .fin-table contract) ─ */
+.fin-table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:.82rem;
+  font-family:'Space Mono',ui-monospace,monospace;background:#fffdf7}
+.fin-table caption{caption-side:top;text-align:left;font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;
+  color:#6b6355;padding-bottom:8px}
+.fin-table th{text-align:left;font-weight:700;color:#1c1c1c;background:#f3ecdc;
+  border-bottom:2px solid #d9cfb8;padding:8px 10px;font-size:.74rem;
+  font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.03em}
+.fin-table td{padding:7px 10px;border-bottom:1px solid #e6dcc6;color:#33302a;vertical-align:top}
+.fin-table td.num,.fin-table th.num{text-align:right;white-space:nowrap}
+.fin-table tr.tot td{font-weight:700;color:#1c1c1c;background:#f8f3e7;border-top:1px solid #d9cfb8}
+.fin-table tr.sub td{padding-left:26px;color:#5a544a}
+.fin-note{font-size:.74rem;color:#6b6355;font-style:italic;margin:2px 0 10px}
+.fin-pos{color:#1a7a34;font-weight:700}
+.fin-neg{color:#b3261e;font-weight:700}
+@media(max-width:520px){.fin-table{font-size:.72rem}.fin-table td,.fin-table th{padding:6px 6px}}
+
+/* ─ Formula callout ─ */
+.formula{background:#120f1a;border:1px solid rgba(124,92,230,.3);border-radius:10px;
+  padding:14px 18px;margin:14px 0;font-family:'Space Mono',ui-monospace,monospace;
+  font-size:.85rem;color:#e2d9fa;overflow-x:auto;line-height:1.7}
+.formula .f-lbl{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.68rem;
+  font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#A78BFA;margin-bottom:7px}
+
+/* ─ Self-assessment / drill blocks ─ */
+.drill{background:#fffdf7;border:1px solid #d9cfb8;border-left:4px solid #7C5CE6;
+  border-radius:10px;padding:16px 20px;margin:18px 0}
+.drill-lbl{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;
+  color:#5b3fb8;margin-bottom:8px;font-family:'Plus Jakarta Sans',sans-serif}
+.drill-txt{font-size:.85rem;color:#33302a;line-height:1.75}
+.drill-txt + .drill-txt{margin-top:10px}
+
+/* ─ Downloadable template cards (Stage 5) ─ */
+.dl-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:16px 0}
+.dl-card{border:1px solid #d9cfb8;border-radius:12px;padding:16px;background:#fffdf7}
+.dl-card h5{margin:0 0 4px;font-size:.92rem;color:#1c1c1c;font-weight:800}
+.dl-card p{margin:0 0 12px;font-size:.78rem;color:#5a544a;line-height:1.6}
+.dl-btn{display:inline-block;text-decoration:none;background:#7C5CE6;color:#fff;font-weight:800;
+  font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:8px;
+  border:0;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif}
+.dl-btn:hover{background:#5b3fb8}
+</style>
+</head>
+<body>
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="../index.html">
+    <img src="../assets/hustlin-logo.png" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <li class="nav-item">
+      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="../stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Survive.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="../stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Stabilize.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="../stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Rebuild.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="../stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/Invest.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="../stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="../assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
+            <a href="../technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="../fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="../trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a href="../economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a class="nav-panel-all" href="../index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="../financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="../starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="../recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="../after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="../starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="../disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="../death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="../retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="../calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="../budget-calculator.html">Budget</a>
+          <a href="../debt-payoff-calculator.html">Debt payoff</a>
+          <a href="../debt-overview-calculator.html">Debt overview</a>
+          <a href="../emergency-fund-calculator.html">Emergency fund</a>
+          <a href="../paycheck-calculator.html">Paycheck</a>
+          <a href="../paycheck-split-calculator.html">Paycheck split</a>
+          <a href="../net-worth-calculator.html">Net worth</a>
+          <a href="../credit-utilization-calculator.html">Credit utilization</a>
+          <a href="../sinking-fund-calculator.html">Sinking fund</a>
+          <a href="../life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="../compound-interest-calculator.html">Compound interest</a>
+          <a href="../investment-growth-calculator.html">Investment growth</a>
+          <a href="../financial-freedom-calculator.html">Financial freedom</a>
+          <a href="../mortgage-calculator.html">Mortgage</a>
+          <a href="../auto-loan-calculator.html">Auto loan</a>
+          <a href="../roth-conversion-calculator.html">Roth conversion</a>
+          <a href="../retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="../calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="../learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="../learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="../learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="../learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="../learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="../learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="../learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="../learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="../learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="../blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="../stage-1-survive.html">
+      <img src="../assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="../login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+<section class="sec stage-content" id="ps3">
+  <div class="sec-inner">
+    <div class="stage-banner">
+      <div>
+        <div class="s-badge">● Free &middot; No account needed</div>
+        <h1>Stage 3: Risk &amp; Loss</h1>
+        <p>This is where the mental game stops being abstract. Position size is the one variable that determines both how much you can lose and how well you think while losing it. Eight modules on the arithmetic of survival — and on the specific loss behaviors that end accounts.</p>
+        <p class="stage-byline" style="margin:14px 0 0;font-size:.82rem;line-height:1.5;color:#B8B8B8">By <a href="../about.html#author" rel="author" style="color:#F0C030;text-decoration:none;font-weight:600">Adam</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 7px">&middot;</span>Founder, Hustlin&rsquo;</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Stage Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="progCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="progTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;color:rgba(255,255,255,.25);margin-top:8px">Saved to this device · <a href="#" onclick="HFY.resetStageProgress('ps3');return false" style="color:rgba(255,255,255,.4);text-decoration:underline">reset</a></div>
+      </div>
+    </div>
+
+    <!-- COURSE-STAGE-ROW: generated by build-public-course-stages.mjs -->
+    <div role="navigation" aria-label="Trading Psychology stages" style="margin:18px 0 6px;padding:12px 16px;border:1px solid #2A2A2A;border-radius:10px;background:#111111;font-size:.82rem;line-height:1.9;color:#B8B8B8">
+      <a href="../trading-psychology.html" style="color:#FFFFFF;text-decoration:none;font-weight:700;margin-right:10px">Trading Psychology: all 5 stages, free</a>
+      <a href="stage-1-the-inner-game.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">1. The Inner Game</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-2-bias-and-belief.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">2. Bias &amp; Belief</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><strong aria-current="page" style="color:#FFFFFF;font-weight:700;white-space:nowrap">3. Risk &amp; Loss</strong><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-4-emotion-under-fire.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">4. Emotion Under Fire</a><span aria-hidden="true" style="color:#5A5A5A;margin:0 8px">/</span><a href="stage-5-the-repeatable-process.html" style="color:#F0C030;text-decoration:none;white-space:nowrap">5. The Repeatable Process</a>
+    </div>
+
+    <div class="stage-complete-banner" id="stageCompleteBanner" style="display:none">
+      <div class="scb-text"><strong>✓ Stage 3 complete</strong>You can size a position so that a normal losing streak is survivable and thinkable. Stage 4 deals with what happens in the moment anyway.</div>
+      <a class="scb-next" href="stage-4-emotion-under-fire.html">Start Stage 4: Emotion Under Fire →</a>
+    </div>
+
+    <!-- ─ COURSE LAYOUT ─ -->
+    <div class="course-layout">
+      <aside class="course-sidebar">
+        <div class="cs-list">
+<div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">📏</span><span class="cs-txt">Tolerance vs. Capacity</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🎚️</span><span class="cs-txt">Sizing as Emotional Regulation</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">☠️</span><span class="cs-txt">Risk of Ruin</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">🛑</span><span class="cs-txt">The Stop as a Contract</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">⬇️</span><span class="cs-txt">Sunk Cost and Averaging Down</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">📉</span><span class="cs-txt">Living Through Drawdown</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">🔥</span><span class="cs-txt">Revenge Trading</span><span class="cs-check">✓</span></div><div class="cs-item" onclick="selectModule('m8')" data-cs="m8"><span class="cs-ico">🔻</span><span class="cs-txt">Sizing Down: The Universal Fix</span><span class="cs-check">✓</span></div>
+        </div>
+      </aside>
+      <div class="course-main">
+    <!-- MODULE 1 -->
+    <div class="module" id="m1">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(124,92,230,.12)">📏</div>
+        <div>
+          <div class="mod-num">MODULE 01</div>
+          <h2 class="mod-title">Risk Tolerance vs. Risk Capacity</h2>
+          <div class="mod-sub">What you can emotionally handle and what you can financially absorb are different numbers</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Two questions get collapsed into one and they should not be. <strong>Risk capacity</strong> is how much you can lose without damaging your actual life — a matter of arithmetic, determined by your obligations, income stability, reserves and time horizon. <strong>Risk tolerance</strong> is how much you can lose without your decision-making degrading — a matter of temperament.</p>
+        <p>They are independent. A person with substantial capacity can have low tolerance and make poor decisions well before their finances are threatened. Someone with high tolerance and low capacity is the more dangerous combination: comfortable taking risk they cannot afford.</p>
+        <div class="formula"><span class="f-lbl">Your Operating Limit</span>Position risk  =  min( Capacity , Tolerance )<br><span style='opacity:.75'>Never the larger of the two, and never their average.</span></div>
+        <h3>Capacity Is Calculable</h3>
+        <p>Capacity is a spreadsheet question and you should answer it before anything else. What are your fixed monthly obligations? How many months of those are held in reserve outside the market? How stable is your income? Whose circumstances change if this capital disappears entirely?</p>
+        <p>The number that falls out is the amount you could lose completely while your life continues unchanged. That is your trading capital. Anything above it is not risk capital regardless of how confident you feel, and the confidence is not relevant to the calculation.</p>
+        <table class="fin-table">
+          <caption>Capacity Checklist</caption>
+          <thead><tr><th>Question</th><th>Why it matters</th><th>If the answer is uncomfortable</th></tr></thead>
+          <tbody><tr><td>Do I have a cash reserve outside the market?</td><td>Without one, a market loss and a life event collide</td><td>Build the reserve before increasing trading capital</td></tr><tr><td>Is any of this borrowed, or on a credit line?</td><td>Debt makes the timeline someone else's decision</td><td>Do not trade borrowed money. This is not a risk-appetite question.</td></tr><tr><td>Am I relying on this for expenses in under two years?</td><td>Forced selling at a bad moment is not a strategy</td><td>That money belongs somewhere other than a trading account</td></tr><tr><td>Who else is affected if this goes to zero?</td><td>Other people's exposure is a constraint, not a preference</td><td>Size to what they could absorb, not what you could</td></tr></tbody>
+        </table>
+        <div class="fin-note">Capacity is arithmetic. Feelings about it do not change the answer.</div>
+        <h3>Tolerance Has to Be Observed, Not Estimated</h3>
+        <p>Tolerance is the harder number because self-report is close to worthless. Everyone believes they can handle a 30% drawdown until they are in one. The only reliable evidence is behavioral: what have you actually done during past losses?</p>
+        <p>The useful signals are not emotional, they are observable. Did you check prices more often than usual? Did you lose sleep? Did you deviate from the plan? Did you talk about it more than the situation warranted? <strong>Tolerance is exceeded at the point where behavior changes, not at the point where you feel uncomfortable</strong> — discomfort is normal and compatible with good decisions.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 The Same Loss at Two Sizes</div>
+          <div class="example-txt">A trader with a $50,000 account risks 1% per trade. A loss costs $500. It registers as a cost of business; the next trade is taken normally.</div>
+          <div class="example-txt">The same trader, after a good month, risks 8%. A loss costs $4,000. Now the loss is checked repeatedly, the next setup is hesitated over, and a winner is closed early because holding feels intolerable.</div>
+          <div class="example-txt"><strong>Same market, same method, same person.</strong> The only thing that changed was size, and size changed the quality of every decision downstream of it. This is why sizing is a psychological tool before it is a financial one. Illustrative figures.</div>
+        </div>
+        <div class="tip">
+          <div class="tip-lbl">💡 The Sleep Test</div>
+          <div class="tip-txt">If a position keeps you awake, it is too large — regardless of what your risk calculation says and regardless of whether you can afford the loss. Sleep loss degrades exactly the deliberate reasoning you need tomorrow. Size to the level where you can genuinely stop thinking about it after the close.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Never Trade Borrowed Money</div>
+          <div class="warn-txt">Money borrowed on a credit card, a personal loan, or from family carries a repayment schedule that markets do not observe. It converts a bad stretch into a solvency problem and removes your ability to wait. If you are considering it, the honest read is that you are under-capitalized for what you are trying to do — and the answer is a smaller approach, not borrowed size.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate your capacity: what you could lose entirely without your life changing</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Confirm none of your trading capital is borrowed or needed within two years</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look back at your last drawdown and note the behavior changes, not the feelings</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set your per-trade risk at the lower of capacity and observed tolerance</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.finra.org/investors/investing/investment-products/stocks/margin-accounts" target="_blank" rel="noopener">📊 FINRA — Margin Accounts</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/glossary/margin" target="_blank" rel="noopener">🏛️ SEC Investor.gov — Margin</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 2 -->
+    <div class="module" id="m2">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(45,160,45,.1)">🎚️</div>
+        <div>
+          <div class="mod-num">MODULE 02</div>
+          <h2 class="mod-title">Position Sizing as Emotional Regulation</h2>
+          <div class="mod-sub">The one lever that controls both your financial exposure and your ability to think</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Most traders treat position size as a conviction expression: strong idea, bigger position. That framing guarantees you are largest on the trades where your judgment is most engaged — and Stage 2 established that the feeling of conviction tracks story quality rather than probability.</p>
+        <p>A better framing: <strong>size is the dial that sets how well you will think while the position is open.</strong> Every other technique in this course operates downstream of it. You cannot journal, pause, or reframe your way out of a position that is too big, because a position that is too big has already compromised the faculties those techniques require.</p>
+        <h3>The Standard Formula</h3>
+        <p>Fixed fractional sizing risks a constant percentage of current equity on each trade. Size in shares or contracts is then derived from the stop distance, not chosen directly.</p>
+        <div class="formula"><span class="f-lbl">Position Size From Risk</span>Risk per trade ($)  =  Account Equity  ×  Risk %<br>Stop distance  =  | Entry − Stop |<br><strong>Shares  =  Risk per trade ÷ Stop distance</strong></div>
+        <div class="example">
+          <div class="example-lbl">🧠 Working the Formula</div>
+          <div class="example-txt">Account: $40,000. Risk per trade: 1% = <strong>$400</strong>.</div>
+          <div class="example-txt">Entry $52.00, stop $49.50 → stop distance $2.50.<br>Shares = $400 ÷ $2.50 = <strong>160 shares</strong> ($8,320 position).</div>
+          <div class="example-txt">Now a wider stop on the same account. Entry $52.00, stop $44.00 → distance $8.00.<br>Shares = $400 ÷ $8.00 = <strong>50 shares</strong> ($2,600 position).</div>
+          <div class="example-txt">The dollar risk is identical in both cases. <strong>The stop determines the size; the size does not determine the stop.</strong> Getting that order backwards is the single most common sizing error, and it is what makes people move stops closer to justify bigger positions. Illustrative figures.</div>
+        </div>
+        <h3>Why the Percentage Should Be Small</h3>
+        <p>One to two percent of equity per trade sounds unambitious to newer traders. The arithmetic explains why it is not. At 2% risk, ten consecutive losses cost roughly 18% of the account — unpleasant but entirely recoverable, and Module 6 shows why that matters. At 10% risk, the same ten losses cost about 65%, which requires nearly a tripling to recover from.</p>
+        <table class="fin-table">
+          <caption>Ten Consecutive Losses, by Risk Per Trade</caption>
+          <thead><tr><th>Risk per trade</th><th class="num">Equity remaining</th><th class="num">Drawdown</th><th class="num">Gain needed to recover</th></tr></thead>
+          <tbody><tr><td>1%</td><td class="num">90.4%</td><td class="num">9.6%</td><td class="num">10.6%</td></tr><tr><td>2%</td><td class="num">81.7%</td><td class="num">18.3%</td><td class="num">22.4%</td></tr><tr><td>5%</td><td class="num">59.9%</td><td class="num">40.1%</td><td class="num">67.0%</td></tr><tr><td>10%</td><td class="num">34.9%</td><td class="num">65.1%</td><td class="num">186.8%</td></tr><tr class="tot"><td>20%</td><td class="num">10.7%</td><td class="num">89.3%</td><td class="num">832.5%</td></tr></tbody>
+        </table>
+        <div class="fin-note">Ten consecutive losses is an ordinary event for many methods — see Stage 1 Module 6. The bottom row is not recoverable in practice.</div>
+        <p>Read the last column. At 1% risk a ten-loss streak needs a 10.6% gain to undo — a normal few weeks. At 20% it needs to more than nine-fold the remaining capital. <strong>The same streak is a minor setback or a terminal event depending on one number you chose in advance.</strong></p>
+        <h3>Sizing Is Also a Concentration Question</h3>
+        <p>Per-trade risk is necessary but not sufficient. Five separate positions at 1% each, all in the same sector responding to the same driver, is not five independent 1% risks — it is closer to one 5% risk wearing a disguise. Correlated positions fail together, and they fail together on precisely the days you most need them not to.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 Set a Total Open Risk Ceiling</div>
+          <div class="tip-txt">Alongside per-trade risk, cap the sum of risk across all open positions — 6% total is a common starting point. When you are at the ceiling, a new idea requires closing something. This forces ranking, which is a far better discipline than adding, and it prevents the slow accumulation of exposure that happens when every individual decision looks reasonable.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Leverage Multiplies the Sizing Error, Not the Edge</div>
+          <div class="warn-txt">Margin and leveraged products do not change your expectancy. They multiply both tails and add a mechanism — the margin call — that can close your position at the worst available moment regardless of whether you were right. Understand the maintenance requirements before using margin, and note that pattern day trading rules impose separate minimum equity requirements in the US.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your risk percentage into the plan as a fixed number and derive size from it</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Recalculate your last five positions using the formula and compare to what you actually traded</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set a total open risk ceiling across all positions</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check your open book for correlated positions that are really one bet</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.finra.org/investors/investing/investment-products/stocks/margin-accounts" target="_blank" rel="noopener">📊 FINRA — Margin Accounts</a>
+          <a class="res-link" href="https://www.finra.org/rules-guidance/key-topics/day-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Rules</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 3 -->
+    <div class="module" id="m3">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.1)">☠️</div>
+        <div>
+          <div class="mod-num">MODULE 03</div>
+          <h2 class="mod-title">Risk of Ruin and the Mathematics of Recovery</h2>
+          <div class="mod-sub">Positive expectancy only pays if you are still there when it arrives</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Risk of ruin is the probability that a sequence of losses reduces your capital below the level at which you can continue, before your edge has had time to express itself. It is the reason a genuinely profitable method can produce a genuinely broke trader, and it depends on three things: your edge, your bet size, and how long you intend to be there. Where an edge actually comes from is the subject of <a href="/fundamental-analysis.html">Fundamental Analysis</a> and <a href="/technical-analysis.html">Technical Analysis</a>.</p>
+        <p>The critical property is that <strong>risk of ruin is far more sensitive to bet size than to edge.</strong> Improving your win rate by a few points helps. Halving your position size helps enormously. Most traders spend their effort on the first and set the second by feel.</p>
+        <h3>The Recovery Asymmetry</h3>
+        <p>The arithmetic that makes drawdowns dangerous is that gains and losses are not symmetric. A percentage loss requires a larger percentage gain to undo, and the gap widens sharply as losses deepen, because each gain is calculated on a smaller base.</p>
+        <div class="formula"><span class="f-lbl">Gain Required to Recover a Drawdown</span>Recovery %  =  ( 1 ÷ ( 1 − Drawdown ) ) − 1</div>
+        <table class="fin-table">
+          <caption>What It Takes to Get Back</caption>
+          <thead><tr><th>Drawdown</th><th class="num">Gain needed</th><th>At 1%/trade and 40% win rate, roughly</th></tr></thead>
+          <tbody><tr><td>10%</td><td class="num">11.1%</td><td>A few good weeks</td></tr><tr><td>25%</td><td class="num">33.3%</td><td>A quarter or two</td></tr><tr><td>50%</td><td class="num">100%</td><td>Potentially years</td></tr><tr><td>75%</td><td class="num">300%</td><td>Longer than most people keep trading</td></tr><tr class="tot"><td>90%</td><td class="num">900%</td><td>Effectively terminal</td></tr></tbody>
+        </table>
+        <div class="fin-note">Illustrative. The right column depends heavily on method and conditions — the left two columns are arithmetic and do not.</div>
+        <p>This is why the phrase &ldquo;I only need one good trade to get back to even&rdquo; is a warning sign rather than a plan. At a 75% drawdown you need to quadruple what remains. The position size required to do that in one trade is the position size that finishes the account.</p>
+        <h3>Ruin Comes in Two Forms</h3>
+        <p><strong>Mathematical ruin</strong> is running out of capital. It is the obvious one and, in practice, the rarer one. <strong>Psychological ruin</strong> is reaching the point where you can no longer execute — where the account is technically alive but you are hesitating on valid setups, deviating constantly, or unable to look at the screen.</p>
+        <p>Psychological ruin arrives at a much shallower drawdown than mathematical ruin, and it ends just as many trading careers. A trader down 40% with intact rules can recover. A trader down 25% who has stopped trusting the method is finished at 25%, because they will not take the trades that would have recovered it.</p>
+        <h3>Sizing for Survival, Not for Speed</h3>
+        <p>The practical implication reframes the whole sizing question. You are not choosing size to optimise growth. <strong>You are choosing size to guarantee that a normal bad run leaves both your capital and your judgment operational.</strong> Growth is what happens if you succeed at that for long enough.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 Two Sizing Choices, Same Method</div>
+          <div class="example-txt">A method wins 40% of trades at +2.5R, loses 60% at −1R. Expectancy is a healthy +0.4R per trade.</div>
+          <div class="example-txt"><strong>Trader A risks 1%.</strong> A twelve-loss streak — uncommon but expected over a few hundred trades — costs about 11%. She keeps trading. Over 300 trades the edge compounds.</div>
+          <div class="example-txt"><strong>Trader B risks 12%</strong>, reasoning that a good edge deserves conviction. The same twelve-loss streak costs about 78% of the account. The edge is unchanged and irrelevant — recovering needs a 355% gain from what is left.</div>
+          <div class="example-txt">Same method, same market, same streak. <strong>Only the size differed, and the size decided everything.</strong> Illustrative figures.</div>
+        </div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Set a Hard Stop-Trading Drawdown</div>
+          <div class="tip-txt">Decide now, in writing, the account-level drawdown at which you stop entirely and review — 15% and 20% are common choices. Not reduce, not reassess mid-trade: stop, flat, for a defined period. This is the circuit breaker that prevents mathematical ruin, and it has to be a number decided in advance because it will not be decidable in the moment.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ There Is No Position Size That Makes a Negative Edge Profitable</div>
+          <div class="warn-txt">Sizing manages the risk of a positive edge; it cannot create one. If the method has negative expectancy, smaller size means losing more slowly and larger size means losing faster. Neither is a solution. Establish the edge exists before optimising how much to bet on it.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate the gain needed to recover from your worst historical drawdown</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your hard stop-trading drawdown as a number, with the review period</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Model a twelve-loss streak at your current risk percentage and check the result</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Ask whether you would still execute your method at that drawdown level</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" target="_blank" rel="noopener">🧮 SEC — Compound Interest Calculator</a>
+          <a class="res-link" href="https://www.finra.org/investors/insights/frequent-intraday-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Risks</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 4 -->
+    <div class="module" id="m4">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(234,179,8,.12)">🛑</div>
+        <div>
+          <div class="mod-num">MODULE 04</div>
+          <h2 class="mod-title">The Stop Loss Is a Commitment, Not a Price Level</h2>
+          <div class="mod-sub">Where it goes is technical. Whether you honor it is everything else</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Choosing a stop level is a technical exercise — structure, volatility, the point at which your thesis is disproved. That part belongs in a technical analysis course, and Hustlin's covers it. This module is about the part that actually determines outcomes: <strong>what you do when price arrives there.</strong></p>
+        <p>A stop that gets moved is not risk management. It is a suggestion you made to yourself while calm, overruled by yourself while not calm — and the version of you doing the overruling has strictly less information, since nothing has been learned except that the price went the wrong way.</p>
+        <h3>The Rationalisations, in Order of Appearance</h3>
+        <table class="fin-table">
+          <caption>What You Will Tell Yourself at the Stop</caption>
+          <thead><tr><th>The thought</th><th>What is actually happening</th></tr></thead>
+          <tbody><tr><td>&ldquo;It's just noise, the level still holds&rdquo;</td><td>You defined the level as the point where you were wrong. Now it is arriving.</td></tr><tr><td>&ldquo;My stop was too tight&rdquo;</td><td>Possibly true — and a conclusion for the review, not for the open position.</td></tr><tr><td>&ldquo;Market makers are hunting stops&rdquo;</td><td>An unfalsifiable explanation that justifies never taking a loss.</td></tr><tr><td>&ldquo;The fundamentals haven't changed&rdquo;</td><td>You entered on a setup, not on fundamentals. Changing thesis mid-trade is not analysis.</td></tr><tr><td>&ldquo;I'll give it one more day&rdquo;</td><td>The most common. It converts a defined loss into an undefined one.</td></tr></tbody>
+        </table>
+        <div class="fin-note">Every one of these can be true in a given instance. That is what makes them effective — a rationalisation that was never true would not work.</div>
+        <p>Notice the structure they share: each converts a decision made with full information and no pressure into a decision made with the same information and significant pressure. There is no version of that trade which improves the decision.</p>
+        <h3>The Only Reliable Solution Is Mechanical</h3>
+        <p>You will not reliably win the argument at the stop, because the argument is not happening in the part of your mind that responds to arguments. What works is removing the decision: <strong>place the stop as a resting order at the moment of entry.</strong></p>
+        <p>With a resting order, exiting is the default and staying in requires an action. That inversion does most of the work. Canceling an order to stay in a losing trade is a deliberate act you have to perform, and it feels like what it is. Simply not clicking sell feels like nothing at all.</p>
+        <div class="tip">
+          <div class="tip-lbl">💡 If You Must Use Mental Stops, Make Them Auditable</div>
+          <div class="tip-txt">Some instruments and some methods make resting stops impractical. If so, write the stop price in your journal before entry and log every instance where price traded through it and you remained. Count them monthly. A mental stop that is never recorded is not a stop — it is an intention, and intentions do not show up in the equity curve.</div>
+        </div>
+        <h3>Widening Versus Trailing</h3>
+        <p>One distinction matters and is easy to blur. <strong>Trailing a stop in the direction of profit is a rule.</strong> It is decided in advance, it reduces risk, and it executes the same way regardless of how you feel. <strong>Widening a stop against you is an improvisation.</strong> It increases risk, it happens under pressure, and it is decided by discomfort.</p>
+        <p>The tell is direction and timing. Any stop adjustment that increases your potential loss, made while the position is open and moving against you, is the thing this module exists to prevent — whatever else it gets called.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 The Cost of One Widened Stop</div>
+          <div class="example-txt">Planned trade: entry $30, stop $28, risk $2 per share, 200 shares. Defined risk <strong>$400</strong>.</div>
+          <div class="example-txt">Price hits $28. It looks like a shakeout. The stop moves to $26 — &ldquo;one more day.&rdquo; Price reaches $26 the next session. Now the stop is gone entirely, because at $26 the position is down $800 and closing it means realizing twice the planned loss.</div>
+          <div class="example-txt">It closes eventually at $22. Realized loss: <strong>$1,600 — four times the plan.</strong> One decision, made once, produced a loss that four normal winners are needed to repair. This is the mechanism by which most large losses actually occur: not one catastrophic event, but a defined risk quietly converted into an undefined one. Illustrative figures.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ A Stop Is Not a Guarantee of Price</div>
+          <div class="warn-txt">Once triggered, a standard stop converts into an instruction to transact at whatever price is available — and in a gap or a fast market that price can sit well beyond your level. Overnight gaps, halted stocks and illiquid instruments can all produce losses larger than planned. This is an argument for smaller size in gap-prone situations, not an argument against using stops.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Place your stop as a resting order at entry on your next trade, before anything else</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Count how many times in the last three months you moved a stop against yourself</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Total what those adjustments cost versus what the original stops would have</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write a plan rule: stops move in the direction of profit only, never away</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.finra.org/investors/insights/frequent-intraday-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Risks</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ SEC Investor.gov — Investing Basics</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 5 -->
+    <div class="module" id="m5">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(59,130,246,.1)">⬇️</div>
+        <div>
+          <div class="mod-num">MODULE 05</div>
+          <h2 class="mod-title">Sunk Cost, Averaging Down and the Doubling Reflex</h2>
+          <div class="mod-sub">Money already spent is not a reason to spend more — but it feels like one</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>The sunk cost fallacy is the tendency to continue an endeavor because of what has already been invested, rather than because of what it is now expected to return. Economically, past costs are irrelevant to present decisions. Psychologically, they are among the most powerful inputs there are.</p>
+        <p>In trading it appears as an unwillingness to close a losing position because of the loss already taken — as though closing wastes the loss and holding preserves the possibility of redeeming it. But <strong>the money is equally gone in both cases.</strong> The only live question is where the remaining capital is best deployed.</p>
+        <h3>The Question That Dissolves It</h3>
+        <p>There is one reframe that reliably cuts through, and it works because it removes the history from the decision entirely:</p>
+        <div class="drill">
+          <div class="drill-lbl">✍️ The Fresh Capital Test</div>
+          <div class="drill-txt"><strong>&ldquo;If I held cash equal to this position's current value, and no position, would I buy this today at this price?&rdquo;</strong></div>
+          <div class="drill-txt">If yes — hold it. You own it for a live reason.<br>If no — the only thing keeping you in is what you paid, and what you paid is a fact about last month.</div>
+          <div class="drill-txt">Most people find the honest answer is no far more often than their behavior suggests. Run this on every open loser at your weekly review, in writing. Answering in your head lets the answer stay vague, and vagueness is what sunk cost runs on.</div>
+        </div>
+        <h3>Averaging Down: The Respectable Version</h3>
+        <p>Adding to a losing position has a legitimate form. A long-horizon investor who has valued a business, planned a staged entry in advance, sized the full position from the start, and is buying more because price moved further from value is doing something coherent. The additions were part of the plan before the loss existed.</p>
+        <p>That is not what usually happens. The common version is unplanned, triggered by the loss itself, sized by how much is needed to move the average, and justified afterwards. The distinguishing test is timing: <strong>was the addition specified before entry?</strong> If it was decided after the position went against you, it is not a strategy.</p>
+        <table class="fin-table">
+          <caption>Two Additions That Look Identical</caption>
+          <thead><tr><th></th><th>Planned scaling</th><th>Sunk-cost averaging</th></tr></thead>
+          <tbody><tr><td>Decided</td><td>Before entry, in writing</td><td>After the loss, in the moment</td></tr><tr><td>Total size</td><td>Fixed at the outset; tranches are portions of it</td><td>Grows past the original plan</td></tr><tr><td>Trigger</td><td>A price or valuation level set in advance</td><td>The pain of the drawdown</td></tr><tr><td>Stop</td><td>Still defined for the whole position</td><td>Usually abandoned</td></tr><tr class="tot"><td>Reason given</td><td>Value improved relative to my estimate</td><td>Lower my average, get out at breakeven</td></tr></tbody>
+        </table>
+        <div class="fin-note">The last row is the reliable tell. 'Improving the average' is a statement about your own records, not about the investment.</div>
+        <h3>Why the Doubling Reflex Is So Dangerous</h3>
+        <p>Doubling into losses feels like it works, and for a while it does. Most declines partially retrace, so the trader who doubles is frequently rewarded with the escape they were seeking. Each success reinforces the behavior and increases the size at which it will be attempted next time.</p>
+        <p>The strategy therefore has a specific failure profile: <strong>a long series of small wins followed by one loss large enough to erase all of them.</strong> That is not a risk you can manage by being careful, because the behavior concentrates the largest position in the worst-performing asset by construction. The one decline that does not retrace arrives when you are maximally exposed to it.</p>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ This Is the Classic Account-Ending Pattern</div>
+          <div class="warn-txt">Look at accounts that go to zero and the same sequence appears repeatedly: a position moves against, size is added, the stop is abandoned, more is added, and the position becomes too large to close. Every step is individually small and locally reasonable. The compound result is not survivable. If you recognize this pattern in your own history, treat it as the priority ahead of anything else in this course.</div>
+        </div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Add to Winners, Not Losers — and Only by Rule</div>
+          <div class="tip-txt">If you want a scaling rule, scale into strength: add to positions that are working, with the total risk still capped and the stop moved up so aggregate exposure does not grow. That concentrates capital in what is performing rather than in what is not. Like any rule, it only counts if it was written before the position existed.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Run the fresh capital test in writing on every open losing position</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Check whether any addition you have made was decided after entry rather than before</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Look for the doubling pattern in your trade history and note how it resolved</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write a rule stating whether you scale at all, and if so, on what pre-defined trigger</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.finra.org/investors/investing/investment-products/stocks/margin-accounts" target="_blank" rel="noopener">📊 FINRA — Margin Accounts</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing" target="_blank" rel="noopener">🏛️ SEC Investor.gov — Investing Basics</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 6 -->
+    <div class="module" id="m6">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(168,85,247,.12)">📉</div>
+        <div>
+          <div class="mod-num">MODULE 06</div>
+          <h2 class="mod-title">Drawdown: The Deepest Part of the Curve</h2>
+          <div class="mod-sub">Every method has one. The question is what you do while you are inside it</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>A drawdown is the decline from an equity peak to a subsequent trough. Every method produces them, including excellent ones, and the equity curves shown in marketing material are drawn at a zoom level where they look like brief dips. Lived at normal speed, a 20% drawdown lasting four months is a long time to be wrong.</p>
+        <p>The financial cost is only part of it. The larger cost is that drawdowns generate exactly the conditions under which the errors in this course become most likely — the doubt that invites rule changes, the frustration that invites overtrading, the urgency that invites size.</p>
+        <h3>Know Your Expected Drawdown Before You Meet It</h3>
+        <p>The single most useful preparation is knowing, roughly, how deep and how long your method's drawdowns run. If you have data, calculate the worst historical drawdown and its duration. If you do not, assume the worst you will face is <strong>meaningfully deeper and longer than the worst you have seen</strong>, because your sample is short.</p>
+        <p>This turns an unbounded fear into a bounded expectation. &ldquo;This is a 17% drawdown and my method has produced 22% before&rdquo; is a manageable situation. &ldquo;I'm down a lot and I don't know if this is normal&rdquo; is not a situation, it is an anxiety, and it will be resolved by action rather than analysis.</p>
+        <table class="fin-table">
+          <caption>A Drawdown Response Ladder</caption>
+          <thead><tr><th>Level</th><th>Trigger</th><th>Response</th><th>What does not change</th></tr></thead>
+          <tbody><tr><td>Green</td><td>Within normal range</td><td>Trade the plan unchanged</td><td>Everything</td></tr><tr><td>Amber</td><td>Beyond typical, within historical worst</td><td>Halve size. Review compliance, not rules.</td><td>The rules</td></tr><tr><td>Red</td><td>Beyond historical worst</td><td>Stop. Flat. Defined review period.</td><td>The rules, until review</td></tr><tr class="tot"><td>Black</td><td>Hard drawdown limit hit</td><td>Stop entirely. Do not resume without a written review.</td><td>—</td></tr></tbody>
+        </table>
+        <div class="fin-note">Write your own thresholds as numbers now. The ladder only works if the levels were set before you were on it.</div>
+        <h3>Reduce Size Before You Reduce Confidence</h3>
+        <p>The most useful single intervention during a drawdown is cutting position size — not stopping, not changing the method, just trading smaller. It does three things at once: it slows the financial bleeding, it lowers the emotional stakes so judgment recovers, and it keeps you engaged with the market so you are present when conditions improve.</p>
+        <p>The alternative — trading the same size while increasingly rattled — is the path that turns an ordinary drawdown into a career-ending one. Sizing down is not an admission of defeat. It is the mechanism that lets you stay in the game long enough for the edge to reassert.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 Two Responses to the Same 18% Drawdown</div>
+          <div class="example-txt"><strong>Trader A</strong> halves her size at 12%. Losses slow. She keeps taking valid setups at reduced risk. When the method turns, she is trading and scales back up by rule over the following weeks. Recovery takes about two months.</div>
+          <div class="example-txt"><strong>Trader B</strong> holds size, then increases it at 15% to recover faster. Two more losses take him to 31%. He stops trading entirely, convinced the method is broken, and rewrites it over three weeks.</div>
+          <div class="example-txt">The market turns. <strong>A is trading a proven method at reduced size. B is trading an untested method he built while demoralised.</strong> The drawdown was identical; the responses were not. Illustrative.</div>
+        </div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Have Something Else to Do</div>
+          <div class="tip-txt">Drawdowns are worst for traders whose whole day is trading, because there is nothing to absorb the attention that would otherwise be spent staring at the loss. Watching a drawdown continuously does not shorten it and reliably degrades your decisions. Structured time away is a risk control, not a luxury.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Do Not Rebuild the Method Mid-Drawdown</div>
+          <div class="warn-txt">The worst possible moment to redesign your approach is while it is losing and you are demoralised. Whatever you produce will be fitted to the conditions that just hurt you and shaped by the desire to stop the pain. Log the candidate changes, complete the drawdown at reduced size, and do the redesign — if it is still warranted — from flat, on a scheduled review.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Calculate your method's worst historical drawdown in depth and in duration</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your drawdown response ladder with real numbers for each level</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set the size reduction trigger now and make it automatic rather than discretionary</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Plan what you will do with the time if you have to stop trading for two weeks</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator" target="_blank" rel="noopener">🧮 SEC — Compound Interest Calculator</a>
+          <a class="res-link" href="https://www.finra.org/investors/insights/frequent-intraday-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Risks</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 7 -->
+    <div class="module" id="m7">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(239,68,68,.12)">🔥</div>
+        <div>
+          <div class="mod-num">MODULE 07</div>
+          <h2 class="mod-title">Revenge Trading and the Loss Spiral</h2>
+          <div class="mod-sub">The single most destructive sequence in trading, and how to interrupt it</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>Revenge trading is entering a trade primarily to recover a loss rather than because a valid opportunity appeared. It is the most reliably destructive behavior in this course because it combines every failure mode at once: abandoned criteria, increased size, shortened patience, and a decision made in the worst available state.</p>
+        <p>The tell is in the motivation. A normal trade is taken because the setup arrived. A revenge trade is taken because <strong>you need the money back</strong> — and the market has no mechanism for noticing what you need.</p>
+        <h3>The Spiral Has a Predictable Shape</h3>
+        <table class="fin-table">
+          <caption>How a Bad Hour Becomes a Bad Month</caption>
+          <thead><tr><th>Step</th><th>Behavior</th><th>Effect on risk</th></tr></thead>
+          <tbody><tr><td>1</td><td>A loss lands, larger or faster than expected</td><td>Baseline</td></tr><tr><td>2</td><td>Urgency to recover it today</td><td>Criteria loosen</td></tr><tr><td>3</td><td>A marginal setup gets taken</td><td>Edge reduced or negative</td></tr><tr><td>4</td><td>Size increased to recover faster</td><td>Risk multiplied</td></tr><tr><td>5</td><td>That trade loses too</td><td>Deficit larger, urgency higher</td></tr><tr class="tot"><td>6</td><td>Return to step 2, with worse inputs</td><td>Compounding</td></tr></tbody>
+        </table>
+        <div class="fin-note">Each loop starts with a bigger deficit and a more compromised operator. Nothing in the loop is self-limiting — that is why it needs an external stop.</div>
+        <p>Note the structure: the loop has no natural exit. Every iteration increases both the amount to be recovered and the emotional pressure to recover it. It terminates when the capital runs out, the session ends, or something external interrupts it. <strong>Since it will not stop itself, the interruption has to be built in advance.</strong></p>
+        <h3>The Daily Loss Limit</h3>
+        <p>The standard circuit breaker is a daily loss limit: a fixed amount or percentage which, once lost, ends trading for the day. Not reduced size — ended. Flat, platform closed.</p>
+        <p>It works because it is arithmetic rather than judgment. You do not have to assess whether you are tilted, which is precisely the assessment a tilted person cannot make. You only have to check a number, and the number was set by someone in a better state: you, earlier.</p>
+        <div class="formula"><span class="f-lbl">Setting the Limits</span>Daily loss limit  ≈  2 to 3 × your per-trade risk<br>Weekly loss limit  ≈  2 × your daily limit<br><span style='opacity:.75'>At 1% per trade: stop for the day at −2% to −3%, for the week at −5%.</span></div>
+        <h3>Make It Physically Enforced</h3>
+        <p>A limit you can override is a limit you will override, in the exact state where overriding feels most justified. Put friction between yourself and the platform: log out, close the application, leave the room, hand the phone to someone. Some platforms allow self-imposed daily trade limits — use them.</p>
+        <p>This is not weakness. It is the same principle as writing the plan in the first place: decisions made in a good state, made binding on a bad one. Requiring willpower at the moment of maximum pressure is a design flaw, not a character test.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 The Limit Doing Its Job</div>
+          <div class="example-txt">A trader risks 1% per trade with a −3% daily limit on a $30,000 account. Two losses cost $600. A third takes him to −$900.</div>
+          <div class="example-txt">The limit triggers. He closes the platform. The day cost 3% — an ordinary bad day, fully recoverable.</div>
+          <div class="example-txt">Without the limit, this is the point where a fourth trade gets taken at triple size to recover the day. If it loses, the day is −6% and the session is now about the deficit rather than the market. <strong>The limit did not improve his trading. It capped the cost of an hour when his trading was not going to improve.</strong> Illustrative figures.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ If You Cannot Stop, That Is Worth Taking Seriously</div>
+          <div class="warn-txt">Repeatedly blowing through self-imposed limits, chasing losses beyond what you planned to risk, hiding trading activity, or trading money meant for something else are recognized markers of compulsive behavior rather than skill gaps — and no trading course addresses them. In the US the National Council on Problem Gambling operates a confidential helpline &mdash; <strong>1-800-MY-RESET</strong> (1-800-697-3738) &mdash; covering financial-market speculation as well as gambling. Raising it with a qualified professional is the appropriate step, and there is nothing unusual about needing to.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set a daily loss limit as a number and write it in the plan</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set a weekly limit as well, and decide the enforcement mechanism for both</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Identify the physical action you will take when a limit triggers — logging out, leaving</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Review your history for the spiral pattern and count how many sessions it appeared in</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.finra.org/investors/insights/frequent-intraday-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Risks</a>
+          <a class="res-link" href="https://www.ncpgambling.org/help-treatment/" target="_blank" rel="noopener">🆘 National Council on Problem Gambling — Help &amp; Treatment</a>
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+        </div>
+      </div>
+    </div>
+    <!-- MODULE 8 -->
+    <div class="module" id="m8">
+      <div class="mod-head">
+        <div class="mod-icon" style="background:rgba(45,160,45,.12)">🔻</div>
+        <div>
+          <div class="mod-num">MODULE 08</div>
+          <h2 class="mod-title">Sizing Down: The Universal Circuit Breaker</h2>
+          <div class="mod-sub">One intervention addresses more problems than any other — and it is always available</div>
+        </div>
+      </div>
+      <div class="mod-body">
+        <p>This module is short because the idea is simple, and it is placed at the end of the stage because it is the thing to remember if you remember nothing else. <strong>When something is wrong and you are not sure what, reduce size.</strong></p>
+        <p>It is the closest thing this course has to a universal intervention, and it works on problems with entirely different causes.</p>
+        <table class="fin-table">
+          <caption>What Sizing Down Actually Fixes</caption>
+          <thead><tr><th>Problem</th><th>Why smaller size helps</th></tr></thead>
+          <tbody><tr><td>Emotional decision-making</td><td>Lower stakes restore access to deliberate reasoning</td></tr><tr><td>A drawdown deepening</td><td>Slows the bleed while keeping you engaged</td></tr><tr><td>Uncertainty about conditions</td><td>Reduces exposure without requiring a forecast</td></tr><tr><td>A new or untested method</td><td>Buys information about live behavior at a survivable price</td></tr><tr><td>Suspected overconfidence</td><td>Directly reverses the mechanism</td></tr><tr><td>Life stress outside trading</td><td>Compensates for reduced attention you cannot otherwise fix</td></tr><tr class="tot"><td>Not knowing what is wrong</td><td>Works without a diagnosis</td></tr></tbody>
+        </table>
+        <div class="fin-note">The final row is the important one. Most interventions require you to correctly identify the problem first. This one does not.</div>
+        <h3>Why It Is Better Than Stopping</h3>
+        <p>Stopping entirely is sometimes correct — Module 7's limits exist for that. But as a routine response to trouble it has costs. You lose contact with the market, you miss the recovery, and stopping and restarting is itself destabilising: the restart usually happens at whatever moment feels compelling, which is rarely a good indicator.</p>
+        <p>Trading at a quarter size keeps the routine intact, keeps you observing, keeps the journal running, and makes the eventual return to full size a gradual, rule-based process rather than a decision made on a feeling.</p>
+        <h3>Have the Ladder Written Down</h3>
+        <p>The reduction should be pre-specified, not improvised, or it becomes another discretionary decision made in a compromised state.</p>
+        <div class="formula"><span class="f-lbl">A Simple Size Ladder</span>Normal  ·  100% of standard risk<br>Caution  ·  50%  — after the amber drawdown trigger, or a rule violation<br>Minimum  ·  25%  — after the red trigger, or returning from a break<br>Flat  ·  0%  — daily or hard drawdown limit hit</div>
+        <p>Equally important is the route back up, which should be earned rather than felt. A workable rule: return to the next level after a set number of trades at full plan compliance — not after a set number of winners. <strong>Tying the return to compliance rather than profit keeps the incentive pointed at behavior</strong>, which is the thing you actually control and the thing that broke in the first place.</p>
+        <div class="example">
+          <div class="example-lbl">🧠 Sizing Down Through a Rough Patch</div>
+          <div class="example-txt">A trader hits her amber trigger at −12% and halves risk from 1% to 0.5%. She continues taking every valid setup.</div>
+          <div class="example-txt">Over the next three weeks she takes 14 trades at full compliance. Results are mixed but the drawdown stops deepening — the losses are now half size while the setups are unchanged.</div>
+          <div class="example-txt">Her rule returns her to full size after 20 compliant trades. She gets there in week four, having stayed in the market throughout, with the method unchanged and her judgment intact. <strong>Nothing clever happened. She turned one dial and waited.</strong> Illustrative.</div>
+        </div>
+        <div class="tip">
+          <div class="tip-lbl">💡 Size Down Before You Think You Need To</div>
+          <div class="tip-txt">The trigger should be an event, not a feeling — a drawdown level, a rule violation, a loss streak, a week of poor sleep, a major life event. By the time reducing size feels obviously necessary, you have usually already taken the trades that made it necessary. Pre-committing to the trigger is what makes it early enough to matter.</div>
+        </div>
+        <div class="warn">
+          <div class="warn-lbl">⚠️ Sizing Down Is Not a Substitute for Fixing the Cause</div>
+          <div class="warn-txt">It buys time and protects capital; it does not repair a method with no edge, a plan you cannot follow, or a situation where trading is causing harm in your life. Use the reduced-size period to do the review, not to avoid it.</div>
+        </div>
+        <div class="actions">
+          <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your size ladder with specific percentages for each level</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Define the triggers that move you down a level — events, not feelings</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Define the route back up and tie it to compliance, not to profit</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Apply the ladder to your current situation honestly: which level are you actually at?</div></div>
+        </div>
+        <div class="res-links">
+          <a class="res-link" href="https://www.investor.gov/introduction-investing/investing-basics/what-risk" target="_blank" rel="noopener">🏛️ SEC Investor.gov — What Is Risk?</a>
+          <a class="res-link" href="https://www.finra.org/investors/insights/frequent-intraday-trading" target="_blank" rel="noopener">📊 FINRA — Day Trading Risks</a>
+          <a class="res-link" href="https://www.ncpgambling.org/help-treatment/" target="_blank" rel="noopener">🆘 National Council on Problem Gambling — Help &amp; Treatment</a>
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="../index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="../assets/hustlin-logo.png" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="../financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="../disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="../calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="../technical-analysis.html">Technical Analysis</a>
+        <a href="../fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="../trading-psychology.html">Trading Psychology</a>
+        <a href="../economics.html">Economics for Traders</a>
+        <a href="../index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="../index.html">Home</a>
+        <a href="../blog.html">Blog</a>
+        <a href="../about.html">About</a>
+        <a href="../about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="../work-with-us.html">Work With Us</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../privacy-policy.html">Privacy Policy</a>
+        <a href="../terms-of-service.html">Terms of Service</a>
+        <a href="../dmca.html">DMCA &amp; Copyright</a>
+        <a href="../privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="../app.js?v=20261216-1203"></script>
+<script>
+  /* Page config for course-shell.js — module nav lives there, not here. */
+  window.HFY_COURSE = {
+      "stage": "ps3",
+      "next": {
+          "href": "stage-4-emotion-under-fire.html",
+          "alt": "Stage 4: Emotion Under Fire"
+      }
+  };
+</script>
+<script src="../course-shell.js?v=20261216-1203"></script>
+<script src="../rewards.js?v=20261216-1203"></script>
+</body>
+</html>

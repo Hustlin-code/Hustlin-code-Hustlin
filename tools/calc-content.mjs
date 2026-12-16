@@ -434,8 +434,8 @@ Do not convert: conversion × (1 + return)^years × (1 − future rate)
 },
 {
   id:'retdraw', slug:'retirement-withdrawal-calculator', num:'14', group:'Retirement',
-  title:"Retirement Withdrawal Calculator — Will It Last? | Hustlin'",
-  desc:"Free retirement withdrawal calculator. See what age your savings run out, what a bad first decade does to it, and what the IRS forces you to take at 73 or 75.",
+  title:"Retirement Distribution Calculator — 401(k) & IRA | Hustlin'",
+  desc:"Free 401(k) and IRA withdrawal calculator, no signup. See the age your savings run out, what a bad first decade does, and the RMDs the IRS requires at 73 or 75.",
   h1:'Retirement Withdrawal Calculator',
   lede:'Everything else on this site is about putting money in. This is the other half — taking it out without running out.',
   formula:`Each year, in this order:
@@ -506,8 +506,8 @@ Tax saved by inheriting = tax on the carried-over basis \u2212 tax on the steppe
 },
 {
   id:'mortgage', slug:'mortgage-calculator', num:'16', group:'Big purchases',
-  title:"Mortgage Calculator — Payment with PMI and Taxes | Hustlin'",
-  desc:"Full PITI mortgage calculator: principal, interest, property tax, insurance, HOA and PMI. Uses current 30-year rates and explains the 20% down payment rule.",
+  title:"Mortgage Calculator With PMI, Taxes & Insurance | Hustlin'",
+  desc:"Free mortgage calculator with PMI: principal, interest, property tax, insurance and HOA in one payment. Starts from a recent 30-year rate. No signup.",
   h1:'Mortgage Calculator',
   lede:'The full monthly payment — not just principal and interest, which is the number that fools people.',
   formula:`Monthly rate  r = APR ÷ 12 ÷ 100
