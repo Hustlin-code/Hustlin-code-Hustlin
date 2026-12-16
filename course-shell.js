@@ -106,6 +106,30 @@
    * space. The double requestAnimationFrame waits for the display swap to
    * finish laying out before measuring where to scroll.
    */
+  /* ---------- "continue where you left off" (2026-12-16) -------------
+     Remembers the last module opened, on this device only, so the homepage
+     can offer "Pick up where you left off". Stores a link back plus plain
+     labels read from the page; index.html validates the link and renders the
+     labels as text. Nothing here is sent anywhere. */
+  var PLACE_KEY = 'hfy_last_place';
+  function txt(el) { return el ? (el.textContent || '').replace(/\s+/g, ' ').trim() : ''; }
+  function rememberPlace(id) {
+    try {
+      var mod = document.getElementById(id);
+      if (!mod || !mod.classList.contains('module')) return;
+      var crumb = document.querySelector('.breadcrumb > span:last-child');
+      var head = document.querySelector('.stage-banner h1, .stage-banner h2');
+      localStorage.setItem(PLACE_KEY, JSON.stringify({
+        href: location.pathname + location.search + '#' + id,
+        page: txt(crumb) || txt(head),
+        tag: txt(document.querySelector('.pg-type')),
+        num: txt(mod.querySelector('.mod-num')),
+        title: txt(mod.querySelector('.mod-title')),
+        t: Date.now()
+      }));
+    } catch (e) {}
+  }
+
   function selectModule(id) {
     document.querySelectorAll('.course-main .module').forEach(function (m) {
       m.classList.toggle('cs-visible', m.id === id);
@@ -114,6 +138,8 @@
       item.classList.toggle('cs-active', item.getAttribute('data-cs') === id);
     });
     syncSidebar();
+
+    rememberPlace(id);
 
     var mod = document.getElementById(id);
     if (mod) {
@@ -267,7 +293,7 @@
                   document.getElementById(CFG.first || 'm1') ||
                   document.querySelector('.course-main .module') ||
                   document.querySelector('.module');
-      if (first) first.classList.add('cs-visible');
+      if (first) { first.classList.add('cs-visible'); rememberPlace(first.id); }
     }
 
     installXrefHandlers();

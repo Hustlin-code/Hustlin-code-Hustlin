@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1729">
+<link rel="stylesheet" href="styles.css?v=20261216-1741">
 <style>
 /* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
    One job per section: hero (pick where you are) → the core course → guides →
@@ -102,6 +102,15 @@
 .hp-tile b{display:block;font-size:.98rem}
 .hp-tile span{display:block;margin-top:6px;font-size:.84rem;color:#F0C030}
 .hp-tile.hp-g span{color:#5EDD5E}
+.hp-continue{margin-bottom:24px}
+.hp-continue[hidden]{display:none}
+.hp-continue .hp-eyebrow{color:#5EDD5E;margin-bottom:10px}
+.hp-continue-card{display:block;padding:18px 20px;border-radius:14px;background:#F0C030;color:#0A0A0A;text-decoration:none}
+.hp-continue-card:hover,.hp-continue-card:focus-visible{background:#FFD65C;color:#0A0A0A}
+.hp-continue-card small{display:block;font-family:'Space Mono',monospace;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#3A2C00}
+.hp-continue-card b{display:block;margin-top:6px;font-size:1.15rem}
+.hp-continue-card span{display:block;margin-top:4px;font-size:.9rem;color:#2A2210}
+.hp-continue-card em{display:block;margin-top:12px;font-style:normal;font-weight:800;font-size:.95rem}
 
 /* ─ SECTIONS ─ */
 .hp-sec{padding:80px 24px}
@@ -281,11 +290,11 @@
             <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">Go deeper &mdash; also free</p>
-            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
-            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
@@ -564,7 +573,18 @@
       </ul>
     </div>
     <div class="hp-pick">
-      <h2 class="hp-pick-h">Where are you right now?</h2>
+      <!-- Shown only to returning readers: filled from the last module opened
+           on this device (course-shell.js writes hfy_last_place). -->
+      <div class="hp-continue" id="hp-continue" hidden>
+        <p class="hp-eyebrow">Welcome back</p>
+        <a class="hp-continue-card" id="hp-continue-link" href="stage-1-survive.html">
+          <small id="hp-continue-tag"></small>
+          <b id="hp-continue-page"></b>
+          <span id="hp-continue-mod"></span>
+          <em>Pick up where you left off &rarr;</em>
+        </a>
+      </div>
+      <h2 class="hp-pick-h" id="hp-pick-h">Where are you right now?</h2>
       <p class="hp-pick-p">Pick the one that sounds like you. We'll take you to the right page.</p>
       <div class="hp-pick-grid">
         <a class="hp-tile" href="stage-1-survive.html"><b>Getting through this month</b><span>Stage 1 &middot; Survive &rarr;</span></a>
@@ -577,6 +597,28 @@
     </div>
   </div>
 </section>
+
+<script>
+/* Continue where you left off. Reads what course-shell.js saved on this
+   device; the link must be one of our own course or guide pages, and every
+   label is set as text, never as markup. No less-than signs in this script:
+   crosslink-lingo.mjs parses this page. */
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem('hfy_last_place') || 'null');
+    if (!p || typeof p.href !== 'string') return;
+    if (!/^\/[a-z0-9\/-]+\.html(\?course=[a-z]+&stage=[1-5])?#m[0-9]+$/.test(p.href)) return;
+    if (Date.now() - (p.t || 0) > 1000 * 60 * 60 * 24 * 180) return;
+    var $ = function (id) { return document.getElementById(id); };
+    $('hp-continue-link').setAttribute('href', p.href);
+    $('hp-continue-tag').textContent = String(p.tag || '');
+    $('hp-continue-page').textContent = String(p.page || 'Your last lesson');
+    $('hp-continue-mod').textContent = [p.num, p.title].filter(Boolean).join(' \u00b7 ');
+    $('hp-pick-h').textContent = 'Or start somewhere new';
+    $('hp-continue').hidden = false;
+  } catch (e) {}
+})();
+</script>
 
 <!-- ─ THE CORE COURSE ─ id="courses" because the nav's "Every course is free"
      link points at index.html#courses. #bundle keeps old links landing. -->
@@ -648,17 +690,18 @@
   </div>
 </section>
 
-<!-- ─ GO DEEPER ─ -->
-<section class="hp-sec hp-dark">
+<!-- ─ THE MARKET TRACK ─ Same order as tools/stamp-page-type.mjs TRACK and
+     the nav panel: Fundamental, Economics, Technical, Psychology. -->
+<section class="hp-sec hp-dark" id="market-track">
   <div class="hp-wrap">
-    <p class="hp-eyebrow">Go deeper &middot; also free</p>
+    <p class="hp-eyebrow">The Market Track &middot; also free</p>
     <h2 class="hp-h2">Ready for the market side?</h2>
-    <p class="hp-lede">Four more five-stage courses for when the basics are handled.</p>
+    <p class="hp-lede">Four five-stage courses for when the basics are handled. Take them in this order: understand a business before you read its chart.</p>
     <div class="hp-grid">
-      <a class="hp-card hp-c-ta" href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries, and a trading system with defined rules.</span><small>5 stages</small></a>
-      <a class="hp-card hp-c-fund" href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business: its statements, its quality and what it's worth.</span><small>5 stages</small></a>
-      <a class="hp-card hp-c-psych" href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money: bias, fear and discipline.</span><small>5 stages</small></a>
-      <a class="hp-card hp-c-econ" href="economics.html"><b>Economics for Traders</b><span>Inflation, interest rates and the indicators that move markets.</span><small>5 stages</small></a>
+      <a class="hp-card hp-c-fund" href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business: its statements, its quality and what it's worth.</span><small>Course 1 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-econ" href="economics.html"><b>Economics for Traders</b><span>Inflation, interest rates and the indicators that move markets.</span><small>Course 2 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-ta" href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries, and a trading system with defined rules.</span><small>Course 3 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-psych" href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money: bias, fear and discipline.</span><small>Course 4 of 4 &middot; 40 modules</small></a>
     </div>
   </div>
 </section>
@@ -727,10 +770,10 @@
         <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
         <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
         <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
-        <a href="technical-analysis.html">Technical Analysis</a>
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
-        <a href="trading-psychology.html">Trading Psychology</a>
         <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
         <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
@@ -809,9 +852,9 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. supabase + auth stay for the signed-in nav state. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261216-1729"></script>
-<script src="app.js?v=20261216-1729"></script>
-<script src="auth.js?v=20261216-1729"></script>
+<script src="supabase-config.js?v=20261216-1741"></script>
+<script src="app.js?v=20261216-1741"></script>
+<script src="auth.js?v=20261216-1741"></script>
 
 </body>
 </html>

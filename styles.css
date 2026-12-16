@@ -3476,3 +3476,13 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .sf-col a:hover{color:#7A4E00}
 .sf-col li span{display:block;font-size:.8rem;color:#6B6047;margin-top:3px}
 @media(max-width:600px){.sf-first{padding:20px 16px 18px;border-radius:16px}}
+/* PAGE-TYPE tag under each title + STAGE-GUIDES line on FL stages
+   (tools/stamp-page-type.mjs, 2026-12-16). Every title it sits under is on a
+   dark hero or the dark stage banner, so the tag is gold-on-dark. */
+.pg-type{margin:10px 0 14px;font-family:'Space Mono',monospace;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#F0C030;line-height:1.5}
+/* The stage banner styles every <p> (muted, narrow, larger); the tag is not body copy. */
+.stage-banner p.pg-type{margin:10px 0 12px;max-width:none;font-size:.76rem;line-height:1.5;color:#F0C030}
+.stage-guides{margin:0 0 24px;padding:12px 16px;background:#FFFFFF;border:1px solid #E6DCC2;border-radius:12px;font-size:.9rem;line-height:1.75;color:#493F2B}
+.stage-guides strong{color:#251F13}
+.stage-guides a{color:#251F13;font-weight:600;text-decoration:underline;text-decoration-color:#B3810F;text-underline-offset:3px;white-space:nowrap}
+.stage-guides a:hover{color:#7A4E00}
