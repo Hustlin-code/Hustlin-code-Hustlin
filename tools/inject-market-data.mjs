@@ -1876,7 +1876,7 @@ const WITHDRAWN = {
    rule anywhere would trip the shared-CSS gate on every page that used it. */
 function renderWithdrawn(what) {
   return `<p style="margin:0;padding:14px 18px;border-left:3px solid currentColor;opacity:.72;font-size:14px;line-height:1.65">
-      <strong>Withdrawn.</strong> This showed ${esc(what)}. It came from a source whose licence
+      <strong>Withdrawn.</strong> This showed ${esc(what)}. It came from a source whose license
       does not permit us to republish it, so we took it down rather than publish a number we
       cannot show a right to publish. We would rather have a gap here than a figure we cannot
       stand behind. The rest of this page runs on public-domain government data and is unchanged.
