@@ -3,25 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Read a 10-K, take apart the three financial statements and value a business properly. 40 modules across five stages, $37.95 one-time.">
+<meta name="description" content="Read a 10-K, take apart the three financial statements and value a business properly. 40 modules across five stages, free, no account needed.">
 <meta name="keywords" content="fundamental analysis course, how to read a 10-K, financial statement analysis, DCF valuation, P/E ratio, EV/EBITDA, return on invested capital, economic moat, SEC EDGAR">
 <title>Fundamental Analysis Course — Read a 10-K and Value It | Hustlin'</title>
 
 <!-- Social Preview -->
 <meta property="og:title" content="Fundamental Analysis Course — Read a 10-K and Value It | Hustlin'">
-<meta property="og:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, $37.95 one-time. Read a 10-K, value a business, and judge the people running it.">
+<meta property="og:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, free with no account. Read a 10-K, value a business, and judge the people running it.">
 <meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
 <meta property="og:url" content="https://hustlin.org/fundamental-analysis.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fundamental Analysis Course — Read a 10-K and Value It | Hustlin'">
-<meta name="twitter:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, $37.95 one-time. Read a 10-K, value a business, and judge the people running it.">
+<meta name="twitter:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, free with no account. Read a 10-K, value a business, and judge the people running it.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
 <link rel="canonical" href="https://hustlin.org/fundamental-analysis.html">
-<!-- Course schema. Fundamental Analysis is a single one-time $37.95 purchase
-     unlocking all five stages (courses.price_cents = 3795, free_stages = 0).
-     Price must stay in step with public.courses — that table is the
-     source of truth the Edge Function actually charges from. -->
+<!-- Course schema. Fundamental Analysis is free: all five stages open with no account
+     since 2026-12-16 (courses.price_cents = 0, anon_stages = 5). Keep in
+     step with public.courses. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,7 +30,7 @@
   "url": "https://hustlin.org/fundamental-analysis.html",
   "provider": { "@type": "Organization", "name": "Hustlin'", "url": "https://hustlin.org/" },
   "inLanguage": "en-US",
-  "isAccessibleForFree": false,
+  "isAccessibleForFree": true,
   "educationalLevel": "Beginner to Advanced",
   "teaches": [
     "Finding and reading 10-K, 10-Q, 8-K and proxy filings on SEC EDGAR",
@@ -47,9 +46,9 @@
   ],
   "offers": {
     "@type": "Offer",
-    "price": "37.95",
+    "price": "0",
     "priceCurrency": "USD",
-    "category": "Paid",
+    "category": "Free",
     "availability": "https://schema.org/InStock",
     "url": "https://hustlin.org/fundamental-analysis.html"
   },
@@ -63,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261009-1451">
+<link rel="stylesheet" href="styles.css?v=20261216-1111">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -188,13 +187,14 @@
   .email-row .nav-cta{width:100%;padding:12px;text-align:center}
 }
 
-/* ─ ALL-ACCESS CROSS-SELL ─
+/* ─ ALL-ACCESS CROSS-SELL ─ RETIRED 2026-12-16: every course is free and the
+   cross-sell markup is gone; these .xs-* rules are unused. History below.
    Sits under the single-course buy panel and is deliberately quieter than it:
    this page's job is still to sell this course. It exists because the bundle
    was only ever visible on the home page, which is the wrong place — the
    upgrade decision is made here, with a card already in hand.
 
-   The button carries data-hfy-buy="all". course-buy.js resolves ownership per
+   The button carried data-hfy-buy (all). course-buy.js resolves ownership per
    key, so on a page where the visitor already owns this course the bundle
    button stays live and relabels itself "Upgrade to All-Access" rather than
    collapsing to "Go to Course". */
@@ -295,11 +295,13 @@
          item in the bar is the one people read as "what is this place".
 
          Courses folded in at the same time. A separate top-level "Courses"
-         item split the library across two hovers and implied the paid work was
+         item split the library across two hovers and implied the deeper courses were
          a different site section. It is not: it is the same ladder, further
-         up. Free stages on the left, paid courses on the right, one hover.
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
          Nothing was deleted — every link that was under Courses is still here,
-         and index.html#courses / #bundle are still reachable from the footer
+         and index.html#courses is still reachable from the footer
          and the homepage. -->
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
@@ -314,12 +316,12 @@
             <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">Go deeper &mdash; $37.95 each</p>
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
-            <a class="nav-panel-all" href="index.html#bundle">All four for $113.85 &rarr;</a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
       </div>
@@ -518,7 +520,7 @@
       </div>
       <div class="free-pill">
         <span class="free-pill-dot"></span>
-        All 5 Stages · <span class="lock-price" style="color:inherit">$37.95</span> one-time
+        All 5 Stages · Free · No account
       </div>
       <h1 class="hero-h1">
         The Numbers Are Public.<br>
@@ -531,11 +533,11 @@
         valuation you'd defend out loud.
       </p>
       <div class="cta-row">
-        <a class="btn-a" href="learn.html?course=fund&amp;stage=1" data-hfy-buy="fund">Get the Course — $37.95</a>
+        <a class="btn-a" href="learn.html?course=fund&amp;stage=1">Start Stage 1 — Free</a>
         <a class="btn-b" href="#roadmap">See all 5 stages ↓</a>
       </div>
       <div class="hero-stats">
-        <div><div class="stat-val">$<span>37.95</span></div><div class="stat-lbl">One-time</div></div>
+        <div><div class="stat-val">$<span>0</span></div><div class="stat-lbl">Free, no account</div></div>
         <div><div class="stat-val"><span>40</span></div><div class="stat-lbl">Modules</div></div>
         <div class="stat-highlight">
           <div class="stat-val"><span id="hero-pct">0</span>%</div>
@@ -584,7 +586,7 @@
           <div class="j-desc">Economic moats, ROIC, the proxy statement, your thesis</div>
         </div>
       </div>
-      <a class="btn-a" style="margin-top:22px;display:block;text-align:center" href="learn.html?course=fund&amp;stage=1" data-hfy-buy="fund">Get the Course — $37.95</a>
+      <a class="btn-a" style="margin-top:22px;display:block;text-align:center" href="learn.html?course=fund&amp;stage=1">Start Stage 1 — Free</a>
     </div>
   </div>
 </section>
@@ -598,37 +600,37 @@
   <div class="sec-inner">
     <p class="sec-eye">The Full Course</p>
     <h2 class="sec-h2">Five Stages. Forty Modules. One Filing at a Time.</h2>
-    <p class="sec-sub">All five stages unlock with a single one-time $37.95 payment. One account, lifetime access, no subscription.</p>
+    <p class="sec-sub">All five stages are free and open right now. No account, no payment, no subscription.</p>
     <div class="stages" style="margin-top:44px">
       <a class="s-card" data-stage-card="fa1" href="learn.html?course=fund&amp;stage=1">
         <div class="s-num">STAGE 1</div>
         <div class="s-name-txt">Foundations</div>
         <div class="s-tag">What fundamental analysis is, price vs. value, the 10-K/10-Q/8-K/proxy, using SEC EDGAR, how the three statements connect, accrual accounting, comparability traps, your research workflow</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="fa2" href="learn.html?course=fund&amp;stage=2">
         <div class="s-num">STAGE 2</div>
         <div class="s-name-txt">The Income Statement</div>
         <div class="s-tag">Revenue quality and recognition, gross profit, operating expenses and operating leverage, EBIT, interest and taxes, EPS and dilution, common-size margin analysis, non-GAAP and adjusted EBITDA</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="fa3" href="learn.html?course=fund&amp;stage=3">
         <div class="s-num">STAGE 3</div>
         <div class="s-name-txt">Balance Sheet &amp; Cash Flow</div>
         <div class="s-tag">Reading a balance sheet, working capital and the cash conversion cycle, PP&amp;E, goodwill and impairment, deferred revenue, leverage and solvency ratios, buybacks and book value, free cash flow, earnings quality red flags</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="fa4" href="learn.html?course=fund&amp;stage=4">
         <div class="s-num">STAGE 4</div>
         <div class="s-name-txt">Valuation</div>
         <div class="s-tag">P/E, forward P/E and PEG, price-to-book and price-to-sales, enterprise value and EV/EBITDA, discounted cash flow mechanics, WACC and terminal value, comparable company analysis, dividends and total return</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="fa5" href="learn.html?course=fund&amp;stage=5">
         <div class="s-num">STAGE 5</div>
         <div class="s-name-txt">Moats, Management &amp; Process</div>
         <div class="s-tag">The five sources of economic moat, return on invested capital, industry structure, reading the proxy statement, capital allocation, fraud and accounting red flags, building your thesis, position sizing and review discipline</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
     </div>
   </div>
@@ -684,7 +686,7 @@
     <div class="fw-head">
       <p class="sec-eye">Who This Is For</p>
       <h2 class="sec-h2">The Filings Are Free. The Skill To Read Them Usually Isn't.</h2>
-      <p class="sec-sub">This is the substance, at a one-time $37.95, written for someone who has never opened a 10-K.</p>
+      <p class="sec-sub">This is the substance, free, written for someone who has never opened a 10-K.</p>
     </div>
     <div class="fw-grid">
       <div class="fw-cards">
@@ -745,14 +747,14 @@
      Styles: .ff-* in styles.css. -->
 <section class="sec ff-sec">
   <div class="sec-inner">
-    <p class="sec-eye" style="color:#2DA02D">Free, before you decide</p>
-    <h2 class="sec-h2" style="color:#fff">Read the free half first.</h2>
-    <p class="ff-lede">Nothing on this site is a teaser. Two full courses, every calculator and the whole glossary are free and need no account &mdash; and they are the reason we can ask you to buy anything at all. Start there, and buy this only if it earned it.</p>
+    <p class="sec-eye" style="color:#2DA02D">More free material</p>
+    <h2 class="sec-h2" style="color:#fff">Keep going &mdash; it&rsquo;s all free.</h2>
+    <p class="ff-lede">Nothing on this site is a teaser. Six full courses, every calculator and the whole glossary are free and need no account. Start wherever it makes sense.</p>
     <div class="ff-grid">
       <a class="ff-card" href="learn-the-lingo.html#g-investing">
         <span class="ff-tag">Free &middot; No account</span>
         <span class="ff-t">The ratios, in plain words</span>
-        <span class="ff-d">P/E, market cap, dividend yield and free cash flow &mdash; each defined with its formula and the way it misleads. Read a few before you decide the course is worth $37.95.</span>
+        <span class="ff-d">P/E, market cap, dividend yield and free cash flow &mdash; each defined with its formula and the way it misleads. Read a few alongside the course.</span>
       </a>
       <a class="ff-card" href="financial-literacy.html">
         <span class="ff-tag">Free &middot; No account</span>
@@ -760,7 +762,7 @@
         <span class="ff-d">Five stages, seventy-seven modules, from opening a bank account to buying your first index fund. No account, no email wall, no upsell at the end.</span>
       </a>
       <a class="ff-card" href="technical-analysis.html">
-        <span class="ff-tag">$37.95 &middot; One-time</span>
+        <span class="ff-tag">Free &middot; No account</span>
         <span class="ff-t">Technical Analysis</span>
         <span class="ff-d">Valuation tells you what a business is worth. Charts tell you what everyone else currently believes it is worth. The gap between those is where the work is.</span>
       </a>
@@ -775,44 +777,21 @@
     <p class="sec-eye" style="color:var(--amber)">Get Started</p>
     <h2 class="sec-h2" style="color:#fff;margin-bottom:26px">Read the Filings <span style="color:var(--amber)">Yourself.</span></h2>
     <div class="buy-panel">
-      <div class="buy-price">$37.95</div>
-      <div class="buy-sub">One-time · lifetime access · tax included</div>
-      <a class="buy-btn" href="learn.html?course=fund&amp;stage=1" data-hfy-buy="fund">Get the Course</a>
+      <div class="buy-price">Free</div>
+      <div class="buy-sub">No account · no card · no catch</div>
+      <a class="buy-btn" href="learn.html?course=fund&amp;stage=1">Start Stage 1</a>
       <ul class="buy-list">
-        <li>All 5 stages, 40 modules, unlocked immediately</li>
-        <li><a href="terms-of-service.html" style="color:inherit;text-decoration:underline">Lifetime access</a> — for as long as we run the site</li>
+        <li>All 5 stages, 40 modules, open right now</li>
         <li>A repeatable research workflow you build in Stage 5</li>
-        <li>Progress saved to your account across devices</li>
-        <li>Any revisions we make to the modules are included, free</li>
-        <li>Price includes VAT / sales tax — no surprises at checkout</li>
+        <li>Optional free account saves progress across devices</li>
+        <li>Any revisions we make to the modules are included</li>
       </ul>
     </div>
 
-    <!-- All-access cross-sell. Placed after the single-course CTA on purpose:
-         the primary offer stays primary, and this catches the visitor who is
-         weighing one course against the set. The note underneath is the point
-         of the whole block — before the upgrade credit existed, buying one
-         course quietly cost you the bundle discount forever. -->
-    <div class="xs-band">
-      <div>
-        <div class="xs-eye">Or get everything</div>
-        <h3 class="xs-h">All four paid courses for the price of three.</h3>
-        <p class="xs-p">Technical Analysis, Trading Psychology and Economics for Traders, plus this one &mdash; 160 modules, five stages each, one payment, lifetime access.</p>
-      </div>
-      <div class="xs-buy">
-        <div class="xs-was">$151.80</div>
-        <div class="xs-price">$113.85</div>
-        <a class="xs-btn" href="index.html#courses" data-hfy-buy="all">Get All-Access</a>
-      </div>
-    </div>
-    <p class="xs-note">
-      Already own a course? Buying all-access later credits what you already paid
-      &mdash; you never pay twice for the same material.
-    </p>
 
     <p style="color:rgba(255,255,255,.28);font-size:.78rem;margin-top:18px">
       Educational content only. Not financial, investment, tax, or legal advice.
-      Price includes all tax — nothing is added at checkout. We don't offer discretionary refunds; Stripe handles the payment as seller of record and applies your local cancellation rights. See our <a href="terms-of-service.html" style="color:rgba(255,255,255,.45);text-decoration:underline">Terms of Service</a>.
+      See our <a href="terms-of-service.html" style="color:rgba(255,255,255,.45);text-decoration:underline">Terms of Service</a>.
     </p>
   </div>
 </section>
@@ -845,19 +824,11 @@
       </details>
       <details>
         <summary>How long does it take?</summary>
-        <div class="faq-body">Around twenty hours of reading across forty modules, though most people spread it over several weeks and do the action steps as they go. Access is lifetime, progress saves to your account, and there's no schedule to keep up with.</div>
+        <div class="faq-body">Around twenty hours of reading across forty modules, though most people spread it over several weeks and do the action steps as they go. There is no time limit, an optional free account saves your progress, and there's no schedule to keep up with.</div>
       </details>
       <details>
-        <summary>Will I be charged tax on top?</summary>
-        <div class="faq-body">No. $37.95 is the total. Prices include any sales tax, VAT or GST due in your country — Stripe calculates and remits it, and nothing is added at checkout. If you're outside the US, Stripe may show you the equivalent amount in your local currency.</div>
-      </details>
-      <details>
-        <summary>Is it a subscription?</summary>
-        <div class="faq-body">No. $37.95 once, all five stages, for as long as we run the site. No renewal, no upsell, no tier above this one. Any revisions we make to the existing modules are included at no extra cost, though we don't commit to a particular update schedule.</div>
-      </details>
-      <details>
-        <summary>Can I get a refund?</summary>
-        <div class="faq-body"><strong>We don't offer discretionary refunds</strong> — the complete course is delivered in full the moment you pay, which is why the entire stage-by-stage curriculum, the module count and the price are all on this page before you buy. Please read them first.<br><br>That said, Stripe handles the payment as seller of record, and Stripe may issue a refund within 60 days and applies whatever statutory cancellation rights apply where you live. You don't have to waive anything to buy. Full detail in our <a href="terms-of-service.html">Terms of Service</a>. If something is technically broken, email <a href="mailto:admin@hustlin.org">admin@hustlin.org</a> and we'll fix it.</div>
+        <summary>Is it really free?</summary>
+        <div class="faq-body">Yes. All five stages, no account, no card, no renewal, no upsell and no tier above this one. A free account is optional and only saves your progress across devices. Any revisions we make to the existing modules are included at no extra cost, though we don't commit to a particular update schedule.</div>
       </details>
     </div>
   </div>
@@ -899,7 +870,7 @@
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
         <a href="trading-psychology.html">Trading Psychology</a>
         <a href="economics.html">Economics for Traders</a>
-        <a href="index.html#courses"><strong>All-Access Bundle</strong></a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
 
@@ -975,12 +946,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261009-1451"></script>
-<script src="app.js?v=20261009-1451"></script>
-<script src="rewards.js?v=20261009-1451"></script>
-<script src="auth.js?v=20261009-1451"></script>
-<script src="course-access.js?v=20261009-1451"></script>
-<script src="course-buy.js?v=20261009-1451"></script>
+<script src="supabase-config.js?v=20261216-1111"></script>
+<script src="app.js?v=20261216-1111"></script>
+<script src="rewards.js?v=20261216-1111"></script>
+<script src="auth.js?v=20261216-1111"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
@@ -1041,26 +1010,6 @@ document.getElementById('fa-email').addEventListener('keydown', function (e) {
   if (e.key === 'Enter') faSubscribe();
 });
 
-// Every stage is paid — Fundamental Analysis has free_stages = 0, same as TA.
-// This only corrects the roadmap card labels/lock icons to reflect real
-// purchase status. Actual access is enforced by the course-content Edge
-// Function, not by anything on this page.
-(async function () {
-  let hasAccess = false;
-  try { hasAccess = await HFY.access.checkCourseAccess('fund'); } catch (e) { hasAccess = false; }
-  faKeys.forEach(function (key) {
-    const card = document.querySelector('[data-stage-card="' + key + '"]');
-    if (!card) return;
-    const cap = card.querySelector('.s-lock-caption');
-    if (hasAccess) {
-      card.classList.add('live');
-      if (cap) cap.textContent = 'Unlocked · continue where you left off';
-    } else {
-      card.classList.remove('live');
-      if (cap) cap.textContent = '$37.95 one-time · sign-in required';
-    }
-  });
-})();
 </script>
 </body>
 </html>

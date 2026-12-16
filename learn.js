@@ -482,6 +482,9 @@
     renderTabs(data);
   }
 
+  // DORMANT since 2026-12-16: every course is free (is_free = true,
+  // anon_stages = stage_count), so course-content never answers 402 and this
+  // never renders. Kept so a future paid course would still have a path.
   function renderPaywall(data) {
     var price = ((data.price_cents || 0) / 100).toFixed(2);
 

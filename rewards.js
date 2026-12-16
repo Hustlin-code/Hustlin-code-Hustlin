@@ -657,39 +657,24 @@
   }
 
   // The best moment to offer the next course is the one where they've just
-  // proved they finish things. Look up a paid course that's actually on sale
-  // and that they don't already own — never hard-code it, or the pitch outlives
-  // the product. Returns null if there's nothing honest to offer.
+  // proved they finish things. Since 2026-12-16 every course is free, so this
+  // suggests the next free course in sort order rather than pitching a sale.
+  // Read from public.courses (active rows only, via RLS) — never hard-code it,
+  // or the suggestion outlives the product. Returns null if there is none.
   async function nextCourseOffer(justFinished) {
     var client = sb();
     if (!client) return null;
     try {
       var cr = await client.from('courses')
-        .select('key,name,price_cents,is_free,stage_count')
-        .eq('is_free', false)
+        .select('key,name,stage_count')
         .order('sort_order', { ascending: true });
       if (cr.error || !cr.data || !cr.data.length) return null;
-
-      // RLS on public.courses only returns active rows, so anything still
-      // "Coming Soon" is filtered out for us. Drop empty shells regardless.
+      // Skip the course just finished, empty shells, and the two foundation
+      // courses (fl, dwg) — this is the "go deeper" suggestion.
       var candidates = cr.data.filter(function (c) {
-        return c.key !== justFinished && (c.stage_count || 0) > 0 && (c.price_cents || 0) > 0;
+        return c.key !== justFinished && (c.stage_count || 0) > 0 &&
+               c.key !== 'fl' && c.key !== 'dwg';
       });
-      if (!candidates.length) return null;
-
-      var user = await currentUser();
-      if (user) {
-        var owned = await client.from('purchases').select('course').eq('status', 'paid');
-        if (!owned.error && owned.data) {
-          var mine = owned.data.map(function (p) { return p.course; });
-          // Owning the all-access bundle means owning every paid course, so
-          // there is nothing honest left to pitch. Without this a bundle
-          // buyer gets sold a course they already paid for, which is the
-          // fastest way to turn a happy customer into a refund request.
-          if (mine.indexOf('all') !== -1) return null;
-          candidates = candidates.filter(function (c) { return mine.indexOf(c.key) === -1; });
-        }
-      }
       return candidates[0] || null;
     } catch (e) {
       console.error('rewards: offer lookup failed', e);
@@ -709,9 +694,8 @@
         { label: '⬇  Download your certificate', onClick: function () { downloadCertificate(evt.course); } }
       ];
       if (offer) {
-        var price = '$' + ((offer.price_cents || 0) / 100).toFixed(2);
         actions.push({
-          label: 'Next: ' + offer.name + ' — ' + price,
+          label: 'Next: ' + offer.name + ' — free',
           href: offer.key === 'ta' ? 'technical-analysis.html'
                                    : 'learn.html?course=' + encodeURIComponent(offer.key) + '&stage=1'
         });

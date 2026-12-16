@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261009-1451">
+<link rel="stylesheet" href="styles.css?v=20261216-1111">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -127,11 +127,13 @@
          item in the bar is the one people read as "what is this place".
 
          Courses folded in at the same time. A separate top-level "Courses"
-         item split the library across two hovers and implied the paid work was
+         item split the library across two hovers and implied the deeper courses were
          a different site section. It is not: it is the same ladder, further
-         up. Free stages on the left, paid courses on the right, one hover.
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
          Nothing was deleted — every link that was under Courses is still here,
-         and index.html#courses / #bundle are still reachable from the footer
+         and index.html#courses is still reachable from the footer
          and the homepage. -->
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
@@ -146,12 +148,12 @@
             <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">Go deeper &mdash; $37.95 each</p>
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
-            <a class="nav-panel-all" href="index.html#bundle">All four for $113.85 &rarr;</a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
       </div>
@@ -343,7 +345,7 @@
   <div class="policy-hero-inner">
     <div class="policy-eyebrow">Legal</div>
     <h1 class="policy-title">Privacy Policy</h1>
-    <div class="policy-meta">Hustlin' · hustlin.org · Last updated: 12 August 2026</div>
+    <div class="policy-meta">Hustlin' · hustlin.org · Last updated: 16 December 2026</div>
   </div>
 </section>
 
@@ -361,7 +363,7 @@
     <li><strong>Local storage</strong> — if you use the Site without an account, your course progress (completed modules and stages) is saved locally in your browser's localStorage on your own device, and is not sent to us.</li>
     <li><strong>Account information</strong> — if you create an account, we store your email address and a securely hashed version of your password. We never see or store your password in readable form.</li>
     <li><strong>Course progress on our servers</strong> — for account holders, completed modules and stages are also saved to our database so your progress follows you between devices.</li>
-    <li><strong>Purchase records</strong> — if you buy a course, we store a record of what you bought and when, so we know what to unlock for you. <strong>We never receive or store your card number.</strong> Card details go to our payment processor, not to us.</li>
+    <li><strong>No payment information</strong> — every course is free and nothing on the Site is for sale, so we do not collect card numbers, billing details or purchase information. Earlier versions of the Site sold four courses through Stripe; any purchase records created before 16 December 2026 are kept only as long as tax law requires (see retention below).</li>
   </ul>
   <p><strong>Calculators are different.</strong> Every calculator on this Site runs entirely in your browser. The numbers you type into them are never sent anywhere. We do not see them, log them or save them. Close the tab and they are gone.</p>
 
@@ -373,7 +375,7 @@
     <li>Serve relevant advertisements through Google AdSense (see Section 4).</li>
     <li>Create and secure your account, and unlock the courses you have bought.</li>
     <li>Save and restore your course progress across your devices.</li>
-    <li>Keep records of purchases for accounting and tax purposes.</li>
+    <li>Keep any purchase records created before 16 December 2026 for as long as tax law requires.</li>
     <li>Comply with applicable laws and regulations.</li>
   </ul>
   <p>We do not sell, trade, or rent your personal information to third parties.</p>
@@ -401,8 +403,8 @@
     <li><strong>ConvertKit / Kit</strong> (email) — if you subscribe to our email list, your address is stored with ConvertKit. <a href="https://kit.com/privacy" target="_blank" rel="noopener">Kit Privacy Policy</a></li>
     <li><strong>TradingView</strong> (embedded charts) — may load cookies for their embedded content. <a href="https://www.tradingview.com/privacy-policy/" target="_blank" rel="noopener">TradingView Privacy Policy</a></li>
     <li><strong>YouTube</strong> (embedded videos) — Google's privacy policy applies to embedded YouTube videos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-    <li><strong>Supabase</strong> (accounts, database, course delivery) — hosts your account record, your saved course progress and your purchase records on servers in the United States. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
-    <li><strong>Stripe</strong> (payments) — processes card payments and acts as merchant of record for course purchases. Your card details go to Stripe, not to us. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></li>
+    <li><strong>Supabase</strong> (accounts, database, course delivery) — hosts your account record and your saved course progress on servers in the United States. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
+    <li><strong>Stripe</strong> (past payments only) — processed course payments before 16 December 2026, when every course became free. No new information is sent to Stripe. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></li>
     <li><strong>GitHub Pages and Cloudflare</strong> (hosting and content delivery) — serve the pages you are reading and keep standard server logs, including IP addresses, for security and abuse prevention. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> &middot; <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a></li>
   </ul>
   <p>We are not responsible for the privacy practices of these third parties. We encourage you to review their privacy policies.</p>
@@ -415,28 +417,28 @@
     <li><strong>Email unsubscribe</strong> — every email we send includes an unsubscribe link. Click it at any time to remove yourself from our list.</li>
     <li><strong>Opt out of personalized ads</strong> — visit <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="https://thenai.org/how-to-opt-out/" target="_blank" rel="noopener">NAI opt-out</a>.</li>
     <li><strong>Delete local data</strong> — your course progress is stored in your browser's localStorage. You can clear it at any time through your browser settings (Settings → Privacy → Clear browsing data).</li>
-    <li><strong>Delete your account and everything attached to it</strong> — email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> and ask. We will delete it within 30 days and tell you when it is done. You do not have to explain why. Purchase records we are required to keep for tax law are the one exception, and we will say so if that applies to you.</li>
+    <li><strong>Delete your account and everything attached to it</strong> — email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> and ask. We will delete it within 30 days and tell you when it is done. You do not have to explain why. Any pre-December-2026 purchase records we are required to keep for tax law are the one exception, and we will say so if that applies to you.</li>
     <li><strong>Do Not Track</strong> — some browsers offer a Do Not Track (DNT) signal. Our Site does not currently respond to DNT signals. We do honor the Global Privacy Control signal as an opt-out of personalised advertising.</li>
   </ul>
 
   <h2>9. Your Rights Under the GDPR and UK GDPR</h2>
   <p>If you are in the European Economic Area, the United Kingdom or Switzerland, data protection law gives you specific rights over personal data we hold about you. Those rights are to <strong>access</strong> a copy of it, to have inaccurate data <strong>rectified</strong>, to have it <strong>erased</strong>, to <strong>restrict</strong> or <strong>object to</strong> how it is processed, and to receive it in a portable, machine-readable format. Where processing relies on your consent, you may <strong>withdraw that consent</strong> at any time without affecting processing already carried out.</p>
-  <p>We rely on three legal bases. <strong>Consent</strong> covers advertising and measurement cookies for visitors in those regions, and email updates, which are opt-in and carry an unsubscribe link in every message. <strong>Legitimate interests</strong> cover keeping the Site secure and understanding in aggregate how it is used. <strong>Contract</strong> covers delivering a course you have paid for.</p>
+  <p>We rely on three legal bases. <strong>Consent</strong> covers advertising and measurement cookies for visitors in those regions, and email updates, which are opt-in and carry an unsubscribe link in every message. <strong>Legitimate interests</strong> cover keeping the Site secure and understanding in aggregate how it is used. <strong>Contract</strong> covers running your account, if you create one.</p>
   <p>To exercise any of these rights, email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a>. We will respond within one month. We will not charge you for making a request or treat you differently for having made one. If you believe we have handled your data improperly, you may complain to your national supervisory authority — in the UK, the Information Commissioner's Office.</p>
 
   <h2 id="your-privacy-choices">10. Your California Privacy Rights (CCPA/CPRA)</h2>
   <p>If you are a California resident, the California Consumer Privacy Act as amended by the CPRA gives you the right to <strong>know</strong> what personal information we collect and why, to request that we <strong>delete</strong> it, to have inaccurate information <strong>corrected</strong>, to <strong>opt out of the sale or sharing</strong> of personal information, and to <strong>not be discriminated against</strong> for exercising any of these rights.</p>
   <p><strong>On "sale" and "sharing."</strong> We do not sell personal information for money. However, serving personalised advertising through Google AdSense involves disclosing identifiers such as cookie IDs and IP address to advertising partners for cross-context behavioral advertising, and California law treats that as "sharing." You can opt out in two ways: use the privacy or cookie settings link the consent tool places on the page to turn off personalised advertising, and enable a Global Privacy Control signal in your browser or extension, which we honor as a valid opt-out request.</p>
-  <p>The categories we handle are identifiers (IP address, cookie identifiers, and your email address if you subscribe), internet activity (pages viewed and referring URLs), and, for purchases, transaction records held by our payment processor. We do not knowingly collect the sensitive personal information categories the CPRA defines, and we do not collect information from anyone we know to be under 13.</p>
+  <p>The categories we handle are identifiers (IP address, cookie identifiers, and your email address if you subscribe), internet activity (pages viewed and referring URLs), and, for anyone who bought a course before 16 December 2026, the transaction records from that purchase. We do not knowingly collect the sensitive personal information categories the CPRA defines, and we do not collect information from anyone we know to be under 13.</p>
   <p>To make a request, email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> with "California privacy request" in the subject line. We will verify the request against information we already hold — usually the email address involved — and respond within 45 days, extending once if the request is complex. An authorized agent may act for you with written permission.</p>
 
   <h2>11. Data Security and How Long We Keep Things</h2>
-  <p>We implement reasonable security measures to protect your information. Passwords are stored hashed, never in readable form, and card details never reach us at all. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security of your data.</p>
+  <p>We implement reasonable security measures to protect your information. Passwords are stored hashed, never in readable form, and we do not collect card details at all. However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security of your data.</p>
   <p><strong>Retention.</strong> We keep what we need for as long as we need it, and no longer:</p>
   <ul>
     <li><strong>Email list</strong> — until you unsubscribe, then deleted within 30 days.</li>
     <li><strong>Account and course progress</strong> — for as long as you have an account. Ask us to delete it and it goes within 30 days.</li>
-    <li><strong>Purchase records</strong> — seven years after the purchase, because tax law requires it. This is the one category we cannot delete on request.</li>
+    <li><strong>Purchase records from before 16 December 2026</strong> — seven years after the purchase, because tax law requires it. This is the one category we cannot delete on request.</li>
     <li><strong>Server logs</strong> — 90 days, then discarded.</li>
     <li><strong>Calculator inputs</strong> — never collected, so nothing to keep.</li>
   </ul>
@@ -478,7 +480,7 @@
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
         <a href="trading-psychology.html">Trading Psychology</a>
         <a href="economics.html">Economics for Traders</a>
-        <a href="index.html#courses"><strong>All-Access Bundle</strong></a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
 
@@ -553,7 +555,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261009-1451"></script>
+<script src="app.js?v=20261216-1111"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

@@ -3,24 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Read charts, spot trends and patterns, use indicators and build a repeatable routine you can actually follow. Five stages, $37.95 one-time.">
+<meta name="description" content="Read charts, spot trends and patterns, use indicators and build a repeatable routine you can actually follow. Five stages, free, no account needed.">
 <title>Technical Analysis Course — Charts, Trends &amp; Signals | Hustlin'</title>
 
 <!-- Social Preview -->
 <meta property="og:title" content="Technical Analysis Course — Charts, Trends &amp; Signals | Hustlin'">
-<meta property="og:description" content="The Hustlin' Technical Analysis Course — the complete five-stage course, $37.95 one-time. Read charts, spot trends and patterns, use indicators, and build your own TA routine.">
+<meta property="og:description" content="The Hustlin' Technical Analysis Course — the complete five-stage course, free with no account. Read charts, spot trends and patterns, use indicators, and build your own TA routine.">
 <meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
 <meta property="og:url" content="https://hustlin.org/technical-analysis.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Technical Analysis Course — Charts, Trends &amp; Signals | Hustlin'">
-<meta name="twitter:description" content="The Hustlin' Technical Analysis Course — the complete five-stage course, $37.95 one-time. Read charts, spot trends and patterns, use indicators, and build your own TA routine.">
+<meta name="twitter:description" content="The Hustlin' Technical Analysis Course — the complete five-stage course, free with no account. Read charts, spot trends and patterns, use indicators, and build your own TA routine.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
 <link rel="canonical" href="https://hustlin.org/technical-analysis.html">
-<!-- Course schema. Technical Analysis is a single one-time $37.95 purchase
-     unlocking all five stages (courses.price_cents = 3795, free_stages = 0).
-     Price must stay in step with public.courses — that table is the
-     source of truth the Edge Function actually charges from. -->
+<!-- Course schema. Technical Analysis is free: all five stages open with no account
+     since 2026-12-16 (courses.price_cents = 0, anon_stages = 5). Keep in
+     step with public.courses. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,7 +29,7 @@
   "url": "https://hustlin.org/technical-analysis.html",
   "provider": { "@type": "Organization", "name": "Hustlin'", "url": "https://hustlin.org/" },
   "inLanguage": "en-US",
-  "isAccessibleForFree": false,
+  "isAccessibleForFree": true,
   "educationalLevel": "Beginner to Advanced",
   "teaches": [
     "Reading OHLC bars and candlestick anatomy",
@@ -44,9 +43,9 @@
   ],
   "offers": {
     "@type": "Offer",
-    "price": "37.95",
+    "price": "0",
     "priceCurrency": "USD",
-    "category": "Paid",
+    "category": "Free",
     "availability": "https://schema.org/InStock",
     "url": "https://hustlin.org/technical-analysis.html"
   },
@@ -60,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261009-1451">
+<link rel="stylesheet" href="styles.css?v=20261216-1111">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -186,11 +185,13 @@
          item in the bar is the one people read as "what is this place".
 
          Courses folded in at the same time. A separate top-level "Courses"
-         item split the library across two hovers and implied the paid work was
+         item split the library across two hovers and implied the deeper courses were
          a different site section. It is not: it is the same ladder, further
-         up. Free stages on the left, paid courses on the right, one hover.
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
          Nothing was deleted — every link that was under Courses is still here,
-         and index.html#courses / #bundle are still reachable from the footer
+         and index.html#courses is still reachable from the footer
          and the homepage. -->
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
@@ -205,12 +206,12 @@
             <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">Go deeper &mdash; $37.95 each</p>
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
-            <a class="nav-panel-all" href="index.html#bundle">All four for $113.85 &rarr;</a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
       </div>
@@ -409,7 +410,7 @@
       </div>
       <div class="free-pill">
         <span class="free-pill-dot"></span>
-        All 5 Stages · <span class="lock-price" style="color:inherit">$37.95</span> one-time
+        All 5 Stages · Free · No account
       </div>
       <h1 class="hero-h1">
         Read The Chart<br>
@@ -421,11 +422,11 @@
         telling you, and build a repeatable process you can trust.
       </p>
       <div class="cta-row">
-        <a href="learn.html?course=ta&amp;stage=1" id="hero-cta" data-hfy-buy="ta" style="display:inline-flex;align-items:center;text-decoration:none;"><img id="hero-cta-img" src="assets/TA Buttons/Begin-cropped.png" alt="Get the Technical Analysis Course" style="height:52px;width:auto;display:block;" width="560" height="211" decoding="async"></a>
+        <a href="learn.html?course=ta&amp;stage=1" id="hero-cta" style="display:inline-flex;align-items:center;text-decoration:none;"><img id="hero-cta-img" src="assets/TA Buttons/Begin-cropped.png" alt="Start the free Technical Analysis course" style="height:52px;width:auto;display:block;" width="560" height="211" decoding="async"></a>
         <a class="btn-b" href="#roadmap">See all 5 stages ↓</a>
       </div>
       <div class="hero-stats">
-        <div><div class="stat-val">$<span>37.95</span></div><div class="stat-lbl">One-time</div></div>
+        <div><div class="stat-val">$<span>0</span></div><div class="stat-lbl">Free, no account</div></div>
         <div><div class="stat-val"><span>5</span></div><div class="stat-lbl">Stages</div></div>
         <div class="stat-highlight">
           <div class="stat-val"><span id="hero-pct">0</span>%</div>
@@ -483,7 +484,7 @@
           <div class="j-desc">Point &amp; Figure, Elliott Wave, your own routine</div>
         </div>
       </div>
-      <a href="learn.html?course=ta&amp;stage=1" id="card-cta" data-hfy-buy="ta" style="display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:22px;"><img id="card-cta-img" src="assets/TA Buttons/Begin-cropped.png" alt="Begin Stage 1 Now" style="height:52px;width:auto;display:block;" width="560" height="211" decoding="async"></a>
+      <a href="learn.html?course=ta&amp;stage=1" id="card-cta" style="display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:22px;"><img id="card-cta-img" src="assets/TA Buttons/Begin-cropped.png" alt="Begin Stage 1 Now" style="height:52px;width:auto;display:block;" width="560" height="211" decoding="async"></a>
     </div>
   </div>
 </section>
@@ -498,38 +499,37 @@
   <div class="sec-inner">
     <p class="sec-eye">The Full Course</p>
     <h2 class="sec-h2">Five Stages. One Clear Chart.</h2>
-    <p class="sec-sub">All five stages unlock with a single one-time $37.95 payment. One account, lifetime access, no subscription.</p>
-    <p class="sec-sub" style="font-size:.82rem;opacity:.62;margin-top:-14px">Price includes all tax — nothing is added at checkout. We don't offer discretionary refunds; Stripe handles the payment as seller of record and applies your local cancellation rights. <a href="terms-of-service.html" style="color:var(--amber);text-decoration:underline">Terms of Service</a>.</p>
+    <p class="sec-sub">All five stages are free and open right now. No account, no payment, no subscription.</p>
     <div class="stages" style="margin-top:44px">
       <a class="s-card" data-stage-card="ta1" href="learn.html?course=ta&amp;stage=1">
         <div class="s-num">STAGE 1</div>
         <img class="s-name-img" src="assets/TA Buttons/ChartBasics-cropped.png" alt="Chart Basics" width="526" height="200" loading="lazy" decoding="async">
         <div class="s-tag">OHLC, candlestick anatomy, timeframes, support &amp; resistance, trendlines, volume</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="ta2" href="learn.html?course=ta&amp;stage=2">
         <div class="s-num">STAGE 2</div>
         <img class="s-name-img" src="assets/TA Buttons/TrendandVolume-cropped.png" alt="Trend &amp; Volume" width="526" height="200" loading="lazy" decoding="async">
         <div class="s-tag">Moving averages, golden/death cross, channels, breakouts, volume confirmation</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="ta3" href="learn.html?course=ta&amp;stage=3">
         <div class="s-num">STAGE 3</div>
         <img class="s-name-img" src="assets/TA Buttons/ChartPatterns-cropped.png" alt="Chart Patterns" width="526" height="200" loading="lazy" decoding="async">
         <div class="s-tag">Head &amp; shoulders, double tops/bottoms, triangles, flags, gaps, candlestick reversals</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="ta4" href="learn.html?course=ta&amp;stage=4">
         <div class="s-num">STAGE 4</div>
         <img class="s-name-img" src="assets/TA Buttons/Indicators-cropped.png" alt="Indicators &amp; Signals" width="526" height="200" loading="lazy" decoding="async">
         <div class="s-tag">MACD, RSI, stochastics, Bollinger Bands, signal checklists, risk management</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
       <a class="s-card" data-stage-card="ta5" href="learn.html?course=ta&amp;stage=5">
         <div class="s-num">STAGE 5</div>
         <img class="s-name-img" src="assets/TA Buttons/Advanced-cropped.png" alt="Advanced Methods" width="526" height="200" loading="lazy" decoding="async">
         <div class="s-tag">Point &amp; Figure charting, Elliott Wave theory, building your own TA routine</div>
-        <div class="s-lock-caption">$37.95 one-time · sign-in required</div>
+        <div class="s-lock-caption">Free · no account</div>
       </a>
     </div>
   </div>
@@ -541,7 +541,7 @@
     <div class="fw-head">
       <p class="sec-eye">Who This Is For</p>
       <h2 class="sec-h2">Most TA Content Is Either an Expensive Course or a Guru's Highlight Reel.</h2>
-      <p class="sec-sub">This is neither. It's the actual substance from real technical analysis textbooks — the complete course is a one-time $37.95, with no subscription and no upsell above it.</p>
+      <p class="sec-sub">This is neither. It's the actual substance from real technical analysis textbooks — the complete course is free, with no account, no subscription and no upsell above it.</p>
     </div>
     <div class="fw-grid">
       <div class="fw-cards">
@@ -602,9 +602,9 @@
      Styles: .ff-* in styles.css. -->
 <section class="sec ff-sec">
   <div class="sec-inner">
-    <p class="sec-eye" style="color:#2DA02D">Free, before you decide</p>
-    <h2 class="sec-h2" style="color:#fff">Read the free half first.</h2>
-    <p class="ff-lede">Nothing on this site is a teaser. Two full courses, every calculator and the whole glossary are free and need no account &mdash; and they are the reason we can ask you to buy anything at all. Start there, and buy this only if it earned it.</p>
+    <p class="sec-eye" style="color:#2DA02D">More free material</p>
+    <h2 class="sec-h2" style="color:#fff">Keep going &mdash; it&rsquo;s all free.</h2>
+    <p class="ff-lede">Nothing on this site is a teaser. Six full courses, every calculator and the whole glossary are free and need no account. Start wherever it makes sense.</p>
     <div class="ff-grid">
       <a class="ff-card" href="learn-the-lingo.html#g-markets">
         <span class="ff-tag">Free &middot; No account</span>
@@ -617,7 +617,7 @@
         <span class="ff-d">Five stages, seventy-seven modules, from opening a bank account to buying your first index fund. No account, no email wall, no upsell at the end.</span>
       </a>
       <a class="ff-card" href="fundamental-analysis.html">
-        <span class="ff-tag">$37.95 &middot; One-time</span>
+        <span class="ff-tag">Free &middot; No account</span>
         <span class="ff-t">Fundamental Analysis</span>
         <span class="ff-d">Charts tell you what price is doing. Filings tell you what the business is doing. Most people who stick with one end up wanting the other.</span>
       </a>
@@ -627,33 +627,6 @@
 
 
 <!-- EMAIL -->
-<!-- ALL-ACCESS CROSS-SELL -->
-<section class="sec" style="background:var(--dark);padding-top:0">
-  <div class="sec-inner">
-
-    <!-- All-access cross-sell. Placed after the single-course CTA on purpose:
-         the primary offer stays primary, and this catches the visitor who is
-         weighing one course against the set. The note underneath is the point
-         of the whole block — before the upgrade credit existed, buying one
-         course quietly cost you the bundle discount forever. -->
-    <div class="xs-band">
-      <div>
-        <div class="xs-eye">Or get everything</div>
-        <h3 class="xs-h">All four paid courses for the price of three.</h3>
-        <p class="xs-p">Fundamental Analysis, Trading Psychology and Economics for Traders, plus this one &mdash; 160 modules, five stages each, one payment, lifetime access.</p>
-      </div>
-      <div class="xs-buy">
-        <div class="xs-was">$151.80</div>
-        <div class="xs-price">$113.85</div>
-        <a class="xs-btn" href="index.html#courses" data-hfy-buy="all">Get All-Access</a>
-      </div>
-    </div>
-    <p class="xs-note">
-      Already own a course? Buying all-access later credits what you already paid
-      &mdash; you never pay twice for the same material.
-    </p>
-  </div>
-</section>
 
 <section class="sec" style="background:var(--dark)">
   <div class="sec-inner" style="text-align:center">
@@ -690,7 +663,7 @@
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
         <a href="trading-psychology.html">Trading Psychology</a>
         <a href="economics.html">Economics for Traders</a>
-        <a href="index.html#courses"><strong>All-Access Bundle</strong></a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
 
@@ -766,12 +739,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261009-1451"></script>
-<script src="app.js?v=20261009-1451"></script>
-<script src="rewards.js?v=20261009-1451"></script>
-<script src="auth.js?v=20261009-1451"></script>
-<script src="course-access.js?v=20261009-1451"></script>
-<script src="course-buy.js?v=20261009-1451"></script>
+<script src="supabase-config.js?v=20261216-1111"></script>
+<script src="app.js?v=20261216-1111"></script>
+<script src="rewards.js?v=20261216-1111"></script>
+<script src="auth.js?v=20261216-1111"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
@@ -854,45 +825,6 @@ document.getElementById('ta-email').addEventListener('keydown', e => {
   if (e.key === 'Enter') taSubscribe();
 });
 
-// Roadmap card presentation only. The buy buttons themselves are wired by
-// course-buy.js via data-hfy-buy="ta", exactly like every other course page —
-// this used to hand-roll its own checkout because course-buy.js clobbered the
-// image CTAs, which setLabel() now handles.
-//
-// Stages 2–5 are paywalled ($37.95, one account unlocks all four). The
-// FORCE_UNLOCK_ALL flag in app.js only governs the free progression
-// display above — it does not grant real access, which the course-gate
-// on each stage page enforces. This just corrects the roadmap card
-// labels/lock icons to reflect real purchase status instead of showing
-// everything as "unlocked".
-(async function(){
-  // Every stage is paid now — Technical Analysis has free_stages = 0.
-  const paidStages = ['ta1','ta2','ta3','ta4','ta5'];
-  let hasAccess = false;
-  try{ hasAccess = await HFY.access.checkCourseAccess('ta'); }catch(e){ hasAccess = false; }
-  paidStages.forEach(function(key){
-    const card = document.querySelector('[data-stage-card="' + key + '"]');
-    if(!card) return;
-    // These cards ship with a bare .s-lock-caption div, not a .s-lock wrapper,
-    // so querying only for .s-lock found nothing and the captions never
-    // updated — a paying customer kept seeing "$37.95 one-time · sign-in
-    // required" on every stage they'd already bought. Handle both shapes.
-    const lockEl = card.querySelector('.s-lock');
-    const capEl = card.querySelector('.s-lock-caption');
-    if(hasAccess){
-      if(lockEl) lockEl.innerHTML = '<span class="s-lock-caption">Unlocked</span><span class="s-lock-btn s-lock-btn--free">Start now <span class="s-lock-arrow">→</span></span>';
-      else if(capEl) capEl.textContent = 'Unlocked · Start now →';
-      card.classList.remove('locked');
-      card.classList.add('live');
-    } else {
-      if(lockEl) lockEl.innerHTML = '<span class="s-lock-caption">$37.95 one-time · sign-in required</span><img src="assets/TA Buttons/Unlock-cropped.png" alt="Unlock" style="height:38px;width:auto;display:block;" width="560" height="210" loading="lazy" decoding="async">';
-      else if(capEl) capEl.textContent = '$37.95 one-time · sign-in required';
-      card.classList.add('locked');
-      card.classList.remove('live');
-    }
-  });
-
-})();
 </script>
 
 <style>
@@ -950,13 +882,14 @@ document.getElementById('ta-email').addEventListener('keydown', e => {
 .s-name-img{height:52px;width:auto;display:block;margin-bottom:8px}
 @media(max-width:600px){.s-name-img{height:44px}}
 
-/* ─ ALL-ACCESS CROSS-SELL ─
+/* ─ ALL-ACCESS CROSS-SELL ─ RETIRED 2026-12-16: every course is free and the
+   cross-sell markup is gone; these .xs-* rules are unused. History below.
    Sits under the single-course buy panel and is deliberately quieter than it:
    this page's job is still to sell this course. It exists because the bundle
    was only ever visible on the home page, which is the wrong place — the
    upgrade decision is made here, with a card already in hand.
 
-   The button carries data-hfy-buy="all". course-buy.js resolves ownership per
+   The button carried data-hfy-buy (all). course-buy.js resolves ownership per
    key, so on a page where the visitor already owns this course the bundle
    button stays live and relabels itself "Upgrade to All-Access" rather than
    collapsing to "Go to Course". */

@@ -239,7 +239,7 @@
     /* An explicit mount takes priority over the .course-layout anchor.
        ----------------------------------------------------------------------
        .course-layout only exists on course stages and the situation guides.
-       Blog posts, the paid course pages and the hubs have no such element, so
+       Blog posts, the course sales pages and the hubs have no such element, so
        the bar had nowhere to go and buildShareBar() returned silently — a
        page that simply has no share bar and never says why.
 
@@ -271,37 +271,32 @@
 
   function catalogueHTML() {
     var courses = [
-      { href: '/technical-analysis.html',  ico: '📈', title: 'Technical Analysis',    desc: 'Charts, indicators, patterns, and a complete trading system with defined rules.', price: '$37.95' },
-      { href: '/fundamental-analysis.html',ico: '📊', title: 'Fundamental Analysis',  desc: 'Financial statements, business quality, and calculating intrinsic value.',        price: '$37.95' },
-      { href: '/trading-psychology.html',  ico: '🧠', title: 'Trading Psychology',    desc: 'Cognitive biases, emotional discipline, and the mental game of money.',          price: '$37.95' },
-      { href: '/economics.html',           ico: '🌍', title: 'Economics for Traders', desc: 'Growth, inflation, rates, and the indicators that actually move markets.',       price: '$37.95' }
+      { href: '/technical-analysis.html',  ico: '📈', title: 'Technical Analysis',    desc: 'Charts, indicators, patterns, and a complete trading system with defined rules.', price: 'Free' },
+      { href: '/fundamental-analysis.html',ico: '📊', title: 'Fundamental Analysis',  desc: 'Financial statements, business quality, and calculating intrinsic value.',        price: 'Free' },
+      { href: '/trading-psychology.html',  ico: '🧠', title: 'Trading Psychology',    desc: 'Cognitive biases, emotional discipline, and the mental game of money.',          price: 'Free' },
+      { href: '/economics.html',           ico: '🌍', title: 'Economics for Traders', desc: 'Growth, inflation, rates, and the indicators that actually move markets.',       price: 'Free' }
     ];
     var cards = courses.map(function (c) {
       return '<a class="hfy-oc-card" href="' + c.href + '">' +
                '<span class="hfy-oc-ico">' + c.ico + '</span>' +
-               '<span class="hfy-oc-price">' + c.price + ' · one-time</span>' +
+               '<span class="hfy-oc-price">' + c.price + ' · no account</span>' +
                '<span class="hfy-oc-title">' + c.title + '</span>' +
                '<span class="hfy-oc-desc">' + c.desc + '</span>' +
-               '<span class="hfy-oc-go">View course →</span>' +
+               '<span class="hfy-oc-go">Start free →</span>' +
              '</a>';
     }).join('');
 
     /* Copy leans on what they just demonstrated about themselves rather than
        on what the courses contain. Someone who ticked every action step
        through five stages has proven the expensive part — the finishing —
-       and that is the argument, not the feature list. The bundle price and
-       saving are stated up front rather than behind a click, because the
-       objection at this moment is "how much" and a link that hides it reads
-       like the answer is bad. */
+       and that is the argument, not the feature list. Since 2026-12-16 all
+       four are free with no account, so the bundle card was removed and the
+       cards say so up front. */
     return '' +
       '<div class="hfy-outro-sec">' +
-        '<div class="hfy-outro-h3">You just proved you finish things. Now go get paid for it.</div>' +
-        '<p class="hfy-outro-p">Financial Literacy is free forever and always will be — that was the part about keeping your head above water. These four are the part where money starts working for you instead of the other way round. You already did the hard bit: almost nobody finishes a course. Reading a chart is easier than what you just did.</p>' +
+        '<div class="hfy-outro-h3">You just proved you finish things. Keep going.</div>' +
+        '<p class="hfy-outro-p">That was the part about keeping your head above water. These four are the part where money starts working for you instead of the other way round — and they are free too, every stage, no account. You already did the hard bit: almost nobody finishes a course. Reading a chart is easier than what you just did.</p>' +
         '<div class="hfy-oc-grid">' + cards + '</div>' +
-        '<a class="hfy-oc-bundle" href="/index.html#courses">' +
-          '<span class="hfy-oc-bundle-l">All-Access Bundle — all four courses</span>' +
-          '<span class="hfy-oc-bundle-r"><b>$113.85</b> four for the price of three · save $37.95</span>' +
-        '</a>' +
         '<div class="hfy-oc-free">' +
           'Still free, still no account: ' +
           '<a href="/calculate-your-hustle.html">the calculators</a> · ' +

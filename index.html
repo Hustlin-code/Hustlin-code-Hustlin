@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261009-1451">
+<link rel="stylesheet" href="styles.css?v=20261216-1111">
 <style>
 /* ── INDEX PAGE ONLY ── */
 
@@ -974,11 +974,13 @@
          item in the bar is the one people read as "what is this place".
 
          Courses folded in at the same time. A separate top-level "Courses"
-         item split the library across two hovers and implied the paid work was
+         item split the library across two hovers and implied the deeper courses were
          a different site section. It is not: it is the same ladder, further
-         up. Free stages on the left, paid courses on the right, one hover.
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
          Nothing was deleted — every link that was under Courses is still here,
-         and index.html#courses / #bundle are still reachable from the footer
+         and index.html#courses is still reachable from the footer
          and the homepage. -->
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
@@ -993,12 +995,12 @@
             <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.png" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">Go deeper &mdash; $37.95 each</p>
+            <p class="nav-panel-h">Go deeper &mdash; also free</p>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
-            <a class="nav-panel-all" href="index.html#bundle">All four for $113.85 &rarr;</a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
       </div>
@@ -1271,12 +1273,12 @@
 
     <!-- Objection-handler, sits directly under the button where the hesitation
          actually happens. States the business model in one line: the free
-         course is real and complete, the paid ones are separate and optional.
+         course is real and complete. Since 2026-12-16 every course is free.
          Anyone who suspects a catch gets the answer before they scroll. -->
     <p class="ix-freeline">
       <span class="ix-freeline-x">$0</span>
-      Free means free. Not a preview, not a lead magnet — the whole course,
-      all five stages, open right now. No scam, no scheme. Just the way it
+      Free means free. Not a preview, not a lead magnet — every course,
+      every stage, open right now. No scam, no scheme. Just the way it
       should have been taught the first time.
     </p>
 
@@ -1287,7 +1289,7 @@
       <div class="ix-depth-item"><span class="ix-depth-n">6</span><span class="ix-depth-l">courses</span></div>
       <div class="ix-depth-item"><span class="ix-depth-n">26</span><span class="ix-depth-l">stages</span></div>
       <div class="ix-depth-item"><span class="ix-depth-n">200+</span><span class="ix-depth-l">modules</span></div>
-      <div class="ix-depth-item"><span class="ix-depth-n">2</span><span class="ix-depth-l">free, no account</span></div>
+      <div class="ix-depth-item"><span class="ix-depth-n">$0</span><span class="ix-depth-l">every course, no account</span></div>
     </div>
 
 
@@ -1319,15 +1321,15 @@
     <div class="ix-c-label">The Full Library</div>
     <h2 class="ix-c-h">Every Course We <em>Build.</em></h2>
     <p class="ix-c-sub">From surviving paycheck to paycheck to reading the market like a professional.</p>
-    <!-- Added 2026-08-10. The grid below states six prices and no reason, which
-         leaves "why is some of this free" for the visitor to guess at. The full
-         version of this argument lives at about.html#support; this is the
-         card-sized compression of it. Do not turn it into urgency copy. -->
+    <!-- 2026-12-16: every course went free. This line used to explain why two
+         were free and four cost $37.95; it now states the one rule for all six.
+         The anchor below keeps old index.html#bundle links (FL stage pages,
+         learn-the-lingo/apr.html) landing on the library instead of the top. -->
+    <div id="bundle"></div>
     <p class="ix-c-sub" style="margin-top:-6px">
-      Two of these are free and always will be &mdash; no account, no email wall, no chapter that stops
-      halfway. The other four are <strong>$37.95 once</strong>, and the pitch is that simple:
-      <strong>if the free half does the job, help us back when you start making money.</strong>
-      <a href="about.html#support" style="color:var(--amber)">Why we ask, and when &rarr;</a>
+      All six are free and always will be &mdash; no account, no email wall, no card, no chapter that stops
+      halfway. An account is optional and only saves your progress across devices.
+      <a href="about.html#support" style="color:var(--amber)">How this stays free &rarr;</a>
     </p>
     <div class="ix-grid">
       <div class="ix-card ix-free c-dwg live" onclick="location.href='disability-wealth-guide.html'">
@@ -1357,56 +1359,56 @@
       <div class="ix-card ix-paid c-ta live" onclick="location.href='technical-analysis.html'">
         <div class="ix-card-body">
           <div class="ix-card-ico">📈</div>
-          <div class="ix-pill pill-paid">$37.95 · One-Time</div>
+          <div class="ix-pill pill-free">Free · No Account</div>
           <div class="ix-card-title">Technical Analysis</div>
           <div class="ix-card-desc">Charts, indicators, patterns, and a complete trading system with defined rules.</div>
         </div>
         <div class="ix-card-foot">
           <div class="ix-card-note">5 Stages · 40 Modules</div>
-          <div class="ix-card-go">View Course →</div>
+          <div class="ix-card-go">Start Free →</div>
         </div>
       </div>
       <div class="ix-card ix-paid c-fund live" onclick="location.href='fundamental-analysis.html'">
         <div class="ix-card-body">
           <div class="ix-card-ico">📊</div>
-          <div class="ix-pill pill-paid">$37.95 · One-Time</div>
+          <div class="ix-pill pill-free">Free · No Account</div>
           <div class="ix-card-title">Fundamental Analysis</div>
           <div class="ix-card-desc">Financial statements, business quality, and calculating intrinsic value.</div>
         </div>
         <div class="ix-card-foot">
           <div class="ix-card-note">5 Stages · 40 Modules</div>
-          <div class="ix-card-go">View Course →</div>
+          <div class="ix-card-go">Start Free →</div>
         </div>
       </div>
       <div class="ix-card ix-paid c-psych live" onclick="location.href='trading-psychology.html'">
         <div class="ix-card-body">
           <div class="ix-card-ico">🧠</div>
-          <div class="ix-pill pill-paid">$37.95 · One-Time</div>
+          <div class="ix-pill pill-free">Free · No Account</div>
           <div class="ix-card-title">Trading Psychology</div>
           <div class="ix-card-desc">Cognitive biases, emotional discipline, and the mental game of money.</div>
         </div>
         <div class="ix-card-foot">
           <div class="ix-card-note">5 Stages · 40 Modules</div>
-          <div class="ix-card-go">View Course →</div>
+          <div class="ix-card-go">Start Free →</div>
         </div>
       </div>
       <div class="ix-card ix-paid c-econ live" onclick="location.href='economics.html'">
         <div class="ix-card-body">
           <div class="ix-card-ico">🌍</div>
-          <div class="ix-pill pill-paid">$37.95 · One-Time</div>
+          <div class="ix-pill pill-free">Free · No Account</div>
           <div class="ix-card-title">Economics for Traders</div>
           <div class="ix-card-desc">Growth, inflation, interest rates and the indicators that actually move markets.</div>
         </div>
         <div class="ix-card-foot">
           <div class="ix-card-note">5 Stages · 40 Modules</div>
-          <div class="ix-card-go">View Course →</div>
+          <div class="ix-card-go">Start Free →</div>
         </div>
       </div>
     </div>
 
     <!-- The all-access bundle used to live here, directly under the grid. It
-         has moved below the free Financial Literacy feature — see the
-         ALL-ACCESS BUNDLE section further down. Reason in that comment. -->
+         moved below the free Financial Literacy feature on 2026-08-02 and was
+         removed on 2026-12-16 when every course went free. -->
   </div>
 </section>
 
@@ -1417,7 +1419,7 @@
       <div class="ix-feat-label"><div class="ix-feat-dot"></div>Free · All 5 Stages · No Account</div>
       <h2 class="ix-feat-h">The Course Everyone Else<br><em>Charges You For.</em></h2>
       <p class="ix-feat-p">Banking. Credit. Budgeting. Killing debt. Real investing. Five stages, absolute zero to owning the market — the same ground people sell for the price of a car payment, and here it's <strong>$0</strong>. No account. No card. No catch to find later.</p>
-      <p class="ix-feat-p" style="margin-top:14px"><strong>Why free?</strong> Because a person who can't cover rent shouldn't have to buy the book that explains why. Learn it here, and if you ever want the market side — stocks, charts, valuation — that ladder's waiting. It just isn't the toll gate.</p>
+      <p class="ix-feat-p" style="margin-top:14px"><strong>Why free?</strong> Because a person who can't cover rent shouldn't have to buy the book that explains why. Learn it here, and when you want the market side — stocks, charts, valuation — those courses are free too. Nothing here is a toll gate.</p>
       <div class="cta-row" style="margin-top:0">
         <a href="financial-literacy.html" style="display:inline-flex;align-items:center;text-decoration:none;"><img src="assets/buttons/StartJourney.png" alt="Start free — all five stages, no account needed" style="width:240px;max-width:75vw;height:auto;display:block;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35)" width="560" height="196" loading="lazy" decoding="async"></a>
       </div>
@@ -1453,60 +1455,8 @@
   </div>
 </section>
 
-<!-- ─ ALL-ACCESS BUNDLE ─
-     Moved here from directly under the course grid (2026-08-02). It was the
-     largest, brightest, most saturated element on the page and it sat above
-     the free Financial Literacy feature, so a first-time visitor hit the
-     three-figure price before they hit the thing that proves the teaching is
-     worth paying for. Free course first, paid ladder second.
-
-     It needs its own dark section: .ix-featured above it is cream, and the
-     band is gold-on-dark. Padding is lighter than .ix-courses because this is
-     a closing offer, not a section header.
-
-     Kept OUTSIDE any grid on purpose. It was a grid item once, constrained to
-     a single card column, and the headline broke one word per line.
-
-     Price and entitlement both come from the 'all' row in public.courses.
-     The button is wired by course-buy.js via data-hfy-buy, exactly like every
-     single-course button, so it inherits the same signed-out / already-owned
-     handling for free. -->
-<!-- id="bundle" is the landing target for index.html#bundle, which the five FL
-     stage pages and learn-the-lingo/apr.html all link to. It was missing, so
-     every one of those links dumped the reader at the top of the home page. -->
-<section class="ix-bundle-band" id="bundle">
-  <div class="ix-courses-inner">
-    <div class="ix-bundle">
-      <div class="ix-bundle-copy">
-        <div class="ix-bundle-label">Best Value</div>
-        <h2 class="ix-bundle-h">Every paid course.<br><em>One payment.</em></h2>
-        <!-- At $113.85 this claim is now exactly true: 3 × $37.95 = $113.85.
-             The earlier copy said "less than the price of three" while the
-             bundle cost $127.95, which was false by $14.10. Any visitor who
-             does the multiplication catches it, and on a financial-literacy
-             site that is the worst possible place to be caught rounding in
-             your own favor. If the bundle price moves, re-check this line. -->
-        <p class="ix-bundle-p">Four complete courses, 160 modules, every stage &mdash; for the price of three.</p>
-        <ul class="ix-bundle-list">
-          <li>Technical Analysis</li>
-          <li>Fundamental Analysis</li>
-          <li>Trading Psychology</li>
-          <li>Economics for Traders</li>
-        </ul>
-      </div>
-
-      <div class="ix-bundle-buy">
-        <div class="ix-bundle-save">One course free</div>
-        <div class="ix-bundle-was">$151.80 bought separately</div>
-        <div class="ix-bundle-price">$28.46<span class="ix-bundle-per">/course</span></div>
-        <div class="ix-bundle-total">$113.85 for all four &middot; save $37.95</div>
-        <div class="ix-bundle-note">One-time payment &middot; lifetime access</div>
-        <a class="btn-a ix-bundle-btn" href="#" data-hfy-buy="all">Get All-Access</a>
-        <div class="ix-bundle-fine">No subscription. No renewal.</div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- ─ ALL-ACCESS BUNDLE ─ removed 2026-12-16: every course is free, so there
+     is nothing to bundle. The 'all' row in public.courses is inactive. -->
 
 <!-- ─ MISSION ─ -->
 <section class="ix-mission">
@@ -1544,10 +1494,10 @@
       The Financial Literacy resource is free the whole way through. All five stages are open to
       everyone with no account at all - just click and read. An account is optional and only saves
       your progress across devices.
-      Our other courses are a single one-time payment each, with lifetime access and no subscription.
+      Every other course on the site is free the same way - no account, no payment, no subscription.
     </p>
     <p class="ix-about-p">
-      A free Hustlin' account saves your progress and unlocks the rest of the course content. You
+      A free Hustlin' account is optional and saves your progress across devices. You
       can create one with an email address and password, or sign in with Google. When you choose
       Google, we request only your name, email address, and profile picture - enough to create your
       account and show you which courses you have access to. We never post on your behalf and never
@@ -1578,7 +1528,7 @@
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
         <a href="trading-psychology.html">Trading Psychology</a>
         <a href="economics.html">Economics for Traders</a>
-        <a href="index.html#courses"><strong>All-Access Bundle</strong></a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
 
@@ -1653,16 +1603,12 @@
 </footer>
 <!-- FOOTER:END -->
 
-<!-- The all-access bundle button uses data-hfy-buy, which course-buy.js wires
-     up. That needs the same stack the course sales pages load: supabase-js,
-     config, auth, then the access/buy helpers. Order matters — course-buy.js
-     bails with a console error if HFY.auth and HFY.access aren't defined yet. -->
+<!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
+     is for sale any more. supabase + auth stay for the signed-in nav state. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261009-1451"></script>
-<script src="app.js?v=20261009-1451"></script>
-<script src="auth.js?v=20261009-1451"></script>
-<script src="course-access.js?v=20261009-1451"></script>
-<script src="course-buy.js?v=20261009-1451"></script>
+<script src="supabase-config.js?v=20261216-1111"></script>
+<script src="app.js?v=20261216-1111"></script>
+<script src="auth.js?v=20261216-1111"></script>
 
 </body>
 </html>
