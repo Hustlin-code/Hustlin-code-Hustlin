@@ -6,12 +6,12 @@
    Drives learn.html. Reads ?course=&stage= from the URL, asks the
    course-content Edge Function for the lesson, and renders one of:
      · sign-in prompt   (401 auth_required)
-     · purchase prompt  (402 payment_required)
      · the lesson       (200)
+   Every course is free since 2026-12-16; there is no purchase path.
 
    The important property: this file never decides who gets to read a
    lesson. It only renders whatever the server already decided to send.
-   Tampering with it gets you a nicer-looking 402, not the content.
+   Tampering with it gets you a nicer-looking error, not the content.
    ───────────────────────────────────────────────────────── */
 (function () {
   'use strict';
@@ -171,7 +171,6 @@
   // so the padlocks match what a click would actually do.
   //   · signed out        → anon_stages (Financial Literacy = 1, others 0)
   //   · signed in         → every stage of a free course, else free_stages
-  //   · signed in + paid  → everything (server sends entitled: true)
   //
   // Both counts default to 0 when absent, never to 1. `free_stages || 1` would
   // turn a deliberate 0 — a course with no free stage at all, which is what
@@ -421,7 +420,7 @@
     if (stage !== anon) return;   // only on the LAST anonymously-open stage.
                                   // anon = 0 means a signed-out reader never
                                   // reaches a lesson at all, so this never
-                                  // fires for the paid courses.
+                                  // fires for courses with no anonymous stages.
 
     var remaining = total - stage;
     var back = encodeURIComponent(window.location.href);
@@ -482,48 +481,6 @@
     renderTabs(data);
   }
 
-  // DORMANT since 2026-12-16: every course is free (is_free = true,
-  // anon_stages = stage_count), so course-content never answers 402 and this
-  // never renders. Kept so a future paid course would still have a path.
-  function renderPaywall(data) {
-    var price = ((data.price_cents || 0) / 100).toFixed(2);
-
-    // Only mention a free stage if the course actually has one. Technical
-    // Analysis has free_stages = 0, so the old hardcoded "Stage 1 stays free
-    // either way" line and the "back to free Stage 1" link were both offering
-    // something that now answers 402.
-    var free = Math.max(num(data.free_stages), num(data.anon_stages));
-    var freeNote = free > 0
-      ? ' Stage' + (free > 1 ? 's 1–' + free + ' stay' : ' 1 stays') + ' free either way.'
-      : '';
-    var altLink = free > 0
-      ? '<div class="hfy-learn-alt"><a href="' + href(course, 1) + '">← Back to free Stage 1</a></div>'
-      : '<div class="hfy-learn-alt"><a href="financial-literacy.html">Not ready? Start the free Financial Literacy course →</a></div>';
-
-    card(
-      '<div class="hfy-learn-price">$' + price + '</div>' +
-      '<h3>Unlock ' + data.course_name + '</h3>' +
-      '<p>One-time payment, lifetime access to all ' + data.stage_count + ' stages.' + freeNote + '</p>' +
-      '<button class="btn-a" id="hfy-buy" style="width:100%;justify-content:center">Buy Now</button>' +
-      '<div class="hfy-learn-err" id="hfy-buy-err"></div>' +
-      altLink
-    );
-    var btn = document.getElementById('hfy-buy');
-    btn.addEventListener('click', function () {
-      btn.disabled = true;
-      btn.textContent = 'Redirecting to checkout…';
-      var err = document.getElementById('hfy-buy-err');
-      window.HFY.access.startCheckout(course)['catch'](function (e) {
-        console.error(e);
-        err.textContent = e.message || 'Could not start checkout. Please try again.';
-        err.style.display = 'block';
-        btn.disabled = false;
-        btn.textContent = 'Buy Now';
-      });
-    });
-    renderTabs(data);
-  }
-
   function renderError(msg) {
     card(
       '<h3>Couldn\'t load this lesson</h3>' +
@@ -552,7 +509,7 @@
       renderNav(data);
 
       if (res.status === 401 || data.error === 'auth_required') return renderSignIn(data);
-      if (res.status === 402 || data.error === 'payment_required') return renderPaywall(data);
+      if (res.status === 403 || data.error === 'not_available') return renderError('This course isn\'t available right now.');
       if (res.status === 404) return renderError('That course or stage doesn\'t exist.');
       if (!res.ok || !data.html) return renderError();
 
@@ -563,7 +520,7 @@
     }
   }
 
-  if (!window.HFY || !window.HFY.auth || !window.HFY.access) {
+  if (!window.HFY || !window.HFY.auth) {
     renderError('The page didn\'t load correctly. Please refresh.');
   } else {
     load();

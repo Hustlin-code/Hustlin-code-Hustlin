@@ -16,7 +16,20 @@
     console.error('HFY.auth: supabase-js or HFY_CONFIG not loaded before auth.js');
     return;
   }
-  if(!window.HFY){ console.error('HFY.auth: app.js must load before auth.js'); return; }
+  // app.js defines window.HFY on course pages. Since 2026-12-16 the shared
+  // nav also lazy-loads this file on pages that never load app.js (glossary,
+  // calculators, guides) when a session exists, so only the one helper this
+  // file needs is provided as a fallback here. The base path is read from the
+  // nav's own "Log in" link, which stamp-nav already writes with the right
+  // ../ depth for the page.
+  if(!window.HFY) window.HFY = {};
+  if(typeof window.HFY.homeHref !== 'function'){
+    window.HFY.homeHref = function(path){
+      var a = document.getElementById('hfy-nav-login');
+      var base = a ? (a.getAttribute('href') || '').replace(/login\.html.*$/, '') : '/';
+      return base + (path || 'index.html');
+    };
+  }
 
   const client = window.supabase.createClient(
     window.HFY_CONFIG.SUPABASE_URL,
@@ -141,9 +154,7 @@
   }
 
   // ─── Reset course progress ───────────────────────────
-  // Clears local state and the account copy. Deliberately does NOT touch
-  // public.purchases: wiping your progress must never cost you a course you
-  // paid for. The server delete is allowed by the "own progress/achievements
+  // Clears local state and the account copy. The server delete is allowed by the "own progress/achievements
   // delete" RLS policies, so a user can only ever clear their own rows.
   const PROGRESS_KEYS = [
     'hfy_progress_v2',    // ticked steps + milestones (app.js)
@@ -208,8 +219,11 @@
   }
 
   async function renderAccountNavImpl(){
-    const host = document.querySelector('.nav-stages') || document.querySelector('.nav');
+    // The account menu takes the "Log in" link's place in the nav's right
+    // rail (upper right). Older layouts without the rail fall back as before.
+    const host = document.querySelector('.nav-right') || document.querySelector('.nav-stages') || document.querySelector('.nav');
     if(!host) return;
+    const loginLink = document.getElementById('hfy-nav-login');
     // Clean up any stray duplicates from before this lock existed (e.g. a
     // cached page load), keeping only the first.
     const existing = document.querySelectorAll('#hfy-account');
@@ -219,8 +233,10 @@
 
     if(!user){
       if(wrap) wrap.remove();
+      if(loginLink) loginLink.hidden = false;
       return;
     }
+    if(loginLink) loginLink.hidden = true;
 
     if(!wrap){
       wrap = document.createElement('div');
@@ -273,7 +289,7 @@
           'Reset ALL course progress?\n\n' +
           'This clears every ticked step, every badge, and your streak — on this ' +
           'device and on your account.\n\n' +
-          'Courses you have paid for stay unlocked. This cannot be undone.'
+          'Every course stays open. This cannot be undone.'
         )) return;
         btn.disabled = true;
         say('Resetting…');
@@ -318,4 +334,8 @@
     signInWithGoogle, consumeOAuthRedirect, siteBase,
     resetAllProgress
   };
+
+  // Tell anything that loaded before us (rewards.js, when the nav lazy-loads
+  // this file) that auth is ready, so it can sync progress now.
+  try{ document.dispatchEvent(new CustomEvent('hfy:auth-ready')); }catch(e){}
 })();

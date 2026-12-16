@@ -69,7 +69,7 @@ const SKIP_DIRS = new Set(['node_modules', '_seo-backup', '_refactor-backup', '.
  * Matches _deploy, _backup-*, _refactor-*, _seo-* by prefix so new timestamped
  * folders are covered automatically.
  */
-const SKIP_DIR_RE = /^_(deploy|backup|refactor|seo)/i;
+const SKIP_DIR_RE = /^_(deploy|backup|refactor|seo|to_delete)/i;   // _to_delete-*: files parked for Adam to delete (2026-12-16)
 /* nav.template.html joined this list on 2026-08-10. Both templates are
    fragments that live at the root and are never served — deploy-site.ps1
    removes them from _deploy — so neither has, or should have, a footer.
@@ -88,7 +88,6 @@ const SKIP_FILES = new Set(['footer.template.html', 'nav.template.html']);
 const NO_FOOTER = new Set([
   'auth-callback.html',
   'change-password.html',
-  'checkout-success.html',
   'forgot-password.html',
   'login.html',
   'reset-password.html',

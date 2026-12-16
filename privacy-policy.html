@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1111">
+<link rel="stylesheet" href="styles.css?v=20261216-1133">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -251,11 +251,22 @@
        one element in this nav that could have belonged to any site; the
        Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
        178 wide so it sits inside the 108px bar without forcing its height. -->
-  <a class="nav-cta-btn" href="stage-1-survive.html">
-    <img src="assets/buttons/StartJourney.png"
-         alt="Start your Hustlin' journey now — free, no account"
-         width="560" height="196" decoding="async">
-  </a>
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.png"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
 </nav>
 <!-- Stage progress, moved off the old per-page .nav-stages strip.
      ==========================================================================
@@ -338,6 +349,59 @@
     }
   }catch(e){}
 })();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
 </script>
 <!-- NAV:END -->
 
@@ -363,7 +427,7 @@
     <li><strong>Local storage</strong> — if you use the Site without an account, your course progress (completed modules and stages) is saved locally in your browser's localStorage on your own device, and is not sent to us.</li>
     <li><strong>Account information</strong> — if you create an account, we store your email address and a securely hashed version of your password. We never see or store your password in readable form.</li>
     <li><strong>Course progress on our servers</strong> — for account holders, completed modules and stages are also saved to our database so your progress follows you between devices.</li>
-    <li><strong>No payment information</strong> — every course is free and nothing on the Site is for sale, so we do not collect card numbers, billing details or purchase information. Earlier versions of the Site sold four courses through Stripe; any purchase records created before 16 December 2026 are kept only as long as tax law requires (see retention below).</li>
+    <li><strong>No payment information</strong> — every course is free and nothing on the Site is for sale, so we do not collect card numbers, billing details or purchase information, and we do not use a payment processor.</li>
   </ul>
   <p><strong>Calculators are different.</strong> Every calculator on this Site runs entirely in your browser. The numbers you type into them are never sent anywhere. We do not see them, log them or save them. Close the tab and they are gone.</p>
 
@@ -375,7 +439,6 @@
     <li>Serve relevant advertisements through Google AdSense (see Section 4).</li>
     <li>Create and secure your account, and unlock the courses you have bought.</li>
     <li>Save and restore your course progress across your devices.</li>
-    <li>Keep any purchase records created before 16 December 2026 for as long as tax law requires.</li>
     <li>Comply with applicable laws and regulations.</li>
   </ul>
   <p>We do not sell, trade, or rent your personal information to third parties.</p>
@@ -404,7 +467,6 @@
     <li><strong>TradingView</strong> (embedded charts) — may load cookies for their embedded content. <a href="https://www.tradingview.com/privacy-policy/" target="_blank" rel="noopener">TradingView Privacy Policy</a></li>
     <li><strong>YouTube</strong> (embedded videos) — Google's privacy policy applies to embedded YouTube videos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><strong>Supabase</strong> (accounts, database, course delivery) — hosts your account record and your saved course progress on servers in the United States. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
-    <li><strong>Stripe</strong> (past payments only) — processed course payments before 16 December 2026, when every course became free. No new information is sent to Stripe. <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe Privacy Policy</a></li>
     <li><strong>GitHub Pages and Cloudflare</strong> (hosting and content delivery) — serve the pages you are reading and keep standard server logs, including IP addresses, for security and abuse prevention. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> &middot; <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a></li>
   </ul>
   <p>We are not responsible for the privacy practices of these third parties. We encourage you to review their privacy policies.</p>
@@ -417,7 +479,7 @@
     <li><strong>Email unsubscribe</strong> — every email we send includes an unsubscribe link. Click it at any time to remove yourself from our list.</li>
     <li><strong>Opt out of personalized ads</strong> — visit <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a> or <a href="https://thenai.org/how-to-opt-out/" target="_blank" rel="noopener">NAI opt-out</a>.</li>
     <li><strong>Delete local data</strong> — your course progress is stored in your browser's localStorage. You can clear it at any time through your browser settings (Settings → Privacy → Clear browsing data).</li>
-    <li><strong>Delete your account and everything attached to it</strong> — email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> and ask. We will delete it within 30 days and tell you when it is done. You do not have to explain why. Any pre-December-2026 purchase records we are required to keep for tax law are the one exception, and we will say so if that applies to you.</li>
+    <li><strong>Delete your account and everything attached to it</strong> — email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> and ask. We will delete it within 30 days and tell you when it is done. You do not have to explain why.</li>
     <li><strong>Do Not Track</strong> — some browsers offer a Do Not Track (DNT) signal. Our Site does not currently respond to DNT signals. We do honor the Global Privacy Control signal as an opt-out of personalised advertising.</li>
   </ul>
 
@@ -429,7 +491,7 @@
   <h2 id="your-privacy-choices">10. Your California Privacy Rights (CCPA/CPRA)</h2>
   <p>If you are a California resident, the California Consumer Privacy Act as amended by the CPRA gives you the right to <strong>know</strong> what personal information we collect and why, to request that we <strong>delete</strong> it, to have inaccurate information <strong>corrected</strong>, to <strong>opt out of the sale or sharing</strong> of personal information, and to <strong>not be discriminated against</strong> for exercising any of these rights.</p>
   <p><strong>On "sale" and "sharing."</strong> We do not sell personal information for money. However, serving personalised advertising through Google AdSense involves disclosing identifiers such as cookie IDs and IP address to advertising partners for cross-context behavioral advertising, and California law treats that as "sharing." You can opt out in two ways: use the privacy or cookie settings link the consent tool places on the page to turn off personalised advertising, and enable a Global Privacy Control signal in your browser or extension, which we honor as a valid opt-out request.</p>
-  <p>The categories we handle are identifiers (IP address, cookie identifiers, and your email address if you subscribe), internet activity (pages viewed and referring URLs), and, for anyone who bought a course before 16 December 2026, the transaction records from that purchase. We do not knowingly collect the sensitive personal information categories the CPRA defines, and we do not collect information from anyone we know to be under 13.</p>
+  <p>The categories we handle are identifiers (IP address, cookie identifiers, and your email address if you subscribe) and internet activity (pages viewed and referring URLs). We do not knowingly collect the sensitive personal information categories the CPRA defines, and we do not collect information from anyone we know to be under 13.</p>
   <p>To make a request, email <a href="mailto:privacy@hustlin.org">privacy@hustlin.org</a> with "California privacy request" in the subject line. We will verify the request against information we already hold — usually the email address involved — and respond within 45 days, extending once if the request is complex. An authorized agent may act for you with written permission.</p>
 
   <h2>11. Data Security and How Long We Keep Things</h2>
@@ -438,7 +500,6 @@
   <ul>
     <li><strong>Email list</strong> — until you unsubscribe, then deleted within 30 days.</li>
     <li><strong>Account and course progress</strong> — for as long as you have an account. Ask us to delete it and it goes within 30 days.</li>
-    <li><strong>Purchase records from before 16 December 2026</strong> — seven years after the purchase, because tax law requires it. This is the one category we cannot delete on request.</li>
     <li><strong>Server logs</strong> — 90 days, then discarded.</li>
     <li><strong>Calculator inputs</strong> — never collected, so nothing to keep.</li>
   </ul>
@@ -555,7 +616,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261216-1111"></script>
+<script src="app.js?v=20261216-1133"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

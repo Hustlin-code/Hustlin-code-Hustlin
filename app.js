@@ -596,9 +596,8 @@ window.HFY = (function(){
     'economics.html', 'fundamental-analysis.html', 'trading-psychology.html',
 
     // Conversion and account flows. Near-zero ad revenue, and ads next to a
-    // sign-in form or a payment confirmation undermine trust exactly where
-    // it matters most.
-    'checkout-success.html', 'login.html', 'signup.html',
+    // sign-in form undermine trust exactly where it matters most.
+    'login.html', 'signup.html',
     'forgot-password.html', 'reset-password.html', 'change-password.html'
   ];
 

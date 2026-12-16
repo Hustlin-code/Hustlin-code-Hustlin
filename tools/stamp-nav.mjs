@@ -74,14 +74,14 @@ const SKIP_DIRS = new Set([
   'Financial Literacy Course', 'TA Course', 'Fundemental Course',
   'EconomicsCourse', 'TradingPsycologycourse',
 ]);
-const SKIP_DIR_RE = /^_backup-/;
+const SKIP_DIR_RE = /^_(backup|to_delete)-/;   // _to_delete-*: files parked for Adam to delete (2026-12-16)
 
 /* Pages that should NOT carry the site nav. Auth and transactional pages are
    deliberately dead ends — a nav on a checkout return page is an invitation to
    wander off mid-flow — and 404 keeps its own minimal markup. */
 const EXCLUDE = new Set([
   'login.html', 'signup.html', 'forgot-password.html', 'reset-password.html',
-  'change-password.html', 'auth-callback.html', 'checkout-success.html',
+  'change-password.html', 'auth-callback.html',
   '404.html', 'footer.template.html', 'nav.template.html',
 ]);
 

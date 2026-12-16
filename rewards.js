@@ -982,9 +982,17 @@
       if (key && typeof window.HFY.restoreStage === 'function') window.HFY.restoreStage(key);
     });
   }
-  if (window.HFY.auth && typeof window.HFY.auth.onAuthChange === 'function') {
+  // auth.js may load AFTER this file: the shared nav lazy-loads it on pages
+  // that don't include it (the public Financial Literacy stages) once a
+  // session exists. It fires 'hfy:auth-ready' when it does; hook in then.
+  var authHooked = false;
+  function hookAuth() {
+    if (authHooked || !window.HFY.auth || typeof window.HFY.auth.onAuthChange !== 'function') return;
+    authHooked = true;
     window.HFY.auth.onAuthChange(function (session) { if (session) syncNow(); });
   }
+  hookAuth();
+  document.addEventListener('hfy:auth-ready', function () { hookAuth(); syncNow(); });
   setTimeout(syncNow, 900);
 
   window.HFY.rewards = {
