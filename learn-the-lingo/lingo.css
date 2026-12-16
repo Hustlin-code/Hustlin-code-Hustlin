@@ -494,3 +494,26 @@ p.gls-rev b{color:var(--text-dark);font-weight:700}
   font-family:var(--f-body);font-size:.8rem;font-weight:400;
   color:var(--text-muted);margin-left:9px;
 }
+
+
+/* ─── TRY IT WITH YOUR NUMBERS (2026-12-16) ─────────────────────────────
+   Right under the short version on the terms that rank. Markup from
+   tools/build-lingo.mjs, arithmetic in lingo-try.js. Explicit hex. */
+.gls-try{border:1px solid #E6DCC2;background:#FBF7EC;border-radius:16px;padding:22px 24px 18px;margin:0 0 30px}
+.gls-try .gls-lbl{font-size:.68rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#7A4E00;display:block;margin-bottom:6px}
+.gls-try h2{font-size:1.2rem;margin:0 0 16px;color:#251F13}
+.gls-try-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 14px;margin-bottom:16px}
+.gls-try-in label{display:flex;flex-direction:column;gap:5px;font-size:.8rem;font-weight:700;color:#493F2B}
+.gls-try-f{display:flex;align-items:center;border:1px solid #D6C9A6;border-radius:8px;background:#fff;padding:0 10px}
+.gls-try-f:focus-within{border-color:#B3810F;box-shadow:0 0 0 3px rgba(179,129,15,.18)}
+.gls-try-f i{font-style:normal;color:#6B6047;font-weight:600}
+.gls-try-f input{border:0;outline:0;background:transparent;width:100%;min-width:0;padding:9px 4px;font:600 .95rem 'Plus Jakarta Sans',system-ui,sans-serif;color:#251F13}
+.gls-try-in select{border:1px solid #D6C9A6;border-radius:8px;background:#fff;padding:9px 10px;font:600 .95rem 'Plus Jakarta Sans',system-ui,sans-serif;color:#251F13}
+.gls-try-out{background:#0A0A0A;border-radius:12px;padding:16px 18px;color:#fff}
+.gls-try-out dl{margin:0 0 10px;display:grid;gap:6px}
+.gls-try-out dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:6px}
+.gls-try-out dt{color:rgba(255,255,255,.72);font-size:.88rem}
+.gls-try-out dd{margin:0;font-weight:800;color:#F0C030;text-align:right;font-variant-numeric:tabular-nums}
+.gls-body .gls-try-say{margin:0;font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.86)}
+.gls-body .gls-try-note{margin:10px 0 0;font-size:.78rem;line-height:1.5;color:#6B6047}
+@media(max-width:560px){.gls-try{padding:18px 16px 14px}.gls-try-out dl div{flex-direction:column;gap:2px}.gls-try-out dd{text-align:left}}

@@ -33,6 +33,7 @@ import { fileURLToPath } from 'node:url';
 import { TERMS, REVIEWED } from './lingo-content.mjs';
 import { navFor, GROUPS, termsInGroup } from './nav-template.mjs';
 import { SITUATIONS, backIndex } from './situations.mjs';
+import { createRequire } from 'node:module';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://hustlin.org';
@@ -68,6 +69,33 @@ const BY_SLUG = Object.fromEntries(TERMS.map((t) => [t.slug, t]));
    listed under a situation links back to that guide, so each guide gets
    links in from every term in its toolkit. Terms in no situation render
    exactly as before. */
+/* "Try it with your numbers" box (2026-12-16). Specs and arithmetic live in
+   learn-the-lingo/lingo-try.js, which the browser also runs, so the example
+   written into the page here and the live answer come from the same code. */
+const { TRY, money: tryMoney } = createRequire(import.meta.url)('../learn-the-lingo/lingo-try.js');
+const tryAttr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+function tryBox(slug) {
+  const spec = TRY[slug];
+  if (!spec) return '';
+  const v = {};
+  spec.inputs.forEach((i) => { v[i.k] = parseFloat(i.def); });
+  const r = spec.calc(v);
+  const field = (i) => i.type === 'select'
+    ? `      <label><span>${i.label}</span><select name="${i.k}">${i.opts.map(([val, lab]) => `<option value="${val}"${String(val) === String(i.def) ? ' selected' : ''}>${lab}</option>`).join('')}</select></label>`
+    : `      <label><span>${i.label}</span><span class="gls-try-f">${i.pre ? `<i>${i.pre}</i>` : ''}<input type="number" name="${i.k}" value="${i.def}" step="${i.step}" inputmode="decimal">${i.suf ? `<i>${i.suf}</i>` : ''}</span></label>`;
+  return `
+  <section class="gls-try" data-try="${slug}" aria-labelledby="try">
+    <span class="gls-lbl">Try it with your numbers</span>
+    <h2 id="try">${spec.h}</h2>
+    <div class="gls-try-in">
+${spec.inputs.map(field).join('\n')}
+    </div>
+    <div class="gls-try-out" aria-live="polite">${r.rows.length ? '<dl>' + r.rows.map((row) => `<div><dt>${row[0]}</dt><dd>${row[1]}</dd></div>`).join('') + '</dl>' : ''}<p class="gls-try-say">${r.say}</p></div>
+    <p class="gls-try-note">${spec.note ? spec.note + ' ' : ''}Plain arithmetic on the numbers you enter. Nothing is sent or saved.</p>
+  </section>
+`;
+}
+
 const PART_OF = backIndex('terms');
 const partCard = (slug) => {
   const list = PART_OF[slug];
@@ -223,7 +251,7 @@ ${NAV_BLOCK}
     <span class="gls-lbl">The short version</span>
 ${t.shortVersion.map((p) => `    <p>${p}</p>`).join('\n')}
   </div>
-
+${tryBox(t.slug)}
   <div class="gls-key">
     <span class="gls-lbl">Key takeaways</span>
     <ul>
@@ -268,7 +296,7 @@ ${t.sources.map((li) => `      ${li}`).join('\n')}
   <nav class="gls-toc" aria-label="On this page">
     <span class="gls-lbl">On this page</span>
     <ol>
-${t.toc.map((i) => `      <li><a href="${i.href}">${i.label}</a></li>`).join('\n')}
+${(TRY[t.slug] ? [{ href: '#try', label: 'Try it with your numbers' }] : []).concat(t.toc).map((i) => `      <li><a href="${i.href}">${i.label}</a></li>`).join('\n')}
     </ol>
   </nav>
 
@@ -281,7 +309,7 @@ ${t.toc.map((i) => `      <li><a href="${i.href}">${i.label}</a></li>`).join('\n
 
 </div>
 
-${FOOTER_START}
+${TRY[t.slug] ? '<script src="lingo-try.js?v=DEPLOYSTAMP" defer></script>\n\n' : ''}${FOOTER_START}
 ${FOOTER_END}
 </body>
 </html>
