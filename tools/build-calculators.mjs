@@ -149,7 +149,7 @@ withhold: `<section class="cyh-tool" id="withhold">
         <select id="cyh-whState" onchange="cyhWithhold()">
 ${STATES.map(s => `          <option value="${s}"${s === 'Tennessee' ? ' selected' : ''}>${s}</option>`).join('\n')}
         </select>
-        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included. State tables have not been updated for 2027 yet.</div>
+        <div class="cyh-hint">Local income tax (NYC, Philadelphia, most of Ohio) is not included. State figures use 2026 law plus changes already enacted for 2027.</div>
       </div>
       <div class="cyh-field">
         <label for="cyh-wh401k">401(k) contribution (% of pay)</label>
