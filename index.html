@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1745">
+<link rel="stylesheet" href="styles.css?v=20261216-1753">
 <style>
 /* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
    One job per section: hero (pick where you are) → the core course → guides →
@@ -87,8 +87,6 @@
 .hp-sub{margin:24px 0 0;font-size:1.15rem;line-height:1.6;color:rgba(255,255,255,.8);max-width:520px}
 .hp-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hp-btn{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;padding:12px 24px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;transition:background .15s,border-color .15s}
-.hp-btn-gold{background:#F0C030;color:#0A0A0A}
-.hp-btn-gold:hover{background:#FFD65C;color:#0A0A0A}
 .hp-btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:600}
 .hp-btn-ghost:hover{border-color:#F0C030;color:#fff}
 .hp-counts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:40px 0 0;padding:0;list-style:none;font-size:.9rem;color:rgba(255,255,255,.66)}
@@ -192,6 +190,8 @@
   .hp-taste{padding:24px}
   .hp-quote{font-size:1.15rem}
   .hp-btn{width:100%;justify-content:center}
+  .hp-btns a.btn-a{width:100%}
+  .hp-about .hp-btns a.btn-a{width:auto}
   .hp-about .hp-btn{width:auto}
 }
 </style>
@@ -562,7 +562,7 @@
       <h1 class="hp-h1">Legally hustle.<br><em>Own something.</em></h1>
       <p class="hp-sub">Plain-language lessons, guides and calculators for people starting from zero or starting over. Every course is free, start to finish.</p>
       <div class="hp-btns">
-        <a class="hp-btn hp-btn-gold" href="stage-1-survive.html">Start with Stage 1: Survive &rarr;</a>
+        <a class="btn-a" href="stage-1-survive.html">Start with Stage 1: Survive &rarr;</a>
         <a class="hp-btn hp-btn-ghost" href="#courses">See the whole path</a>
       </div>
       <ul class="hp-counts" aria-label="What's on the site">
@@ -644,7 +644,7 @@
       </div>
       <div class="hp-taste-side">
         <p>Every module is written like this: plain words, real numbers, no lecture. Read the first one before you decide anything.</p>
-        <a class="hp-btn hp-btn-gold" href="stage-1-survive.html">Read Module 01 &rarr;</a>
+        <a class="btn-a" href="stage-1-survive.html">Read Module 01 &rarr;</a>
       </div>
     </div>
   </div>
@@ -852,9 +852,9 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. supabase + auth stay for the signed-in nav state. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261216-1745"></script>
-<script src="app.js?v=20261216-1745"></script>
-<script src="auth.js?v=20261216-1745"></script>
+<script src="supabase-config.js?v=20261216-1753"></script>
+<script src="app.js?v=20261216-1753"></script>
+<script src="auth.js?v=20261216-1753"></script>
 
 </body>
 </html>

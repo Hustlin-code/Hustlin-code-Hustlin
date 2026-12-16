@@ -3490,3 +3490,49 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .stage-guides strong{color:#251F13}
 .stage-guides a{color:#251F13;font-weight:600;text-decoration:underline;text-decoration-color:#B3810F;text-underline-offset:3px;white-space:nowrap}
 .stage-guides a:hover{color:#7A4E00}
+
+/* ─── CHROME CAPSULE BUTTONS (2026-12-16) ─────────────────────────────────
+   The site's own image buttons (black glass capsule, chrome rim, gold italic
+   lettering) rebuilt in CSS, so every text button carries the brand: real
+   text, any label, readable by screen readers. Direction A of the button
+   study on the "Hustlin' homepage redesign" canvas.
+   Selectors are tag-qualified (a.btn-a, 0,1,1) on purpose: course pages and
+   stage masters carry page-local `.btn-a:hover` theme rules in their own
+   <style>, which loads after this file and would otherwise win.
+   The rim is a second background clipped to border-box behind a transparent
+   border; the glass is the first, clipped to padding-box. */
+a.btn-a,button.btn-a,a.scb-next,button.scb-next{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;box-sizing:border-box;padding:12px 28px;border-radius:999px;
+  border:3px solid transparent;
+  background:linear-gradient(180deg,#2E2E2E 0%,#101010 47%,#000000 53%,#141414 100%) padding-box,
+             linear-gradient(180deg,#FFFFFF 0%,#A4A4A4 28%,#3A3A3A 55%,#ECECEC 84%,#8A8A8A 100%) border-box;
+  box-shadow:0 7px 18px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.2),inset 0 -8px 16px rgba(240,192,48,.12);
+  color:#FFD43A;font-style:italic;font-weight:800;font-size:1.02rem;line-height:1.2;letter-spacing:-.005em;
+  text-shadow:0 2px 0 #4A3000,0 0 14px rgba(255,212,58,.2);
+  text-decoration:none;white-space:normal;cursor:pointer;
+  transition:transform .15s,filter .15s,box-shadow .15s;
+}
+a.btn-a:hover,button.btn-a:hover,a.scb-next:hover,button.scb-next:hover{
+  transform:translateY(-2px);filter:brightness(1.12);color:#FFE27A;
+  background:linear-gradient(180deg,#2E2E2E 0%,#101010 47%,#000000 53%,#141414 100%) padding-box,
+             linear-gradient(180deg,#FFFFFF 0%,#C8C8C8 28%,#5A5A5A 55%,#FFFFFF 84%,#A8A8A8 100%) border-box;
+  box-shadow:0 10px 24px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.24),inset 0 -8px 16px rgba(240,192,48,.18);
+}
+a.btn-a:active,button.btn-a:active,a.scb-next:active,button.scb-next:active{transform:translateY(0);filter:brightness(.96)}
+a.btn-a:focus-visible,button.btn-a:focus-visible,a.scb-next:focus-visible,button.scb-next:focus-visible{outline:3px solid #F0C030;outline-offset:3px}
+a.btn-a span,a.scb-next span{color:inherit}
+@media(max-width:600px){a.btn-a,button.btn-a{padding:11px 22px;font-size:.95rem;min-height:48px}}
+
+/* The end-of-section "Next Module" / "Next Stage" cards (course-shell.js):
+   same glass and chrome, card-shaped, gold italic title. */
+.next-mod-btn,.next-stage-btn{
+  border:3px solid transparent;border-radius:22px;
+  background:linear-gradient(180deg,#262626 0%,#0E0E0E 45%,#000000 55%,#111111 100%) padding-box,
+             linear-gradient(180deg,#FFFFFF 0%,#A4A4A4 28%,#3A3A3A 55%,#ECECEC 84%,#8A8A8A 100%) border-box;
+  box-shadow:0 7px 18px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.18),inset 0 -10px 20px rgba(240,192,48,.1);
+}
+.next-mod-btn:hover,.next-stage-btn:hover{border-color:transparent;filter:brightness(1.1);box-shadow:0 10px 24px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.22),inset 0 -10px 20px rgba(240,192,48,.16)}
+.next-mod-btn-title,.next-stage-btn-title{color:#FFD43A;font-style:italic;font-weight:800;text-shadow:0 2px 0 #4A3000}
+.next-mod-btn-arrow,.next-stage-btn-arrow{color:#FFD43A}
+@media (prefers-reduced-motion: reduce){a.btn-a,button.btn-a,a.scb-next,button.scb-next,.next-mod-btn,.next-stage-btn{transition:none}a.btn-a:hover,a.scb-next:hover{transform:none}}
