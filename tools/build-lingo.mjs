@@ -32,6 +32,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TERMS, REVIEWED } from './lingo-content.mjs';
 import { navFor, GROUPS, termsInGroup } from './nav-template.mjs';
+import { SITUATIONS, backIndex } from './situations.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://hustlin.org';
@@ -62,6 +63,24 @@ if (!R('tools/stamp-footers.mjs').includes(FOOTER_START)) {
 const NAV_BLOCK = '<!-- NAV:START -->\n' + navFor(1) + '\n<!-- NAV:END -->';
 
 const BY_SLUG = Object.fromEntries(TERMS.map((t) => [t.slug, t]));
+
+/* "Part of a guide" rail card, from tools/situations.mjs (2026-12-16). A term
+   listed under a situation links back to that guide, so each guide gets
+   links in from every term in its toolkit. Terms in no situation render
+   exactly as before. */
+const PART_OF = backIndex('terms');
+const partCard = (slug) => {
+  const list = PART_OF[slug];
+  if (!list) return '';
+  const links = list.map((g) => `<a class="gls-cta" href="../${g.guide}.html">${g.name} &rarr;</a>`).join('\n    ');
+  return `
+
+  <div class="gls-tool">
+    <span class="gls-lbl">Part of a guide</span>
+    <p>This term comes up in our free ${list.length === 1 ? "guide. The guide puts" : "guides. Each guide puts"} it in order with everything else you need.</p>
+    ${links}
+  </div>`;
+};
 const jstr = (s) => JSON.stringify(String(s));
 
 /* The visible FAQ and the FAQPage block are written from ONE array, so they
@@ -257,7 +276,7 @@ ${t.toc.map((i) => `      <li><a href="${i.href}">${i.label}</a></li>`).join('\n
     <span class="gls-lbl">${t.tool.lbl || 'Run the numbers'}</span>
     <p>${t.tool.blurb}</p>
     <a class="gls-cta" href="${t.tool.href}">${t.tool.label} &rarr;</a>
-  </div>
+  </div>${partCard(t.slug)}
 </aside>
 
 </div>
