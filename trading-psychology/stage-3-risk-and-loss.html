@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<link rel="stylesheet" href="../styles.css?v=20261216-1216">
 <style>
 /* ─── PSYCH COURSE — VIOLET THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -632,7 +632,7 @@
         <table class="fin-table">
           <caption>Ten Consecutive Losses, by Risk Per Trade</caption>
           <thead><tr><th>Risk per trade</th><th class="num">Equity remaining</th><th class="num">Drawdown</th><th class="num">Gain needed to recover</th></tr></thead>
-          <tbody><tr><td>1%</td><td class="num">90.4%</td><td class="num">9.6%</td><td class="num">10.6%</td></tr><tr><td>2%</td><td class="num">81.7%</td><td class="num">18.3%</td><td class="num">22.4%</td></tr><tr><td>5%</td><td class="num">59.9%</td><td class="num">40.1%</td><td class="num">67.0%</td></tr><tr><td>10%</td><td class="num">34.9%</td><td class="num">65.1%</td><td class="num">186.8%</td></tr><tr class="tot"><td>20%</td><td class="num">10.7%</td><td class="num">89.3%</td><td class="num">832.5%</td></tr></tbody>
+          <tbody><tr><td>1%</td><td class="num">90.4%</td><td class="num">9.6%</td><td class="num">10.6%</td></tr><tr><td>2%</td><td class="num">81.7%</td><td class="num">18.3%</td><td class="num">22.4%</td></tr><tr><td>5%</td><td class="num">59.9%</td><td class="num">40.1%</td><td class="num">67.0%</td></tr><tr><td>10%</td><td class="num">34.9%</td><td class="num">65.1%</td><td class="num">186.8%</td></tr><tr class="tot"><td>20%</td><td class="num">10.7%</td><td class="num">89.3%</td><td class="num">831.3%</td></tr></tbody>
         </table>
         <div class="fin-note">Ten consecutive losses is an ordinary event for many methods — see Stage 1 Module 6. The bottom row is not recoverable in practice.</div>
         <p>Read the last column. At 1% risk a ten-loss streak needs a 10.6% gain to undo — a normal few weeks. At 20% it needs to more than nine-fold the remaining capital. <strong>The same streak is a minor setback or a terminal event depending on one number you chose in advance.</strong></p>
@@ -644,7 +644,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Leverage Multiplies the Sizing Error, Not the Edge</div>
-          <div class="warn-txt">Margin and leveraged products do not change your expectancy. They multiply both tails and add a mechanism — the margin call — that can close your position at the worst available moment regardless of whether you were right. Understand the maintenance requirements before using margin, and note that pattern day trading rules impose separate minimum equity requirements in the US.</div>
+          <div class="warn-txt">Margin and leveraged products do not change your expectancy. They multiply both tails and add a mechanism — the margin call — that can close your position at the worst available moment regardless of whether you were right. Understand the maintenance requirements before using margin, and note that US day-trading margin rules changed in 2026: FINRA replaced the pattern day trader rule and its $25,000 minimum with new intraday margin standards effective June 4, 2026. Check your broker&rsquo;s current requirements.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -687,12 +687,12 @@
         <p><strong>Mathematical ruin</strong> is running out of capital. It is the obvious one and, in practice, the rarer one. <strong>Psychological ruin</strong> is reaching the point where you can no longer execute — where the account is technically alive but you are hesitating on valid setups, deviating constantly, or unable to look at the screen.</p>
         <p>Psychological ruin arrives at a much shallower drawdown than mathematical ruin, and it ends just as many trading careers. A trader down 40% with intact rules can recover. A trader down 25% who has stopped trusting the method is finished at 25%, because they will not take the trades that would have recovered it.</p>
         <h3>Sizing for Survival, Not for Speed</h3>
-        <p>The practical implication reframes the whole sizing question. You are not choosing size to optimise growth. <strong>You are choosing size to guarantee that a normal bad run leaves both your capital and your judgment operational.</strong> Growth is what happens if you succeed at that for long enough.</p>
+        <p>The practical implication reframes the whole sizing question. You are not choosing size to optimize growth. <strong>You are choosing size to guarantee that a normal bad run leaves both your capital and your judgment operational.</strong> Growth is what happens if you succeed at that for long enough.</p>
         <div class="example">
           <div class="example-lbl">🧠 Two Sizing Choices, Same Method</div>
           <div class="example-txt">A method wins 40% of trades at +2.5R, loses 60% at −1R. Expectancy is a healthy +0.4R per trade.</div>
-          <div class="example-txt"><strong>Trader A risks 1%.</strong> A twelve-loss streak — uncommon but expected over a few hundred trades — costs about 11%. She keeps trading. Over 300 trades the edge compounds.</div>
-          <div class="example-txt"><strong>Trader B risks 12%</strong>, reasoning that a good edge deserves conviction. The same twelve-loss streak costs about 78% of the account. The edge is unchanged and irrelevant — recovering needs a 355% gain from what is left.</div>
+          <div class="example-txt"><strong>Trader A risks 1%.</strong> A twelve-loss streak — uncommon, but roughly a one-in-five chance over 300 trades — costs about 11%. She keeps trading. Over 300 trades the edge compounds.</div>
+          <div class="example-txt"><strong>Trader B risks 12%</strong>, reasoning that a good edge deserves conviction. The same twelve-loss streak costs about 78% of the account. The edge is unchanged and irrelevant — recovering needs a 364% gain from what is left.</div>
           <div class="example-txt">Same method, same market, same streak. <strong>Only the size differed, and the size decided everything.</strong> Illustrative figures.</div>
         </div>
         <div class="tip">
@@ -701,7 +701,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ There Is No Position Size That Makes a Negative Edge Profitable</div>
-          <div class="warn-txt">Sizing manages the risk of a positive edge; it cannot create one. If the method has negative expectancy, smaller size means losing more slowly and larger size means losing faster. Neither is a solution. Establish the edge exists before optimising how much to bet on it.</div>
+          <div class="warn-txt">Sizing manages the risk of a positive edge; it cannot create one. If the method has negative expectancy, smaller size means losing more slowly and larger size means losing faster. Neither is a solution. Establish the edge exists before optimizing how much to bet on it.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -730,13 +730,13 @@
       <div class="mod-body">
         <p>Choosing a stop level is a technical exercise — structure, volatility, the point at which your thesis is disproved. That part belongs in a technical analysis course, and Hustlin's covers it. This module is about the part that actually determines outcomes: <strong>what you do when price arrives there.</strong></p>
         <p>A stop that gets moved is not risk management. It is a suggestion you made to yourself while calm, overruled by yourself while not calm — and the version of you doing the overruling has strictly less information, since nothing has been learned except that the price went the wrong way.</p>
-        <h3>The Rationalisations, in Order of Appearance</h3>
+        <h3>The Rationalizations, in Order of Appearance</h3>
         <table class="fin-table">
           <caption>What You Will Tell Yourself at the Stop</caption>
           <thead><tr><th>The thought</th><th>What is actually happening</th></tr></thead>
           <tbody><tr><td>&ldquo;It's just noise, the level still holds&rdquo;</td><td>You defined the level as the point where you were wrong. Now it is arriving.</td></tr><tr><td>&ldquo;My stop was too tight&rdquo;</td><td>Possibly true — and a conclusion for the review, not for the open position.</td></tr><tr><td>&ldquo;Market makers are hunting stops&rdquo;</td><td>An unfalsifiable explanation that justifies never taking a loss.</td></tr><tr><td>&ldquo;The fundamentals haven't changed&rdquo;</td><td>You entered on a setup, not on fundamentals. Changing thesis mid-trade is not analysis.</td></tr><tr><td>&ldquo;I'll give it one more day&rdquo;</td><td>The most common. It converts a defined loss into an undefined one.</td></tr></tbody>
         </table>
-        <div class="fin-note">Every one of these can be true in a given instance. That is what makes them effective — a rationalisation that was never true would not work.</div>
+        <div class="fin-note">Every one of these can be true in a given instance. That is what makes them effective — a rationalization that was never true would not work.</div>
         <p>Notice the structure they share: each converts a decision made with full information and no pressure into a decision made with the same information and significant pressure. There is no version of that trade which improves the decision.</p>
         <h3>The Only Reliable Solution Is Mechanical</h3>
         <p>You will not reliably win the argument at the stop, because the argument is not happening in the part of your mind that responds to arguments. What works is removing the decision: <strong>place the stop as a resting order at the moment of entry.</strong></p>
@@ -752,7 +752,7 @@
           <div class="example-lbl">🧠 The Cost of One Widened Stop</div>
           <div class="example-txt">Planned trade: entry $30, stop $28, risk $2 per share, 200 shares. Defined risk <strong>$400</strong>.</div>
           <div class="example-txt">Price hits $28. It looks like a shakeout. The stop moves to $26 — &ldquo;one more day.&rdquo; Price reaches $26 the next session. Now the stop is gone entirely, because at $26 the position is down $800 and closing it means realizing twice the planned loss.</div>
-          <div class="example-txt">It closes eventually at $22. Realized loss: <strong>$1,600 — four times the plan.</strong> One decision, made once, produced a loss that four normal winners are needed to repair. This is the mechanism by which most large losses actually occur: not one catastrophic event, but a defined risk quietly converted into an undefined one. Illustrative figures.</div>
+          <div class="example-txt">It closes eventually at $22. Realized loss: <strong>$1,600 — four times the plan.</strong> One decision, made once, produced a loss that takes four winners of the planned $400 size to repair. This is the mechanism by which most large losses actually occur: not one catastrophic event, but a defined risk quietly converted into an undefined one. Illustrative figures.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ A Stop Is Not a Guarantee of Price</div>
@@ -856,7 +856,7 @@
           <div class="example-lbl">🧠 Two Responses to the Same 18% Drawdown</div>
           <div class="example-txt"><strong>Trader A</strong> halves her size at 12%. Losses slow. She keeps taking valid setups at reduced risk. When the method turns, she is trading and scales back up by rule over the following weeks. Recovery takes about two months.</div>
           <div class="example-txt"><strong>Trader B</strong> holds size, then increases it at 15% to recover faster. Two more losses take him to 31%. He stops trading entirely, convinced the method is broken, and rewrites it over three weeks.</div>
-          <div class="example-txt">The market turns. <strong>A is trading a proven method at reduced size. B is trading an untested method he built while demoralised.</strong> The drawdown was identical; the responses were not. Illustrative.</div>
+          <div class="example-txt">The market turns. <strong>A is trading a proven method at reduced size. B is trading an untested method he built while demoralized.</strong> The drawdown was identical; the responses were not. Illustrative.</div>
         </div>
         <div class="tip">
           <div class="tip-lbl">💡 Have Something Else to Do</div>
@@ -864,7 +864,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Do Not Rebuild the Method Mid-Drawdown</div>
-          <div class="warn-txt">The worst possible moment to redesign your approach is while it is losing and you are demoralised. Whatever you produce will be fitted to the conditions that just hurt you and shaped by the desire to stop the pain. Log the candidate changes, complete the drawdown at reduced size, and do the redesign — if it is still warranted — from flat, on a scheduled review.</div>
+          <div class="warn-txt">The worst possible moment to redesign your approach is while it is losing and you are demoralized. Whatever you produce will be fitted to the conditions that just hurt you and shaped by the desire to stop the pain. Log the candidate changes, complete the drawdown at reduced size, and do the redesign — if it is still warranted — from flat, on a scheduled review.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -916,7 +916,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ If You Cannot Stop, That Is Worth Taking Seriously</div>
-          <div class="warn-txt">Repeatedly blowing through self-imposed limits, chasing losses beyond what you planned to risk, hiding trading activity, or trading money meant for something else are recognized markers of compulsive behavior rather than skill gaps — and no trading course addresses them. In the US the National Council on Problem Gambling operates a confidential helpline &mdash; <strong>1-800-MY-RESET</strong> (1-800-697-3738) &mdash; covering financial-market speculation as well as gambling. Raising it with a qualified professional is the appropriate step, and there is nothing unusual about needing to.</div>
+          <div class="warn-txt">Repeatedly blowing through self-imposed limits, chasing losses beyond what you planned to risk, hiding trading activity, or trading money meant for something else are recognized markers of compulsive behavior rather than skill gaps — and no trading course addresses them. Compulsive trading can work much like a gambling problem. In the US, the National Problem Gambling Helpline, run by the National Council on Problem Gambling, is confidential and available 24/7: <strong>1-800-MY-RESET</strong> (1-800-697-3738, call or text). Raising it with a qualified professional is the appropriate step, and there is nothing unusual about needing to.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -952,7 +952,7 @@
         </table>
         <div class="fin-note">The final row is the important one. Most interventions require you to correctly identify the problem first. This one does not.</div>
         <h3>Why It Is Better Than Stopping</h3>
-        <p>Stopping entirely is sometimes correct — Module 7's limits exist for that. But as a routine response to trouble it has costs. You lose contact with the market, you miss the recovery, and stopping and restarting is itself destabilising: the restart usually happens at whatever moment feels compelling, which is rarely a good indicator.</p>
+        <p>Stopping entirely is sometimes correct — Module 7's limits exist for that. But as a routine response to trouble it has costs. You lose contact with the market, you miss the recovery, and stopping and restarting is itself destabilizing: the restart usually happens at whatever moment feels compelling, which is rarely a good indicator.</p>
         <p>Trading at a quarter size keeps the routine intact, keeps you observing, keeps the journal running, and makes the eventual return to full size a gradual, rule-based process rather than a decision made on a feeling.</p>
         <h3>Have the Ladder Written Down</h3>
         <p>The reduction should be pre-specified, not improvised, or it becomes another discretionary decision made in a compromised state.</p>
@@ -1087,7 +1087,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261216-1203"></script>
+<script src="../app.js?v=20261216-1216"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1098,7 +1098,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261216-1203"></script>
-<script src="../rewards.js?v=20261216-1203"></script>
+<script src="../course-shell.js?v=20261216-1216"></script>
+<script src="../rewards.js?v=20261216-1216"></script>
 </body>
 </html>

@@ -28,6 +28,14 @@
 (function () {
   'use strict';
 
+  /* Site-root-relative path, right at any depth (2026-12-16: the public
+     course stages live one folder down). app.js sets HFY.homeHref from the
+     folder; auth.js falls back to the nav Log in link. Bare path if neither. */
+  function up(p) {
+    var H = window.HFY;
+    return (H && typeof H.homeHref === 'function') ? H.homeHref(p) : p;
+  }
+
   if (!window.HFY || typeof window.HFY.onCompletion !== 'function') {
     console.error('rewards.js: app.js must load first');
     return;
@@ -382,7 +390,7 @@
       img.onload = function () { done(img); };
       img.onerror = function () { done(null); };
       setTimeout(function () { done(null); }, 2500);  // never hang the download
-      img.src = 'assets/hustlin-logo.png';
+      img.src = up('assets/hustlin-logo.png');
     });
   }
 
@@ -633,7 +641,7 @@
     var nextStage = evt.stageNum + 1;
     var actions = [{
       label: 'Start Stage ' + nextStage + ' →',
-      href: 'learn.html?course=' + encodeURIComponent(evt.course) + '&stage=' + nextStage
+      href: up('learn.html?course=') + encodeURIComponent(evt.course) + '&stage=' + nextStage
     }];
     // A signed-out reader has just proved they're serious. This is the single
     // best moment to ask them to save it — the ask is now a favour, not a toll.
@@ -641,7 +649,7 @@
       if (out) actions.push({
         label: 'Create a free account to save this',
         alt: true,
-        href: 'signup.html?redirect=' + encodeURIComponent(window.location.href)
+        href: up('signup.html?redirect=') + encodeURIComponent(window.location.href)
       });
       actions.push({ label: 'Keep reading', alt: true });
       celebrate({
@@ -696,11 +704,11 @@
       if (offer) {
         actions.push({
           label: 'Next: ' + offer.name + ' — free',
-          href: offer.key === 'ta' ? 'technical-analysis.html'
-                                   : 'learn.html?course=' + encodeURIComponent(offer.key) + '&stage=1'
+          href: offer.key === 'ta' ? up('technical-analysis.html')
+                                   : up('learn.html?course=') + encodeURIComponent(offer.key) + '&stage=1'
         });
       }
-      actions.push({ label: 'Back to the course', alt: true, href: 'financial-literacy.html' });
+      actions.push({ label: 'Back to the course', alt: true, href: up('financial-literacy.html') });
 
       celebrate({
         icon: '👑',
@@ -833,7 +841,7 @@
       var course = host.getAttribute('data-hfy-progress') || 'fl';
       var st = courseState(course);
       var streak = streakCount();
-      var href = 'learn.html?course=' + encodeURIComponent(course) + '&stage=' + st.stageNum;
+      var href = up('learn.html?course=') + encodeURIComponent(course) + '&stage=' + st.stageNum;
       var eyebrow, line, sub, cta, pct = st.pct;
 
       if (st.courseDone) {

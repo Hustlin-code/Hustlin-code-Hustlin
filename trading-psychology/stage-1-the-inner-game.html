@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261216-1203">
+<link rel="stylesheet" href="../styles.css?v=20261216-1216">
 <style>
 /* ─── PSYCH COURSE — VIOLET THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -659,9 +659,9 @@
         <p>In a field with fast, clear feedback — chess, sprinting, arithmetic — outcome is a decent proxy for skill. Win the game, you probably played well. Markets are not like that. The feedback is fast, loud, denominated in money, and <strong>substantially random over any short window.</strong> That combination is close to worst case for human learning.</p>
         <p>The problem is that the feedback still <em>feels</em> instructive. Money arriving feels like being told you were right. Money leaving feels like being told you were wrong. Your brain will draw those conclusions whether or not they are warranted, and it will adjust your future behavior accordingly. Left unmanaged, this trains you toward whatever happened to work recently.</p>
         <h3>How Long Before Results Mean Anything?</h3>
-        <p>Longer than feels reasonable. Consider a genuinely good approach that wins 45% of the time with winners twice the size of losers. Over 20 trades, a stretch of eight losses in a row is entirely ordinary. Nothing is broken. Yet eight straight losses is more than enough to make most people abandon a method, change the rules, or size up to catch back up.</p>
-        <div class="formula"><span class="f-lbl">Streaks Are Normal, Not Diagnostic</span>P(8 consecutive losses at 55% loss rate)  =  0.55⁸  ≈  0.0084<br>Over 200 trades, opportunities for such a run  ≈  193<br>Expected number of 8-loss runs  ≈  193 × 0.0084  ≈  <strong>1.6</strong></div>
-        <p>So a run that feels like catastrophic evidence of a broken method is something you should <em>expect to see roughly one or two times</em> in a couple hundred trades. If your reaction to it is to tear up the plan, you will tear up the plan about twice a year forever, and you will never accumulate enough trades for the edge to express itself.</p>
+        <p>Longer than feels reasonable. Consider a genuinely good approach that wins 45% of the time with winners twice the size of losers. Over 200 trades, the chance that a stretch of eight losses in a row shows up somewhere is better than even, about 53%. Nothing is broken. Yet eight straight losses is more than enough to make most people abandon a method, change the rules, or size up to catch back up.</p>
+        <div class="formula"><span class="f-lbl">Streaks Are Normal, Not Diagnostic</span>P(8 consecutive losses at 55% loss rate)  =  0.55⁸  ≈  0.0084<br>Chance of at least one 8-loss run somewhere in 200 trades  ≈  <strong>53%</strong></div>
+        <p>So a run that feels like catastrophic evidence of a broken method is something you should <em>expect to see about as often as not</em> in a couple hundred trades. If your reaction to it is to tear up the plan, you will keep tearing up the plan, and you will never accumulate enough trades for the edge to express itself.</p>
         <h3>Grade the Inputs Instead</h3>
         <p>The fix is to grade what you control. You do not control whether a given trade wins. You completely control whether you took a setup that met your criteria, sized it correctly, placed the stop where the plan said, and exited by the rule rather than by feel. Those are binary, observable, and available the same day — which is exactly what a feedback signal needs to be to teach you anything.</p>
         <table class="fin-table">
@@ -705,7 +705,7 @@
       </div>
       <div class="mod-body">
         <p>Decades of research in cognitive psychology converge on a useful simplification: human thinking runs in two broad modes. One is fast, automatic, effortless and always on — it recognizes faces, completes patterns, and produces an immediate sense of what is going on without being asked. The other is slow, deliberate, effortful and easily exhausted — it does arithmetic, weighs alternatives, and checks whether the first answer was any good.</p>
-        <p>Daniel Kahneman's work on this, which won the 2002 Nobel Memorial Prize in Economic Sciences, matters here for one reason. <strong>The fast mode is brilliant at the things humans evolved to do and systematically poor at probability.</strong> Markets are almost entirely probability.</p>
+        <p>Daniel Kahneman, who shared the 2002 Nobel Memorial Prize in Economic Sciences for his work on judgment under uncertainty, popularized this two-system view in <em>Thinking, Fast and Slow</em>. It matters here for one reason. <strong>The fast mode is brilliant at the things humans evolved to do and systematically poor at probability.</strong> Markets are almost entirely probability.</p>
         <h3>What the Fast Mode Does to a Price Chart</h3>
         <p>Shown a chart, your fast mode does not see a sample of a noisy process. It sees a <em>story</em>: this is going up, that was a top, it is about to break. It produces that story instantly, with confidence, before any deliberate analysis begins. Then the slow mode's usual role is not to check the story but to build a justification for it.</p>
         <p>This is why &ldquo;I just have a feeling about this one&rdquo; deserves suspicion rather than respect. The feeling is real and it arrives with genuine conviction. But it was generated by a system that will confidently see a trend in a coin-flip sequence — and in fact does exactly that in controlled studies.</p>
@@ -720,7 +720,7 @@
         <p>You cannot fix this by resolving to think clearly under pressure. The reliable fix is structural — make the decisions in advance, in a calm state, and write them down. A rule written on Sunday is the slow mode reaching forward to make decisions on behalf of Wednesday, when it will not be available.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Rules Are Stored Cognition</div>
-          <div class="tip-txt">That is the real function of a written trading plan. It is not bureaucracy and it is not discipline theatre. It is a mechanism for making your calm, careful thinking available at moments when your calm, careful thinking has left the building.</div>
+          <div class="tip-txt">That is the real function of a written trading plan. It is not bureaucracy and it is not discipline theater. It is a mechanism for making your calm, careful thinking available at moments when your calm, careful thinking has left the building.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ The Feeling of Certainty Is Not Evidence</div>
@@ -812,11 +812,11 @@
         <p>That interpretation drives the two most common responses, both destructive. One is abandoning a working method at its worst moment. The other is increasing size to recover faster, which raises risk exactly when the evidence for the edge is weakest in your own mind.</p>
         <table class="fin-table">
           <caption>How Ordinary Is That Losing Streak?</caption>
-          <thead><tr><th>Loss rate</th><th class="num">Run of 5</th><th class="num">Run of 8</th><th class="num">Run of 10</th><th>Expected 8-runs in 200 trades</th></tr></thead>
-          <tbody><tr><td>40%</td><td class="num">1.0%</td><td class="num">0.07%</td><td class="num">0.01%</td><td>0.1</td></tr><tr><td>50%</td><td class="num">3.1%</td><td class="num">0.39%</td><td class="num">0.10%</td><td>0.8</td></tr><tr><td>55%</td><td class="num">5.0%</td><td class="num">0.84%</td><td class="num">0.25%</td><td>1.6</td></tr><tr><td>65%</td><td class="num">11.6%</td><td class="num">3.19%</td><td class="num">1.35%</td><td>6.2</td></tr></tbody>
+          <thead><tr><th>Loss rate</th><th class="num">Run of 5</th><th class="num">Run of 8</th><th class="num">Run of 10</th><th>Chance of an 8-loss run in 200 trades</th></tr></thead>
+          <tbody><tr><td>40%</td><td class="num">1.0%</td><td class="num">0.07%</td><td class="num">0.01%</td><td>7%</td></tr><tr><td>50%</td><td class="num">3.1%</td><td class="num">0.39%</td><td class="num">0.10%</td><td>32%</td></tr><tr><td>55%</td><td class="num">5.0%</td><td class="num">0.84%</td><td class="num">0.25%</td><td>53%</td></tr><tr><td>65%</td><td class="num">11.6%</td><td class="num">3.19%</td><td class="num">1.35%</td><td>91%</td></tr></tbody>
         </table>
-        <div class="fin-note">Probability that any given sequence of that length is all losses. A 65% loss rate is normal for trend-following — and should expect around six 8-loss runs per 200 trades.</div>
-        <p>Read the bottom row again. A perfectly healthy trend-following method should produce roughly <strong>six separate eight-loss streaks every 200 trades.</strong> If each one triggers a rule change, you never actually run the method — you run six different methods badly.</p>
+        <div class="fin-note">Probability that any given sequence of that length is all losses. A 65% loss rate is normal for trend-following, and it should expect about two separate 8-loss runs per 200 trades.</div>
+        <p>Read the bottom row again. A perfectly healthy trend-following method should produce roughly <strong>two separate eight-loss streaks every 200 trades, with a 91% chance of at least one.</strong> If each one triggers a rule change, you never actually run the method — you run a string of different methods badly.</p>
         <h3>The Gambler's Fallacy, Both Directions</h3>
         <p>After five losses, two opposite intuitions appear, and both are wrong. The first: <em>I'm due for a win</em> — which treats independent events as if they balance out on a schedule. The second: <em>I'm cold, I should stop</em> — which treats a random cluster as evidence about the next trade. Neither streak changes the odds of the next outcome at all.</p>
         <p>There is one important exception, and it is psychological rather than statistical. A losing streak does not change the market's behavior, but it very much changes yours. Stepping back after a bad run is often correct — not because the odds shifted, but because <em>you</em> shifted, and a rattled operator running the system is a worse system. Be clear about which reason you are acting on.</p>
@@ -876,7 +876,7 @@
           <div class="tip-txt">The valuable half of this exercise is line 6's second clause. A written list of methods you have decided not to trade is a defense against the persuasive video you will watch in eight months. Without it, every new approach gets evaluated on its merits from scratch, in isolation, at whatever moment you happen to encounter it.</div>
         </div>
         <div class="warn">
-          <div class="warn-lbl">⚠️ Undercapitalisation Is a Psychological Problem, Not Just a Financial One</div>
+          <div class="warn-lbl">⚠️ Undercapitalization Is a Psychological Problem, Not Just a Financial One</div>
           <div class="warn-txt">Trading an account too small for the method forces a chain of bad decisions: stops too tight to survive normal noise, size too large relative to capital, and pressure to produce income on a schedule markets do not follow. Every one of those degrades decision quality. The fix is capital or a different method — never willpower.</div>
         </div>
         <div class="actions">
@@ -905,7 +905,7 @@
       </div>
       <div class="mod-body">
         <p>A trading plan is usually presented as an organizational tool — good practice, like keeping receipts. That framing undersells it badly. <strong>A written plan is a commitment device.</strong> Its purpose is to move decisions out of the moment of maximum emotional interference and into a moment of calm, then bind you to them.</p>
-        <p>That is why an unwritten plan does not count. A plan you hold in your head is not a constraint, because the version in your head quietly updates to permit whatever you feel like doing. Writing removes the ambiguity that rationalisation needs to operate. The document does not have to be long — it has to be specific and it has to exist before the position does.</p>
+        <p>That is why an unwritten plan does not count. A plan you hold in your head is not a constraint, because the version in your head quietly updates to permit whatever you feel like doing. Writing removes the ambiguity that rationalization needs to operate. The document does not have to be long — it has to be specific and it has to exist before the position does.</p>
         <h3>The Six Decisions</h3>
         <p>Every trade requires six decisions. The only question is whether you make them deliberately in advance or improvise them under pressure.</p>
         <table class="fin-table">
@@ -926,7 +926,7 @@
         </div>
         <div class="tip">
           <div class="tip-lbl">💡 One Page, Reviewed Monthly, Changed Between Trades Only</div>
-          <div class="tip-txt">Keep it to a single page you will actually reread. Review it on a schedule — monthly is plenty. And change it only when you are flat and calm, never while a position is open. A rule amended mid-trade is not a rule, it is a rationalisation with better formatting.</div>
+          <div class="tip-txt">Keep it to a single page you will actually reread. Review it on a schedule — monthly is plenty. And change it only when you are flat and calm, never while a position is open. A rule amended mid-trade is not a rule, it is a rationalization with better formatting.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ The Plan Is Worthless Without the Record</div>
@@ -938,7 +938,7 @@
           <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Write your one-page plan covering all six decisions, in falsifiable language</div></div>
           <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Audit each rule: could a stranger tell whether you followed it? Rewrite any that fail</div></div>
           <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Set your daily and monthly loss limits as numbers, not feelings</div></div>
-          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Diarise a monthly plan review and commit to changing nothing while a position is open</div></div>
+          <div class="act-row"><div class="act-box" onclick="HFY.check(this)"></div><div class="act-txt">Put a monthly plan review on your calendar and commit to changing nothing while a position is open</div></div>
         </div>
         <div class="res-links">
           <a class="res-link" href="https://www.finra.org/investors/investing/investing-basics" target="_blank" rel="noopener">📊 FINRA — Investing Basics</a>
@@ -1048,7 +1048,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261216-1203"></script>
+<script src="../app.js?v=20261216-1216"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1059,7 +1059,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261216-1203"></script>
-<script src="../rewards.js?v=20261216-1203"></script>
+<script src="../course-shell.js?v=20261216-1216"></script>
+<script src="../rewards.js?v=20261216-1216"></script>
 </body>
 </html>
