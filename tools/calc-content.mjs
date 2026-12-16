@@ -39,8 +39,8 @@ export const STAGES = {
 export const CALCS = [
 {
   id:'budget', slug:'budget-calculator', num:'01', group:'Start here',
-  title:"Free Budget Calculator — Monthly Income & Expenses | Hustlin'",
-  desc:"Free monthly budget calculator. Add every income source and expense, see your breathing room and savings rate update as you type. No account, nothing saved.",
+  title:"Budget Calculator for Tight or Irregular Income | Hustlin'",
+  desc:"Free budget calculator built for tight months and uneven paychecks. Plan from your lowest month and see your exact gap or breathing room. No account.",
   h1:'Budget Calculator',
   lede:'Add every income source and every monthly expense. Your breathing room updates as you type.',
   formula:`Breathing Room = Total Income − Total Expenses
@@ -210,8 +210,8 @@ Attack first     = the debt with the HIGHEST APR
 },
 {
   id:'payoff', slug:'debt-payoff-calculator', num:'07', group:'Debt',
-  title:"Debt Payoff Calculator — Time, Interest & Extra Pay | Hustlin'",
-  desc:"How long to clear a debt and what the interest really costs. See what one extra payment a month does to both numbers. Free debt payoff calculator, no account.",
+  title:"Debt Payoff Calculator — What $25 Extra a Month Saves | Hustlin'",
+  desc:"See how long a card or loan takes to pay off on your current payment, and how much time and interest an extra $25 a month saves. Free, no account.",
   h1:'Debt Payoff Calculator',
   lede:'One debt, two questions: how long, and what does the interest actually cost you.',
   formula:`Monthly rate  r = APR ÷ 12 ÷ 100
@@ -290,8 +290,8 @@ To reach a target:
 },
 {
   id:'compound', slug:'compound-interest-calculator', num:'09', group:'Growth',
-  title:"Compound Interest Calculator — Monthly Contributions | Hustlin'",
-  desc:"See what regular investing becomes over time. Enter a starting amount, a monthly contribution, years and a return rate. Free compound interest calculator.",
+  title:"Compound Interest Calculator — Start With $25 a Month | Hustlin'",
+  desc:"See what small, steady investing becomes, even from $25 a month. Enter a starting amount, monthly amount, years and return rate. Free, no account.",
   h1:'Compound Interest Calculator',
   lede:'The whole argument for starting now instead of later, in one number.',
   formula:`Monthly rate  r = annual return ÷ 12 ÷ 100
@@ -344,8 +344,8 @@ Treat the optimistic one as upside, never as the plan.`,
 },
 {
   id:'networth', slug:'net-worth-calculator', num:'11', group:'Growth',
-  title:"Net Worth Calculator — Assets Minus Liabilities | Hustlin'",
-  desc:"Everything you own minus everything you owe. It is allowed to be negative — most people's is early on. What matters is the direction it moves.",
+  title:"Net Worth Calculator — Even When It Starts Negative | Hustlin'",
+  desc:"Everything you own minus everything you owe. Negative is normal when you are starting over. Track the direction it moves. Free, no account, nothing saved.",
   h1:'Net Worth Calculator',
   lede:'Everything you own minus everything you owe. What matters is the direction it moves.',
   formula:`Net worth = Total assets − Total liabilities`,
