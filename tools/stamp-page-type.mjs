@@ -45,7 +45,7 @@ const stageFiles = (dir) => fs.readdirSync(path.join(ROOT, dir))
 
 /* Guides, labeled as the nav labels them. Order matches the nav. */
 const GUIDE_LABEL = {
-  'starting-over-after-prison': 'Recently released',
+  'starting-over-after-prison': 'Coming home after prison',
   'recovering-from-divorce': 'Divorce',
   'after-financial-collapse': 'Financial collapse',
   'starting-late': 'Starting late',

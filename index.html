@@ -9,7 +9,7 @@
      market. This version leads with the searched terms and still closes on
      the free hook. Keep it between 120 and 158 characters: Google truncates
      around 160 and a stub under 120 wastes the slot. -->
-<meta name="description" content="Free financial literacy course — budgeting, credit, debt and investing, from your first budget to reading the market. Six courses, no account needed.">
+<meta name="description" content="Free financial literacy course — budgeting, credit, debt and investing, from your first budget to reading the market. Five courses, no account needed.">
 <title>Hustlin' | Financial Education That Levels the Field</title>
 
 <!-- Social Preview -->
@@ -17,13 +17,13 @@
      shared link nothing about why they should click. Social cards read these
      tags, not the meta description, so they have to stand on their own. -->
 <meta property="og:title" content="Hustlin' — From your first budget to reading the market">
-<meta property="og:description" content="Six free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
+<meta property="og:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
 <meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
 <meta property="og:url" content="https://hustlin.org/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hustlin' — From your first budget to reading the market">
-<meta name="twitter:description" content="Six free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
+<meta name="twitter:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
 <link rel="canonical" href="https://hustlin.org/">
 <!-- Organization + WebSite schema. Gives Google an entity to attach the brand,
@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261223-1355">
+<link rel="stylesheet" href="styles.css?v=20261223-1629">
 <style>
 /* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
    One job per section: hero (pick where you are) → the core course → guides →
@@ -173,6 +173,9 @@
 .hp-post small{display:block;font-family:'Space Mono',monospace;font-size:.75rem;color:#7A4E00}
 .hp-post b{display:block;margin-top:4px;font-size:1.1rem}
 .hp-post span{display:block;margin-top:4px;font-size:.88rem;line-height:1.5;color:#5E5645}
+.hp-dark .hp-post{color:#fff;border-bottom-color:rgba(255,255,255,.14)}
+.hp-dark .hp-post small{color:#F0C030}
+.hp-dark .hp-post span{color:rgba(255,255,255,.7)}
 
 /* ─ ABOUT ─ Names the app and states its purpose in visible text, plus the
    exact Google scopes. Google's OAuth branding review reads this section;
@@ -181,6 +184,7 @@
 .hp-about .hp-wrap{max-width:820px}
 .hp-about p{margin:16px auto 0;font-size:1rem;line-height:1.75;color:rgba(255,255,255,.74)}
 .hp-about p a{color:#F0C030;text-decoration:underline}
+.hp-about .hp-lead{font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.4;font-weight:700;color:#fff}
 .hp-about .hp-btns{justify-content:center}
 .hp-about .hp-small{font-size:.88rem;color:rgba(255,255,255,.6)}
 
@@ -310,7 +314,7 @@
       <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
       <div class="nav-panel">
         <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
-        <a href="starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
         <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
         <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
         <a href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
@@ -566,7 +570,7 @@
         <a class="hp-btn hp-btn-ghost" href="#courses">See the whole path</a>
       </div>
       <ul class="hp-counts" aria-label="What's on the site">
-        <li><b>6</b>courses</li>
+        <li><b>5</b>courses</li>
         <li><b>7</b>life guides</li>
         <li><b>26</b>calculators</li>
         <li><b>57</b>terms explained</li>
@@ -657,7 +661,7 @@
     <h2 class="hp-h2">When life just changed</h2>
     <p class="hp-lede">Seven guides for the moments a general course can't cover. Each one is complete on its own.</p>
     <div class="hp-grid">
-      <a class="hp-card" href="starting-over-after-prison.html"><b>Recently Released</b><span>ID, banking, benefits, child support</span></a>
+      <a class="hp-card" href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
       <a class="hp-card" href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
       <a class="hp-card" href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
       <a class="hp-card" href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
@@ -690,24 +694,8 @@
   </div>
 </section>
 
-<!-- ─ THE MARKET TRACK ─ Same order as tools/stamp-page-type.mjs TRACK and
-     the nav panel: Fundamental, Economics, Technical, Psychology. -->
-<section class="hp-sec hp-dark" id="market-track">
-  <div class="hp-wrap">
-    <p class="hp-eyebrow">The Market Track &middot; also free</p>
-    <h2 class="hp-h2">Ready for the market side?</h2>
-    <p class="hp-lede">Four five-stage courses for when the basics are handled. Take them in this order: understand a business before you read its chart.</p>
-    <div class="hp-grid">
-      <a class="hp-card hp-c-fund" href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business: its statements, its quality and what it's worth.</span><small>Course 1 of 4 &middot; 40 modules</small></a>
-      <a class="hp-card hp-c-econ" href="economics.html"><b>Economics for Traders</b><span>Inflation, interest rates and the indicators that move markets.</span><small>Course 2 of 4 &middot; 40 modules</small></a>
-      <a class="hp-card hp-c-ta" href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries, and a trading system with defined rules.</span><small>Course 3 of 4 &middot; 40 modules</small></a>
-      <a class="hp-card hp-c-psych" href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money: bias, fear and discipline.</span><small>Course 4 of 4 &middot; 40 modules</small></a>
-    </div>
-  </div>
-</section>
-
 <!-- ─ GLOSSARY + BLOG ─ -->
-<section class="hp-sec hp-cream">
+<section class="hp-sec hp-dark">
   <div class="hp-wrap hp-two">
     <div id="lingo">
       <p class="hp-eyebrow">Learn the lingo</p>
@@ -737,6 +725,22 @@
   </div>
 </section>
 
+<!-- ─ THE MARKET TRACK ─ Same order as tools/stamp-page-type.mjs TRACK and
+     the nav panel: Fundamental, Economics, Technical, Psychology. -->
+<section class="hp-sec hp-cream" id="market-track">
+  <div class="hp-wrap">
+    <p class="hp-eyebrow">The Market Track &middot; also free</p>
+    <h2 class="hp-h2">Ready for the market side?</h2>
+    <p class="hp-lede">Four five-stage courses for when the basics are handled. Take them in this order: understand a business before you read its chart.</p>
+    <div class="hp-grid">
+      <a class="hp-card hp-c-fund" href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business: its statements, its quality and what it's worth.</span><small>Course 1 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-econ" href="economics.html"><b>Economics for Traders</b><span>Inflation, interest rates and the indicators that move markets.</span><small>Course 2 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-ta" href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries, and a trading system with defined rules.</span><small>Course 3 of 4 &middot; 40 modules</small></a>
+      <a class="hp-card hp-c-psych" href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money: bias, fear and discipline.</span><small>Course 4 of 4 &middot; 40 modules</small></a>
+    </div>
+  </div>
+</section>
+
 <!-- ─ ABOUT / WHY FREE / OAUTH BRANDING ─
      Single place that names the app and states its purpose in plain visible
      text, plus the exact Google scopes. Google's OAuth branding review reads
@@ -744,7 +748,9 @@
 <section class="hp-sec hp-dark hp-about" id="about">
   <div class="hp-wrap">
     <h2 class="hp-h2 hp-h2-sm">About Hustlin' &mdash; and why it's free</h2>
-    <p><strong style="color:#F0C030">Hustlin'</strong> (hustlin.org) is a free financial education platform for people building from the ground up: self-paced courses on banking, credit, budgeting, debt, investing and the market, in plain language with no judgment. A person who can't cover rent shouldn't have to buy the book that explains why, so the site is paid for by ads and reader support, never by selling courses.</p>
+    <p class="hp-lead">A person who can't cover rent shouldn't have to buy the book that explains why.</p>
+    <p>I'm Adam. My stepfather told me never to let anyone manage my money, and to learn to do it myself. I bought my first stock in 2006 and learned by making mistakes, while working as a cashier, a machinist and in IT support. I don't have a finance degree or a license. Hustlin' is the resource I wish I'd had at the start.</p>
+    <p><strong style="color:#F0C030">Hustlin'</strong> (hustlin.org) is a free financial education platform for people building from the ground up: self-paced courses on banking, credit, budgeting, debt, investing and the market, in plain language with no judgment. It's paid for by ads and reader support, never by selling courses.</p>
     <p class="hp-small">An account is optional and only saves your progress across devices. You can sign up with an email and password, or with Google; with Google we request only your name, email address and profile picture, never post on your behalf and never access any other Google data. See the <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-of-service.html">Terms of Service</a>.</p>
     <div class="hp-btns">
       <a class="hp-btn hp-btn-ghost" href="about.html#support">How this is funded</a>
@@ -826,7 +832,7 @@
   </div>
 
   <div class="hfy-ft-disc">
-    <strong>⚠️ EDUCATIONAL DISCLAIMER</strong>
+    <strong>Educational disclaimer</strong>
     All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
   </div>
 <script>
@@ -852,7 +858,7 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="app.js?v=20261223-1355"></script>
+<script src="app.js?v=20261223-1629"></script>
 
 </body>
 </html>
