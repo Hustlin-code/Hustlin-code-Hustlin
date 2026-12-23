@@ -469,6 +469,14 @@ window.HFY = (function(){
       var f = g.querySelector('input[id],select[id]');
       if(l && f) l.setAttribute('for', f.id);
     });
+    /* Module links are <div>s. Make them work from the keyboard. */
+    document.querySelectorAll('.cs-item:not([role])').forEach(function(e){
+      e.setAttribute('role', 'button');
+      e.setAttribute('tabindex', '0');
+      e.addEventListener('keydown', function(k){
+        if(k.key === 'Enter' || k.key === ' '){ k.preventDefault(); e.click(); }
+      });
+    });
     document.querySelectorAll('.bi-label:not([aria-label])').forEach(function(e){ e.setAttribute('aria-label', 'Name of this line'); });
     document.querySelectorAll('.bi-amt:not([aria-label])').forEach(function(e){ e.setAttribute('aria-label', 'Amount'); });
   }

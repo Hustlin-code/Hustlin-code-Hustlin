@@ -1883,7 +1883,20 @@ function renderWithdrawn(what) {
     </p>`
 }
 
+/* The 30-year average on the mortgage calculator and the hub. Same markup as
+   the ratebox in build-calculators.mjs. Added 2026-12-23: the calculators read
+   the authoring machine's snapshot, which the Action never updates, so the page
+   said 6.69% from August until December. */
+function renderMortgageRate(rows) {
+  const m = (rows ?? []).find(r => r.key === 'mortgage30')
+  if (!m || !Number.isFinite(m.value) || !m.date) return ''
+  const v = m.value.toFixed(2)
+  return `<span>Current 30-year fixed average</span> <b id="cyh-mgLive" data-rate="${v}">${v}%</b> <span>as of ${esc(m.date)} &middot; FRED MORTGAGE30US (Freddie Mac PMMS)</span>`
+}
+
 const PAGES = [
+  { file: 'mortgage-calculator.html', sections: { mortgageRate: { set: 'rates', render: renderMortgageRate } } },
+  { file: 'calculate-your-hustle.html', sections: { mortgageRate: { set: 'rates', render: renderMortgageRate } } },
   /* MARKETS SECTION REMOVED 2026-10-09. The hub, the four pillar pages and the
      Markets/ viewers are now redirect stubs to the homepage and carry no
      markers, so their PAGES entries are gone. The render functions above are

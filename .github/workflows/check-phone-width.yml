@@ -1,0 +1,30 @@
+# Opens every page at phone width after a push and fails if one is too wide.
+# A failure emails the repo owner. It does not undo the deploy.
+# Why: tools/check-phone-width.mjs.
+name: Check phone width
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', '**.css', '**.js']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-phone-width
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install the browser
+        run: |
+          npm install --no-save --no-package-lock playwright@1
+          npx playwright install --with-deps chromium
+      - name: Measure every page
+        run: node tools/check-phone-width.mjs

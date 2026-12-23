@@ -74,6 +74,12 @@ const BY_SLUG = Object.fromEntries(TERMS.map((t) => [t.slug, t]));
    written into the page here and the live answer come from the same code. */
 const { TRY, money: tryMoney } = createRequire(import.meta.url)('../learn-the-lingo/lingo-try.js');
 const tryAttr = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+/* Formulas scroll sideways on a phone. A keyboard can only scroll a box it can
+   reach, so each one is focusable. */
+function focusable(html) {
+  return html.replace(/<(div|p) class="gls-formula">/g, '<$1 class="gls-formula" tabindex="0" role="group" aria-label="Formula">');
+}
+
 function tryBox(slug) {
   const spec = TRY[slug];
   if (!spec) return '';
@@ -259,7 +265,7 @@ ${t.keyTakeaways.map((li) => `      <li>${li}</li>`).join('\n')}
     </ul>
   </div>
 
-${t.sections.map((s) => `  <h2 id="${s.id}">${s.h2}</h2>\n\n  ${s.html}`).join('\n\n')}
+${t.sections.map((s) => `  <h2 id="${s.id}">${s.h2}</h2>\n\n  ${focusable(s.html)}`).join('\n\n')}
 
   <section class="gls-faq">
     <h2 id="faq">Frequently asked questions</h2>

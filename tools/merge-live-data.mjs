@@ -172,6 +172,28 @@ function headVersion (rel) {
   }
 }
 
+/* THE FRED HISTORY GOES BACK FIRST. Added 2026-12-23. tools/series/fred/*.json
+   is appended to by the daily Action and never by this folder, so every ship
+   rolled 31 files back to August and the next daily run had to refill them.
+   Keep whichever side was updated last. Runs before the snapshot comparison
+   because that one can exit early. */
+{
+  let names = []
+  try {
+    names = execFileSync('git', ['-C', REPO, 'ls-tree', '--name-only', 'HEAD', 'tools/series/fred/'],
+      { encoding: 'utf8' }).split('\n').filter(n => n.endsWith('.json'))
+  } catch {}
+  const updated = t => (t && /"updated":\s*"([^"]+)"/.exec(t)?.[1]) || ''
+  let kept = 0
+  for (const n of names) {
+    let mine = null
+    try { mine = readFileSync(join(REPO, n), 'utf8') } catch { continue }   // removed here on purpose
+    const theirs = headVersion(n)
+    if (updated(theirs) > updated(mine)) { kept++; if (!DRY) writeFileSync(join(REPO, n), theirs, 'utf8') }
+  }
+  if (kept) console.log(`  ${kept} FRED history file(s) kept from the repo - newer than this folder's.`)
+}
+
 let mineSnap = null
 try { mineSnap = parseSnap(readFileSync(join(REPO, SNAP), 'utf8')) } catch {}
 const theirSnap = parseSnap(headVersion(SNAP))
@@ -225,7 +247,7 @@ for (const rel of livePages(REPO)) {
 
 /* The snapshot goes back too, or the next run diffs against figures that were
    never on the page and the "what changed" block reports nonsense. */
-if (theirSnap && !DRY && restored > 0) {
+if (theirSnap && !DRY) {
   writeFileSync(join(REPO, SNAP), headVersion(SNAP), 'utf8')
   detail.push(['KEEP', SNAP, 'restored so the next diff has the right baseline'])
 }

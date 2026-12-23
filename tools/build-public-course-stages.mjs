@@ -320,6 +320,11 @@ function build(master, course, stage) {
   s = s.replace('<div class="s-badge">● Currently Unlocked</div>',
     () => '<div class="s-badge">● Free &middot; No account needed</div>');
 
+  //     Psychology's purple is under 4.5:1 on the dark badge; lift it.
+  if (course.outDir === 'trading-psychology') {
+    s = s.replace('<div class="s-badge">', () => '<div class="s-badge" style="color:#B7A3FF">');
+  }
+
   // 8. Stage row, before the completion banner.
   const cbAnchor = '<div class="stage-complete-banner"';
   if (!s.includes(cbAnchor)) fail(`${stage.file}: no stage-complete-banner anchor`);

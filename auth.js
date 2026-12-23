@@ -138,29 +138,43 @@
     window.location.href = window.HFY.homeHref('login.html') + '?redirect=' + back;
   }
 
-  // ─── Session auto-expiry ─────────────────────────────
-  // Supabase's client refreshes the session indefinitely on its own, so a
-  // signed-in user would otherwise never get logged out. We layer a simple
-  // "haven't been back in N days" rule on top: every page load stamps
-  // localStorage with the current time, and if too much time has passed
-  // since the last stamp, we force a sign-out before anything else runs.
-  const MAX_INACTIVITY_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
-  const LAST_ACTIVE_KEY = 'hfy_last_active';
+  // ─── Seven-day sign-in limit ─────────────────────────
+  // Nobody stays signed in more than 7 days after they logged in, however
+  // often they visit (Adam, 2026-12-23). Supabase refreshes a session forever,
+  // so the limit is enforced here. Until then the rule was "7 days away",
+  // which a regular visitor never reached.
+  //
+  // The clock is the login time inside the session's own token (the "amr"
+  // claim). It is set at login, per device, and survives every refresh.
+  // last_sign_in_at is only the fallback: another device can move it.
+  const MAX_SESSION_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
+
+  function signedInAt(session){
+    try{
+      const part = session.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+      const amr = JSON.parse(atob(part)).amr || [];
+      const times = amr.map(function(a){ return Number(a && a.timestamp) || 0; });
+      const latest = Math.max.apply(null, times.concat(0));
+      if(latest) return latest * 1000;
+    }catch(e){ /* fall through */ }
+    return Date.parse((session.user && session.user.last_sign_in_at) || '') || 0;
+  }
 
   async function enforceSessionExpiry(){
     try{
       const session = await getSession();
       if(!session) return;
-      const last = parseInt(localStorage.getItem(LAST_ACTIVE_KEY) || '0', 10);
-      const now = Date.now();
-      if(last && (now - last) > MAX_INACTIVITY_MS){
-        await signOut();
-        localStorage.removeItem(LAST_ACTIVE_KEY);
-        return;
-      }
-      localStorage.setItem(LAST_ACTIVE_KEY, String(now));
+      const since = signedInAt(session);
+      if(!since || (Date.now() - since) <= MAX_SESSION_MS) return;
+      // This device only: a newer login on their phone is still inside its week.
+      const { error } = await client.auth.signOut({ scope: 'local' });
+      if(error) throw error;
     }catch(e){ console.error('HFY.auth: session expiry check failed', e); }
   }
+  // A tab can stay open for days without reloading, so check on return too.
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden) enforceSessionExpiry();
+  });
 
   // ─── Reset course progress ───────────────────────────
   // Clears local state and the account copy. The server delete is allowed by the "own progress/achievements
@@ -315,7 +329,6 @@
 
       wrap.querySelector('.hfy-account-signout').addEventListener('click', async function(){
         await signOut();
-        localStorage.removeItem(LAST_ACTIVE_KEY);
         window.location.reload();
       });
       document.addEventListener('click', closeAccountMenu);

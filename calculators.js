@@ -1322,6 +1322,12 @@
 
     cyhAll();
 
+    /* The daily job refreshes the published 30-year average in the page; the
+       rate field starts from that same number. */
+    var live = document.getElementById('cyh-mgLive');
+    var liveRate = live ? parseFloat(live.getAttribute('data-rate')) : NaN;
+    if (isFinite(liveRate) && liveRate > 0) $('cyh-mgRate').value = liveRate.toFixed(2);
+
     /* Field-based calculators normally recompute on input. Standalone
        pages ship sensible default values in the HTML, so kick each one
        once on load: the page must show real numbers to a reader (and to

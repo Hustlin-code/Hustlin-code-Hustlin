@@ -75,10 +75,16 @@ const NAV_BLOCK = '<!-- NAV:START -->\n' + navFor(0) + '\n<!-- NAV:END -->';
    HTML so a crawler sees "6.69%" as text on first fetch, and the cost
    is paid per build rather than per visitor. The 30-year rate comes
    from the FRED series MORTGAGE30US already collected in the market
-   snapshot; there is no second API call and no client-side fetch. */
+   snapshot; there is no second API call and no client-side fetch.
+
+   Since 2026-12-23 the 30-year rate also sits in an MKT:mortgageRate block that
+   the daily GitHub Action rewrites (renderMortgageRate in
+   inject-market-data.mjs; keep the two markups the same). calculators.js copies
+   data-rate into the rate field, so the page and the default never disagree.
+   The auto rate is still typed in below: check it against FRED BRMALR0102. */
 let RATES = {
   mortgage30: { value: 7.15, date: '2026-12-17', src: 'FRED MORTGAGE30US (Freddie Mac PMMS)' },
-  auto60:     { value: 6.98, date: '2026-08-05', src: 'Bankrate weekly national survey, 60-month new car' }
+  auto60:     { value: 7.05, date: '2026-12-16', src: 'Bankrate Monitor national index (FRED BRMALR0102), 60-month new car' }
 };
 try {
   const snap = JSON.parse(R('tools/.market-snapshot.json'));
@@ -182,9 +188,9 @@ mortgage: `<section class="cyh-tool" id="mortgage">
   <h2>Mortgage Calculator</h2>
   <p class="cyh-sub">The full monthly payment &mdash; principal, interest, tax, insurance, HOA and PMI. Not the principal-and-interest figure that makes a house look affordable.</p>
   <div class="cyh-ratebox">
-    <span>Current 30-year fixed average</span>
-    <b>${RATES.mortgage30.value.toFixed(2)}%</b>
-    <span>as of ${RATES.mortgage30.date} &middot; ${RATES.mortgage30.src}</span>
+    <!-- MKT:mortgageRate:START -->
+    <span>Current 30-year fixed average</span> <b id="cyh-mgLive" data-rate="${RATES.mortgage30.value.toFixed(2)}">${RATES.mortgage30.value.toFixed(2)}%</b> <span>as of ${RATES.mortgage30.date} &middot; ${RATES.mortgage30.src}</span>
+    <!-- MKT:mortgageRate:END -->
   </div>
   <div class="cyh-grid">
     <div>

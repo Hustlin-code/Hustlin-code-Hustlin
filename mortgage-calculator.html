@@ -132,8 +132,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261223-1338">
-<link rel="stylesheet" href="calculators.css?v=20261223-1338">
+<link rel="stylesheet" href="styles.css?v=20261223-1355">
+<link rel="stylesheet" href="calculators.css?v=20261223-1355">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -575,9 +575,9 @@
   <h2>Mortgage Calculator</h2>
   <p class="cyh-sub">The full monthly payment &mdash; principal, interest, tax, insurance, HOA and PMI. Not the principal-and-interest figure that makes a house look affordable.</p>
   <div class="cyh-ratebox">
-    <span>Current 30-year fixed average</span>
-    <b>7.15%</b>
-    <span>as of 2026-12-17 &middot; FRED MORTGAGE30US (Freddie Mac PMMS)</span>
+    <!-- MKT:mortgageRate:START -->
+    <span>Current 30-year fixed average</span> <b id="cyh-mgLive" data-rate="7.15">7.15%</b> <span>as of 2026-12-17 &middot; FRED MORTGAGE30US (Freddie Mac PMMS)</span>
+    <!-- MKT:mortgageRate:END -->
   </div>
   <div class="cyh-grid">
     <div>
@@ -650,7 +650,7 @@ automatically at 78% loan-to-value.</div>
   </ol>
 
   <h3>A worked example</h3>
-  <div class="cyh-example"><p>A <b>$400,000</b> home with <b>20% down</b> at <b>6.69%</b> over 30 years: principal and interest is <b>$2,063</b>, but with 1.1% property tax and $1,800 insurance the real payment is <b>$2,579</b>. Drop to <b>5% down</b> and you add <b>$238</b> a month in PMI on a larger loan — the payment becomes <b>$3,043</b>, and you pay PMI for years before it falls away automatically.</p></div>
+  <div class="cyh-example"><p>A <b>$400,000</b> home with <b>20% down</b> at an example rate of <b>6.69%</b> over 30 years: principal and interest is <b>$2,063</b>, but with 1.1% property tax and $1,800 insurance the real payment is <b>$2,579</b>. Drop to <b>5% down</b> and you add <b>$238</b> a month in PMI on a larger loan — the payment becomes <b>$3,043</b>, and you pay PMI for years before it falls away automatically.</p></div>
 
   <h3>Where this sits in the Financial Literacy resource</h3>
   <p>A calculator tells you where you are. It does not tell you what to do next, and a number without a plan behind it tends to produce anxiety rather than progress. These stages are free, need no account, and cover the decision this calculator is measuring.</p>
@@ -807,6 +807,6 @@ automatically at 78% loan-to-value.</div>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="calculators.js?v=20261223-1338"></script>
+<script src="calculators.js?v=20261223-1355"></script>
 </body>
 </html>
