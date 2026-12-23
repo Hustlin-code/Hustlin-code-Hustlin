@@ -91,10 +91,19 @@
       target = sessionStorage.getItem(OAUTH_REDIRECT_KEY) || target;
       sessionStorage.removeItem(OAUTH_REDIRECT_KEY);
     }catch(e){ /* ignore */ }
-    // Never follow an absolute URL out of the site — that would turn this into
-    // an open redirect if anything ever wrote a hostile value into storage.
-    if(/^[a-z][a-z0-9+.-]*:/i.test(target) || target.indexOf('//') === 0) return 'index.html';
-    return target;
+    return safeRedirect(target);
+  }
+
+  // The one place a "where to next" value is trusted. It arrives in the URL
+  // (login.html?redirect=...), so anyone can write it. Resolve it the way the
+  // browser would, then allow only http(s) pages on this same site. That
+  // rejects other sites, //host, /\\host and javascript: in one test.
+  function safeRedirect(target){
+    try{
+      const u = new URL(target || 'index.html', window.location.href);
+      if(/^https?:$/.test(u.protocol) && u.origin === window.location.origin) return u.href;
+    }catch(e){ /* not a URL */ }
+    return 'index.html';
   }
 
   async function signOut(){
@@ -331,7 +340,7 @@
   window.HFY.auth = {
     client, getSession, getUser, signUp, signIn, signOut, onAuthChange, goToLogin,
     renderAccountNav, resetPasswordForEmail, updatePassword,
-    signInWithGoogle, consumeOAuthRedirect, siteBase,
+    signInWithGoogle, consumeOAuthRedirect, safeRedirect, siteBase,
     resetAllProgress
   };
 

@@ -127,18 +127,53 @@
         title: txt(mod.querySelector('.mod-title')),
         t: Date.now()
       }));
+      var pages = JSON.parse(localStorage.getItem(PAGES_KEY) || '{}') || {};
+      pages[pageKey()] = { id: id, t: Date.now() };
+      localStorage.setItem(PAGES_KEY, JSON.stringify(pages));
     } catch (e) {}
   }
 
-  function selectModule(id) {
+  /* Per-page memory, so every stage and guide reopens where it was left.
+     PLACE_KEY above is the single latest place, for the homepage card. */
+  var PAGES_KEY = 'hfy_places_v1';
+  function pageKey() { return location.pathname + location.search; }
+  function savedModule() {
+    try {
+      var p = (JSON.parse(localStorage.getItem(PAGES_KEY) || '{}') || {})[pageKey()];
+      if (!p || Date.now() - (p.t || 0) > 1000 * 60 * 60 * 24 * 180) return null;
+      return moduleById(p.id);
+    } catch (e) { return null; }
+  }
+  function moduleById(id) {
+    var el = /^m\d+$/.test(id || '') ? document.getElementById(id) : null;
+    return el && el.classList.contains('module') ? el : null;
+  }
+  function currentModule() {
+    var el = document.querySelector('.module.cs-visible');
+    return el ? el.id : null;
+  }
+
+  function showModule(id) {
     document.querySelectorAll('.course-main .module').forEach(function (m) {
       m.classList.toggle('cs-visible', m.id === id);
     });
     document.querySelectorAll('.cs-item').forEach(function (item) {
       item.classList.toggle('cs-active', item.getAttribute('data-cs') === id);
     });
+  }
+
+  /* fromHistory: true when the browser's Back/Forward asked for this module,
+     so the move is not recorded a second time. */
+  function selectModule(id, fromHistory) {
+    var moved = currentModule() !== id;
+    showModule(id);
     syncSidebar();
 
+    /* Each module gets its own history entry and address: Back returns to the
+       previous module, refresh stays put, and the link can be shared. */
+    if (moved && fromHistory !== true && window.history && history.pushState) {
+      try { history.pushState(null, '', '#' + id); } catch (e) {}
+    }
     rememberPlace(id);
 
     var mod = document.getElementById(id);
@@ -251,9 +286,25 @@
     });
   }
 
+  /* Opening a page is not reading it. A first visit only becomes "where you
+     left off" after a real scroll, so a glance at another page does not
+     replace the lesson someone is in the middle of. */
+  function rememberOnceRead(id) {
+    function onScroll() {
+      if (currentModule() !== id) { window.removeEventListener('scroll', onScroll); return; }
+      if (window.pageYOffset > 800) {
+        window.removeEventListener('scroll', onScroll);
+        rememberPlace(id);
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
   /* -------------------------------------------------------------------- init */
 
   var observing = false;
+  var started = false;
+  var openedOn = null;   // module shown before any move; Back to a bare URL lands here
 
   function init() {
     var CFG = cfg();
@@ -282,18 +333,36 @@
     // whose absence took the wins system down inside the viewer.
     if (CFG.stage && window.HFY && HFY.restoreStage) HFY.restoreStage(CFG.stage);
 
-    // Reveal the opening module — unless a module is already showing, which is
-    // the case when init() runs a second time after a progress sync.
+    // Reveal the opening module, once. init() can run a second time after a
+    // progress sync, and that must not move the reader. "Once" is a flag, not
+    // "is a module showing": the seven guides ship m1 already visible in the
+    // markup, so the old test skipped them and their #m3 links opened m1.
+    //
+    // Order: the address, then where this reader left off on this page, then
+    // the opening module.
     //
     // A #module-id in the URL wins over CFG.first. That is what makes a
     // cross-stage crosslink land on the module it names instead of dumping the
     // reader at the top of the stage: stage-1-survive.html#m31 opens Module 02.
-    if (!document.querySelector('.module.cs-visible')) {
-      var first = hashModule() ||
+    if (!started) {
+      var hashed = hashModule();
+      var saved = hashed ? null : savedModule();
+      var first = hashed || saved ||
+                  document.querySelector('.module.cs-visible') ||
                   document.getElementById(CFG.first || 'm1') ||
                   document.querySelector('.course-main .module') ||
                   document.querySelector('.module');
-      if (first) { first.classList.add('cs-visible'); rememberPlace(first.id); }
+      if (first) {
+        started = true;
+        openedOn = first.id;
+        showModule(first.id);
+        first.classList.add('cs-visible');
+        if (hashed || saved) rememberPlace(first.id);
+        else rememberOnceRead(first.id);
+        if (hashed) requestAnimationFrame(function () {
+          requestAnimationFrame(function () { hashed.scrollIntoView({ behavior: 'auto', block: 'start' }); });
+        });
+      }
     }
 
     installXrefHandlers();
@@ -347,15 +416,16 @@
       var el = id && document.getElementById(id);
       if (!el || !el.classList.contains('module')) return;   // cross-page link — let it navigate
       e.preventDefault();
-      selectModule(id);
-      if (window.history && history.replaceState) history.replaceState(null, '', '#' + id);
+      selectModule(id);   // also updates the address
     });
 
     // Back/forward, and anyone pasting a #module URL into an open tab.
-    window.addEventListener('hashchange', function () {
-      var el = hashModule();
-      if (el) selectModule(el.id);
-    });
+    function followAddress() {
+      var el = hashModule() || (location.hash ? null : moduleById(openedOn));
+      if (el && el.id !== currentModule()) selectModule(el.id, true);
+    }
+    window.addEventListener('popstate', followAddress);
+    window.addEventListener('hashchange', followAddress);
   }
 
   /* Exposed globally: inline onclick="selectModule('m3')" attributes in the

@@ -44,11 +44,12 @@
 @media(max-width:900px){.cyh-tool{scroll-margin-top:150px}}
 .cyh-tool h2{font-size:clamp(22px,3.4vw,30px);font-weight:800;color:var(--ink);margin:0 0 8px;letter-spacing:-.01em}
 .cyh-tool .cyh-sub{font-size:15px;line-height:1.6;color:var(--mut);margin:0 0 24px;max-width:640px}
-.cyh-num{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:9px}
+.cyh-num{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;color:#7A5F00;text-transform:uppercase;display:block;margin-bottom:9px}
 
 .cyh-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .cyh-col h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--mut);margin:0 0 12px}
 .cyh-row{display:grid;grid-template-columns:1fr 118px 34px;gap:8px;margin-bottom:8px;align-items:center}
+.cyh-row-debt{grid-template-columns:minmax(0,1fr) 100px 76px 88px 34px}
 .cyh-row input{font-family:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
 .cyh-row input:focus{outline:none;border-color:var(--gold)}
 .cyh-x{background:none;border:none;color:#b8b2a4;font-size:20px;cursor:pointer;padding:0;line-height:1}
@@ -66,7 +67,7 @@
 .cyh-stat{text-align:center;padding:16px 10px;background:var(--cream);border-radius:12px}
 .cyh-stat b{display:block;font-family:'Space Mono',monospace;font-size:clamp(20px,3vw,27px);font-weight:700;color:var(--ink);margin-bottom:5px;word-break:break-word}
 .cyh-stat span{display:block;font-size:12px;color:var(--mut);font-weight:600}
-.cyh-stat.pos b{color:var(--green)} .cyh-stat.neg b{color:var(--red)} .cyh-stat.gold b{color:#B8930F}
+.cyh-stat.pos b{color:var(--green)} .cyh-stat.neg b{color:var(--red)} .cyh-stat.gold b{color:#7A5F00}
 
 .cyh-msg{margin-top:18px;padding:15px 18px;border-radius:11px;font-size:14px;line-height:1.6;border-left:3px solid var(--gold);background:#FFFBEF;color:#3d3a33}
 .cyh-msg b{color:var(--ink)}
@@ -98,7 +99,11 @@
 @media(max-width:720px){
   .cyh-grid{grid-template-columns:1fr;gap:18px}
   .cyh-tool{padding:22px 18px;border-radius:14px}
-  .cyh-row{grid-template-columns:1fr 96px 30px}
+  .cyh-row{grid-template-columns:minmax(0,1fr) 96px 30px}
+  /* A debt has four fields. On a phone the name takes its own line. */
+  .cyh-row-debt{grid-template-columns:repeat(3,minmax(0,1fr)) 30px;margin-bottom:16px}
+  .cyh-row-debt input:first-child{grid-column:1/-1}
+  .cyh-hero{padding:34px 18px 30px}
   .cyh-tbl{font-size:13px}
   .cyh-tbl th,.cyh-tbl td{padding:8px 6px}
 }
@@ -124,7 +129,7 @@
 .cyh-side-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
   text-transform:uppercase;color:#8A6D08;margin:0 0 12px;font-weight:700}
 .cyh-side-group{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;
-  color:#8B8577;margin:20px 0 8px;padding-top:14px;border-top:1px solid #E4DFD3}
+  color:#6F6A5E;margin:20px 0 8px;padding-top:14px;border-top:1px solid #E4DFD3}
 .cyh-side-group:first-of-type{margin-top:0;padding-top:0;border-top:none}
 .cyh-side a{display:block;font-size:13.5px;font-weight:600;color:#3d3a33;text-decoration:none;
   padding:9px 13px;border-radius:9px;border:1px solid transparent;line-height:1.35;
@@ -183,7 +188,7 @@
 .cyh-ratebox{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;background:#FAF7F0;
   border:1px solid #E4DFD3;border-radius:11px;padding:13px 16px;margin:0 0 20px;font-size:13.5px;color:#5c574c}
 .cyh-ratebox b{font-family:'Space Mono',monospace;font-size:19px;color:#060606}
-.cyh-ratebox span{font-size:12px;color:#8B8577}
+.cyh-ratebox span{font-size:12px;color:#6F6A5E}
 
 @media(max-width:720px){
   .cyh-art{padding:22px 18px;border-radius:14px}

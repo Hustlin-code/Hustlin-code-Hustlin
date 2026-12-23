@@ -52,6 +52,7 @@ import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CATEGORIES, POSTS } from './blog-content.mjs';
+import { navFor } from './nav-template.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BLOG = join(ROOT, 'blog');
@@ -136,6 +137,9 @@ for (const file of files) {
     }
 
     const body = blocks[name]
+      /* The shared site nav, one folder down. Posts had a logo and one button
+         until 2026-12-23, so search readers had no menu. */
+      .replaceAll('{{NAV}}', () => navFor(1))
       .replaceAll('{{CACHEBUST}}', CACHEBUST)
       .replaceAll('{{CRUMB}}', post.crumb)
       .replaceAll('{{CATEGORY}}', catName.get(post.category))
@@ -168,7 +172,7 @@ for (const file of files) {
   /* The five `.bp-*` posts shipped with no <nav> at all, so a reader arriving
      from search had no route into the site but the footer. The shell supplies
      one now; this makes sure it stays supplied. */
-  if (!/<nav class="nav">/.test(next)) {
+  if (!/<nav class="nav"/.test(next)) {
     fail(`blog/${file}: no site nav`);
   }
 

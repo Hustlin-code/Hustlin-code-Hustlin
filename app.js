@@ -327,12 +327,21 @@ window.HFY = (function(){
     stickyEl.classList.toggle('is-on', past);
     if(!past) return;
 
-    var i = 0;
+    /* Course pages show one module at a time. A hidden module measures as
+       top:0, so counting by position always answered "the last one". Use the
+       visible module; fall back to position where every module is shown. */
+    var i = 0, shown = -1;
     for(var n = 0; n < stickyMods.length; n++){
+      if(stickyMods[n].classList.contains('cs-visible')){ shown = n; break; }
       if(stickyMods[n].getBoundingClientRect().top < 140) i = n;
     }
+    if(shown > -1) i = shown;
     var where = document.getElementById('stgWhere');
     var left  = document.getElementById('stgLeft');
+    /* Unchanged text is left alone: this runs on every scroll, and the bar is
+       a live region that screen readers announce when it is rewritten. */
+    if(stickyEl.dataset.at === String(i)) return;
+    stickyEl.dataset.at = String(i);
     if(where) where.textContent = 'Module ' + (i+1) + ' of ' + stickyMods.length;
     if(left){
       var rest = stickyMods.length - (i+1);
@@ -451,8 +460,22 @@ window.HFY = (function(){
     if(!progress[stageKey]) progress[stageKey] = { checks:{}, milestones:{}, pct:0 };
     return progress[stageKey];
   }
+  /* Names for form fields whose visible label is not tied to the field, so a
+     screen reader says "Your monthly expenses" instead of "edit, blank". Done
+     here because the lesson masters are the same on every delivery path. */
+  function labelFields(){
+    document.querySelectorAll('.f-grp').forEach(function(g){
+      var l = g.querySelector('label.f-lbl:not([for])');
+      var f = g.querySelector('input[id],select[id]');
+      if(l && f) l.setAttribute('for', f.id);
+    });
+    document.querySelectorAll('.bi-label:not([aria-label])').forEach(function(e){ e.setAttribute('aria-label', 'Name of this line'); });
+    document.querySelectorAll('.bi-amt:not([aria-label])').forEach(function(e){ e.setAttribute('aria-label', 'Amount'); });
+  }
+  document.addEventListener('click', function(){ setTimeout(labelFields, 0); });   // rows added by a button
   function restoreStage(stageKey){
     currentStage = stageKey;
+    labelFields();
     const data = stageSlot(stageKey);
     document.querySelectorAll('.act-box').forEach(el=>{
       if(!isRealCheckbox(el)) return;
@@ -506,7 +529,7 @@ window.HFY = (function(){
   // Replaces the CSS badge in every nav with the real Hustlin' script logo.
   // Works on ALL pages automatically — no need to edit individual HTML files.
   function swapNavLogo(){
-    const LOGO_SRC = assetHref('assets/hustlin-logo.png');
+    const LOGO_SRC = assetHref('assets/hustlin-logo.webp');
     const LOGO_STYLE = 'height:38px;width:auto;display:block;filter:drop-shadow(0 2px 10px rgba(0,0,0,.5))';
 
     // Nav badge → logo image
@@ -763,7 +786,7 @@ window.HFY = (function(){
 
     var dots = document.createElement('div');
     dots.className = 'cs-dots';
-    dots.setAttribute('role', 'tablist');
+    dots.setAttribute('role', 'group');
     dots.setAttribute('aria-label', 'Module navigation');
     items.forEach(function(item, i){
       var dot = document.createElement('button');
@@ -795,7 +818,8 @@ window.HFY = (function(){
       });
       dotEls.forEach(function(d, i){
         d.classList.toggle('on', i === activeIdx);
-        d.setAttribute('aria-selected', i === activeIdx ? 'true' : 'false');
+        if(i === activeIdx) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
       });
       if(activeIdx > -1){
         countEl.textContent = (activeIdx + 1) + ' of ' + items.length;

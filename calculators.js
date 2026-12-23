@@ -112,8 +112,8 @@
     var d = document.createElement('div');
     d.className = 'cyh-row';
     d.innerHTML = '<input type="text" placeholder="' + escA(ph) + '" value="' + escA(label) + '">' +
-                  '<input type="number" placeholder="0" value="' + escA(amt) + '">' +
-                  '<button class="cyh-x" title="Remove">×</button>';
+                  '<input type="number" placeholder="0" aria-label="Amount" value="' + escA(amt) + '">' +
+                  '<button type="button" class="cyh-x" title="Remove" aria-label="Remove this line">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });
     $(host).appendChild(d);
@@ -196,8 +196,8 @@
     var host = $('cyh-sf'), d = document.createElement('div');
     d.className = 'cyh-row';
     d.innerHTML = '<input type="text" placeholder="Annual expense" value="' + escA(label) + '">' +
-                  '<input type="number" placeholder="0" value="' + escA(amt) + '">' +
-                  '<button class="cyh-x" title="Remove">×</button>';
+                  '<input type="number" placeholder="0" aria-label="Amount" value="' + escA(amt) + '">' +
+                  '<button type="button" class="cyh-x" title="Remove" aria-label="Remove this line">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });
     host.appendChild(d);
@@ -214,13 +214,12 @@
   /* ---------- 05 debt overview ---------- */
   window.cyhAddDebt = function (name, bal, apr, min) {
     var host = $('cyh-debt'), d = document.createElement('div');
-    d.className = 'cyh-row';
-    d.style.gridTemplateColumns = '1fr 100px 76px 88px 34px';
+    d.className = 'cyh-row cyh-row-debt';
     d.innerHTML = '<input type="text" placeholder="Debt name" value="' + escA(name) + '">' +
-                  '<input type="number" placeholder="Balance" value="' + escA(bal) + '">' +
-                  '<input type="number" placeholder="APR%" step="0.1" value="' + escA(apr) + '">' +
-                  '<input type="number" placeholder="Min pay" value="' + escA(min) + '">' +
-                  '<button class="cyh-x" title="Remove">×</button>';
+                  '<input type="number" placeholder="Balance" aria-label="Balance" value="' + escA(bal) + '">' +
+                  '<input type="number" placeholder="APR%" aria-label="APR percent" step="0.1" value="' + escA(apr) + '">' +
+                  '<input type="number" placeholder="Min pay" aria-label="Minimum payment" value="' + escA(min) + '">' +
+                  '<button type="button" class="cyh-x" title="Remove" aria-label="Remove this line">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
     d.querySelectorAll('input').forEach(function (i) { i.addEventListener('input', cyhAll); });
     host.appendChild(d);
