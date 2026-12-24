@@ -241,7 +241,7 @@
     $('cyh-dInt').textContent = money(interest);
     $('cyh-dHi').textContent = hiName ? (hiName.length > 13 ? hiName.slice(0, 12) + '…' : hiName) : '–';
     show($('cyh-dMsg'), tot > 0 && hiName
-      ? '<b>Attack ' + hiName + ' first — it is costing you ' + hiRate + '% a year.</b> ' +
+      ? '<b>Attack ' + escA(hiName) + ' first — it is costing you ' + hiRate + '% a year.</b> ' +
         'Pay the minimum on everything else, then put every spare dollar here. When it clears, roll that ' +
         'entire payment onto the next-highest rate rather than absorbing it back into spending. At current ' +
         'balances your debt costs about <b>' + money(interest) + ' a year in interest alone</b>.'

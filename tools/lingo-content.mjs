@@ -11769,5 +11769,566 @@ export const TERMS = [
   "letter": "D",
   "reviewed": "15 August 2026",
   "generated": true
+ },
+ {
+  "slug": "statute-of-limitations-on-debt",
+  "group": "rights",
+  "term": "Statute of Limitations on Debt",
+  "shortName": "Statute of Limitations on Debt",
+  "indexBlurb": "how long you can be sued over an old debt, and what restarts the clock",
+  "letter": "S",
+  "title": "Does Paying Restart the Statute of Limitations on Debt?",
+  "metaDesc": "In many states, a small payment on an old debt restarts the clock and lets a collector sue you again. In others it does not. Check this before you pay.",
+  "ogTitle": "Statute of Limitations on Debt &mdash; Learn the Lingo",
+  "ogDesc": "A collector asks for $20 to show good faith. In some states that $20 brings a dead debt back to life. Here is how the clock works and what to check first.",
+  "eyebrow": "Benefits &amp; Disability",
+  "h1": "Statute of Limitations on Debt",
+  "h1span": "",
+  "heroSub": "The deadline for suing you over a debt. Once it passes, the debt still exists, but a court should not make you pay it &mdash; unless something restarts the clock.",
+  "aka": "time-barred debt &middot; zombie debt &middot; limitations period &middot; stale debt",
+  "sourcedFrom": "the CFPB, the FTC, Regulation F and state law",
+  "termDescription": "The statute of limitations on debt is the period set by law for filing a lawsuit to collect a debt. When it expires, the debt is called time-barred. The debt still exists and a collector may still ask for payment in most states, but federal rules bar a debt collector from suing or threatening to sue over it. In some states a payment or an acknowledgment of the debt restarts the period.",
+  "alternateName": [
+   "Time-Barred Debt",
+   "Limitations Period on Debt",
+   "Zombie Debt"
+  ],
+  "articleHeadline": "Does Making a Payment Restart the Statute of Limitations on Debt?",
+  "articleDescription": "A plain-language explanation of the deadline for suing over a debt: how long it runs, when it starts, which states let a payment restart it, why it is separate from the seven-year credit report rule, and what to do if you are sued over an old debt.",
+  "shortVersion": [
+   "<strong>It depends on your state. In many states, paying any amount on an old debt restarts the clock, and a collector can sue you for the full balance again. New York and Texas have laws that stop that in many cases.</strong>",
+   "So before you pay a dollar on an old debt, find out two things: when your last payment was, and what your state does with a new one. A collector asking for a small &ldquo;good faith&rdquo; payment may not mention either."
+  ],
+  "keyTakeaways": [
+   "<b>Most states give collectors three to six years to sue.</b> Some give longer. The CFPB says the limit can depend on the type of debt, your state, or the state named in your contract.",
+   "<b>A payment can restart it.</b> So can saying in writing that you owe the debt. Whether it does is state law.",
+   "<b>An expired deadline does not erase the debt.</b> In most states a collector can still call and write. A debt collector may not sue you or threaten to.",
+   "<b>You have to speak up.</b> If you are sued over an expired debt and do not answer, the court can still rule against you.",
+   "<b>Your credit report runs on a different clock.</b> Most negative items drop off after seven years, and paying does not restart that one.",
+   "<b>Federal student loans have no deadline at all.</b>"
+  ],
+  "sections": [
+   {
+    "id": "definition",
+    "h2": "What the deadline does",
+    "html": "<p>Every state sets a time limit for going to court over an unpaid debt. That limit is the statute of limitations. Once it runs out, the debt is called <b>time-barred</b>.</p><p>People hear &ldquo;expired&rdquo; and think the debt is gone. It is not. What expired is the right to win a lawsuit over it. The CFPB puts it this way: a debt <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">generally does not expire until it is paid</a>, but the time to take you to court does.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>After the deadline, they can still ask. They cannot take you to court and win, as long as you show up and say the deadline has passed.</p></div><p>Debt collectors have a federal rule on top of state law. Under <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/26/\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a>, a debt collector may not sue you, or threaten to sue you, over a time-barred debt. The one exception is filing a claim in a bankruptcy case.</p>"
+   },
+   {
+    "id": "restart",
+    "h2": "Does a payment restart the clock?",
+    "html": "<p>In many states, yes. The FTC says that in some states, paying any amount, <a href=\"https://consumer.ftc.gov/articles/debt-collection-faqs\" target=\"_blank\" rel=\"noopener\">or even promising to pay</a>, can bring an old debt back. The clock resets, and the collector may be able to sue for everything, including added interest and fees.</p><p>Other states have shut that door, at least partly.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"What a payment does to an expired debt in three states\"><table class=\"gls-tab\"><thead><tr><th>State</th><th>Time to sue</th><th>What a later payment does</th></tr></thead><tbody><tr><td>Tennessee</td><td>Six years for most contract debts (Tenn. Code &sect; 28-3-109(a)(3))</td><td>Can restart it. The state Supreme Court treated a voluntary payment as admitting the debt and promising to pay (<i>Graves v. Sawyer</i>, 1979)</td></tr><tr><td>New York</td><td>Three years for consumer credit (<a href=\"https://www.nysenate.gov/legislation/laws/CVP/214-I\" target=\"_blank\" rel=\"noopener\">CPLR 214-i</a>)</td><td>Does not revive it once the three years are up. Neither does admitting you owe it</td></tr><tr><td>Texas</td><td>Four years for most debts</td><td>Does not revive it, if a debt buyer owns the debt (<a href=\"https://texas.public.law/statutes/tex._fin._code_section_392.307\" target=\"_blank\" rel=\"noopener\">Finance Code &sect; 392.307</a>)</td></tr></tbody></table></div><p>Those are three examples, not a full list. Look up your own state before you pay, or ask a legal aid office. <a href=\"https://www.lawhelp.org/\" target=\"_blank\" rel=\"noopener\">LawHelp.org</a> will point you to a free one.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Watch out for the small ask</span><p>A collector on an old debt may ask for $20 to &ldquo;show good faith&rdquo; or to &ldquo;stop the calls.&rdquo; In a restart state, that $20 can hand them years of new time to sue you for the whole balance.</p></div>"
+   },
+   {
+    "id": "when-it-starts",
+    "h2": "When the clock starts",
+    "html": "<p>States do not agree on this either. The CFPB says some start the clock when you <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">miss a required payment</a>. Others start it from your most recent payment, even one you made after the debt went to collections.</p><p>That makes one date worth more than anything else in the file: <b>the date of your last payment</b>. Look for it on old bank statements, on the original lender&rsquo;s records, or on the validation notice a collector has to send you.</p><p>Two other things can change the answer. Your contract may say another state&rsquo;s law applies. And if you have moved, the state you live in now may treat the debt differently.</p>"
+   },
+   {
+    "id": "example",
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>You live in Tennessee. You stopped paying a $2,400 store card, and your last payment was in <b>March 2020</b>. In <b>January 2027</b> a collector calls and asks for $25 today to keep the account &ldquo;in good standing.&rdquo; Six years from March 2020 was March 2026, so the time to sue has likely passed.</p></div><div class=\"gls-result\"><span class=\"gls-lbl\">What the $25 could cost</span><p>Pay it, and a court could treat the payment as a new promise. The six years could start over in January 2027 and run to <b>January 2033</b>. You would have paid $25 to make a $2,375 balance collectible in court again. The dates are our arithmetic; how a court rules depends on the facts.</p></div><p>That does not mean you should never pay an old debt. It means you should decide on purpose. If you want to settle it, the FTC says to get <a href=\"https://consumer.ftc.gov/articles/debt-collection-faqs\" target=\"_blank\" rel=\"noopener\">a signed letter</a> first, saying the payment settles the entire debt.</p>"
+   },
+   {
+    "id": "two-clocks",
+    "h2": "The other clock: your credit report",
+    "html": "<p>There are two clocks on every old debt, and people mix them up all the time.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"The lawsuit clock and the credit report clock compared\"><table class=\"gls-tab\"><thead><tr><th></th><th>Lawsuit clock</th><th>Credit report clock</th></tr></thead><tbody><tr><td>Set by</td><td>Your state</td><td>Federal law</td></tr><tr><td>How long</td><td>Often three to six years, sometimes longer</td><td>Generally seven years</td></tr><tr><td>Starts</td><td>A missed payment or your last payment, depending on the state</td><td>When you first fell behind and never caught up</td></tr><tr><td>Can a payment restart it?</td><td>In many states, yes</td><td>No</td></tr><tr><td>When it ends</td><td>They should not be able to win in court</td><td>It should come off your report</td></tr></tbody></table></div><p>So a debt can be too old to sue over and still be on your report. It can also be off your report and still be collectible in court. Check both. The <a href=\"charge-off.html\">charge-off page</a> goes deeper on the seven-year one.</p>"
+   },
+   {
+    "id": "sued",
+    "h2": "If you are sued over an old debt",
+    "html": "<p><b>Answer the lawsuit.</b> This is the part that costs people the most. The court will not check the date for you. The CFPB warns that a judge can still enter a judgment against you if you <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">do not appear and raise the deadline</a> as your defense.</p><ol><li>Read the papers and find the date you have to respond by.</li><li>Look for the date of your last payment.</li><li>File a written answer by the deadline. Say the statute of limitations has run out.</li><li>Go to court on the day. Bring anything that shows when you last paid.</li><li>Call legal aid early. A collector that sues on an expired debt may have broken federal law, and you may have a claim of your own.</li></ol><p>A judgment is a much bigger problem than an old bill. It can lead to <a href=\"wage-garnishment.html\">money taken from your paycheck</a>.</p>"
+   },
+   {
+    "id": "what-to-say",
+    "h2": "What to say when they call",
+    "html": "<p>You can get information without admitting anything. Try this:</p><div class=\"gls-box\"><span class=\"gls-lbl\">Say this</span><p>&ldquo;I&rsquo;m not saying I owe this debt. Please send me the validation information in writing, with the date of the last payment.&rdquo;</p></div><p>Then stop. Do not agree that the debt is yours. Do not offer an amount. Do not give a card or bank account number.</p><p>Our <a href=\"../letters-and-scripts.html\">letters and scripts page</a> has a letter that asks a collector to prove the debt and one that tells them to stop contacting you. Both are free, and nothing you type is saved.</p>"
+   },
+   {
+    "id": "ledger",
+    "h2": "What is confirmed and what is not",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Sourcing ledger for the statute of limitations on debt\"><table class=\"gls-tab\"><thead><tr><th>Claim</th><th>Status</th><th>What stands behind it</th></tr></thead><tbody><tr><td>Most states set three to six years, some longer</td><td><b>Confirmed</b></td><td>CFPB, read December 2026</td></tr><tr><td>A collector may not sue or threaten to sue on a time-barred debt</td><td><b>Confirmed</b></td><td>12 CFR 1006.26(b)</td></tr><tr><td>A payment does not revive an expired debt in New York consumer credit cases or for Texas debt buyers</td><td><b>Confirmed</b></td><td>CPLR 214-i and Texas Finance Code &sect; 392.307, both read December 2026</td></tr><tr><td>A payment can restart the clock in Tennessee</td><td><b>Confirmed through a secondary source</b></td><td>Legal references quote <i>Graves v. Sawyer</i>, 588 S.W.2d 542 (Tenn. 1979). We did not read the opinion itself</td></tr><tr><td>How your state treats a payment</td><td><b>Not covered here</b></td><td>We list three states, not fifty. Look yours up or ask legal aid</td></tr></tbody></table></div>"
+   },
+   {
+    "id": "mistakes",
+    "h2": "What trips people up",
+    "html": "<p><b>Paying a little to make it stop.</b> It rarely stops the calls, and in many states it restarts the clock.</p><p><b>Ignoring a lawsuit because the debt is old.</b> An old debt is a strong defense. It only works if you use it.</p><p><b>Thinking seven years means it is over.</b> Seven years is the credit report. Your state may allow longer to sue.</p><p><b>Assuming a new collector means a new debt.</b> Selling the debt does not reset anything by itself. The last payment date stays the same.</p><p><b>Counting on it for student loans.</b> Federal student loans <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">have no statute of limitations</a>.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does making a payment restart the statute of limitations?",
+    "a": "In many states, yes. The CFPB and the FTC both warn that a partial payment on an old debt can restart the time a collector has to sue. Some states have changed this. In New York, a payment does not revive a consumer credit debt once the three years are up, and in Texas a payment does not revive an expired debt that a debt buyer owns. Check your own state before you pay."
+   },
+   {
+    "q": "How long can a debt collector sue me?",
+    "a": "Most states set the limit at three to six years, and some allow longer. It can depend on the type of debt, the state you live in, or the state named in your contract. Federal student loans have no limit."
+   },
+   {
+    "q": "Do I still owe a debt after the statute of limitations?",
+    "a": "Yes. The debt still exists, and in most states a collector can still ask you to pay. What changes is the lawsuit. A debt collector may not sue you or threaten to sue you over a debt that is past the deadline."
+   },
+   {
+    "q": "What if I get sued over a debt that is too old?",
+    "a": "Answer the lawsuit by the date in the papers and say the statute of limitations has run out. Bring proof of your last payment. If you ignore it, the court can still rule against you. Legal aid can help for free, and suing on an expired debt may break federal law."
+   },
+   {
+    "q": "Does paying an old debt put it back on my credit report?",
+    "a": "No. The seven years on a credit report generally run from when you first fell behind, and a payment does not restart them. That clock is separate from the one for lawsuits, which a payment can restart in many states."
+   }
+  ],
+  "related": [
+   {
+    "label": "Charge-Off",
+    "blurb": "What it means when a lender writes your debt off, and why you still owe it.",
+    "slug": "charge-off"
+   },
+   {
+    "label": "Wage Garnishment",
+    "blurb": "What a creditor can take from your pay after winning in court.",
+    "slug": "wage-garnishment"
+   },
+   {
+    "label": "Credit Score",
+    "blurb": "How old debts affect the number, and when they stop.",
+    "slug": "credit-score"
+   }
+  ],
+  "next": [
+   "<li><a href=\"../letters-and-scripts.html\">Letters and scripts</a> has a free letter that makes a collector prove the debt.</li>",
+   "<li><a href=\"../after-financial-collapse.html\">After financial collapse</a> covers which debts to deal with first when you cannot pay them all.</li>",
+   "<li><a href=\"../stage-2-stabilize.html\">Stage 2: Stabilize</a> walks through old debts, collectors and disputes step by step.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a> lists free legal aid and other help you can call today.</li>"
+  ],
+  "sources": [
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">Can debt collectors collect a debt that&rsquo;s several years old?</a> &mdash; the three-to-six-year range, when the clock starts, restarting it, and what happens if you do not appear in court.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/26/\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a> &mdash; the definition of time-barred debt and the ban on suing over it.</li>",
+   "<li>Federal Trade Commission, <a href=\"https://consumer.ftc.gov/articles/debt-collection-faqs\" target=\"_blank\" rel=\"noopener\">Debt Collection FAQs</a> &mdash; reviving a debt, credit report timing, and getting a settlement in writing.</li>",
+   "<li>New York State Senate, <a href=\"https://www.nysenate.gov/legislation/laws/CVP/214-I\" target=\"_blank\" rel=\"noopener\">CPLR 214-i</a> &mdash; three years for consumer credit, and no revival by payment.</li>",
+   "<li><a href=\"https://texas.public.law/statutes/tex._fin._code_section_392.307\" target=\"_blank\" rel=\"noopener\">Texas Finance Code &sect; 392.307</a> &mdash; debt buyers may not sue on expired debt, and a payment does not revive it.</li>",
+   "<li>Tennessee Code Annotated &sect; 28-3-109(a)(3), and <i>Graves v. Sawyer</i>, 588 S.W.2d 542 (Tenn. 1979), as quoted in legal references.</li>"
+  ],
+  "toc": [
+   {
+    "href": "#definition",
+    "label": "What the deadline does"
+   },
+   {
+    "href": "#restart",
+    "label": "Does a payment restart it?"
+   },
+   {
+    "href": "#when-it-starts",
+    "label": "When it starts"
+   },
+   {
+    "href": "#example",
+    "label": "Worked example"
+   },
+   {
+    "href": "#two-clocks",
+    "label": "The credit report clock"
+   },
+   {
+    "href": "#sued",
+    "label": "If you are sued"
+   },
+   {
+    "href": "#what-to-say",
+    "label": "What to say"
+   },
+   {
+    "href": "#ledger",
+    "label": "Confirmed vs. not"
+   },
+   {
+    "href": "#mistakes",
+    "label": "What trips people up"
+   },
+   {
+    "href": "#faq",
+    "label": "FAQ"
+   }
+  ],
+  "tool": {
+   "blurb": "List every debt you have with its balance and rate, and see which one to deal with first. Free, no account.",
+   "href": "../debt-overview-calculator.html",
+   "label": "Debt overview calculator"
+  },
+  "reviewed": "24 December 2026"
+ },
+ {
+  "slug": "earned-income-tax-credit",
+  "group": "taxes",
+  "term": "Earned Income Tax Credit",
+  "shortName": "EITC",
+  "indexBlurb": "tax money back for people who work, and why pay earned inside does not count",
+  "letter": "E",
+  "title": "Earned Income Tax Credit After Prison: What Counts",
+  "metaDesc": "Pay you earned in prison, on work release or in a halfway house does not count for the EITC. Pay you earned after release does. See how to claim it.",
+  "ogTitle": "EITC After Prison &mdash; Learn the Lingo",
+  "ogDesc": "You came home, you worked part of the year, and you may be owed a tax refund. Here is which pay counts for the Earned Income Tax Credit and which does not.",
+  "eyebrow": "Taxes &amp; Inheritance",
+  "h1": "Earned Income Tax Credit",
+  "h1span": "(EITC)",
+  "heroSub": "A tax credit for people who work and do not earn much. You can get it even if you owe no tax. If you came home this year, the pay you earned after release can count.",
+  "aka": "EITC &middot; EIC &middot; earned income credit",
+  "sourcedFrom": "the IRS",
+  "termDescription": "The Earned Income Tax Credit is a refundable federal tax credit for workers with low to moderate earnings. The amount depends on earned income, adjusted gross income, filing status and number of qualifying children. Pay received for work done while an inmate in a penal institution is not earned income for this credit, and the IRS has applied that rule to work release programs and halfway houses.",
+  "alternateName": [
+   "EITC",
+   "EIC",
+   "Earned Income Credit"
+  ],
+  "articleHeadline": "The Earned Income Tax Credit After Incarceration: Which Pay Counts",
+  "articleDescription": "How the Earned Income Tax Credit works for someone who came home during the year: which wages count and which do not, the 2026 amounts and income limits, a worked example, claiming missed years, and where to get a return done for free.",
+  "shortVersion": [
+   "<strong>If you worked after you came home, you may be owed the Earned Income Tax Credit, even if you owe no tax. For 2026 it is worth up to $664 with no children and up to $8,231 with three or more.</strong>",
+   "Pay you earned inside does not count toward it. The IRS treats work release and halfway house pay the same way. You have to file a tax return to get the credit, and you can get that done for free."
+  ],
+  "keyTakeaways": [
+   "<b>You can get it without owing tax.</b> The credit can come to you as a refund.",
+   "<b>Pay from work in prison or jail does not count as earned income.</b> The IRS has said the same about work release and halfway house pay.",
+   "<b>Pay from a regular job after release does count,</b> even if it was only a few months.",
+   "<b>With no children, you must be at least 25 and under 65</b> at the end of the year.",
+   "<b>The refund will not come before mid-February.</b> By law the IRS holds the whole refund, not only the credit.",
+   "<b>You can go back.</b> The deadline to claim the 2023 credit is April 15, 2027."
+  ],
+  "sections": [
+   {
+    "id": "definition",
+    "h2": "What the credit is",
+    "html": "<p>Most tax breaks only lower a bill. This one can pay you. If the credit is bigger than the tax you owe, the IRS sends you the difference.</p><p>It is built for people who work and earn a low or moderate amount. That describes a lot of people in their first year home: a few months of paychecks, not much income, and no idea a refund might be waiting.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>If you had a regular job for any part of the year and your income was low, file a tax return, because the government may owe you money.</p></div><p>Nobody sends it to you automatically. You have to file a return and claim it, even if you did not earn enough to be required to file.</p>"
+   },
+   {
+    "id": "what-counts",
+    "h2": "Which pay counts and which does not",
+    "html": "<p>This is the part most guides skip. IRS Publication 596 says pay for work done while an inmate in a penal institution <a href=\"https://www.irs.gov/publications/p596\" target=\"_blank\" rel=\"noopener\">&ldquo;aren&rsquo;t earned income when figuring the EIC.&rdquo;</a> An IRS legal memo applies the same rule to <a href=\"https://www.irs.gov/pub/irs-wd/1998-049.pdf\" target=\"_blank\" rel=\"noopener\">work release and halfway houses</a>, because you are still serving your sentence there.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Which pay counts as earned income for the credit\"><table class=\"gls-tab\"><thead><tr><th>Counts?</th><th>Where the money came from</th></tr></thead><tbody><tr><td><b>No</b></td><td>A prison or jail job</td></tr><tr><td><b>No</b></td><td>A work release job, even at a regular company</td></tr><tr><td><b>No</b></td><td>A job you held while living in a halfway house as part of your sentence</td></tr><tr><td><b>Yes</b></td><td>A regular job after you were released</td></tr><tr><td><b>Yes</b></td><td>Your own business or gig work after release, counting your profit</td></tr><tr><td><b>No</b></td><td>Unemployment, Social Security or SSI</td></tr></tbody></table></div><p>On parole or probation and working a regular job? You have been released, so ordinary wages should count. The IRS memo does not mention parole or home confinement. If you were on home confinement while finishing a prison sentence, ask a free tax preparer before you claim it.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Not counting is not the same as not taxable</span><p>Pay from inside still goes on your tax return as income. It just cannot be used to earn this credit. Tell your preparer which pay is which, because a W-2 from work release looks like any other W-2.</p></div>"
+   },
+   {
+    "id": "amounts",
+    "h2": "How much it is worth",
+    "html": "<p>These are the <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables\" target=\"_blank\" rel=\"noopener\">IRS amounts for tax year 2026</a>, the return you file in early 2027.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Earned Income Tax Credit amounts and income limits for 2026\"><table class=\"gls-tab\"><thead><tr><th>Children</th><th>Most you can get</th><th>Income limit, single or head of household</th><th>Income limit, married filing jointly</th></tr></thead><tbody><tr><td>None</td><td>$664</td><td>$19,540</td><td>$26,820</td></tr><tr><td>One</td><td>$4,427</td><td>$51,593</td><td>$58,863</td></tr><tr><td>Two</td><td>$7,316</td><td>$58,629</td><td>$65,899</td></tr><tr><td>Three or more</td><td>$8,231</td><td>$62,974</td><td>$70,244</td></tr></tbody></table></div><p>You also cannot have more than $12,200 of investment income. The credit grows as you earn, stays level for a while, and then shrinks until it reaches zero at the limit.</p>"
+   },
+   {
+    "id": "example",
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>Marcus is 34, single, with no children. He came home at the end of June 2026. He earned <b>$3,000</b> on work release before that and <b>$9,000</b> at a warehouse from July to December.</p></div><p>Only the $9,000 counts as earned income. On its own, that is enough for the full <b>$664</b>.</p><p>But his total income is $12,000, and the credit starts to shrink once a single person with no children passes about $10,860. He is $1,140 over, and it shrinks by 7.65 cents for each dollar.</p><div class=\"gls-result\"><span class=\"gls-lbl\">The result</span><p>$664 &minus; ($1,140 &times; 7.65%) = <b>about $577</b>. He may also get back income tax that was taken out of his checks. This is our arithmetic from the IRS limits. The IRS table works in $50 steps, so the real figure can differ by a dollar or two.</p></div><p>If Marcus had counted the work release pay as earned income, his return would have been wrong. That can delay the refund and make next year harder.</p>"
+   },
+   {
+    "id": "rules",
+    "h2": "The basic rules",
+    "html": "<p>To claim it for 2026, the <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc\" target=\"_blank\" rel=\"noopener\">IRS rules</a> say you need:</p><ul><li>Some earned income</li><li>A Social Security number that is valid for work, issued by the due date of the return</li><li>To be a U.S. citizen or resident alien all year</li><li>To file a tax return</li></ul><p><b>With no children</b>, you must be at least 25 and under 65 at the end of the year, have lived in the United States more than half the year, and not be claimed by someone else.</p><p><b>With a child</b>, the child generally has to have lived with you more than half the year. If you were away for part of 2026, count the months with care and ask a preparer. Two people cannot claim the same child for this credit.</p><p>New for 2026: the IRS says some people claiming the credit may need an extra form, Schedule 3-A. A free tax site can tell you whether that is you.</p>"
+   },
+   {
+    "id": "claim",
+    "h2": "How to claim it for free",
+    "html": "<ol><li><b>Get your papers together.</b> You need your W-2s, your Social Security card and a photo ID. If an old employer will not send a W-2, call the IRS at 800-829-1040.</li><li><b>Find free tax help.</b> Call <a href=\"tel:+18009069887\">800-906-9887</a> to find <a href=\"https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers\" target=\"_blank\" rel=\"noopener\">a VITA site near you</a>. Trained volunteers do your return at no charge. Many sites serve people who make about $70,244 or less.</li><li><b>Tell them you were incarcerated part of the year,</b> and show which pay came from inside. They need it to get the return right.</li><li><b>Ask for direct deposit.</b> No bank account yet? Read <a href=\"../blog/second-chance-bank-accounts.html\">how to get one</a> first, so you do not pay to cash a check.</li></ol><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Skip the refund advance</span><p>Some tax shops offer cash today against your refund, then take fees out of it. Free help files the same return, and you keep all of it.</p></div>"
+   },
+   {
+    "id": "when",
+    "h2": "When the money comes",
+    "html": "<p>The IRS cannot send a refund with this credit <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit\" target=\"_blank\" rel=\"noopener\">before mid-February</a>. That applies to the whole refund. After that, expect it soonest if you filed electronically, chose direct deposit and had no mistakes.</p><p>Do not promise that money to anyone by a certain day. And know that a refund can be taken to cover some debts, such as past-due child support. If that might be you, ask before you count on it.</p><p>When it does come, it may be the biggest check of your year. Putting even part of it into <a href=\"emergency-fund.html\">an emergency fund</a> buys you room for the next surprise.</p>"
+   },
+   {
+    "id": "missed-years",
+    "h2": "If you missed earlier years",
+    "html": "<p>You generally have three years from the return&rsquo;s due date. The deadline to claim the <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/claiming-eitc-prior-years\" target=\"_blank\" rel=\"noopener\">2023 credit is April 15, 2027</a>. After that the money is gone.</p><p>This matters if you worked a regular job before you went in and never filed. File a return for that year, on that year&rsquo;s form. A VITA site can tell you whether it handles old returns.</p>"
+   },
+   {
+    "id": "mistakes",
+    "h2": "What trips people up",
+    "html": "<p><b>Counting work release pay.</b> It looks like a normal paycheck. For this credit, it is not one.</p><p><b>Not filing because you earned too little.</b> That is exactly who the credit is for.</p><p><b>Claiming a child who did not live with you long enough.</b> This is a common reason claims get denied. If the IRS denies the credit, you may have to file <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/what-to-do-if-we-deny-your-claim-for-a-credit\" target=\"_blank\" rel=\"noopener\">Form 8862</a> to get it back. If it decides you ignored the rules on purpose, it can bar you for two years, and ten for fraud.</p><p><b>Paying someone who promises a bigger refund.</b> You are responsible for what is on the return, no matter who filled it in.</p>"
+   },
+   {
+    "id": "ledger",
+    "h2": "What is confirmed and what is not",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Sourcing ledger for the Earned Income Tax Credit after incarceration\"><table class=\"gls-tab\"><thead><tr><th>Claim</th><th>Status</th><th>What stands behind it</th></tr></thead><tbody><tr><td>Pay earned while an inmate does not count</td><td><b>Confirmed</b></td><td>IRS Publication 596 and 26 U.S.C. &sect; 32(c)(2)(B)(iv)</td></tr><tr><td>Work release and halfway house pay do not count</td><td><b>Confirmed as the IRS position</b></td><td>A 1998 IRS legal memo. The memo notes no court had ruled on it</td></tr><tr><td>2026 amounts and limits</td><td><b>Confirmed</b></td><td>IRS tables, read December 2026</td></tr><tr><td>The $10,860 point where the credit starts to shrink</td><td><b>Our arithmetic</b></td><td>Worked back from the IRS limit of $19,540 and the 7.65% rate</td></tr><tr><td>How home confinement is treated</td><td><b>Not settled here</b></td><td>The IRS memo does not address it. Ask a tax preparer</td></tr></tbody></table></div>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can I get the Earned Income Tax Credit if I was in prison part of the year?",
+    "a": "Yes, if you also had earned income from a regular job or your own work outside that time and you meet the other rules. Pay you earned while incarcerated does not count toward the credit."
+   },
+   {
+    "q": "Does work release pay count for the EITC?",
+    "a": "No. The IRS position is that work release pay is received while you are an inmate, even if the job is at a regular company. The same goes for a job you hold while living in a halfway house as part of your sentence. That pay still goes on your return as income."
+   },
+   {
+    "q": "How much is the EITC with no children?",
+    "a": "For tax year 2026 it is up to $664. A single person has to have income under $19,540, and a married couple filing together under $26,820. You must be at least 25 and under 65 at the end of the year."
+   },
+   {
+    "q": "When will I get my refund if I claim the EITC?",
+    "a": "Not before mid-February. The law makes the IRS hold the entire refund until then, even the part that has nothing to do with the credit. Filing electronically with direct deposit is the fastest way to get it."
+   },
+   {
+    "q": "Can I claim the EITC for past years?",
+    "a": "Yes, generally within three years of the return due date. For 2023 the deadline is April 15, 2027. You file a return for that year on that year's form."
+   }
+  ],
+  "related": [
+   {
+    "label": "Net Pay",
+    "blurb": "What is left of your check, and how withholding becomes a refund.",
+    "slug": "net-pay"
+   },
+   {
+    "label": "Emergency Fund",
+    "blurb": "A good first home for part of a tax refund.",
+    "slug": "emergency-fund"
+   },
+   {
+    "label": "SSI",
+    "blurb": "If you get benefits, check how work and refunds affect them.",
+    "slug": "ssi"
+   }
+  ],
+  "next": [
+   "<li><a href=\"../starting-over-after-prison.html\">Starting over after prison</a> covers ID, banking and work for the first months home.</li>",
+   "<li><a href=\"../blog/second-chance-bank-accounts.html\">Get a bank account</a> before you file, so the refund can go straight in.</li>",
+   "<li><a href=\"../paycheck-calculator.html\">Run your paycheck</a> to see how much tax is coming out each week.</li>",
+   "<li><a href=\"../handouts.html\">Print the &ldquo;first 30 days&rdquo; handout</a> for someone who is coming home soon.</li>"
+  ],
+  "sources": [
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/earned-income-and-earned-income-tax-credit-eitc-tables\" target=\"_blank\" rel=\"noopener\">Earned income and EITC tables</a> &mdash; 2026 maximum credits, income limits and the investment income limit.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/publications/p596\" target=\"_blank\" rel=\"noopener\">Publication 596, Earned Income Credit</a> &mdash; what counts as earned income, including the rule on inmates.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/pub/irs-wd/1998-049.pdf\" target=\"_blank\" rel=\"noopener\">Legal memo 1998-049</a> &mdash; work release and halfway house pay.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/who-qualifies-for-the-earned-income-tax-credit-eitc\" target=\"_blank\" rel=\"noopener\">Who qualifies for the EITC</a> &mdash; age, residency, Social Security number and Schedule 3-A.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/when-to-expect-your-refund-if-you-claimed-the-earned-income-tax-credit-or-additional-child-tax-credit\" target=\"_blank\" rel=\"noopener\">When to expect your refund</a> &mdash; the mid-February rule.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/claiming-eitc-prior-years\" target=\"_blank\" rel=\"noopener\">Claiming the EITC for prior years</a> &mdash; the 2023 deadline.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers\" target=\"_blank\" rel=\"noopener\">Free tax return preparation</a> &mdash; VITA locations and phone number.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit/what-to-do-if-we-deny-your-claim-for-a-credit\" target=\"_blank\" rel=\"noopener\">What to do if we deny your claim</a> &mdash; Form 8862 and the two- and ten-year bans.</li>"
+  ],
+  "toc": [
+   {
+    "href": "#definition",
+    "label": "What it is"
+   },
+   {
+    "href": "#what-counts",
+    "label": "Which pay counts"
+   },
+   {
+    "href": "#amounts",
+    "label": "How much"
+   },
+   {
+    "href": "#example",
+    "label": "Worked example"
+   },
+   {
+    "href": "#rules",
+    "label": "The basic rules"
+   },
+   {
+    "href": "#claim",
+    "label": "Claim it for free"
+   },
+   {
+    "href": "#when",
+    "label": "When it comes"
+   },
+   {
+    "href": "#missed-years",
+    "label": "Missed years"
+   },
+   {
+    "href": "#mistakes",
+    "label": "What trips people up"
+   },
+   {
+    "href": "#ledger",
+    "label": "Confirmed vs. not"
+   },
+   {
+    "href": "#faq",
+    "label": "FAQ"
+   }
+  ],
+  "tool": {
+   "blurb": "See what comes out of each check, including the tax you may get back. Free, no account.",
+   "href": "../paycheck-calculator.html",
+   "label": "Paycheck calculator"
+  },
+  "reviewed": "24 December 2026"
+ },
+ {
+  "slug": "dda-closure",
+  "group": "credit-debt",
+  "term": "DDA Closure",
+  "shortName": "DDA Closure",
+  "indexBlurb": "the line on a ChexSystems report that means a checking account was closed",
+  "letter": "D",
+  "title": "DDA Closure on Your ChexSystems Report: What It Means",
+  "metaDesc": "DDA means demand deposit account, or checking. &ldquo;DDA closure&rdquo; points to a checking account a bank closed. Here is what to ask, and how to fix it.",
+  "ogTitle": "DDA Closure &mdash; Learn the Lingo",
+  "ogDesc": "You were turned down for a bank account and the reason says &ldquo;DDA closure.&rdquo; Here is what those words mean and the four things to do next.",
+  "h1": "DDA Closure",
+  "h1span": "",
+  "heroSub": "A reason you may see after a bank turns you down. DDA stands for demand deposit account, which is banker language for a checking account. One in your name was closed.",
+  "aka": "DDA closures &middot; DDA closure payment history &middot; checking account closure",
+  "sourcedFrom": "ChexSystems and the CFPB, with unofficial sources labeled",
+  "termDescription": "DDA closure is a phrase that appears among the reasons for a low checking account screening score or a denied bank account application. DDA stands for demand deposit account, the banking term for a checking account. The phrase points to a checking account in the person’s name that a bank closed. ChexSystems does not publish a public definition of each reason it lists.",
+  "alternateName": [
+   "DDA Closures",
+   "DDA Closure Payment History",
+   "Checking Account Closure"
+  ],
+  "articleHeadline": "What &ldquo;DDA Closure&rdquo; Means on a ChexSystems Report",
+  "articleDescription": "What DDA closure and DDA closure payment history mean when a bank turns you down, where the words come from, what is officially confirmed and what is not, and the steps to find the account behind them, dispute a mistake or settle the balance.",
+  "shortVersion": [
+   "<strong>DDA stands for demand deposit account, which is a checking account. &ldquo;DDA closure&rdquo; means your file shows a checking account that a bank closed, and it is counting against you.</strong>",
+   "It is a reason, not a record. It does not tell you which bank, which account or how much. To find that out, ask for your free ChexSystems report and look for the line with a bank&rsquo;s name on it."
+  ],
+  "keyTakeaways": [
+   "<b>DDA is a checking account.</b> The letters stand for demand deposit account, because you can take your money out on demand.",
+   "<b>&ldquo;Payment history&rdquo; seems to be about the balance.</b> It appears to mean whether what you owed on the closed account was paid. ChexSystems does not publish a definition, so treat that as likely, not certain.",
+   "<b>The reason and the record are different papers.</b> Reasons come with the score. The bank name and amount are on your Consumer Disclosure report.",
+   "<b>Both are free to ask for.</b> Call ChexSystems at 800-428-9623 or use its website.",
+   "<b>Records stay five years.</b> A mistake can be disputed, and a real debt can be marked paid."
+  ],
+  "sections": [
+   {
+    "id": "definition",
+    "h2": "What the words mean",
+    "html": "<p>You applied for a checking account and got turned down. The letter lists reasons, and one of them says something like &ldquo;DDA closures&rdquo; or &ldquo;DDA closure payment history.&rdquo; Nobody at the branch could explain it.</p><p>Here is the plain version. A <b>demand deposit account</b> is an account you can take money out of whenever you ask, which is a checking account. A <b>closure</b> is a bank shutting one down. Put together, your file shows a checking account that a bank closed.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>A bank closed a checking account in your name, reported it, and the next bank saw it.</p></div><p>It usually goes back to an account that went below zero and stayed there. It can also be a mistake, or an account someone else opened in your name.</p>"
+   },
+   {
+    "id": "where",
+    "h2": "Where the phrase comes from",
+    "html": "<p>Many banks check a company called ChexSystems before opening an account. ChexSystems can give the bank a score along with a short list of what affected it. Its own site says each of those <a href=\"https://www.chexsystems.com/request-reports/consumer-score\" target=\"_blank\" rel=\"noopener\">reason codes comes with a description</a>, and gives examples such as deposit accounts that were forcibly closed.</p><p>That list is where &ldquo;DDA closure&rdquo; shows up. It works like the reasons that come with a credit score: it tells you what kind of thing hurt you, not the details.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"The reason list and the full report compared\"><table class=\"gls-tab\"><thead><tr><th></th><th>The reasons</th><th>The full report</th></tr></thead><tbody><tr><td>What it is called</td><td>Consumer Score Report</td><td>Consumer Disclosure</td></tr><tr><td>What it shows</td><td>Your score and what affected it</td><td>The bank, the date, the reason and the amount</td></tr><tr><td>Good for</td><td>Knowing what kind of problem you have</td><td>Fixing it</td></tr></tbody></table></div><p>You want the second one. If you only have the first, you do not have enough to act on.</p>"
+   },
+   {
+    "id": "phrases",
+    "h2": "The phrases people see",
+    "html": "<p>We looked for an official list and did not find one the public can read. So this table says how sure we are of each line.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Phrases that appear among ChexSystems score reasons\"><table class=\"gls-tab\"><thead><tr><th>What it says</th><th>What it most likely means</th><th>How sure we are</th></tr></thead><tbody><tr><td>DDA closures</td><td>One or more checking accounts in your name were closed by a bank</td><td>Fairly sure. The words say it, and ChexSystems lists closed deposit accounts as a factor</td></tr><tr><td>DDA closure payment history</td><td>Whether the balance on a closed account was paid</td><td>Likely. People report it when an old balance was unpaid. No official definition found</td></tr><tr><td>DDA inquiry activity</td><td>Banks looked at your file because you applied for checking accounts</td><td>Fairly sure</td></tr><tr><td>Insufficient data found</td><td>There is not enough in your file to score</td><td>Confirmed on the ChexSystems site</td></tr></tbody></table></div><p>If yours says something else, call ChexSystems and ask which account it refers to. That is the question that gets you a useful answer.</p>"
+   },
+   {
+    "id": "steps",
+    "h2": "What to do, in order",
+    "html": "<ol><li><b>Get the full report.</b> Ask for the &ldquo;Consumer Disclosure&rdquo; at chexsystems.com or call <a href=\"tel:+18004289623\">800-428-9623</a>. It is free once a year, and free again if you were just turned down and ask within 60 days.</li><li><b>Find the bank behind it.</b> Look under reported information for a bank&rsquo;s name, a closing date and an amount.</li><li><b>Decide if it is right.</b> Is it your account? Is the balance correct? Is it more than five years old?</li><li><b>If it is wrong, dispute it</b> in writing with ChexSystems and with the bank. Our <a href=\"../letters-and-scripts.html\">letters page</a> has one ready to fill in.</li><li><b>If it is right, call the bank.</b> Ask what it would take to close it out. Before you pay, ask in writing whether they will also ask ChexSystems to remove the record.</li></ol><p>The full walkthrough, including which accounts to apply for while the record is still there, is in <a href=\"../blog/second-chance-bank-accounts.html\">how to get a bank account after being turned down</a>.</p>"
+   },
+   {
+    "id": "example",
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>Dana is turned down for checking. The letter says &ldquo;DDA closure payment history.&rdquo; She asks for her Consumer Disclosure. It shows a bank closed her account in <b>May 2023</b> with <b>$186</b> owed: a $46 purchase that overdrew it, plus four $35 fees.</p></div><div class=\"gls-result\"><span class=\"gls-lbl\">Her options</span><p>$46 + (4 &times; $35) = <b>$186</b>. She can ask the bank to drop some of the fees, pay what is left, and get the record marked paid. If she does nothing, it should come off about five years after it was reported, around <b>May 2028</b>.</p></div><p>Paying does not erase the line. It changes it from unpaid to paid, and many banks treat those very differently.</p>"
+   },
+   {
+    "id": "not-credit",
+    "h2": "It is not your credit score",
+    "html": "<p>ChexSystems is separate from the companies that make your <a href=\"credit-score.html\">credit score</a>. A DDA closure does not lower that score by itself.</p><p>There is one way they connect. If the bank sends your unpaid balance to a collector, the collection can land on your credit reports. That is a good reason to deal with a small balance before it travels.</p>"
+   },
+   {
+    "id": "ledger",
+    "h2": "What is confirmed and what is not",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Sourcing ledger for DDA closure\"><table class=\"gls-tab\"><thead><tr><th>Claim</th><th>Status</th><th>What stands behind it</th></tr></thead><tbody><tr><td>ChexSystems scores come with reason codes and descriptions</td><td><b>Confirmed</b></td><td>ChexSystems website</td></tr><tr><td>DDA means demand deposit account, a checking account</td><td><b>Confirmed</b></td><td>Standard banking term</td></tr><tr><td>What each &ldquo;DDA closure&rdquo; phrase means exactly</td><td><b>Unverified</b></td><td>No official public definition found. Our reading comes from the words and from reports people have posted</td></tr><tr><td>Records stay five years</td><td><b>Confirmed as ChexSystems practice</b></td><td>Federal law allows up to seven for most negative items</td></tr><tr><td>How much a closure lowers the score</td><td><b>Unknown</b></td><td>ChexSystems does not publish it. Be careful with anyone who gives you a number</td></tr></tbody></table></div>"
+   },
+   {
+    "id": "mistakes",
+    "h2": "What trips people up",
+    "html": "<p><b>Applying at bank after bank.</b> Each one can add another inquiry, and the same record is waiting at each one. Get the report first.</p><p><b>Asking the new bank to explain it.</b> They see the reason and little else. ChexSystems and the old bank have the details.</p><p><b>Paying a company to clean it up.</b> The report is free, the dispute is free, and nobody can remove a true record for a fee.</p><p><b>Assuming it was you.</b> If you do not know the account, it may be identity theft. Start at <a href=\"https://www.identitytheft.gov/\" target=\"_blank\" rel=\"noopener\">IdentityTheft.gov</a>.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What does DDA closure mean?",
+    "a": "DDA stands for demand deposit account, which is a checking account. DDA closure means your banking record shows a checking account that a bank closed. It often traces back to an account that was overdrawn and not paid back."
+   },
+   {
+    "q": "What is DDA closure payment history?",
+    "a": "It most likely refers to whether the balance on a closed checking account was paid. ChexSystems does not publish an official definition that we could find, so call 800-428-9623 and ask which account it refers to."
+   },
+   {
+    "q": "How long does a DDA closure stay on ChexSystems?",
+    "a": "ChexSystems keeps most records for five years from the date they were reported. Federal law would allow up to seven for most negative information. If yours is older than five years, dispute it."
+   },
+   {
+    "q": "Can I still open a bank account with a DDA closure?",
+    "a": "Often, yes. Some banks and credit unions offer accounts made for people with a banking record, and some do not use ChexSystems. Paying the old balance also helps, because many banks treat a paid record differently from an unpaid one."
+   },
+   {
+    "q": "Does a DDA closure hurt my credit score?",
+    "a": "Not by itself. ChexSystems is separate from the credit bureaus. But if the bank sends the unpaid balance to a debt collector, that collection can appear on your credit reports."
+   }
+  ],
+  "related": [
+   {
+    "label": "Overdraft Fee",
+    "blurb": "How a small purchase turns into the balance that closes an account.",
+    "slug": "overdraft-fee"
+   },
+   {
+    "label": "Charge-Off",
+    "blurb": "What a bank does with a debt it has given up on.",
+    "slug": "charge-off"
+   },
+   {
+    "label": "Statute of Limitations on Debt",
+    "blurb": "Before you pay an old balance, check whether paying restarts the clock.",
+    "slug": "statute-of-limitations-on-debt"
+   },
+   {
+    "label": "FDIC Insurance",
+    "blurb": "What protects the money once you are back in a bank.",
+    "slug": "fdic-insurance"
+   }
+  ],
+  "next": [
+   "<li><a href=\"../blog/second-chance-bank-accounts.html\">Get a bank account after being turned down</a>: the full step-by-step.</li>",
+   "<li><a href=\"../letters-and-scripts.html\">Letters and scripts</a> has a free ChexSystems dispute letter.</li>",
+   "<li><a href=\"../handouts.html\">Print the one-page handout</a> on being turned down for a bank account.</li>",
+   "<li><a href=\"../stage-1-survive.html\">Stage 1: Survive</a> covers getting by without an account in the meantime.</li>"
+  ],
+  "sources": [
+   "<li>ChexSystems, <a href=\"https://www.chexsystems.com/request-reports/consumer-score\" target=\"_blank\" rel=\"noopener\">Consumer Score</a> &mdash; what the score report includes, and that reason codes come with descriptions.</li>",
+   "<li>ChexSystems, <a href=\"https://www.chexsystems.com/\" target=\"_blank\" rel=\"noopener\">consumer website</a> &mdash; how to request a report, and the phone number.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">collecting old debts</a> &mdash; what to check before paying an old balance.</li>",
+   "<li>Public forum posts from people who received these reasons, used only to list the phrases they saw. They are not a source for what the phrases mean.</li>"
+  ],
+  "toc": [
+   {
+    "href": "#definition",
+    "label": "What the words mean"
+   },
+   {
+    "href": "#where",
+    "label": "Where it comes from"
+   },
+   {
+    "href": "#phrases",
+    "label": "Phrases people see"
+   },
+   {
+    "href": "#steps",
+    "label": "What to do"
+   },
+   {
+    "href": "#example",
+    "label": "Worked example"
+   },
+   {
+    "href": "#not-credit",
+    "label": "Not your credit score"
+   },
+   {
+    "href": "#ledger",
+    "label": "Confirmed vs. not"
+   },
+   {
+    "href": "#mistakes",
+    "label": "What trips people up"
+   },
+   {
+    "href": "#faq",
+    "label": "FAQ"
+   }
+  ],
+  "tool": {
+   "blurb": "Build a budget that keeps the next account above zero. Free, no account.",
+   "href": "../budget-calculator.html",
+   "label": "Budget calculator"
+  },
+  "reviewed": "24 December 2026"
  }
 ];
