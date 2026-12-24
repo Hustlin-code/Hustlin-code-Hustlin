@@ -21,7 +21,7 @@ export const SITUATIONS = [
       ['debt-overview-calculator', 'Every fine, fee and arrears balance on one screen.'],
       ['emergency-fund-calculator', 'How long to the first $500 cushion.'],
     ],
-    posts: ['banking-after-incarceration', 'second-chance-bank-accounts', 'chexsystems-explained',
+    posts: ['banking-after-incarceration', 'second-chance-bank-accounts',
             'jobs-that-hire-felons', 'does-this-company-hire-felons'],
     terms: ['wage-garnishment', 'secured-credit-card', 'credit-score', 'overdraft-fee'],
   },
@@ -34,8 +34,7 @@ export const SITUATIONS = [
       ['budget-calculator', 'Find the exact monthly gap instead of a vague one.'],
       ['credit-utilization-calculator', 'The fastest-moving part of a credit score.'],
     ],
-    posts: ['debt-avalanche-vs-snowball', 'credit-utilization-explained', 'chexsystems-explained',
-            'second-chance-bank-accounts', 'how-to-save-your-first-1000'],
+    posts: ['debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts', 'how-to-save-your-first-1000'],
     terms: ['charge-off', 'wage-garnishment', 'debt-to-income-ratio', 'secured-credit-card', 'credit-score'],
   },
   {

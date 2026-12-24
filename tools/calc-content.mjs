@@ -33,7 +33,7 @@ export const STAGES = {
   fl: ['financial-literacy.html','the free Financial Literacy resource'],
   dw: ['disability-wealth-guide.html', 'Disability Wealth Guide'],
   av: ['blog/debt-avalanche-vs-snowball.html', 'Avalanche vs. Snowball'],
-  cx: ['blog/chexsystems-explained.html', 'ChexSystems Explained']
+  cx: ['blog/second-chance-bank-accounts.html', 'Second-Chance Accounts and ChexSystems']
 };
 
 export const CALCS = [

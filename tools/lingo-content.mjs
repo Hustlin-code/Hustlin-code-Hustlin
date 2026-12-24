@@ -171,7 +171,7 @@ export const TERMS = [
    "<li>See what a yield does over a decade with the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a> &mdash; free, no account.</li>",
    "<li>Size the account first with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, then go find it a yield.</li>",
    "<li>Read <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a>, which is the part APY cannot do for you.</li>",
-   "<li>If banks have turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a> and <a href=\"../blog/chexsystems-explained.html\">ChexSystems explained</a>.</li>",
+   "<li>If banks have turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, where the savings habit gets built, or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
   ],
   "sources": [
@@ -1791,7 +1791,7 @@ export const TERMS = [
    "<li>Check where you stand with the <a href=\"../credit-utilization-calculator.html\">credit utilization calculator</a> &mdash; free, no account.</li>",
    "<li>Read <a href=\"../blog/credit-utilization-explained.html\">credit utilization explained</a> for the statement-date detail that decides what the bureaus see.</li>",
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> for the basics, then <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> for disputes, collections and rebuilding after bankruptcy.</li>",
-   "<li>If a bank has already turned you down, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a> and <a href=\"../blog/chexsystems-explained.html\">ChexSystems explained</a>.</li>",
+   "<li>If a bank has already turned you down, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
    "<li>Put a payoff order on what you owe with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>, or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
   ],
   "sources": [
@@ -2212,7 +2212,7 @@ export const TERMS = [
    "<li>Size yours in about a minute with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> &mdash; free, no account.</li>",
    "<li>Build the layer underneath it with the <a href=\"../life-just-happened-fund-calculator.html\">Life Just Happened Fund calculator</a>, so registration and deductibles stop draining the main fund.</li>",
    "<li>Read <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a> for the 30-day sprint version of this.</li>",
-   "<li>If a bank has turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a> and <a href=\"../blog/chexsystems-explained.html\">ChexSystems explained</a>.</li>",
+   "<li>If a bank has turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> and <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> &mdash; all five stages are free with no account &mdash; or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
   ],
   "sources": [
@@ -11120,7 +11120,7 @@ export const TERMS = [
    "<li>Call and revoke the debit card opt-in, then ask to link savings for overdraft transfer. Same call.</li>",
    "<li>Line up the due dates against the pay dates with the <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a> &mdash; most overdrafts are a timing problem, not a spending problem.</li>",
    "<li>Build the buffer that ends the exposure with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and read <a href=\"../blog/how-to-save-your-first-1000.html\">How to Save Your First $1,000</a>.</li>",
-   "<li>If a past account closure is blocking you, start with <a href=\"../blog/chexsystems-explained.html\">ChexSystems, explained</a> and <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a>.</li>"
+   "<li>If a past account closure is blocking you, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1005/17/\" target=\"_blank\" rel=\"noopener\">Regulation E &sect; 1005.17 &mdash; Requirements for overdraft services</a> (affirmative consent for ATM and one-time debit card transactions, written confirmation, revocation at any time).</li>",
@@ -11503,7 +11503,7 @@ export const TERMS = [
    "<li>If any single-name balance is near $250,000, run it through <a href=\"https://edie.fdic.gov/\" target=\"_blank\" rel=\"noopener\">EDIE</a> before you move a dollar &mdash; the fix is often a beneficiary form, not a transfer.</li>",
    "<li>Size the cash this is protecting with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and read <a href=\"../blog/how-to-save-your-first-1000.html\">How to Save Your First $1,000</a>.</li>",
    "<li>Check what the insured account is actually paying with <a href=\"apy.html\">APY</a>, then read <a href=\"../blog/savings-account-losing-to-inflation.html\">Is your savings account losing to inflation?</a></li>",
-   "<li>If a past account closure is keeping you out of the banking system entirely, start with <a href=\"../blog/chexsystems-explained.html\">ChexSystems, explained</a> and <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a>.</li>"
+   "<li>If a past account closure is keeping you out of the banking system entirely, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>"
   ],
   "sources": [
    "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits\" target=\"_blank\" rel=\"noopener\">Your Insured Deposits</a> (ownership categories, what is and is not covered, worked coverage examples).</li>",

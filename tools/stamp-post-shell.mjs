@@ -51,7 +51,7 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CATEGORIES, POSTS } from './blog-content.mjs';
+import { CATEGORIES, POSTS, RETIRED_POSTS } from './blog-content.mjs';
 import { navFor } from './nav-template.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -96,7 +96,7 @@ const fail = m => problems.push(m);
 
 /* ─── walk blog/ ───────────────────────────────────────────────────────── */
 
-const files = readdirSync(BLOG).filter(f => f.endsWith('.html')).sort();
+const files = readdirSync(BLOG).filter(f => f.endsWith('.html') && !(f in RETIRED_POSTS)).sort();
 let stale = 0;
 const staleFiles = [];
 

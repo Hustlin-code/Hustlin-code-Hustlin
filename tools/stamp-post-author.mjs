@@ -55,6 +55,7 @@
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { RETIRED_POSTS } from './blog-content.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BLOG = join(ROOT, 'blog');
@@ -81,7 +82,7 @@ const PERSON_NODE = `{
 const problems = [];
 const fail = (m) => problems.push(m);
 
-const files = readdirSync(BLOG).filter((f) => f.endsWith('.html')).sort();
+const files = readdirSync(BLOG).filter((f) => f.endsWith('.html') && !(f in RETIRED_POSTS)).sort();
 
 if (!files.length) {
   console.error('post author: no files in blog/ - wrong directory?');

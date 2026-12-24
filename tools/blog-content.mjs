@@ -144,6 +144,13 @@ export const CATEGORIES = [
   },
 ];
 
+/* Posts merged into another post. The file stays in blog/ as a redirect stub
+   (meta refresh + canonical), so the stampers must skip it and it must never
+   get a POSTS entry again. Key: old file. Value: where it went. */
+export const RETIRED_POSTS = {
+  'chexsystems-explained.html': 'second-chance-bank-accounts.html',   // 2026-12-24
+};
+
 /* Newest first. The builder sorts by date anyway, so ordering here is for
    your benefit when you open the file, not the page's. */
 export const POSTS = [
@@ -300,15 +307,16 @@ export const POSTS = [
   },
   {
     slug: 'second-chance-bank-accounts',
-    h1: 'Turned Down Once.<br><em>Not Locked Out.</em>',
-    heroSub: 'Being turned down once does not lock you out. It changes which door you use. Here is which institutions take you, what it actually costs, and how to get back to a normal account.',
+    h1: 'Denied a Bank Account?<br><em>Here\'s the Way Back In.</em>',
+    heroSub: 'It is probably an old ChexSystems record, and you do not have to wait it out. Get your free report, fix what is wrong, and open an account that will take you now.',
     crumb: 'Second-Chance Bank Accounts',
-    title: 'Second-Chance Bank Accounts: How to Get Approved After a Denial',
-    cardTitle: 'Second-Chance Bank Accounts',
-    dek: 'Turned down once doesn\'t lock you out — it changes which door you use. Which institutions take you, what the fee really costs next to check-cashing, and how to get back to a normal account.',
+    title: 'Second-Chance Bank Accounts and ChexSystems: How to Get Approved',
+    cardTitle: 'Denied a Bank Account? Second-Chance Accounts and ChexSystems',
+    dek: 'It is probably an old ChexSystems record, and you do not have to wait five years. How to get your free report, fix what is wrong, and which accounts will take you now.',
     category: 'banking',
     date: '2026-08-01',
-    read: 8,
+    lastmod: '2026-12-24',
+    read: 9,
   },
   {
     slug: 'banking-after-incarceration',
@@ -321,19 +329,6 @@ export const POSTS = [
     category: 'reentry',
     date: '2026-08-01',
     read: 9,
-  },
-  {
-    slug: 'chexsystems-explained',
-    h1: 'Denied a Bank Account?<br><em>It\'s Probably ChexSystems.</em>',
-    heroSub: 'Nobody tells you this exists until it\'s already cost you an account. Here\'s what it is, how to read your file, how to fight what\'s wrong on it, and how to get banked this week regardless.',
-    crumb: 'ChexSystems',
-    title: 'Denied a Bank Account? ChexSystems, Explained',
-    cardTitle: 'Denied a Bank Account? It\'s Probably ChexSystems.',
-    dek: 'The reporting system nobody warns you about until it\'s already cost you an account. How to pull your free report, dispute what\'s wrong, and get banked this week anyway.',
-    category: 'banking',
-    date: '2026-07-27',
-    lastmod: '2026-07-31',
-    read: 6,
   },
   {
     slug: 'save-money-on-ssi',

@@ -122,6 +122,7 @@ const SKIP_FILES = new Set([
   'terms-of-service.html', 'privacy-policy.html', 'dmca.html',
   'footer.template.html', 'nav.template.html',
   'calculate-your-hustle.html', 'sinking-fund-calculator.html',
+  'chexsystems-explained.html',   // redirect stub since 2026-12-24
 ]);
 const SKIP_FILE_RE = [
   /^stage-\d-[a-z]+\.html$/,      // build-public-stages.mjs owns these
@@ -140,7 +141,7 @@ const SKIP_REASON = [
   [/^learn\.html$/, 'noindex viewer shell'],
   [/^learn-the-lingo\.html$/, 'the hub - build-lingo.mjs owns its index'],
   [/^blog\.html$/, 'index page - excerpts should link their own post'],
-  [/^sinking-fund-calculator\.html$/, 'redirect stub'],
+  [/^(sinking-fund-calculator|chexsystems-explained)\.html$/, 'redirect stub'],
   [/\.template\.html$/, 'template, stamped into pages elsewhere'],
 ];
 

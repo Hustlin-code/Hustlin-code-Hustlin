@@ -120,6 +120,8 @@ const NO_NAV_BY_DESIGN = new Set([
   'symbol-check.html',
   // noindex,follow since 2026-12-16 (Adam): an unlinked reading list, not a public page.
   'library.html',
+  // Merged into second-chance-bank-accounts.html 2026-12-24; redirect stub.
+  'blog/chexsystems-explained.html',
 ]);
 
 if (!existsSync(TEMPLATE)) {
