@@ -80,6 +80,12 @@ function postShare(post) {
 
 const PAGES = [
   {
+    file: 'need-help-today.html',
+    lead: 'Somebody you know needs this tonight.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Behind on rent, out of food, or just lost a job? Who to call today and exactly what to say. Free.',
+  },
+  {
     file: 'starting-over-after-prison.html',
     lead: 'Somebody coming home needs this.',
     sub: 'This guide is free. Send it to one person who is getting out.',

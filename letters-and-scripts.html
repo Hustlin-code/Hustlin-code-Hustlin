@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Letters and Scripts for Debt, Rent and Bills | Hustlin'</title>
+<meta name="description" content="Free letters and phone scripts for debt collectors, landlords, hospitals, ChexSystems and credit bureaus. Fill in your name once, then copy or print.">
+<link rel="canonical" href="https://hustlin.org/letters-and-scripts.html">
+<meta property="og:title" content="Free Letters and Scripts for Debt, Rent and Bills">
+<meta property="og:description" content="Free letters and phone scripts for debt collectors, landlords, hospitals, ChexSystems and credit bureaus. Fill in your name once, then copy or print.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/letters-and-scripts.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Letters and Scripts for Debt, Rent and Bills">
+<meta name="twitter:description" content="Free letters and phone scripts for debt collectors, landlords, hospitals, ChexSystems and credit bureaus. Fill in your name once, then copy or print.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261224-1420">
+<link rel="stylesheet" href="help.css?v=20261224-1420">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "url": "https://hustlin.org/letters-and-scripts.html",
+  "name": "Letters and Scripts",
+  "description": "Free letters and phone scripts for debt collectors, landlords, hospitals, ChexSystems and credit bureaus. Fill in your name once, then copy or print.",
+  "dateModified": "2026-12-24",
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Fifty-seven terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>12 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>6 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>4 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Letters and Scripts</p>
+    <h1 class="hero-h1">Letters and scripts.<br><em>Copy, fill in, send.</em></h1>
+    <p class="nh-sub hero-sub">Six letters and five phone scripts for the calls nobody wants to make. Fill in your name once and it goes into every letter.</p>
+    
+  </div>
+</section>
+
+<main class="nh-body">
+<div class="nh-in-wrap">
+
+<h2 class="nh-h2" id="pick" style="margin-top:0">Pick a letter or a call</h2>
+<ul class="nh-tiles"><li><a class="nh-tile" href="#rent-plan">Ask your landlord for a payment plan</a></li><li><a class="nh-tile" href="#validation">Ask a debt collector to prove the debt</a></li><li><a class="nh-tile" href="#stop-contact">Tell a debt collector to stop contacting you</a></li><li><a class="nh-tile" href="#chexsystems">Dispute an error on your ChexSystems report</a></li><li><a class="nh-tile" href="#credit-dispute">Dispute an error on your credit report</a></li><li><a class="nh-tile" href="#hospital">Ask a hospital for financial assistance</a></li><li><a class="nh-tile" href="#call-211">Calling 211</a></li><li><a class="nh-tile" href="#call-utility">Calling the power, gas or water company</a></li><li><a class="nh-tile" href="#call-card">Calling a credit card or loan company</a></li><li><a class="nh-tile" href="#call-collector">When a debt collector calls</a></li><li><a class="nh-tile" href="#call-snap">Applying for emergency SNAP</a></li></ul>
+<section class="nh-card" id="your-details">
+  <h2>Fill in your details once</h2>
+  <p>They drop into every letter below. <strong>Nothing you type is saved or sent.</strong> Close the page and it is gone.</p>
+  <div class="lt-fields">
+    <label>Your name<input class="nh-in" data-fill="name" autocomplete="name"></label>
+    <label>Street address<input class="nh-in" data-fill="addr" autocomplete="street-address"></label>
+    <label>City, state, ZIP<input class="nh-in" data-fill="city"></label>
+    <label>Phone or email<input class="nh-in" data-fill="phone"></label>
+  </div>
+  <p class="nh-note">Then tap any letter to change the words. Fill in every highlighted blank before you send it.</p>
+</section>
+
+<h2 class="nh-h2">Letters</h2>
+
+<section class="nh-card" id="rent-plan">
+  <h2>Ask your landlord for a payment plan</h2>
+  <p>Use this as soon as you know you will be short. A landlord who hears a real number and a real date has a reason to wait.</p>
+  <div class="lt-page" id="lt-rent-plan" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Ask your landlord for a payment plan, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+Dear <span class="lt-blank">[landlord or property manager]</span>,
+
+I am writing about the rent for <span class="lt-blank">[your unit address]</span>. I am short this month because <span class="lt-blank">[one short reason, such as my hours were cut]</span>. I want to stay and I want to catch up.
+
+I owe $<span class="lt-blank">[total owed]</span>. I can pay $<span class="lt-blank">[amount]</span> on <span class="lt-blank">[date]</span>. After that I can pay $<span class="lt-blank">[amount]</span> each <span class="lt-blank">[week or month]</span> on top of my regular rent until I am caught up, which will be by <span class="lt-blank">[date]</span>.
+
+While I keep to this plan, I ask that you not add more late fees and not file for eviction. I have also applied for rent assistance through <span class="lt-blank">[agency, or delete this sentence]</span>.
+
+If you agree, please reply in writing so we both have a record.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-rent-plan">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="rent-plan">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li>Offer an amount you can really pay. A broken plan is worse than a smaller one.</li><li>Do not stop at a phone call. Get the yes by text, email or letter.</li><li>Already have court papers? Send this if you like, but still answer the court and go to the hearing.</li></ul>
+</section>
+<section class="nh-card" id="validation">
+  <h2>Ask a debt collector to prove the debt</h2>
+  <p>Use this when a collector contacts you about a debt you do not recognize, or one where the amount looks wrong. Send it within 30 days of getting the collector&rsquo;s notice to get the strongest protection.</p>
+  <div class="lt-page" id="lt-validation" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Ask a debt collector to prove the debt, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+To: <span class="lt-blank">[collection company name and address]</span>
+Re: Account or reference number <span class="lt-blank">[number on their notice]</span>
+
+You contacted me about a debt you say I owe. I dispute this debt.
+
+Please send me:
+1. The name and address of the original creditor
+2. The amount owed, showing any interest, fees and payments
+3. The date of the last payment
+4. Copies of records showing that I owe it
+5. Proof that you have the right to collect it
+
+Until you send this, please stop trying to collect. If you report this debt to a credit bureau, please report it as disputed.
+
+This letter is not a promise to pay and does not admit that I owe this debt.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-validation">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="validation">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li>Send it by certified mail with a return receipt if you can, and keep a copy.</li><li>Do not include your Social Security number or bank details.</li><li>This is for collectors, not for the original company you first owed.</li><li>The CFPB has its own <a href="https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/" target="_blank" rel="noopener">sample letters</a> for other situations.</li><li><strong>Being sued? A letter is not enough.</strong> You also have to answer the court by the date on the papers.</li></ul>
+</section>
+<section class="nh-card" id="stop-contact">
+  <h2>Tell a debt collector to stop contacting you</h2>
+  <p>Use this when the calls have to stop. Under federal law a collector that gets this letter can only contact you to confirm it will stop, or to tell you about a specific step such as a lawsuit.</p>
+  <div class="lt-page" id="lt-stop-contact" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Tell a debt collector to stop contacting you, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+To: <span class="lt-blank">[collection company name and address]</span>
+Re: Account or reference number <span class="lt-blank">[number on their notice]</span>
+
+Please stop contacting me about this account, by phone, text, email or mail, at home and at work.
+
+This letter does not admit that I owe this debt.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-stop-contact">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="stop-contact">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li><strong>This stops the calls, not the debt.</strong> The collector can still report it or sue you, so open every piece of mail after this.</li><li>Want proof first? Send the letter above instead.</li></ul>
+</section>
+<section class="nh-card" id="chexsystems">
+  <h2>Dispute an error on your ChexSystems report</h2>
+  <p>Use this when your report shows an account you never opened, a balance you already paid, or a record more than five years old. Get your free report first.</p>
+  <div class="lt-page" id="lt-chexsystems" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Dispute an error on your ChexSystems report, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+Chex Systems, Inc.
+Attn: Consumer Relations
+P.O. Box 583399
+Minneapolis, MN 55458
+
+I am writing to dispute information in my ChexSystems file.
+
+Bank that reported it: <span class="lt-blank">[bank name]</span>
+Account or reference shown on the report: <span class="lt-blank">[number shown on the report]</span>
+What is wrong: <span class="lt-blank">[not my account, already paid, wrong amount, or too old]</span>
+
+Please investigate and correct or remove this item, and send me the results in writing with an updated copy of my report. I have enclosed copies of <span class="lt-blank">[report page, receipt, letter from the bank]</span>.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-chexsystems">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="chexsystems">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li>Send copies, never originals.</li><li>Send the same dispute to the bank that reported it.</li><li>ChexSystems may ask for proof of who you are. Check its site for what to include.</li><li>How to get and read the report: <a href="blog/second-chance-bank-accounts.html#report">Second-chance accounts and ChexSystems</a>.</li></ul>
+</section>
+<section class="nh-card" id="credit-dispute">
+  <h2>Dispute an error on your credit report</h2>
+  <p>Use one letter for each bureau that shows the mistake. Online disputes work too, but a letter gives you a paper trail.</p>
+  <div class="lt-page" id="lt-credit-dispute" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Dispute an error on your credit report, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+To: <span class="lt-blank">[Equifax, Experian or TransUnion, at the dispute address on your report]</span>
+
+I am writing to dispute information in my credit file.
+
+Company that reported it: <span class="lt-blank">[name]</span>
+Account number shown on the report: <span class="lt-blank">[number shown]</span>
+What is wrong: <span class="lt-blank">[not mine, paid, wrong balance, wrong date]</span>
+Why: <span class="lt-blank">[one or two sentences]</span>
+
+Please investigate and correct or delete this item, and send me the results in writing. I have enclosed copies of <span class="lt-blank">[documents]</span>.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-credit-dispute">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="credit-dispute">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li>Get your reports free at <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener">AnnualCreditReport.com</a>. It is the official site.</li><li>The bureau generally has 30 days to investigate, or up to 45 in some cases.</li><li>Nobody can remove accurate information early for a fee. Skip any company that promises to.</li></ul>
+</section>
+<section class="nh-card" id="hospital">
+  <h2>Ask a hospital for financial assistance</h2>
+  <p>Use this when you get a hospital bill you cannot pay. Nonprofit hospitals must have a written policy for this. Send it before you put anything on a credit card.</p>
+  <div class="lt-page" id="lt-hospital" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="Ask a hospital for financial assistance, letter text"><span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>
+<span class="lt-blank" data-slot="addr" data-empty="[Your address]">[Your address]</span>
+<span class="lt-blank" data-slot="city" data-empty="[City, state, ZIP]">[City, state, ZIP]</span>
+<span class="lt-blank" data-slot="phone" data-empty="[Your phone or email]">[Your phone or email]</span>
+
+<span data-today class="lt-blank">[Date]</span>
+
+To: <span class="lt-blank">[hospital name]</span>, Billing and Financial Assistance
+Re: Patient <span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span>, account number <span class="lt-blank">[number on the bill]</span>, date of service <span class="lt-blank">[date]</span>
+
+I cannot afford this bill and I am applying for financial assistance. Please send me your financial assistance policy, a plain-language summary and an application.
+
+My household has <span class="lt-blank">[number]</span> people and our income is about $<span class="lt-blank">[amount]</span> a month.
+
+While my application is open, please put this account on hold and do not send it to collections. Please also send me an itemized bill.
+
+Sincerely,
+
+<span class="lt-blank" data-slot="name" data-empty="[Your name]">[Your name]</span></div>
+  <div class="nh-row"><button class="nh-btn" type="button" data-copy="lt-hospital">Copy letter</button><button class="nh-btn nh-alt" type="button" data-print="hospital">Print letter</button></div>
+  <h3>Before you send it</h3>
+  <ul><li>You have at least 240 days from the first bill after your visit to apply at a nonprofit hospital. Sooner is better.</li><li>Doctors who treated you there may bill separately. Ask whether the policy covers them.</li><li>For-profit hospitals often have programs too. The letter works for either.</li></ul>
+</section>
+<h2 class="nh-h2">Phone scripts</h2>
+<p>Read them word for word if that helps. Write down the date, the time and the name of the person you spoke to.</p>
+
+<section class="nh-card" id="call-211">
+  <h2>Calling 211</h2>
+  <div class="nh-say" id="cs-call-211"><p style='margin:0 0 9px'>&ldquo;I need help with ____ this week. My ZIP code is ____.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;There are ____ people in my home, including ____ children.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;What is open right now, and do I need an appointment?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;If they are out of money, when should I call back? Who else should I try?&rdquo;</p></div>
+  <div class="nh-row"><button class="nh-btn nh-alt" type="button" data-copy="cs-call-211">Copy script</button></div>
+  <p><strong>Do not hang up without:</strong> at least two names and phone numbers.</p>
+</section>
+<section class="nh-card" id="call-utility">
+  <h2>Calling the power, gas or water company</h2>
+  <div class="nh-say" id="cs-call-utility"><p style='margin:0 0 9px'>&ldquo;I got a shutoff notice and I want to keep my service on.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;I can pay $____ today. Can we put the rest on a payment plan?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;Do you have a hardship program or budget billing?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;I am applying for energy assistance. Will you hold the shutoff while they process it?&rdquo;</p><p style='margin:0 0 9px'>If it applies: &ldquo;Someone here has a medical condition. Is there a medical form my doctor can send?&rdquo;</p></div>
+  <div class="nh-row"><button class="nh-btn nh-alt" type="button" data-copy="cs-call-utility">Copy script</button></div>
+  <p><strong>Do not hang up without:</strong> the new shutoff date, the plan terms, and a confirmation number.</p>
+</section>
+<section class="nh-card" id="call-card">
+  <h2>Calling a credit card or loan company</h2>
+  <div class="nh-say" id="cs-call-card"><p style='margin:0 0 9px'>&ldquo;My income dropped and I cannot make the full payment. Do you have a hardship program?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;Can you lower the interest rate and stop late fees while I am on it?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;What will the payment be, how many months does it last, and will my account be closed?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;How will you report this to the credit bureaus?&rdquo;</p></div>
+  <div class="nh-row"><button class="nh-btn nh-alt" type="button" data-copy="cs-call-card">Copy script</button></div>
+  <p><strong>Do not hang up without:</strong> the terms in writing before you make the first payment.</p>
+</section>
+<section class="nh-card" id="call-collector">
+  <h2>When a debt collector calls</h2>
+  <div class="nh-say" id="cs-call-collector"><p style='margin:0 0 9px'>&ldquo;What is your name, your company, and your mailing address?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;I do not discuss debts by phone. Send me the details in writing.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;I am not agreeing that I owe this, and I am not making a payment today.&rdquo;</p><p style='margin:0 0 9px'>If they threaten you: &ldquo;I am writing down what you said.&rdquo; Then hang up.</p></div>
+  <div class="nh-row"><button class="nh-btn nh-alt" type="button" data-copy="cs-call-collector">Copy script</button></div>
+  <p><strong>Do not hang up without:</strong> the company name and address. Then send the <a href="#validation">letter that asks for proof</a>.</p>
+</section>
+<section class="nh-card" id="call-snap">
+  <h2>Applying for emergency SNAP</h2>
+  <div class="nh-say" id="cs-call-snap"><p style='margin:0 0 9px'>&ldquo;I want to apply for SNAP today, and I want to be screened for expedited benefits.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;My household has $____ in cash and will get $____ this month. Our rent and utilities are $____.&rdquo;</p><p style='margin:0 0 9px'>&ldquo;Can I do the interview today by phone?&rdquo;</p><p style='margin:0 0 9px'>&ldquo;What papers can wait until after I am approved?&rdquo;</p></div>
+  <div class="nh-row"><button class="nh-btn nh-alt" type="button" data-copy="cs-call-snap">Copy script</button></div>
+  <p><strong>Do not hang up without:</strong> your application date. Benefits are counted from the day you apply.</p>
+</section>
+
+<section class="nh-card">
+  <h2>After you send anything</h2>
+  <ul>
+    <li>Keep a copy and proof that you sent it.</li>
+    <li>Put the reply date on your calendar.</li>
+    <li>No answer, or a bad one? File a free complaint at <a href="https://www.consumerfinance.gov/complaint/" target="_blank" rel="noopener">consumerfinance.gov/complaint</a> for a bank, lender, credit bureau or collector.</li>
+  </ul>
+  <p>Not sure which problem to fix first? <a href="need-help-today.html">Need Help Today</a>.</p>
+</section>
+<p class="nh-note"><strong>Checked December 24, 2026.</strong> These are general templates, not legal advice, and they do not replace a lawyer. State rules differ. Free legal help: <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a>.</p>
+
+</div>
+</main>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="work-with-us.html">Work With Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261224-1420"></script>
+<script src="app.js?v=20261224-1420"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

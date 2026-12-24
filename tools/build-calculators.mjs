@@ -727,7 +727,7 @@ ${links}
        Full reasoning: PLAN-2026-08-10-RECIPROCITY-PITCH.md. Never put a price
        in this block. -->
   <div class="cyh-msg" style="margin-top:18px">
-    <b>This one is free, and so is most of the rest.</b> ${CALCS.length} calculators, two complete courses and
+    <b>This one is free, and so is everything else here.</b> ${CALCS.length} calculators, every course and
     every article &mdash; no account, no email wall, nothing that stops halfway and asks for a card.
     If this was useful, the only thing we would ask is that you
     <a href="https://x.com/hustlin_org" target="_blank" rel="noopener">follow along</a>

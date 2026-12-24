@@ -141,7 +141,7 @@
     if (inc > 0 && br < 0) {
       m = '<b>You are short ' + money(Math.abs(br)) + ' a month.</b> This is a gap, not a verdict. ' +
           'Two levers exist and you usually need both: cut one category without misery, and raise income. ' +
-          'Before anything else call <b>211</b> — it connects you to local emergency assistance for rent, ' +
+          'Before anything else call <a href="tel:211"><b>211</b></a> — it connects you to local emergency assistance for rent, ' +
           'utilities and food that most people have never heard of.';
     } else if (inc > 0 && rate < 10) {
       m = '<b>' + Math.round(rate) + '% breathing room.</b> Thin, but positive — and positive is the whole ' +

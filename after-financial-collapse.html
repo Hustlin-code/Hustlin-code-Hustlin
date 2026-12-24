@@ -89,7 +89,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1400">
+<link rel="stylesheet" href="styles.css?v=20261224-1420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -178,6 +178,16 @@
          Nothing was deleted — every link that was under Courses is still here,
          and index.html#courses is still reachable from the footer
          and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
@@ -591,7 +601,7 @@
 
           <div class="tip">
             <div class="tip-lbl">💡 Call before you miss, not after</div>
-            <div class="tip-txt">Mortgage servicers have forbearance and loan modification programs. Utilities have hardship plans and, in most states, shut-off protections in extreme weather. Hospitals have charity care — see the next section. Almost all of these are far easier to access <em>before</em> an account is delinquent, and almost none of them are volunteered. Dial <strong>211</strong> for rent, utility and food assistance in your area; it is free and it exists nationwide.</p></div>
+            <div class="tip-txt">Mortgage servicers have forbearance and loan modification programs. Utilities have hardship plans and, in most states, shut-off protections in extreme weather. Hospitals have charity care — see the next section. Almost all of these are far easier to access <em>before</em> an account is delinquent, and almost none of them are volunteered. Dial <a href="tel:211"><strong>211</strong></a> for rent, utility and food assistance in your area; it is free and it exists nationwide.</p></div>
           </div>
 
           <div class="res-links">
@@ -818,7 +828,7 @@
         </div>
         <div class="mod-body">
           <div class="plan-row"><div class="plan-box">1</div><div class="plan-txt"><strong>Cover housing, utilities, food and transport to work</strong> before any unsecured creditor. Guilt is not a payment priority.</div></div>
-          <div class="plan-row"><div class="plan-box">2</div><div class="plan-txt"><strong>Call 211</strong> for rent, utility and food assistance near you. Free, nationwide, and most people never try it.</div></div>
+          <div class="plan-row"><div class="plan-box">2</div><div class="plan-txt"><strong>Call <a href="tel:211">211</a></strong> for rent, utility and food assistance near you. Free, nationwide, and most people never try it.</div></div>
           <div class="plan-row"><div class="plan-box">3</div><div class="plan-txt"><strong>Write down every debt</strong> — who, how much, how old, secured or not. You cannot triage a list you have not made.</div></div>
           <div class="plan-row"><div class="plan-box">4</div><div class="plan-txt"><strong>Demand written validation</strong> on anything in collections, within 30 days of first contact.</div></div>
           <div class="plan-row"><div class="plan-box">5</div><div class="plan-txt"><strong>Find out your state's statute of limitations</strong> and do not pay a cent on an old debt until you know whether paying restarts the clock.</div></div>
@@ -874,10 +884,11 @@
       <div class="sh-col">
         <h3>Read next</h3>
         <ul>
+          <li><a href="blog/behind-on-rent.html">Behind on Rent? How to Stop an Eviction Early</a></li>
+          <li><a href="blog/lost-your-job.html">Lost Your Job? What to Do the First Week</a></li>
           <li><a href="blog/debt-avalanche-vs-snowball.html">Debt Avalanche vs. Snowball: Which Actually Works?</a></li>
           <li><a href="blog/credit-utilization-explained.html">Credit Utilization Explained: The 30% Rule Is Wrong</a></li>
           <li><a href="blog/second-chance-bank-accounts.html">Second-Chance Bank Accounts &amp; ChexSystems Explained</a></li>
-          <li><a href="blog/how-to-save-your-first-1000.html">How to Save Your First $1,000 on a Low Income</a></li>
         </ul>
       </div>
       <div class="sh-col">
@@ -939,6 +950,10 @@
       <div class="hfy-ft-col-title">Company</div>
       <div class="hfy-ft-links">
         <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
         <a href="about.html#how-this-is-funded">How This Is Funded</a>
@@ -1005,7 +1020,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261224-1400"></script>
+<script src="app.js?v=20261224-1420"></script>
 <script>
   window.HFY_COURSE = {
     "stage": "fc1",
@@ -1017,7 +1032,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261224-1400"></script>
+<script src="course-shell.js?v=20261224-1420"></script>
 
   <!-- SHARE:START -->
   <!-- Config for the share bar built by stage-outro.js. Attributes, not a
@@ -1034,7 +1049,7 @@
       b.dataset.shareSub  = "This guide is free. Send it to one person who needs a first step.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261224-1400" defer></script>
+  <script src="stage-outro.js?v=20261224-1420" defer></script>
   <!-- SHARE:END -->
 
 </body>

@@ -132,8 +132,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1400">
-<link rel="stylesheet" href="calculators.css?v=20261224-1400">
+<link rel="stylesheet" href="styles.css?v=20261224-1420">
+<link rel="stylesheet" href="calculators.css?v=20261224-1420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -216,6 +216,16 @@
          Nothing was deleted — every link that was under Courses is still here,
          and index.html#courses is still reachable from the footer
          and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
@@ -611,7 +621,7 @@ Savings Rate  = Breathing Room ÷ Total Income × 100</div>
   </ol>
 
   <h3>A worked example</h3>
-  <div class="cyh-example"><p>Take-home of <b>$2,800</b> a month against <b>$3,050</b> of expenses gives breathing room of <b>−$250</b> and a savings rate of <b>−8.9%</b>. That is a $250 monthly gap, which is a specific, solvable number — very different from the vague sense that money is tight. Two levers close it and you usually need both: cut one category without misery, and raise income. Before either, call <b>211</b>, which connects you to local rent, utility and food assistance most people have never heard of.</p></div>
+  <div class="cyh-example"><p>Take-home of <b>$2,800</b> a month against <b>$3,050</b> of expenses gives breathing room of <b>−$250</b> and a savings rate of <b>−8.9%</b>. That is a $250 monthly gap, which is a specific, solvable number — very different from the vague sense that money is tight. Two levers close it and you usually need both: cut one category without misery, and raise income. Before either, call <a href="tel:211"><b>211</b></a>, which connects you to local rent, utility and food assistance most people have never heard of.</p></div>
 
   <h3>Where this sits in the Financial Literacy resource</h3>
   <p>A calculator tells you where you are. It does not tell you what to do next, and a number without a plan behind it tends to produce anxiety rather than progress. These stages are free, need no account, and cover the decision this calculator is measuring.</p>
@@ -629,7 +639,7 @@ Savings Rate  = Breathing Room ÷ Total Income × 100</div>
        Full reasoning: PLAN-2026-08-10-RECIPROCITY-PITCH.md. Never put a price
        in this block. -->
   <div class="cyh-msg" style="margin-top:18px">
-    <b>This one is free, and so is most of the rest.</b> 26 calculators, two complete courses and
+    <b>This one is free, and so is everything else here.</b> 26 calculators, every course and
     every article &mdash; no account, no email wall, nothing that stops halfway and asks for a card.
     If this was useful, the only thing we would ask is that you
     <a href="https://x.com/hustlin_org" target="_blank" rel="noopener">follow along</a>
@@ -702,6 +712,10 @@ Savings Rate  = Breathing Room ÷ Total Income × 100</div>
       <div class="hfy-ft-col-title">Company</div>
       <div class="hfy-ft-links">
         <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
         <a href="about.html#how-this-is-funded">How This Is Funded</a>
@@ -768,6 +782,6 @@ Savings Rate  = Breathing Room ÷ Total Income × 100</div>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="calculators.js?v=20261224-1400"></script>
+<script src="calculators.js?v=20261224-1420"></script>
 </body>
 </html>

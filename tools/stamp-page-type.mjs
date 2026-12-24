@@ -93,7 +93,7 @@ for (const s of SITUATIONS) {
 const fl = stageFiles(FL_DIR);
 let flTotal = 0;
 const guideLine = (up) => `${G_S}
-    <p class="stage-guides"><strong>Going through something specific?</strong> There&rsquo;s a guide for it: ${
+    <p class="stage-guides"><strong>Need help today?</strong> <a href="${up}need-help-today.html">Who to call for rent, food, bills or a lost job</a>. <strong>Going through something specific?</strong> There&rsquo;s a guide for it: ${
   Object.entries(GUIDE_LABEL).map(([slug, label]) => `<a href="${up}${slug}.html">${label}</a>`).join(SEP)}.</p>
     ${G_E}`;
 fl.forEach((f, i) => {

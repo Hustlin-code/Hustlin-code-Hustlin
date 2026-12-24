@@ -34,7 +34,7 @@ export const SITUATIONS = [
       ['budget-calculator', 'Find the exact monthly gap instead of a vague one.'],
       ['credit-utilization-calculator', 'The fastest-moving part of a credit score.'],
     ],
-    posts: ['debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts', 'how-to-save-your-first-1000'],
+    posts: ['behind-on-rent', 'lost-your-job', 'debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts'],
     terms: ['charge-off', 'wage-garnishment', 'debt-to-income-ratio', 'secured-credit-card', 'credit-score'],
   },
   {

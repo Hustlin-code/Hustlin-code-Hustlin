@@ -1,0 +1,55 @@
+/* help.js — copy and print buttons, and the fill-in fields on
+   letters-and-scripts.html. Nothing typed here is stored or sent. */
+(function () {
+  'use strict';
+  function say(btn, text) {
+    var old = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', old);
+    btn.textContent = text;
+    setTimeout(function () { btn.textContent = old; }, 1800);
+  }
+  function copyText(text, btn) {
+    function fallback() {
+      var t = document.createElement('textarea');
+      t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      t.remove(); say(btn, ok ? 'Copied' : 'Press and hold to copy');
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say(btn, 'Copied'); }, fallback);
+    } else fallback();
+  }
+  document.addEventListener('click', function (e) {
+    var c = e.target.closest('[data-copy]');
+    if (c) {
+      var src = document.getElementById(c.getAttribute('data-copy'));
+      if (src) copyText(src.innerText.trim(), c);
+      return;
+    }
+    var p = e.target.closest('[data-print]');
+    if (p) {
+      var box = document.getElementById(p.getAttribute('data-print'));
+      if (!box) { window.print(); return; }
+      document.body.classList.add('print-one'); box.classList.add('is-printing');
+      window.print();
+    }
+  });
+  window.addEventListener('afterprint', function () {
+    document.body.classList.remove('print-one');
+    document.querySelectorAll('.is-printing').forEach(function (n) { n.classList.remove('is-printing'); });
+  });
+  document.querySelectorAll('[data-fill]').forEach(function (input) {
+    var key = input.getAttribute('data-fill');
+    input.addEventListener('input', function () {
+      document.querySelectorAll('[data-slot="' + key + '"]').forEach(function (s) {
+        var v = input.value.trim();
+        s.textContent = v || s.getAttribute('data-empty');
+        s.classList.toggle('lt-blank', !v);
+      });
+    });
+  });
+  var d = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  document.querySelectorAll('[data-today]').forEach(function (s) { s.textContent = d; s.classList.remove('lt-blank'); });
+})();

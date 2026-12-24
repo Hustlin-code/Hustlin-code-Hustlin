@@ -103,6 +103,16 @@
    Order the array by who needs it most and let the counts do the rest. */
 export const CATEGORIES = [
   {
+    key: 'housing',
+    name: 'Housing',
+    blurb: 'Keeping the roof you have, and what to do when rent is late.',
+  },
+  {
+    key: 'work',
+    name: 'Work',
+    blurb: 'Losing a paycheck, replacing it, and the benefits in between.',
+  },
+  {
     key: 'banking',
     name: 'Banking',
     blurb: 'Getting an account, keeping it, and what to do after a denial.',
@@ -188,6 +198,30 @@ export const POSTS = [
     lastmod: '2026-08-15',
     read: 7,
     priority: 0.8,
+  },
+  {
+    slug: 'behind-on-rent',
+    h1: 'Behind on Rent?<br><em>Start Before the Court Does.</em>',
+    heroSub: 'A late month is not an eviction yet. Who to call, what to offer your landlord, and what each piece of paper on your door actually means.',
+    crumb: 'Behind on Rent',
+    title: 'Behind on Rent? What to Do Before It Becomes an Eviction',
+    cardTitle: 'Behind on Rent? What to Do First',
+    dek: 'A late month is not an eviction yet. Who to call for rent help, what to offer your landlord, and what each notice on your door actually means.',
+    category: 'housing',
+    date: '2026-12-24',
+    read: 6,
+  },
+  {
+    slug: 'lost-your-job',
+    h1: 'Lost Your Job?<br><em>Here Is the First Week, in Order.</em>',
+    heroSub: 'File for unemployment first. Then health insurance, food and bills, in the order that protects you most.',
+    crumb: 'Lost Your Job',
+    title: 'Lost Your Job? What to Do in the First Week, in Order',
+    cardTitle: 'Lost Your Job? The First Week, in Order',
+    dek: 'File for unemployment first. Then health insurance, food and bills, in the order that protects you most, plus what people get wrong.',
+    category: 'work',
+    date: '2026-12-24',
+    read: 5,
   },
   {
     slug: 'does-this-company-hire-felons',

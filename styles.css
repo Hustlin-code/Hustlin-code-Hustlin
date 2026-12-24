@@ -3571,3 +3571,21 @@ div.buy-sub{color:#A3A3A3 !important}
 .cs-item:focus-visible{outline:2px solid #7A4E00;outline-offset:2px}
 .bud-col:first-child h4{color:#1B6E1B}
 .bud-col:last-child h4{color:#B91C1C}
+
+/* ── GET HELP + SEARCH IN THE NAV (2026-12-24) ─────────────────────────────
+   Two flat items. Search is icon-only on desktop (the word stays in the
+   markup for screen readers) and icon + word in the phone drawer. The tighter
+   padding between 1101 and 1279 keeps seven items inside the bar. */
+.nav-item-help .nav-top{color:#F0C030}
+.nav-item-search .nav-top{display:inline-flex;align-items:center;gap:9px}
+.nav-item-search svg{flex-shrink:0}
+@media(min-width:1101px){
+  .nav-item-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .nav-item-search{order:9}
+  .nav-item-search .nav-top{padding:10px 12px}
+}
+@media(min-width:1101px) and (max-width:1279px){
+  .nav-menu{gap:0}
+  .nav-menu .nav-top{padding-left:8px;padding-right:8px;font-size:.84rem}
+}
+@media(max-width:1100px){.nav-item-search .nav-top{display:flex}}
