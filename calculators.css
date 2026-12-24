@@ -107,6 +107,11 @@
   .cyh-tbl{font-size:13px}
   .cyh-tbl th,.cyh-tbl td{padding:8px 6px}
 }
+/* Room for a wider fallback font: a phone that has not loaded Inter yet. */
+@media(max-width:400px){
+  .cyh-tbl{font-size:12px}
+  .cyh-tbl th,.cyh-tbl td{padding:8px 4px}
+}
 
 /* ===================================================================
    SIDEBAR LAYOUT - standalone calculator pages
@@ -145,7 +150,7 @@
    internal links for crawlers on the mobile-first index. */
 .cyh-side-mobile{display:none}
 @media(max-width:940px){
-  .cyh-shell{grid-template-columns:1fr;gap:0}
+  .cyh-shell{grid-template-columns:minmax(0,1fr);gap:0}
   .cyh-side{position:static;max-height:none;order:-1;margin-bottom:24px;
     background:#fff;border:1px solid #E4DFD3;border-radius:14px;padding:0}
   .cyh-side-inner{padding:0 16px 16px}
