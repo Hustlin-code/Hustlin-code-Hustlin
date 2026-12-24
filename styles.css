@@ -786,6 +786,7 @@ a{text-decoration:none}
 .mod-body table th,.mod-body table td{padding:9px 10px;border:1px solid var(--border);text-align:left;vertical-align:top;line-height:1.55;word-wrap:break-word;overflow-wrap:break-word;color:var(--text-body)}
 .mod-body table th{background:var(--cream);font-weight:700;text-transform:uppercase;font-size:.68rem;letter-spacing:.04em;color:var(--text-muted)}
 .mod-body table td:first-child{font-weight:600;color:var(--text-dark)}
+.mod-body .fin-table tr.tot strong{font-weight:inherit}
 .mod-head{
   padding:22px 26px;display:flex;align-items:center;gap:18px;
   cursor:pointer;transition:background .15s;user-select:none;
@@ -2239,8 +2240,18 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
   .sit-table th,.sit-table td,
   .hold-table th,.hold-table td{
     padding:7px 6px;line-height:1.45;
-    word-break:break-word;overflow-wrap:anywhere;hyphens:auto;
+    word-break:normal;overflow-wrap:break-word;hyphens:manual;
   }
+  /* 2026-12-24: fixed equal columns split words in the middle ("Goodwil-l").
+     Columns now size to their longest word, and a table that still does not
+     fit scrolls sideways inside its own box. contain keeps it from widening
+     the page. !important is needed because the course pages carry their own
+     inline .fin-table rules, which load after this file. */
+  .mod-body table{display:block;table-layout:auto;overflow-x:auto;contain:inline-size}
+  .mod-body table td.num,.mod-body table th.num{white-space:normal}
+  .mod-body table.fin-table{font-family:'Inter','Plus Jakarta Sans',system-ui,sans-serif!important;font-size:.76rem!important;font-variant-numeric:tabular-nums}
+  .mod-body table.fin-table th{font-size:.64rem;letter-spacing:0}
+  .mod-body table.fin-table th,.mod-body table.fin-table td{padding:6px 5px}
   .cat-table,.sit-table{font-size:.78rem}
   .hold-table,.hold-table td{font-size:.74rem}
   .cat-note{font-size:.7rem;line-height:1.4}
