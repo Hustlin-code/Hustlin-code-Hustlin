@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1428">
+<link rel="stylesheet" href="../styles.css?v=20261224-1720">
 <style>
 /* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -576,7 +576,7 @@
         <table class="fin-table">
           <caption>Which approach fits which situation</caption>
           <thead><tr><th>Method</th><th>Works well when</th><th>Struggles when</th></tr></thead>
-          <tbody><tr><td>Discounted cash flow</td><td>Cash flows are stable and forecastable</td><td>The business is early-stage or highly cyclical</td></tr><tr><td>P/E and PEG</td><td>Earnings are positive and reasonably stable</td><td>Earnings are negative, volatile, or heavily adjusted</td></tr><tr><td>EV/EBITDA</td><td>Comparing across different capital structures</td><td>Capital intensity differs a lot between comparables</td></tr><tr><td>Price-to-book</td><td>Assets are financial and marked near fair value</td><td>The business is asset-light and brand-driven</td></tr><tr><td>Price-to-sales</td><td>The company is pre-profit but growing</td><td>Margins are unknowable or the model is unproven</td></tr><tr><td>Dividend discount</td><td>Payouts are stable and long-established</td><td>The company pays little or nothing</td></tr></tbody>
+          <tbody><tr><td>Discounted cash flow</td><td>Cash flows are stable and forecastable</td><td>The business is early-stage or highly cyclical</td></tr><tr><td>P/E and PEG</td><td>Earnings are positive and reasonably stable</td><td>Earnings are negative, volatile, or heavily adjusted</td></tr><tr><td>EV/EBITDA</td><td>Comparing across different capital structures</td><td>Capital intensity differs a lot between comparables</td></tr><tr><td>Price-to-book</td><td>Assets are mostly financial, as at banks and insurers</td><td>The business is asset-light and brand-driven</td></tr><tr><td>Price-to-sales</td><td>The company is pre-profit but growing</td><td>Margins are unknowable or the model is unproven</td></tr><tr><td>Dividend discount</td><td>Payouts are stable and long-established</td><td>The company pays little or nothing</td></tr></tbody>
         </table>
         <div class="tip">
           <div class="tip-lbl">💡 Write the Assumptions Before the Answer</div>
@@ -661,12 +661,12 @@
         <p>P/E is not always usable. When earnings are negative, volatile, or not yet the point of the business, analysts fall back on multiples anchored to the balance sheet or the top line. Both have legitimate applications and both are frequently applied where they do not belong.</p>
         <h3>Price-to-Book</h3>
         <div class="formula"><span class="f-lbl">Price-to-Book</span>P/B  =  Market Capitalization  ÷  Shareholders' Equity<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=  Share Price  ÷  Book Value per Share<br><br>Tangible P/B  =  Market Cap  ÷  (Equity  &minus;  Goodwill  &minus;  Other Intangibles)</div>
-        <p>P/B compares market value to accounting net worth. It works genuinely well for <strong>banks, insurers and other financial institutions</strong>, because their assets are largely financial instruments carried at or near fair value — book value there is a reasonable approximation of liquidation value. It also has some use for asset-heavy industrials and real-estate-linked businesses.</p>
+        <p>P/B compares market value to accounting net worth. It works genuinely well for <strong>banks, insurers and other financial institutions</strong>, because their assets are mostly financial instruments, so book value is a more useful starting point than it is elsewhere. It is not the same as liquidation value: most loans, and bonds held to maturity, are carried at cost, and unrealized losses on them are disclosed in the footnotes rather than taken out of book value. It also has some use for asset-heavy industrials and real-estate-linked businesses.</p>
         <p>It works badly for asset-light businesses. A software company, a consulting firm, or a consumer brand holds most of its value in things that never appear on the balance sheet: code written and expensed, brand built through expensed marketing, relationships held by employees. A P/B of 15 for such a business is not a signal of overvaluation — it is a signal that the metric does not apply.</p>
         <p>The related measure <strong>return on equity</strong> is what justifies a P/B. A bank earning 18% on equity should trade at a higher multiple of book than one earning 7%, and the relationship between the two is one of the more reliable frameworks in financial-sector analysis.</p>
         <h3>Price-to-Sales</h3>
         <div class="formula"><span class="f-lbl">Price-to-Sales</span>P/S  =  Market Capitalization  ÷  Annual Revenue<br>EV/Sales  =  Enterprise Value  ÷  Annual Revenue&nbsp;&nbsp;<em>(preferred — accounts for debt)</em></div>
-        <p>P/S is used when a company has revenue but not yet meaningful profit. Its virtue is that revenue is harder to manipulate than earnings and always positive. Its fatal weakness is that <strong>it ignores whether the revenue can ever be profitable</strong>. A dollar of revenue at an 85% gross margin software company and a dollar at a 4% gross margin distributor are not remotely the same asset, yet P/S treats them identically.</p>
+        <p>P/S is used when a company has revenue but not yet meaningful profit. Its virtue is that revenue involves fewer accounting estimates than earnings and is almost always positive. That does not make it tamper-proof, as Stage 1 covered. Its fatal weakness is that <strong>it ignores whether the revenue can ever be profitable</strong>. A dollar of revenue at an 85% gross margin software company and a dollar at a 4% gross margin distributor are not remotely the same asset, yet P/S treats them identically.</p>
         <table class="fin-table">
           <caption>Where each multiple earns its keep</caption>
           <thead><tr><th>Multiple</th><th>Fits</th><th>Fails</th></tr></thead>
@@ -709,7 +709,7 @@
         <div class="formula"><span class="f-lbl">Enterprise Value</span>Enterprise Value  =  Market Capitalization<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+  Total Debt<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+  Preferred Stock  +  Minority Interest<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&minus;  Cash &amp; Equivalents</div>
         <p>Cash is subtracted because if you bought the company you would acquire its cash — it offsets part of the purchase price. Debt is added because you would assume the obligation. The intuition: enterprise value is what it would actually cost to own the operating business outright and free of debt.</p>
         <h3>Why This Matters for Comparison</h3>
-        <p>P/E is contaminated by capital structure. A company that borrows heavily pays more interest, reports lower net income, and shows a higher P/E — even if its operations are identical to a debt-free peer. EV/EBITDA removes that distortion by putting a capital-structure-neutral value over a capital-structure-neutral earnings measure.</p>
+        <p>P/E is contaminated by capital structure. A company that borrows heavily pays more interest and reports lower net income, while part of its value belongs to lenders instead of shareholders. That moves its P/E, often down and sometimes up, even if its operations are identical to a debt-free peer. EV/EBITDA removes that distortion by putting a capital-structure-neutral value over a capital-structure-neutral earnings measure.</p>
         <div class="formula"><span class="f-lbl">The Enterprise Multiples</span>EV / EBITDA&nbsp;&nbsp;<em>most common; ignores capital intensity</em><br>EV / EBIT&nbsp;&nbsp;&nbsp;&nbsp;<em>better when depreciation differs materially</em><br>EV / FCF&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<em>strictest; captures actual cash after capex</em></div>
         <table class="fin-table">
           <caption>Same operations, different financing — and what each multiple says</caption>
@@ -768,7 +768,7 @@
         <table class="fin-table">
           <caption>Discounting the forecast</caption>
           <thead><tr><th>Year</th><th class="num">Free cash flow</th><th class="num">Discount factor @9%</th><th class="num">Present value</th></tr></thead>
-          <tbody><tr><td>1</td><td class="num">$108.0M</td><td class="num">0.917</td><td class="num">$99.1M</td></tr><tr><td>2</td><td class="num">$116.6M</td><td class="num">0.842</td><td class="num">$98.2M</td></tr><tr><td>3</td><td class="num">$126.0M</td><td class="num">0.772</td><td class="num">$97.3M</td></tr><tr><td>4</td><td class="num">$136.0M</td><td class="num">0.708</td><td class="num">$96.4M</td></tr><tr><td>5</td><td class="num">$146.9M</td><td class="num">0.650</td><td class="num">$95.5M</td></tr><tr><td>Terminal value (12 × $146.9M)</td><td class="num">$1,763.2M</td><td class="num">0.650</td><td class="num">$1,145.9M</td></tr><tr class="tot"><td>Enterprise value</td><td class="num"></td><td class="num"></td><td class="num">!$1,632.3M</td></tr></tbody>
+          <tbody><tr><td>1</td><td class="num">$108.0M</td><td class="num">0.917</td><td class="num">$99.1M</td></tr><tr><td>2</td><td class="num">$116.6M</td><td class="num">0.842</td><td class="num">$98.2M</td></tr><tr><td>3</td><td class="num">$126.0M</td><td class="num">0.772</td><td class="num">$97.3M</td></tr><tr><td>4</td><td class="num">$136.0M</td><td class="num">0.708</td><td class="num">$96.4M</td></tr><tr><td>5</td><td class="num">$146.9M</td><td class="num">0.650</td><td class="num">$95.5M</td></tr><tr><td>Terminal value (12 × $146.9M)</td><td class="num">$1,763.2M</td><td class="num">0.650</td><td class="num">$1,145.9M</td></tr><tr class="tot"><td>Enterprise value</td><td class="num"></td><td class="num"></td><td class="num"><strong>$1,632.3M</strong></td></tr></tbody>
         </table>
         <div class="fin-note">Illustrative arithmetic only. Note that the terminal value contributes roughly 70% of the total — which is typical, and is precisely why Module 6 exists.</div>
         <div class="tip">
@@ -777,7 +777,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ A DCF Is Extremely Sensitive to Small Input Changes</div>
-          <div class="warn-txt">Move the discount rate by one percentage point or the terminal growth rate by half a point and the output can shift 20&ndash;40%. This sensitivity is not a bug to be hidden — it is honest information about how uncertain the answer really is. Always run a sensitivity table across a range of discount rates and terminal assumptions, and present the resulting range rather than a single figure.</div>
+          <div class="warn-txt">Move the discount rate by one percentage point and the output can shift 10–20%. Move the terminal growth rate by half a point and it can shift another 5–10%. Change both and the errors stack. This sensitivity is not a bug to be hidden — it is honest information about how uncertain the answer really is. Always run a sensitivity table across a range of discount rates and terminal assumptions, and present the resulting range rather than a single figure.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -817,9 +817,9 @@
         <table class="fin-table">
           <caption>Sensitivity — the honest output of any DCF</caption>
           <thead><tr><th>Value per share</th><th class="num">WACC 8%</th><th class="num">WACC 9%</th><th class="num">WACC 10%</th><th class="num">WACC 11%</th></tr></thead>
-          <tbody><tr><td>Terminal growth 1.5%</td><td class="num">$76</td><td class="num">$64</td><td class="num">$55</td><td class="num">$48</td></tr><tr><td>Terminal growth 2.0%</td><td class="num">$84</td><td class="num">$69</td><td class="num">$59</td><td class="num">$51</td></tr><tr><td>Terminal growth 2.5%</td><td class="num">$94</td><td class="num">$76</td><td class="num">$63</td><td class="num">$54</td></tr><tr><td>Terminal growth 3.0%</td><td class="num">$108</td><td class="num">$84</td><td class="num">$69</td><td class="num">$58</td></tr></tbody>
+          <tbody><tr><td>Terminal growth 1.5%</td><td class="num">$103</td><td class="num">$89</td><td class="num">$78</td><td class="num">$70</td></tr><tr><td>Terminal growth 2.0%</td><td class="num">$110</td><td class="num">$94</td><td class="num">$82</td><td class="num">$72</td></tr><tr><td>Terminal growth 2.5%</td><td class="num">$118</td><td class="num">$100</td><td class="num">$86</td><td class="num">$76</td></tr><tr><td>Terminal growth 3.0%</td><td class="num">$128</td><td class="num">$106</td><td class="num">$91</td><td class="num">$79</td></tr></tbody>
         </table>
-        <div class="fin-note">Illustrative. Across a plausible range of two assumptions the value spans $48 to $108 — more than double. This table, not a single number, is the honest output of a DCF.</div>
+        <div class="fin-note">Illustrative, and you can rebuild it: the Module 5 company ($100M of free cash flow growing 8% a year for five years), 20 million shares, no net debt, and the perpetuity method. Two reasonable assumptions move the value from $70 to $128 a share. This table, not a single number, is the honest output of a DCF.</div>
         <div class="tip">
           <div class="tip-lbl">💡 Sanity-Check Terminal Value Against a Multiple</div>
           <div class="tip-txt">Whatever perpetuity growth rate you use, convert the resulting terminal value into an implied exit multiple and ask whether that multiple is plausible for a mature business in this industry. If your assumptions imply the company will still trade at 30× EBITDA in year ten, the assumptions are wrong. This cross-check catches more modeling errors than any other single habit.</div>
@@ -862,12 +862,12 @@
         <table class="fin-table">
           <caption>A comparable company table</caption>
           <thead><tr><th>Company</th><th class="num">Revenue growth</th><th class="num">Operating margin</th><th class="num">EV/EBITDA</th><th class="num">P/E</th><th class="num">FCF margin</th></tr></thead>
-          <tbody><tr><td>Peer 1</td><td class="num">9%</td><td class="num">21%</td><td class="num">13.1×</td><td class="num">19.4×</td><td class="num">16%</td></tr><tr><td>Peer 2</td><td class="num">12%</td><td class="num">24%</td><td class="num">15.8×</td><td class="num">23.0×</td><td class="num">19%</td></tr><tr><td>Peer 3</td><td class="num">7%</td><td class="num">19%</td><td class="num">11.2×</td><td class="num">17.1×</td><td class="num">14%</td></tr><tr><td>Peer 4</td><td class="num">14%</td><td class="num">26%</td><td class="num">17.4×</td><td class="num">26.2×</td><td class="num">21%</td></tr><tr><td>Peer 5</td><td class="num">8%</td><td class="num">20%</td><td class="num">12.0×</td><td class="num">18.3×</td><td class="num">15%</td></tr><tr class="tot"><td>Median</td><td class="num">!9%</td><td class="num">!21%</td><td class="num">!13.1×</td><td class="num">!19.4×</td><td class="num">!16%</td></tr><tr><td>Target company</td><td class="num">11%</td><td class="num">23%</td><td class="num">10.4×</td><td class="num">15.2×</td><td class="num">18%</td></tr></tbody>
+          <tbody><tr><td>Peer 1</td><td class="num">9%</td><td class="num">21%</td><td class="num">13.1×</td><td class="num">19.4×</td><td class="num">16%</td></tr><tr><td>Peer 2</td><td class="num">12%</td><td class="num">24%</td><td class="num">15.8×</td><td class="num">23.0×</td><td class="num">19%</td></tr><tr><td>Peer 3</td><td class="num">7%</td><td class="num">19%</td><td class="num">11.2×</td><td class="num">17.1×</td><td class="num">14%</td></tr><tr><td>Peer 4</td><td class="num">14%</td><td class="num">26%</td><td class="num">17.4×</td><td class="num">26.2×</td><td class="num">21%</td></tr><tr><td>Peer 5</td><td class="num">8%</td><td class="num">20%</td><td class="num">12.0×</td><td class="num">18.3×</td><td class="num">15%</td></tr><tr class="tot"><td>Median</td><td class="num"><strong>9%</strong></td><td class="num"><strong>21%</strong></td><td class="num"><strong>13.1×</strong></td><td class="num"><strong>19.4×</strong></td><td class="num"><strong>16%</strong></td></tr><tr><td>Target company</td><td class="num">11%</td><td class="num">23%</td><td class="num">10.4×</td><td class="num">15.2×</td><td class="num">18%</td></tr></tbody>
         </table>
         <div class="fin-note">Illustrative. The target grows faster and earns better margins than the median yet trades at a 21% discount on EV/EBITDA. That gap is the beginning of a thesis — but only after you establish why it exists. Check leverage, customer concentration, litigation, governance, and index membership before concluding the market is simply wrong.</div>
         <h3>Precedent Transactions</h3>
         <p>The same logic applied to acquisitions: what multiples were paid when similar companies were actually bought? Transaction multiples typically run above trading multiples because acquirers pay a control premium — the ability to direct the business is worth something. Deal terms are disclosed in merger filings and 8-Ks.</p>
-        <p>Precedent transactions are useful for establishing a floor in a company that might plausibly be acquired, but they carry a timing problem: deals done in a very different interest-rate or credit environment reflect that environment, not today's.</p>
+        <p>Precedent transactions are useful for estimating what a buyer might pay for the whole company. That is not a floor under the stock, because most companies are never bought, and past deals also carry a timing problem: deals done in a very different interest-rate or credit environment reflect that environment, not today's.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Let the Peer Set Argue With Your DCF</div>
           <div class="tip-txt">When a discounted model and a comps analysis produce very different answers, resist the urge to pick the one you prefer. The gap is information. Either your DCF assumptions are out of line with what the market believes about the whole sector, or the sector is being repriced and your comps are stale. Working out which is happening is more valuable than either number.</div>
@@ -1043,7 +1043,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1428"></script>
+<script src="../app.js?v=20261224-1720"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1054,7 +1054,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1428"></script>
-<script src="../rewards.js?v=20261224-1428"></script>
+<script src="../course-shell.js?v=20261224-1720"></script>
+<script src="../rewards.js?v=20261224-1720"></script>
 </body>
 </html>

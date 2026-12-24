@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1428">
+<link rel="stylesheet" href="../styles.css?v=20261224-1720">
 <style>
 /* ─── PSYCH COURSE — VIOLET THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -648,7 +648,7 @@
           <tbody><tr><td>1%</td><td class="num">90.4%</td><td class="num">9.6%</td><td class="num">10.6%</td></tr><tr><td>2%</td><td class="num">81.7%</td><td class="num">18.3%</td><td class="num">22.4%</td></tr><tr><td>5%</td><td class="num">59.9%</td><td class="num">40.1%</td><td class="num">67.0%</td></tr><tr><td>10%</td><td class="num">34.9%</td><td class="num">65.1%</td><td class="num">186.8%</td></tr><tr class="tot"><td>20%</td><td class="num">10.7%</td><td class="num">89.3%</td><td class="num">831.3%</td></tr></tbody>
         </table>
         <div class="fin-note">Ten consecutive losses is an ordinary event for many methods — see Stage 1 Module 6. The bottom row is not recoverable in practice.</div>
-        <p>Read the last column. At 1% risk a ten-loss streak needs a 10.6% gain to undo — a normal few weeks. At 20% it needs to more than nine-fold the remaining capital. <strong>The same streak is a minor setback or a terminal event depending on one number you chose in advance.</strong></p>
+        <p>Read the last column. At 1% risk a ten-loss streak needs a 10.6% gain to undo, which is a setback you can work back from. At 20% it needs to more than nine-fold the remaining capital. <strong>The same streak is a minor setback or a terminal event depending on one number you chose in advance.</strong></p>
         <h3>Sizing Is Also a Concentration Question</h3>
         <p>Per-trade risk is necessary but not sufficient. Five separate positions at 1% each, all in the same sector responding to the same driver, is not five independent 1% risks — it is closer to one 5% risk wearing a disguise. Correlated positions fail together, and they fail together on precisely the days you most need them not to.</p>
         <div class="tip">
@@ -657,7 +657,7 @@
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Leverage Multiplies the Sizing Error, Not the Edge</div>
-          <div class="warn-txt">Margin and leveraged products do not change your expectancy. They multiply both tails and add a mechanism — the margin call — that can close your position at the worst available moment regardless of whether you were right. Understand the maintenance requirements before using margin, and note that US day-trading margin rules changed in 2026: FINRA replaced the pattern day trader rule and its $25,000 minimum with new intraday margin standards effective June 4, 2026. Check your broker&rsquo;s current requirements.</div>
+          <div class="warn-txt">Margin and leveraged products do not change your expectancy. They multiply both tails and add a mechanism — the margin call — that can close your position at the worst available moment regardless of whether you were right. Understand the maintenance requirements before using margin, and note that US day-trading margin rules changed in 2026: FINRA replaced the pattern day trader rule and its $25,000 minimum with new intraday margin standards effective June 4, 2026. Brokers have until October 20, 2027 to switch over, so yours may still use the old rule. Check its current requirements.</div>
         </div>
         <div class="actions">
           <div style="font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:6px;">Your Action Steps</div>
@@ -691,10 +691,10 @@
         <div class="formula"><span class="f-lbl">Gain Required to Recover a Drawdown</span>Recovery %  =  ( 1 ÷ ( 1 − Drawdown ) ) − 1</div>
         <table class="fin-table">
           <caption>What It Takes to Get Back</caption>
-          <thead><tr><th>Drawdown</th><th class="num">Gain needed</th><th>At 1%/trade and 40% win rate, roughly</th></tr></thead>
-          <tbody><tr><td>10%</td><td class="num">11.1%</td><td>A few good weeks</td></tr><tr><td>25%</td><td class="num">33.3%</td><td>A quarter or two</td></tr><tr><td>50%</td><td class="num">100%</td><td>Potentially years</td></tr><tr><td>75%</td><td class="num">300%</td><td>Longer than most people keep trading</td></tr><tr class="tot"><td>90%</td><td class="num">900%</td><td>Effectively terminal</td></tr></tbody>
+          <thead><tr><th>Drawdown</th><th class="num">Gain needed</th><th>Trades to get back, with a good method</th></tr></thead>
+          <tbody><tr><td>10%</td><td class="num">11.1%</td><td>About 27</td></tr><tr><td>25%</td><td class="num">33.3%</td><td>About 75</td></tr><tr><td>50%</td><td class="num">100%</td><td>About 180</td></tr><tr><td>75%</td><td class="num">300%</td><td>About 360</td></tr><tr class="tot"><td>90%</td><td class="num">900%</td><td>About 600</td></tr></tbody>
         </table>
-        <div class="fin-note">Illustrative. The right column depends heavily on method and conditions — the left two columns are arithmetic and do not.</div>
+        <div class="fin-note">The first two columns are plain arithmetic. The third assumes 1% risk per trade, a 40% win rate and winners of 2.5R, the profitable method used later in this module, with average luck. With a weaker method it takes far longer, or never happens.</div>
         <p>This is why the phrase &ldquo;I only need one good trade to get back to even&rdquo; is a warning sign rather than a plan. At a 75% drawdown you need to quadruple what remains. The position size required to do that in one trade is the position size that finishes the account.</p>
         <h3>Ruin Comes in Two Forms</h3>
         <p><strong>Mathematical ruin</strong> is running out of capital. It is the obvious one and, in practice, the rarer one. <strong>Psychological ruin</strong> is reaching the point where you can no longer execute — where the account is technically alive but you are hesitating on valid setups, deviating constantly, or unable to look at the screen.</p>
@@ -866,10 +866,10 @@
         <p>The most useful single intervention during a drawdown is cutting position size — not stopping, not changing the method, just trading smaller. It does three things at once: it slows the financial bleeding, it lowers the emotional stakes so judgment recovers, and it keeps you engaged with the market so you are present when conditions improve.</p>
         <p>The alternative — trading the same size while increasingly rattled — is the path that turns an ordinary drawdown into a career-ending one. Sizing down is not an admission of defeat. It is the mechanism that lets you stay in the game long enough for the edge to reassert.</p>
         <div class="example">
-          <div class="example-lbl">🧠 Two Responses to the Same 18% Drawdown</div>
+          <div class="example-lbl">🧠 Two Responses to the Same Losing Streak</div>
           <div class="example-txt"><strong>Trader A</strong> halves her size at 12%. Losses slow. She keeps taking valid setups at reduced risk. When the method turns, she is trading and scales back up by rule over the following weeks. Recovery takes about two months.</div>
           <div class="example-txt"><strong>Trader B</strong> holds size, then increases it at 15% to recover faster. Two more losses take him to 31%. He stops trading entirely, convinced the method is broken, and rewrites it over three weeks.</div>
-          <div class="example-txt">The market turns. <strong>A is trading a proven method at reduced size. B is trading an untested method he built while demoralized.</strong> The drawdown was identical; the responses were not. Illustrative.</div>
+          <div class="example-txt">The market turns. <strong>A is trading a proven method at reduced size. B is trading an untested method he built while demoralized.</strong> The losing streak was the same; the responses were not. Illustrative.</div>
         </div>
         <div class="tip">
           <div class="tip-lbl">💡 Have Something Else to Do</div>
@@ -917,7 +917,7 @@
         <h3>The Daily Loss Limit</h3>
         <p>The standard circuit breaker is a daily loss limit: a fixed amount or percentage which, once lost, ends trading for the day. Not reduced size — ended. Flat, platform closed.</p>
         <p>It works because it is arithmetic rather than judgment. You do not have to assess whether you are tilted, which is precisely the assessment a tilted person cannot make. You only have to check a number, and the number was set by someone in a better state: you, earlier.</p>
-        <div class="formula"><span class="f-lbl">Setting the Limits</span>Daily loss limit  ≈  2 to 3 × your per-trade risk<br>Weekly loss limit  ≈  2 × your daily limit<br><span style='opacity:.75'>At 1% per trade: stop for the day at −2% to −3%, for the week at −5%.</span></div>
+        <div class="formula"><span class="f-lbl">Setting the Limits</span>Daily loss limit  ≈  2 to 3 × your per-trade risk<br>Weekly loss limit  ≈  2 × your daily limit<br><span style='opacity:.75'>At 1% per trade: stop for the day at −2% to −3%, for the week at −4% to −6%.</span></div>
         <h3>Make It Physically Enforced</h3>
         <p>A limit you can override is a limit you will override, in the exact state where overriding feels most justified. Put friction between yourself and the platform: log out, close the application, leave the room, hand the phone to someone. Some platforms allow self-imposed daily trade limits — use them.</p>
         <p>This is not weakness. It is the same principle as writing the plan in the first place: decisions made in a good state, made binding on a bad one. Requiring willpower at the moment of maximum pressure is a design flaw, not a character test.</p>
@@ -975,7 +975,7 @@
           <div class="example-lbl">🧠 Sizing Down Through a Rough Patch</div>
           <div class="example-txt">A trader hits her amber trigger at −12% and halves risk from 1% to 0.5%. She continues taking every valid setup.</div>
           <div class="example-txt">Over the next three weeks she takes 14 trades at full compliance. Results are mixed but the drawdown stops deepening — the losses are now half size while the setups are unchanged.</div>
-          <div class="example-txt">Her rule returns her to full size after 20 compliant trades. She gets there in week four, having stayed in the market throughout, with the method unchanged and her judgment intact. <strong>Nothing clever happened. She turned one dial and waited.</strong> Illustrative.</div>
+          <div class="example-txt">Her rule returns her to full size after 20 compliant trades. She gets there in week five, having stayed in the market throughout, with the method unchanged and her judgment intact. <strong>Nothing clever happened. She turned one dial and waited.</strong> Illustrative.</div>
         </div>
         <div class="tip">
           <div class="tip-lbl">💡 Size Down Before You Think You Need To</div>
@@ -1104,7 +1104,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1428"></script>
+<script src="../app.js?v=20261224-1720"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1115,7 +1115,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1428"></script>
-<script src="../rewards.js?v=20261224-1428"></script>
+<script src="../course-shell.js?v=20261224-1720"></script>
+<script src="../rewards.js?v=20261224-1720"></script>
 </body>
 </html>

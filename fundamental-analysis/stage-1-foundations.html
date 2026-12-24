@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1428">
+<link rel="stylesheet" href="../styles.css?v=20261224-1720">
 <style>
 /* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -663,7 +663,7 @@
         <p>Here is the part that surprises people new to this: the information professional analysts use is <strong>free, public, and legally required to be accurate</strong>. Companies listed on U.S. exchanges must file standardized reports with the Securities and Exchange Commission, and those filings are published to a public database the moment they land. You are not at an information disadvantage on the raw numbers. You are only at a disadvantage if you do not read them.</p>
         <h3>The Four Filings That Matter Most</h3>
         <p><strong>The 10-K</strong> is the annual report — the single most valuable document about any public company. It contains audited financial statements, a written description of the business, a risk factors section, and management's own narrative discussion of the year's results. If you read one document about a company, read this one.</p>
-        <p><strong>The 10-Q</strong> is the quarterly version. It is shorter, and importantly its financial statements are <em>reviewed</em> rather than fully audited — a lighter level of assurance. Use 10-Qs to track how a year is developing; use the 10-K for your foundational understanding.</p>
+        <p><strong>The 10-Q</strong> is the quarterly version. It is shorter, and importantly its financial statements are <em>reviewed</em> rather than fully audited — a lighter level of assurance. Use 10-Qs to track how a year is developing; use the 10-K for your foundational understanding. (In May 2026 the SEC proposed letting companies choose one six-month report, a new Form 10-S, instead of three 10-Qs. It was still only a proposal when we checked in December 2026.)</p>
         <p><strong>The 8-K</strong> is the &ldquo;something happened&rdquo; filing. Companies must file one to disclose material events between scheduled reports: an acquisition, a bankruptcy, the departure of a CEO, the resignation of an auditor, a material change to previously issued financials. Quarterly earnings releases usually arrive as 8-Ks too.</p>
         <p><strong>The proxy statement (DEF 14A)</strong> is the one retail investors skip and professionals never do. It discloses executive compensation in detail, the structure of the board, related-party transactions, and the matters shareholders are being asked to vote on. Stage 5 spends a full module here, because how management is paid tells you what management is optimizing for.</p>
         <table class="fin-table">
@@ -717,7 +717,7 @@
         <p>Do not retype financial statements by hand — you will introduce errors and you will hate your life. Modern filings include a <strong>Financial Report</strong> view that renders the statements as structured tables you can export to a spreadsheet. Filings are also tagged in XBRL, a machine-readable format, and the SEC publishes a free API and bulk datasets built on those tags. If you are comfortable with a little scripting, that API will pull a decade of any line item in seconds.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Always Pull Multiple Years at Once</div>
-          <div class="tip-txt">A single year of financials is nearly useless — it gives you a snapshot with no trend. A 10-K conveniently includes multiple years of comparative data, and pulling five to ten years is where the real signal is. Is the margin trend improving or eroding? Is share count creeping up every year? Is debt growing faster than earnings? None of that is visible in one year.</div>
+          <div class="tip-txt">A single year of financials is nearly useless — it gives you a snapshot with no trend. A 10-K includes some prior years for comparison (usually three years of income statements and cash flows, two of balance sheets; smaller companies can show two of each), and pulling five to ten years is where the real signal is. Is the margin trend improving or eroding? Is share count creeping up every year? Is debt growing faster than earnings? None of that is visible in one year.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Check Which Entity You're Reading</div>
@@ -725,7 +725,7 @@
         </div>
         <div class="example">
           <div class="example-lbl">🧮 A Five-Minute EDGAR Routine</div>
-          <div class="example-txt"><strong>1.</strong> Search the company on EDGAR and open its filing history. <strong>2.</strong> Filter form type to <code>10-K</code> and open the most recent one. <strong>3.</strong> Jump to the financial statements and export the income statement, balance sheet, and cash flow statement to a spreadsheet. <strong>4.</strong> Repeat for the 10-K from four years ago so you now hold roughly eight years of data (each filing carries comparatives). <strong>5.</strong> Filter to <code>DEF 14A</code> and save the latest proxy for Stage 5.</div>
+          <div class="example-txt"><strong>1.</strong> Search the company on EDGAR and open its filing history. <strong>2.</strong> Filter form type to <code>10-K</code> and open the most recent one. <strong>3.</strong> Jump to the financial statements and export the income statement, balance sheet, and cash flow statement to a spreadsheet. <strong>4.</strong> Repeat for the 10-K from three years earlier. Most companies show three years of income statements and cash flows in each 10-K, so those two filings give you six years in a row. Balance sheets cover only two years per filing, so pick up the missing years from the 10-Ks in between. <strong>5.</strong> Filter to <code>DEF 14A</code> and save the latest proxy for Stage 5.</div>
           <div class="example-txt">That is the entire raw-data collection step for a company, and it costs nothing but time. Everything from here is analysis.</div>
         </div>
         <div class="actions">
@@ -768,7 +768,7 @@
         </table>
         <div class="tip">
           <div class="tip-lbl">💡 Trace One Number Through All Three</div>
-          <div class="tip-txt">The fastest way to make this click is mechanical. Open any 10-K, find net income on the income statement, then find that identical figure at the top of the cash flow statement. Then find the closing cash balance at the bottom of the cash flow statement and match it to the cash line on the balance sheet. Do that once on a real filing and the connection stops being abstract.</div>
+          <div class="tip-txt">The fastest way to make this click is mechanical. Open any 10-K, find net income on the income statement, then find that identical figure at the top of the cash flow statement. Then find the closing cash balance at the bottom of the cash flow statement and match it to the cash line on the balance sheet. (If they are slightly off, look for restricted cash. The cash flow statement includes it, and the balance sheet may list it separately.) Do that once on a real filing and the connection stops being abstract.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ A Profitable Company Can Run Out of Cash</div>
@@ -865,8 +865,8 @@
         <h3>Accounting Changes and Segment Redefinitions</h3>
         <p>Accounting standards evolve, and when a new standard takes effect, the way a line item is computed can change without anything happening in the business. The lease accounting change that brought most operating leases onto the balance sheet, for instance, made many companies' reported assets and liabilities jump overnight. Companies also redraw their reporting segments, which makes a segment's history discontinuous.</p>
         <div class="tip">
-          <div class="tip-lbl">💡 Build Your Own Spreadsheet From One Source Filing</div>
-          <div class="tip-txt">Rather than assembling a ten-year history from ten separate filings, pull the multi-year comparative data out of the two or three most recent 10-Ks. Those present prior periods on a consistent, restated basis. It is less work and structurally more accurate.</div>
+          <div class="tip-lbl">💡 Build Your Own Spreadsheet From As Few Filings As Possible</div>
+          <div class="tip-txt">Rather than assembling a ten-year history from ten separate filings, space them out: a 10-K usually carries three years of income statements and cash flows, so four filings taken three years apart cover twelve years. Where two filings show the same year, use the number from the newer one, because that is where a restatement would appear. It is less work and more accurate than copying ten separate reports.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Watch for the Transition-Period Filing</div>
@@ -1039,7 +1039,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1428"></script>
+<script src="../app.js?v=20261224-1720"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1050,7 +1050,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1428"></script>
-<script src="../rewards.js?v=20261224-1428"></script>
+<script src="../course-shell.js?v=20261224-1720"></script>
+<script src="../rewards.js?v=20261224-1720"></script>
 </body>
 </html>

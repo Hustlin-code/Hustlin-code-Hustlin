@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1428">
+<link rel="stylesheet" href="../styles.css?v=20261224-1720">
 <style>
 /* ─── FA COURSE — GREEN THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -573,8 +573,8 @@
         <p>Assets are listed in order of liquidity — how quickly they convert to cash. Cash first, then short-term investments, receivables, inventory, then the long-lived assets: property and equipment, goodwill, other intangibles. Liabilities are listed by when they come due, current (within twelve months) before long-term. That ordering is itself informative: the top of the asset column is what you could actually use in a crisis.</p>
         <table class="fin-table">
           <caption>A simplified balance sheet</caption>
-          <thead><tr><th>Assets</th><th class="num">$M</th><th>Liabilities &amp;amp; Equity</th><th class="num">$M</th></tr></thead>
-          <tbody><tr><td>Cash &amp; equivalents</td><td class="num">180</td><td>Accounts payable</td><td class="num">140</td></tr><tr><td>Accounts receivable</td><td class="num">220</td><td>Accrued expenses</td><td class="num">95</td></tr><tr><td>Inventory</td><td class="num">310</td><td>Deferred revenue</td><td class="num">70</td></tr><tr class="tot"><td>Total current assets</td><td class="num">710</td><td>!Total current liabilities</td><td class="num">305</td></tr><tr><td>Property, plant &amp; equipment</td><td class="num">540</td><td>Long-term debt</td><td class="num">600</td></tr><tr><td>Goodwill</td><td class="num">260</td><td>Other long-term liabilities</td><td class="num">115</td></tr><tr><td>Other intangibles</td><td class="num">90</td><td>!Total liabilities</td><td class="num">1,020</td></tr><tr><td></td><td class="num"></td><td>Shareholders' equity</td><td class="num">580</td></tr><tr class="tot"><td>Total assets</td><td class="num">1,600</td><td>!Total liab. &amp; equity</td><td class="num">1,600</td></tr></tbody>
+          <thead><tr><th>Assets</th><th class="num">$M</th><th>Liabilities &amp; Equity</th><th class="num">$M</th></tr></thead>
+          <tbody><tr><td>Cash &amp; equivalents</td><td class="num">180</td><td>Accounts payable</td><td class="num">140</td></tr><tr><td>Accounts receivable</td><td class="num">220</td><td>Accrued expenses</td><td class="num">95</td></tr><tr><td>Inventory</td><td class="num">310</td><td>Deferred revenue</td><td class="num">70</td></tr><tr class="tot"><td>Total current assets</td><td class="num">710</td><td><strong>Total current liabilities</strong></td><td class="num">305</td></tr><tr><td>Property, plant &amp; equipment</td><td class="num">540</td><td>Long-term debt</td><td class="num">600</td></tr><tr><td>Goodwill</td><td class="num">260</td><td>Other long-term liabilities</td><td class="num">115</td></tr><tr><td>Other intangibles</td><td class="num">90</td><td><strong>Total liabilities</strong></td><td class="num">1,020</td></tr><tr><td></td><td class="num"></td><td>Shareholders' equity</td><td class="num">580</td></tr><tr class="tot"><td>Total assets</td><td class="num">1,600</td><td><strong>Total liab. &amp; equity</strong></td><td class="num">1,600</td></tr></tbody>
         </table>
         <div class="fin-note">Illustrative. Note the two sides tie — they always do. The analysis is in the composition, not the total.</div>
         <h3>What a Snapshot Hides</h3>
@@ -662,7 +662,7 @@
         <p>Compare annual capital expenditures — from the cash flow statement — to annual depreciation. Sustained capex well below depreciation means the company is not replacing its asset base as fast as it wears out. That flatters current cash flow and borrows from the future.</p>
         <h3>Goodwill Is Not an Asset in the Normal Sense</h3>
         <p><strong>Goodwill</strong> arises only from acquisitions. When a company buys another for more than the fair value of its identifiable net assets, the excess is recorded as goodwill. It represents the premium paid — for brand, customer relationships, expected synergies, or simply for winning a competitive auction.</p>
-        <p>Goodwill is not amortized under U.S. standards for public companies (private companies may elect to amortize it). It sits at its original amount until the company tests it and concludes the acquired business is worth less than carried, at which point it is written down. A <strong>goodwill impairment</strong> is therefore a formal admission that an acquisition did not work out. It is a non-cash charge — the cash left years ago — but it is highly informative about management's acquisition judgment.</p>
+        <p>Goodwill is not amortized under U.S. standards for public companies (private companies may elect to amortize it). It sits at its original amount and is tested at least once a year. If the acquired business is judged to be worth less than its carrying value, goodwill is written down. A <strong>goodwill impairment</strong> is usually an admission that an acquisition did not work out, though a jump in interest rates or a market slump can also trigger one. It is a non-cash charge — the cash left years ago — but it is highly informative about management's acquisition judgment.</p>
         <table class="fin-table">
           <caption>Reading the asset base</caption>
           <thead><tr><th>Signal</th><th>What it suggests</th></tr></thead>
@@ -801,9 +801,9 @@
       </div>
       <div class="mod-body">
         <p><strong>Shareholders' equity</strong> is total assets minus total liabilities — the residual claim of owners. It is composed mainly of paid-in capital (what investors originally contributed), retained earnings (cumulative profits kept rather than distributed), and treasury stock (shares repurchased, carried as a negative).</p>
-        <p>Equity divided by shares outstanding gives <strong>book value per share</strong>. For banks, insurers and asset-heavy businesses, book value remains a meaningful valuation anchor because their assets are largely financial and marked close to fair value. For asset-light businesses whose value is brand, software, or people, book value has become close to meaningless — those assets were expensed as they were built and never appear.</p>
+        <p>Equity divided by shares outstanding gives <strong>book value per share</strong>. For banks, insurers and asset-heavy businesses, book value remains a meaningful valuation anchor because their assets are mostly financial. It is not a perfect one: most loans, and bonds a bank plans to hold to maturity, are carried at cost rather than market value, so losses can build up without showing in book value. That is part of what sank Silicon Valley Bank in 2023. For asset-light businesses whose value is brand, software, or people, book value has become close to meaningless — those assets were expensed as they were built and never appear.</p>
         <h3>Negative Equity Is Not Always a Distress Signal</h3>
-        <p>A company can carry negative shareholders' equity for entirely benign reasons. Sustained, large buybacks reduce equity every time shares are repurchased above book value. A profitable, cash-generative company that has bought back stock for a decade can end up with negative book equity while being in excellent financial health.</p>
+        <p>A company can carry negative shareholders' equity for entirely benign reasons. Every buyback reduces equity by the full amount spent. When shares are bought back well above book value year after year, equity can shrink faster than profits rebuild it. A profitable, cash-generative company that has bought back stock for a decade can end up with negative book equity while being in excellent financial health.</p>
         <p>Negative equity <em>is</em> a warning when it comes from accumulated losses, or when it coincides with heavy debt and weak cash generation. The composition tells you which situation you are in: check whether retained earnings is a large positive number offset by treasury stock, or a large negative number (an accumulated deficit).</p>
         <h3>Judging a Buyback</h3>
         <p>A share repurchase returns capital to shareholders by increasing each remaining owner's proportional stake. Whether it creates value depends entirely on price. Buying back stock below intrinsic value transfers value to continuing shareholders. Buying back above intrinsic value destroys it — the company is paying more than the shares are worth with money that belonged to the owners.</p>
@@ -1041,7 +1041,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1428"></script>
+<script src="../app.js?v=20261224-1720"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1052,7 +1052,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1428"></script>
-<script src="../rewards.js?v=20261224-1428"></script>
+<script src="../course-shell.js?v=20261224-1720"></script>
+<script src="../rewards.js?v=20261224-1720"></script>
 </body>
 </html>
