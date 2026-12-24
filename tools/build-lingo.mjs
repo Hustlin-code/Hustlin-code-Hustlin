@@ -186,7 +186,7 @@ function page(t) {
       "description": ${jstr(t.articleDescription)},
       "url": "${url}",
       "image": "${SITE}/assets/social-preview.png",
-      "datePublished": "2026-08-11", "dateModified": "2026-08-11",
+      "datePublished": "2026-08-11", "dateModified": "${t.modified || '2026-08-11'}",
       "inLanguage": "en-US", "isAccessibleForFree": true,
       "about": { "@id": "${url}#term" },
       "author": { "@id": "${SITE}/#organization" },

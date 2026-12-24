@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1326">
+<link rel="stylesheet" href="../styles.css?v=20261224-1347">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <style>
@@ -576,7 +576,7 @@
         <p>The math is simpler than it looks. The <strong>MACD line</strong> is the 12-day exponential moving average (EMA) minus the 26-day EMA. The <strong>signal line</strong> is a 9-day EMA of the MACD line itself. The <strong>histogram</strong> — the bars usually plotted below the MACD line — is simply the difference between the MACD line and the signal line. When you see "12, 26, 9" next to an indicator name on a chart, that's the standard MACD calculation almost every platform defaults to.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Reading the Histogram</div>
-          <div class="tip-txt">When the histogram bars sit above the zero line, price is generally in a buying cycle — demand is winning. When the bars drop below zero, you're in a selling cycle, and supply is winning. Watching the bars grow taller or shrink tells you whether that cycle is gaining or losing strength, often before price itself confirms the shift.</div>
+          <div class="tip-txt">Bars above zero mean the MACD line is above its signal line, so short-term momentum is improving. Bars below zero mean it is weakening. Price can still be falling while the bars are positive, or rising while they are negative. Watching the bars grow or shrink tells you whether that shift is speeding up or fading.</div>
         </div>
         <h3>Crossovers and What They Mean</h3>
         <p>The most common MACD signal is the crossover: when the MACD line crosses above the signal line, it's read as bullish; when it crosses below, it's read as bearish. Some traders also watch for the MACD line crossing the zero line itself — that reflects whether the shorter-term average has moved entirely above or below the longer-term one, which is a broader statement about the underlying trend rather than a short-term timing signal.</p>
@@ -634,7 +634,7 @@
           <tbody>
             <tr><td>Wilder (classic)</td><td class="cat-pct">70</td><td class="cat-pct">30</td><td class="cat-note">General purpose, range-bound markets</td></tr>
             <tr><td>Chuck LeBeau</td><td class="cat-pct">75</td><td class="cat-pct">25</td><td class="cat-note">Slightly wider bands to reduce false signals</td></tr>
-            <tr><td>Brown — uptrend</td><td class="cat-pct">90</td><td class="cat-pct">40</td><td class="cat-note">Strongly trending markets ("trend ids")</td></tr>
+            <tr><td>Brown — uptrend</td><td class="cat-pct">90</td><td class="cat-pct">40</td><td class="cat-note">Strongly trending markets, upside</td></tr>
             <tr><td>Brown — downtrend</td><td class="cat-pct">60</td><td class="cat-pct">10</td><td class="cat-note">Strongly trending markets, downside</td></tr>
           </tbody>
         </table>
@@ -681,10 +681,10 @@
       </div>
       <div class="mod-body">
         <p>The stochastic oscillator takes a different approach than RSI. Instead of comparing average gains to average losses over time, it looks at where the most recent closing price sits within the high-low range of a set lookback window — usually 14 periods. That makes it very sensitive to the most recent price action, which is exactly the point: stochastic assumes the newest close is the most important piece of information on the chart.</p>
-        <p>The core formula is <strong>%K = [(Close − Low) / (High − Low)] × 100</strong>, measured over the lookback window. <strong>%D</strong> is simply a 3-period moving average of %K, smoothing it out. The "fast" stochastic uses the raw %K against that first %D; the "slow" stochastic smooths it again, trading a bit of sensitivity for fewer false signals. Most charting platforms default to the slow version for exactly that reason.</p>
+        <p>The core formula is %K = [(Close − Lowest Low) / (Highest High − Lowest Low)] × 100, where the lowest low and highest high are taken across the whole lookback window, not just today. <strong>%D</strong> is simply a 3-period moving average of %K, smoothing it out. The "fast" stochastic uses the raw %K against that first %D; the "slow" stochastic smooths it again, trading a bit of sensitivity for fewer false signals. Defaults differ between platforms, so check the settings: a %K smoothing value of 1 is the fast version, and 3 is the slow one.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Crossovers and Extremes</div>
-          <div class="tip-txt">Traditional overbought/oversold levels for stochastic are 80 and 20 — tighter than RSI's 70/30. A crossover signal happens when the fast line crosses the slow line, but taking every crossover at face value in a choppy market is a fast way to get whipsawed. Stochastic tends to work best in a trading-range market and needs extra confirmation in a trending one.</div>
+          <div class="tip-txt">Traditional overbought/oversold levels for stochastic are 80 and 20 — further out than RSI's 70/30, because stochastic swings to extremes more easily. A crossover signal happens when the fast line crosses the slow line, but taking every crossover at face value in a choppy market is a fast way to get whipsawed. Stochastic tends to work best in a trading-range market and needs extra confirmation in a trending one.</div>
         </div>
         <h3>Stochastic vs. RSI — Quick Comparison</h3>
         <table class="cat-table">
@@ -696,7 +696,7 @@
             <tr><td>Sensitivity</td><td class="cat-note">Smoother, slower to react</td><td class="cat-note">Faster, more reactive to recent closes</td></tr>
           </tbody>
         </table>
-        <p>Both are overbought/oversold oscillators, which is exactly why using them together doesn't add much — they tend to agree with each other most of the time. Where stochastic earns its place on a chart is when it's paired with a <em>different type</em> of signal, like a momentum tool such as MACD. When two genuinely different signal types agree, that agreement means more than two similar oscillators nodding along together.</p>
+        <p>Both are overbought/oversold oscillators, which is exactly why using them together doesn't add much — they tend to agree with each other most of the time. Where stochastic earns its place on a chart is when it's paired with a different type of signal, such as a trend tool (a moving average) or a volume tool (OBV). When two genuinely different signal types agree, that agreement means more than two similar oscillators nodding along together.</p>
         <div class="warn">
           <div class="warn-lbl">⚠️ Don't Trade Every Crossover</div>
           <div class="warn-txt">Stochastic is one of the more erratic oscillators precisely because it's so sensitive to the latest close. Following every %K/%D crossover without confirming against price action or another indicator type is a reliable way to rack up false signals and small losses.</div>
@@ -737,7 +737,7 @@
       </div>
       <div class="mod-body">
         <p>Bollinger Bands, named after John Bollinger, wrap a price chart in a channel that expands and contracts with volatility instead of staying a fixed width. To build them, start with a 20-day simple moving average (SMA) of price. The upper band is plotted two standard deviations above that average; the lower band is two standard deviations below it. Because standard deviation rises when price swings widen and falls when things calm down, the bands automatically breathe with the market — tightening during quiet stretches and flaring out during volatile ones.</p>
-        <p>In theory, roughly 95% of price action should fall inside two standard deviations. In practice, real price movement doesn't perfectly follow that statistical assumption, but the bands still do a solid job of framing a security's normal trading range given its current volatility. Watching price oscillate between the bands — and occasionally push outside them — is one of the more visually intuitive tools in technical analysis.</p>
+        <p>If prices followed a perfect bell curve, about 95% of them would fall inside two standard deviations. They don't. With the standard 20-day settings, the usual finding is closer to 88% to 89%, so closes outside the bands are more common than the textbook suggests. The bands still do a solid job of framing a security's normal trading range given its current volatility. Watching price oscillate between the bands — and occasionally push outside them — is one of the more visually intuitive tools in technical analysis.</p>
         <div class="tip">
           <div class="tip-lbl">💡 The Squeeze</div>
           <div class="tip-txt">When the bands pull in tight, that's a volatility squeeze — the market has gone quiet, and quiet periods are frequently followed by a sharp expansion in one direction or the other. Traders watch for a squeeze as a heads-up that a bigger move may be coming, even though the squeeze itself doesn't say which direction.</div>
@@ -929,7 +929,7 @@
         <p>Every indicator in this stage exists to help you make a decision — but none of them protect your capital if you don't have a risk plan. Losses are inevitable in trading; the professionals who last are the ones who keep losses small and controlled, not the ones who never lose. That starts with a stop-loss strategy decided <em>before</em> you enter, not improvised after the trade turns against you. A common rule of thumb is to risk no more than about 2% of your total capital on any single trade — that 2% being the dollar difference between your entry price and your stop price, not your entire position.</p>
         <p>Once you know your dollar risk limit, position sizing is just arithmetic: <strong>position size = the amount you're willing to risk ÷ the per-share risk (entry price minus stop price)</strong>. This is what actually determines how many shares you buy — not how much cash you happen to have sitting in the account, and not how "confident" you feel about the trade.</p>
         <h3>A Worked Example</h3>
-        <p>Say you're willing to risk $500 on a trade. You plan to buy a stock at $50 and place your protective stop at $45. That's a $5 per-share risk. Divide your $500 risk limit by that $5 per-share risk, and you get 100 shares — that's your full position size for this trade, regardless of how much money you have left in the account. If the stop is hit, you lose close to $500, not your entire account, because the position was liquidated at a predetermined level.</p>
+        <p>Say you're willing to risk $500 on a trade. You plan to buy a stock at $50 and place your protective stop at $45. That's a $5 per-share risk. Divide your $500 risk limit by that $5 per-share risk, and you get 100 shares — that's the most you'd buy for this trade, assuming you have the $5,000 to pay for it. If the stop is hit and fills near $45, you lose about $500, not your entire account. <strong>A stop is not a guaranteed price.</strong> A standard stop order becomes a market order once it triggers, so if the stock opens at $40 on bad news, you sell near $40 and lose about $1,000.</p>
         <table class="cat-table">
           <thead><tr><th>Account Size</th><th>Risk % Per Trade</th><th>Max $ Risk</th><th>Entry / Stop</th><th>Per-Share Risk</th><th>Shares to Buy</th></tr></thead>
           <tbody>
@@ -940,7 +940,7 @@
         </table>
         <div class="tip">
           <div class="tip-lbl">💡 Think in Risk/Reward, Not Just Win Rate</div>
-          <div class="tip-txt">A risk/reward ratio compares what you stand to lose against what you stand to gain if the trade works. A 1:2 risk/reward means you're risking $1 to potentially make $2 — which means you can be right less than half the time and still come out ahead over a large number of trades. Before entering, know both your stop (risk) and your target (reward), and check that the ratio actually makes the trade worth taking.</div>
+          <div class="tip-txt">A risk/reward ratio compares what you stand to lose against what you stand to gain if the trade works. A 1:2 risk/reward means you're risking $1 to potentially make $2 — which means you break even if you're right one time in three (before trading costs) and come out ahead above that. Before entering, know both your stop (risk) and your target (reward), and check that the ratio actually makes the trade worth taking.</div>
         </div>
         <div class="warn">
           <div class="warn-lbl">⚠️ Common Beginner Mistakes</div>
@@ -948,7 +948,7 @@
         </div>
         <div class="example">
           <div class="example-lbl">📊 Worked Example</div>
-          <div class="example-txt">Buy at $50, stop at $45 — a $5-per-share risk. Risking $500 total on the trade means $500 ÷ $5 = 100 shares, full stop, regardless of how much cash sits in the account. With a target that makes the reward twice the risk, the trade only needs to work less than half the time to be profitable over a large enough sample, which is exactly why the stop-and-target distance matters more than any single feeling about the setup.</div>
+          <div class="example-txt">Buy at $50, stop at $45 — a $5-per-share risk. Risking $500 total on the trade means $500 ÷ $5 = 100 shares at most, even if you have cash for more. With a target that makes the reward twice the risk, trades like this one need to work more than about a third of the time to be profitable over a large enough sample, before costs, which is exactly why the stop-and-target distance matters more than any single feeling about the setup.</div>
           <svg class="example-chart" viewBox="0 0 640 215" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="640" height="215" fill="#0a0e13"/><line x1="40" y1="20.0" x2="600" y2="20.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="70.0" x2="600" y2="70.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="120.0" x2="600" y2="120.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="40" y1="170.0" x2="600" y2="170.0" stroke="rgba(255,255,255,.06)" stroke-width="1"/><rect x="40" y="95.0" width="560" height="46.9" fill="#ef4444" opacity=".12"/><rect x="40" y="20.0" width="560" height="75.0" fill="#22c55e" opacity=".12"/><line x1="40" y1="95.0" x2="600" y2="95.0" stroke="#38bdf8" stroke-width="2"/><text x="44" y="89.0" fill="#38bdf8" font-size="12" font-family="monospace">Entry $50</text><line x1="40" y1="141.9" x2="600" y2="141.9" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,4"/><text x="44" y="157.9" fill="#ef4444" font-size="12" font-family="monospace">Stop $45 (risk $5/share)</text><text x="596" y="118.4" fill="#ef4444" font-size="12" text-anchor="end" font-family="monospace">Risk</text><text x="596" y="57.5" fill="#22c55e" font-size="12" text-anchor="end" font-family="monospace">Reward (1:2)</text><text x="40" y="200" fill="rgba(255,255,255,.32)" font-size="12" font-family="var(--f-body,sans-serif)">$500 risk ÷ $5 per-share risk = 100 shares — the stop defines the size, not how confident you feel</text></svg>
         </div>
         <div class="actions">
@@ -1072,10 +1072,10 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1326"></script>
+<script src="../app.js?v=20261224-1347"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="../supabase-config.js?v=20261224-1326"></script>
-<script src="../auth.js?v=20261224-1326"></script>
+<script src="../supabase-config.js?v=20261224-1347"></script>
+<script src="../auth.js?v=20261224-1347"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1087,8 +1087,8 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1326"></script>
-<script src="../rewards.js?v=20261224-1326"></script>
+<script src="../course-shell.js?v=20261224-1347"></script>
+<script src="../rewards.js?v=20261224-1347"></script>
 <script>
 
 // ─── NEXT MODULE / NEXT STAGE BUTTON (auto-injected) ───

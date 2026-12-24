@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1326">
+<link rel="stylesheet" href="../styles.css?v=20261224-1347">
 <style>
 /* ─── ECON COURSE — COPPER THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -611,7 +611,7 @@ Reported as a percentage, almost always year-over-year.</div>
           <thead><tr><th>Category</th><th class="num">Rough weight</th><th>Notes</th></tr></thead>
           <tbody><tr><td>Shelter</td><td class="num">~35.6% (Dec 2025)</td><td>Rent and owners' equivalent rent; lags market rents substantially</td></tr><tr><td>Food</td><td class="num">~13%</td><td>Split between food at home and food away from home</td></tr><tr><td>Transportation</td><td class="num">~16%</td><td>Vehicles, fuel, insurance, maintenance</td></tr><tr><td>Medical care</td><td class="num">~8%</td><td>Measured differently from PCE — a key source of divergence</td></tr><tr><td>Energy</td><td class="num">~7%</td><td>Volatile; stripped out of core</td></tr><tr><td>Apparel, recreation, education, other</td><td class="num">Remainder</td><td>Individually small weights</td></tr></tbody>
         </table>
-        <div class="fin-note">Weights are updated periodically and differ by country. Always pull current weights from the BLS relative-importance tables rather than relying on any figure quoted here.</div>
+        <div class="fin-note">The rows overlap: motor fuel is counted in both transportation and energy, and household electricity and gas are part of the housing group as well as energy, so they do not add up to 100%. Weights are updated periodically and differ by country. Always pull current weights from the BLS relative-importance tables rather than relying on any figure quoted here.</div>
         <h3>The Substitution Problem</h3>
         <p>A fixed basket has a known bias: when beef gets expensive, real households buy chicken. A rigidly fixed basket keeps pricing the beef and therefore overstates the cost-of-living increase. Statistical agencies correct for this with techniques that allow substitution within categories, and this is one of the technical adjustments that generates public suspicion — the correction is real, defensible, and also genuinely reduces the measured inflation rate relative to a naive fixed basket.</p>
         <div class="tip">
@@ -648,7 +648,7 @@ Reported as a percentage, almost always year-over-year.</div>
       </div>
       <div class="mod-body">
         <p>The United States publishes two major inflation measures, and they routinely differ by several tenths of a percentage point — occasionally by more. <strong>CPI is published by the Bureau of Labor Statistics. PCE — the Personal Consumption Expenditures price index — is published by the Bureau of Economic Analysis</strong> as part of the personal income and outlays report.</p>
-        <p>Here is the fact that matters most and that most retail traders do not know: <strong>the Federal Reserve's inflation target is stated in terms of PCE, not CPI.</strong> CPI gets the headlines because it lands earlier in the month and is used to index Social Security — specifically CPI-W, the urban wage earner index, not the CPI-U everyone quotes — and inflation-protected bonds. But if you are trying to anticipate what the Fed will do, PCE — and specifically core PCE — is the series that governs.</p>
+        <p>Here is the fact that matters most and that most retail traders do not know: <strong>the Federal Reserve's inflation target is stated in terms of PCE, not CPI.</strong> CPI gets the headlines because it lands earlier in the month and is used to index Social Security — specifically CPI-W, the urban wage earner index, not the CPI-U everyone quotes — and inflation-protected bonds (TIPS), which do use CPI-U. But if you are trying to anticipate what the Fed will do, PCE — and specifically core PCE — is the series that governs.</p>
         <h3>Three Reasons They Diverge</h3>
         <p><strong>Scope.</strong> CPI covers what urban consumers pay out of pocket. PCE covers all consumption expenditure on households' behalf — which importantly includes medical care paid for by employers and government programs. Healthcare therefore has a much larger weight in PCE than in CPI, and it is measured using different price sources.</p>
         <p><strong>Weights.</strong> CPI weights are updated once a year — annually since January 2023, every two years before that — and held constant in between. PCE weights update continuously with actual spending data, which means PCE automatically reflects consumers substituting away from things that got expensive. This is one of the main sources of the persistent gap, and it generally makes PCE run slightly below CPI.</p>
@@ -843,15 +843,15 @@ The approximation is fine at low rates and drifts at high ones.</div>
         <p>A savings account paying 4% while inflation runs at 6% is losing you 2% of purchasing power a year, no matter how positive the statement looks. A bond yielding 2% when inflation is 1% is doing better in real terms than one yielding 5% when inflation is 6%. Nominal comparisons across different inflation environments are meaningless.</p>
         <h3>The Real Interest Rate Is What Drives Markets</h3>
         <p>Applied to interest rates rather than returns, the same arithmetic produces the <strong>real interest rate</strong>, and this — not the nominal policy rate — is what actually determines whether monetary policy is tight or loose. A 5% policy rate with 7% inflation is a <em>negative</em> real rate of −2%: borrowing is effectively free, and policy is stimulative despite the high headline number. A 2% policy rate with 0% inflation is a positive real rate and is genuinely restrictive.</p>
-        <p>This resolves a question that confuses a lot of people watching rate cycles: how can the central bank have raised rates a great deal and still describe policy as not yet restrictive? Because until the nominal rate exceeds inflation, the real rate is still negative.</p>
+        <p>This resolves a question that confuses a lot of people watching rate cycles: how can the central bank have raised rates a great deal and still describe policy as not yet restrictive? Because until the nominal rate exceeds inflation, the real rate is still negative. Even a positive real rate is only restrictive once it is above the <strong>neutral rate</strong>, the level that neither speeds up nor slows down the economy. Nobody can observe that number directly; it is often estimated at around 1% after inflation.</p>
         <table class="fin-table">
           <caption>The same nominal rate in three inflation regimes</caption>
           <thead><tr><th>Nominal rate</th><th class="num">Inflation</th><th class="num">Real rate</th><th>Policy stance</th></tr></thead>
-          <tbody><tr><td>5.0%</td><td class="num">7.0%</td><td class="num">−2.0%</td><td>Stimulative despite a high headline rate</td></tr><tr><td>5.0%</td><td class="num">3.0%</td><td class="num">+2.0%</td><td>Restrictive</td></tr><tr><td>2.0%</td><td class="num">0.0%</td><td class="num">+2.0%</td><td>Restrictive — identical to the row above</td></tr><tr><td>0.0%</td><td class="num">2.0%</td><td class="num">−2.0%</td><td>Stimulative</td></tr><tr><td>0.0%</td><td class="num">−1.0%</td><td class="num">+1.0%</td><td>Restrictive at a zero rate — the deflation trap</td></tr></tbody>
+          <tbody><tr><td>5.0%</td><td class="num">7.0%</td><td class="num">−2.0%</td><td>Stimulative despite a high headline rate</td></tr><tr><td>5.0%</td><td class="num">3.0%</td><td class="num">+2.0%</td><td>Restrictive</td></tr><tr><td>2.0%</td><td class="num">0.0%</td><td class="num">+2.0%</td><td>Restrictive — identical to the row above</td></tr><tr><td>0.0%</td><td class="num">2.0%</td><td class="num">−2.0%</td><td>Stimulative</td></tr><tr><td>0.0%</td><td class="num">−1.0%</td><td class="num">+1.0%</td><td>Not stimulative, even at a zero rate — the deflation trap</td></tr></tbody>
         </table>
         <div class="fin-note">Illustrative. Note that rows 2 and 3 have identical real rates and identical policy stances despite nominal rates differing by 3 percentage points.</div>
         <h3>Why Deflation Is Worse Than It Sounds</h3>
-        <p>The last row of that table is the reason deflation frightens central banks. Nominal interest rates cannot fall far below zero — people would hold cash instead. So when inflation goes negative, the real interest rate is <em>forced</em> upward even with the policy rate at zero, and policy becomes restrictive precisely when the economy needs the opposite. Add the behavioral effect — if prices will be lower next month, why buy today? — and demand falls further, deepening the deflation. Stage 3 covers the tools invented specifically to escape this trap.</p>
+        <p>The last row of that table is the reason deflation frightens central banks. Nominal interest rates cannot fall far below zero — people would hold cash instead. So when inflation goes negative, the real interest rate is <em>forced</em> upward even with the policy rate at zero, and policy stops helping precisely when the economy needs it most. Add the behavioral effect — if prices will be lower next month, why buy today? — and demand falls further, deepening the deflation. Stage 3 covers the tools invented specifically to escape this trap.</p>
         <div class="tip">
           <div class="tip-lbl">💡 Convert Everything to Real Before You Compare Anything</div>
           <div class="tip-txt">Historical comparisons of interest rates, returns, wages, house prices, or GDP across decades are close to meaningless in nominal terms. Do the conversion first, every time. FRED will do it for you — most major series are available in both nominal and inflation-adjusted form, and the real version is usually the one you want.</div>
@@ -1023,7 +1023,7 @@ The approximation is fine at low rates and drifts at high ones.</div>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1326"></script>
+<script src="../app.js?v=20261224-1347"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1034,7 +1034,7 @@ The approximation is fine at low rates and drifts at high ones.</div>
       }
   };
 </script>
-<script src="../course-shell.js?v=20261224-1326"></script>
-<script src="../rewards.js?v=20261224-1326"></script>
+<script src="../course-shell.js?v=20261224-1347"></script>
+<script src="../rewards.js?v=20261224-1347"></script>
 </body>
 </html>
