@@ -110,7 +110,7 @@ a:focus-visible,.hl-links a:focus-visible{outline:2px solid var(--gold-bright);o
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-  <link rel="stylesheet" href="styles.css?v=20261224-1811">
+  <link rel="stylesheet" href="styles.css?v=20261224-1837">
 </head>
 <body>
 <!-- ================= HUSTLIN' LIBRARY — liftable block starts here =================
@@ -387,7 +387,10 @@ a:focus-visible,.hl-links a:focus-visible{outline:2px solid var(--gold-bright);o
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -450,6 +453,17 @@ a:focus-visible,.hl-links a:focus-visible{outline:2px solid var(--gold-bright);o
       fc.showRevocationMessage();
     }
   });
+})();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
 })();
 </script>
 </footer>

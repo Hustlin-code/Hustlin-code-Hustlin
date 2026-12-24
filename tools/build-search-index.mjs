@@ -35,11 +35,11 @@ function kind(f) {
   if (f.startsWith('economics')) return 'Economics';
   if (f.startsWith('fundamental-analysis')) return 'Fundamental Analysis';
   if (f.startsWith('trading-psychology')) return 'Trading Psychology';
-  if (/^(need-help-today|letters-and-scripts|handouts)/.test(f)) return 'Get help';
+  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit)/.test(f)) return 'Get help';
   return 'Page';
 }
 /* Small nudge so a direct tool outranks a passing mention. */
-const boost = (f, mod) => (/^(need-help-today|letters-and-scripts)/.test(f) ? 4 : f.startsWith('blog/') ? 3 : /-calculator/.test(f) ? 2 : /^stage-|starting-|after-|recovering|death|disability|retirement-withdrawal\.html/.test(f) ? 2 : f.startsWith('learn-the-lingo/') ? 1 : mod ? 0 : 1);
+const boost = (f, mod) => (/^(need-help-today|letters-and-scripts|deadline-finder)/.test(f) ? 4 : f.startsWith('blog/') ? 3 : /-calculator/.test(f) ? 2 : /^stage-|starting-|after-|recovering|death|disability|retirement-withdrawal\.html/.test(f) ? 2 : f.startsWith('learn-the-lingo/') ? 1 : mod ? 0 : 1);
 
 const files = [...readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/hustlin\.org\/([^<]*)<\/loc>/g)]
   .map((m) => m[1]).filter((f) => f && f.endsWith('.html') && !SKIP.has(f));

@@ -28,7 +28,7 @@
       "url": "https://hustlin.org/blog/save-money-on-ssi.html",
       "image": "https://hustlin.org/assets/social-preview.png",
       "datePublished": "2026-07-27",
-      "dateModified": "2026-07-27",
+      "dateModified": "2026-12-24",
       "inLanguage": "en-US",
       "isAccessibleForFree": true,
       "wordCount": 1500,
@@ -77,8 +77,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1811">
-<link rel="stylesheet" href="post.css?v=20261224-1811">
+<link rel="stylesheet" href="../styles.css?v=20261224-1837">
+<link rel="stylesheet" href="post.css?v=20261224-1837">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <!-- POST-HEAD:END -->
@@ -472,7 +472,7 @@
 <section class="sec" style="padding-top:44px">
 <div class="pw">
 
-  <div class="pmeta">Published July 27, 2026 &middot; 7 min read &middot; Disability Finance &middot; Figures verified against SSA &amp; IRS, July 2026</div>
+  <div class="pmeta">Published July 27, 2026 &middot; 7 min read &middot; Disability Finance &middot; Updated December 24, 2026 with 2027 figures</div>
 
   <p>
     If you're on <a class="lingo-x" href="../learn-the-lingo/ssi.html">SSI</a>, you've probably been told some version of this: don't save money, or
@@ -545,11 +545,11 @@
     <em>any</em> participating state's plan, not just the state you live in.
   </p>
 
-  <h3>2026 contribution limits</h3>
+  <h3>2026 and 2027 contribution limits</h3>
   <table class="ptab">
-    <tr><th>Rule</th><th>2026 amount</th></tr>
-    <tr><td>Standard annual contribution limit</td><td><strong>$20,000</strong></td></tr>
-    <tr><td>ABLE to Work bonus (if employed, no workplace retirement plan)</td><td>up to <strong>$15,650</strong> additional</td></tr>
+    <tr><th>Rule</th><th>Amount</th></tr>
+    <tr><td>Standard annual contribution limit</td><td><strong>$20,000</strong> in 2026 and in 2027</td></tr>
+    <tr><td>ABLE to Work bonus (if employed, no workplace retirement plan)</td><td>up to <strong>$15,650</strong> more in 2026, <strong>$15,960</strong> in 2027 (48 states; Alaska and Hawaii are higher)</td></tr>
     <tr><td>Excluded from SSI resource counting</td><td>first <strong>$100,000</strong></td></tr>
     <tr><td>Above $100,000</td><td>SSI cash <em>suspended</em>, not terminated — resumes when balance drops</td></tr>
     <tr><td>Total lifetime cap</td><td>$235,000–$597,000 depending on state plan</td></tr>
@@ -688,7 +688,7 @@
       b.dataset.shareSub  = "Free to read, no account. Send it to one person.";
     })();
   </script>
-  <script src="../stage-outro.js?v=20261224-1811" defer></script>
+  <script src="../stage-outro.js?v=20261224-1837" defer></script>
   <!-- SHARE:END -->
   <div id="hfyShareMount"></div>
 
@@ -725,7 +725,10 @@
         <a href="../index.html">Home</a>
         <a href="../need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="../letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="../my-plan.html">My Plan</a>
+        <a href="../deadline-finder.html">Deadline Finder</a>
         <a href="../handouts.html">Printable Handouts</a>
+        <a href="../program-kit.html">Program Kit</a>
         <a href="../search.html">Search</a>
         <a href="../blog.html">Blog</a>
         <a href="../about.html">About</a>
@@ -789,10 +792,21 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = '../feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1811"></script>
+<script src="../app.js?v=20261224-1837"></script>
 </body>
 </html>

@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1811">
-<link rel="stylesheet" href="help.css?v=20261224-1811">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
+<link rel="stylesheet" href="help.css?v=20261224-1837">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -456,7 +456,7 @@
 <div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="debt-collectors">Print this page</button><a class="nh-btn nh-alt" href="assets/handouts/debt-collectors.pdf">Download PDF</a></div>
 <section class="nh-card">
   <h2>Want these for your program?</h2>
-  <p>We can add your local phone numbers or make a page on another topic, free. Tell us what your people ask about most on the <a href="work-with-us.html">Work With Us</a> page. For the full version of every topic, start at <a href="need-help-today.html">Need Help Today</a>.</p>
+  <p>The <a href="program-kit.html">free program kit</a> adds a four-week class and a poster. We can add your local phone numbers or make a page on another topic, free. Tell us what your people ask about most on the <a href="work-with-us.html">Work With Us</a> page. For the full version of every topic, start at <a href="need-help-today.html">Need Help Today</a>.</p>
 </section>
 
 </div>
@@ -494,7 +494,10 @@
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -558,12 +561,23 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261224-1811"></script>
-<script src="app.js?v=20261224-1811"></script>
+<script src="help.js?v=20261224-1837"></script>
+<script src="app.js?v=20261224-1837"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

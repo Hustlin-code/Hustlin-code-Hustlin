@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Money Class Kit for Reentry &amp; Community Programs | Hustlin'</title>
+<meta name="description" content="A free four-week money class for reentry programs, shelters, libraries and churches: leader pages, one-page handouts and a poster with a QR code.">
+<link rel="canonical" href="https://hustlin.org/program-kit.html">
+<meta property="og:title" content="Free Money Class Kit for Reentry &amp; Community Programs">
+<meta property="og:description" content="A free four-week money class for reentry programs, shelters, libraries and churches: leader pages, one-page handouts and a poster with a QR code.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/program-kit.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Money Class Kit for Reentry &amp; Community Programs">
+<meta name="twitter:description" content="A free four-week money class for reentry programs, shelters, libraries and churches: leader pages, one-page handouts and a poster with a QR code.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
+<link rel="stylesheet" href="help.css?v=20261224-1837">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hustlin.org/program-kit.html",
+  "name": "Free Money Class Kit for Reentry & Community Programs",
+  "description": "A free four-week money class for reentry programs, shelters, libraries and churches: leader pages, one-page handouts and a poster with a QR code.",
+  "inLanguage": "en-US",
+  "dateModified": "2026-12-24",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Sixty terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>13 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>7 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>5 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Program Kit</p>
+    <h1 class="hero-h1">Run a money class.<br><em>We did the prep.</em></h1>
+    <p class="nh-sub hero-sub">A four-week class, a poster and six handouts. Free for reentry programs, shelters, libraries, churches and case managers. No sign-up and no permission needed.</p>
+  </div>
+</section>
+
+<main class="nh-body">
+<div class="nh-in-wrap">
+
+<ul class="nh-tiles"><li><a class="nh-tile" href="#poster">Poster with a QR code</a></li><li><a class="nh-tile" href="#week-1">Week 1: This month</a></li><li><a class="nh-tile" href="#week-2">Week 2: Banking</a></li><li><a class="nh-tile" href="#week-3">Week 3: Debt and credit</a></li><li><a class="nh-tile" href="#week-4">Week 4: Budget</a></li><li><a class="nh-tile" href="handouts.html">Six handouts</a></li></ul>
+<section class="nh-card">
+  <h2>How to use it</h2>
+  <ul>
+    <li><strong>One hour, once a week, four weeks.</strong> Each leader page has the goal, what to bring, a timed plan and something to do together.</li>
+    <li><strong>You do not need to be a money expert.</strong> If a question comes up that you cannot answer, look it up together on <a href="search.html">Search</a>.</li>
+    <li><strong>Only have one hour?</strong> Run Week 1.</li>
+    <li><strong>No class?</strong> Hang the poster and leave a stack of handouts by the door.</li>
+    <li><strong>Keep it to education.</strong> Do not tell people what to do with their own money, and do not hold their documents.</li>
+  </ul>
+  <div class="nh-row" style="margin:0"><button class="nh-btn" type="button" data-print="">Print the whole kit</button><a class="nh-btn nh-alt" href="assets/handouts/program-kit.pdf">Download the kit (PDF)</a><a class="nh-btn nh-alt" href="handouts.html">Get the handouts</a></div>
+</section>
+<section class="hs pk-poster" id="poster">
+  <p class="hs-brand">HUSTLIN&rsquo;</p>
+  <h2>Behind on a bill?<br>Out of work?<br>Starting over?</h2>
+  <p class="pk-line">Free money help in plain words.<br>Who to call, what to say, what to do first.</p>
+  <div class="pk-qr"><svg role="img" aria-label="QR code for hustlin.org/need-help-today.html" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m7 0h1m2 0h2m3 0h7m-29 1h1m5 0h1m1 0h5m7 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m3 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m2 0h1m3 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m7 0h1m1 0h1m5 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h2m2 0h1m5 0h3m-21 1h1m5 0h1m1 0h7m1 0h4m1 0h2m2 0h3m-28 1h3m1 0h1m3 0h2m3 0h3m1 0h3m3 0h2m1 0h2m-25 1h2m1 0h1m1 0h1m3 0h1m1 0h3m3 0h1m1 0h1m1 0h1m-20 1h1m1 0h1m1 0h2m1 0h1m1 0h1m4 0h2m2 0h3m-24 1h2m2 0h2m4 0h1m2 0h2m3 0h1m1 0h1m5 0h1m-29 1h1m3 0h2m2 0h1m1 0h1m1 0h2m1 0h5m2 0h3m2 0h2m-28 1h1m2 0h3m2 0h4m1 0h2m2 0h1m1 0h4m1 0h2m-27 1h1m3 0h1m2 0h3m4 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m-27 1h1m1 0h4m1 0h4m2 0h1m1 0h1m5 0h1m1 0h2m-27 1h1m1 0h4m1 0h1m1 0h1m5 0h2m1 0h3m1 0h3m1 0h3m-29 1h4m2 0h1m6 0h3m1 0h1m1 0h2m3 0h2m2 0h1m-29 1h1m2 0h3m1 0h2m1 0h3m2 0h2m2 0h1m2 0h3m-25 1h1m1 0h1m3 0h5m1 0h1m4 0h1m2 0h5m1 0h3m-21 1h1m1 0h2m1 0h3m1 0h4m3 0h2m-26 1h7m3 0h1m2 0h3m3 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h3m3 0h1m-25 1h1m1 0h3m1 0h1m3 0h1m2 0h1m1 0h1m3 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m4 0h3m1 0h2m2 0h2m2 0h1m1 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m2 0h2m1 0h10m-28 1h1m5 0h1m6 0h2m3 0h1m2 0h1m2 0h3m1 0h1m-29 1h7m1 0h2m1 0h2m4 0h3m1 0h2m3 0h1"/></svg></div>
+  <p class="pk-line pk-url"><strong>hustlin.org</strong></p>
+  <p class="pk-line">No account. No cost. Need help right now? Call <strong>211</strong>.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="poster">Print the poster</button><a class="nh-btn nh-alt" href="assets/handouts/poster.pdf">Download PDF</a></div>
+<section class="hs pk-class" id="week-1">
+  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>Week 1: Getting through this month</h2></div><div class="hs-qr"><svg role="img" aria-label="QR code for hustlin.org/need-help-today.html" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m7 0h1m2 0h2m3 0h7m-29 1h1m5 0h1m1 0h5m7 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h1m3 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h3m2 0h1m3 0h3m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m7 0h1m1 0h1m5 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h2m2 0h1m5 0h3m-21 1h1m5 0h1m1 0h7m1 0h4m1 0h2m2 0h3m-28 1h3m1 0h1m3 0h2m3 0h3m1 0h3m3 0h2m1 0h2m-25 1h2m1 0h1m1 0h1m3 0h1m1 0h3m3 0h1m1 0h1m1 0h1m-20 1h1m1 0h1m1 0h2m1 0h1m1 0h1m4 0h2m2 0h3m-24 1h2m2 0h2m4 0h1m2 0h2m3 0h1m1 0h1m5 0h1m-29 1h1m3 0h2m2 0h1m1 0h1m1 0h2m1 0h5m2 0h3m2 0h2m-28 1h1m2 0h3m2 0h4m1 0h2m2 0h1m1 0h4m1 0h2m-27 1h1m3 0h1m2 0h3m4 0h1m3 0h2m1 0h2m1 0h1m1 0h1m1 0h1m-27 1h1m1 0h4m1 0h4m2 0h1m1 0h1m5 0h1m1 0h2m-27 1h1m1 0h4m1 0h1m1 0h1m5 0h2m1 0h3m1 0h3m1 0h3m-29 1h4m2 0h1m6 0h3m1 0h1m1 0h2m3 0h2m2 0h1m-29 1h1m2 0h3m1 0h2m1 0h3m2 0h2m2 0h1m2 0h3m-25 1h1m1 0h1m3 0h5m1 0h1m4 0h1m2 0h5m1 0h3m-21 1h1m1 0h2m1 0h3m1 0h4m3 0h2m-26 1h7m3 0h1m2 0h3m3 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h1m1 0h1m1 0h1m2 0h1m1 0h3m3 0h1m-25 1h1m1 0h3m1 0h1m3 0h1m2 0h1m1 0h1m3 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m4 0h3m1 0h2m2 0h2m2 0h1m1 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h1m2 0h2m1 0h10m-28 1h1m5 0h1m6 0h2m3 0h1m2 0h1m2 0h3m1 0h1m-29 1h7m1 0h2m1 0h2m4 0h3m1 0h2m3 0h1"/></svg>Scan for the full page</div></div>
+  <div class="hs-grid"><div><h3>Goal</h3><p>Everyone leaves knowing who to call and which bill to pay first.</p><h3>Bring</h3><ul><li>Handout: Free help, who to call</li><li>Blank paper and pens</li></ul><h3>The hour</h3><ol><li><strong>10 min.</strong> Hello and ground rules. Nobody has to share their own numbers.</li><li><strong>15 min.</strong> Go over the help numbers. Write in the local ones.</li><li><strong>20 min.</strong> The sorting game, at right.</li><li><strong>10 min.</strong> Each person writes one call to make this week.</li><li><strong>5 min.</strong> Questions.</li></ol></div><div><h3>The sorting game</h3><p>Write these on paper and have the group put them in order: rent, food, credit card, power bill, car insurance, child support, old medical bill, phone.</p><p><strong>Then compare:</strong> food and medicine, rent and utilities, the way to work, court-ordered payments, then cards and old medical bills.</p><h3>Say this</h3><p>&ldquo;A late credit card hurts your credit. A late rent payment can cost you your home. Pay for the roof first.&rdquo;</p><h3>If someone is in crisis</h3><p>Stop and help them call <strong>211</strong>. For thoughts of suicide, call or text <strong>988</strong>.</p></div></div>
+  <p class="hs-local"><strong>Notes for your group:</strong></p>
+  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is. General education, not legal or financial advice. Rules differ by state. Checked December 2026.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="week-1">Print this page</button></div>
+<section class="hs pk-class" id="week-2">
+  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>Week 2: A safe place for your money</h2></div><div class="hs-qr"><svg role="img" aria-label="QR code for hustlin.org/blog/second-chance-bank-accounts.html" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m4 0h3m2 0h6m1 0h1m2 0h7m-33 1h1m5 0h1m2 0h1m1 0h7m3 0h1m2 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h3m2 0h1m1 0h2m1 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m5 0h1m1 0h2m4 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h1m1 0h3m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h5m3 0h2m4 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h2m-23 1h1m1 0h5m4 0h1m1 0h3m1 0h1m4 0h3m1 0h5m-28 1h2m3 0h1m3 0h1m3 0h6m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h1m1 0h1m1 0h4m2 0h3m2 0h2m1 0h1m1 0h1m3 0h3m1 0h1m1 0h2m-28 1h1m2 0h1m2 0h2m2 0h1m3 0h5m2 0h1m2 0h5m-32 1h6m3 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h3m-30 1h3m5 0h1m3 0h1m1 0h4m1 0h2m2 0h2m1 0h2m3 0h2m-32 1h3m2 0h4m1 0h1m1 0h2m2 0h1m4 0h1m2 0h2m3 0h2m-31 1h1m3 0h1m1 0h2m2 0h1m1 0h1m2 0h1m3 0h2m1 0h4m2 0h2m-31 1h1m2 0h4m1 0h4m1 0h1m3 0h1m5 0h1m1 0h1m1 0h2m3 0h1m-33 1h1m1 0h1m5 0h2m2 0h1m3 0h1m1 0h2m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m-33 1h3m1 0h3m3 0h3m1 0h3m3 0h1m6 0h2m1 0h2m-32 1h1m1 0h1m4 0h2m5 0h3m1 0h7m1 0h6m-27 1h4m2 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h3m1 0h2m-33 1h2m1 0h3m1 0h4m1 0h4m2 0h3m2 0h1m2 0h1m3 0h1m1 0h1m-33 1h1m1 0h6m1 0h4m2 0h1m1 0h1m4 0h1m1 0h1m1 0h1m1 0h4m-32 1h1m1 0h2m3 0h5m1 0h1m1 0h1m3 0h3m1 0h1m3 0h1m1 0h3m-32 1h1m5 0h1m5 0h1m1 0h2m1 0h3m2 0h7m3 0h1m-25 1h1m1 0h1m1 0h2m2 0h5m2 0h2m3 0h1m1 0h1m1 0h1m-33 1h7m3 0h1m2 0h1m1 0h2m5 0h3m1 0h1m1 0h1m1 0h1m-31 1h1m5 0h1m1 0h1m2 0h1m7 0h1m1 0h4m3 0h3m-31 1h1m1 0h3m1 0h1m1 0h3m1 0h4m1 0h1m4 0h1m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h2m5 0h1m1 0h4m1 0h4m2 0h2m1 0h2m-33 1h1m1 0h3m1 0h1m1 0h5m2 0h1m1 0h1m2 0h1m1 0h6m-28 1h1m5 0h1m2 0h3m1 0h4m3 0h3m5 0h3m-31 1h7m1 0h5m3 0h2m2 0h1m1 0h4m1 0h1m3 0h1"/></svg>Scan for the full page</div></div>
+  <div class="hs-grid"><div><h3>Goal</h3><p>Everyone knows what check cashing costs and how to get an account, even after a bad one.</p><h3>Bring</h3><ul><li>Handout: Turned down for a bank account?</li><li>The name of one local credit union that offers second-chance checking</li></ul><h3>The hour</h3><ol><li><strong>5 min.</strong> Who made last week&rsquo;s call? What happened?</li><li><strong>15 min.</strong> Do the check-cashing math together.</li><li><strong>15 min.</strong> Why banks say no, and the free ChexSystems report.</li><li><strong>15 min.</strong> Three ways to open an account now.</li><li><strong>10 min.</strong> Each person picks one and writes the first step.</li></ol></div><div><h3>The math</h3><p>One $500 check a week, cashed at a 3% fee:</p><p>$500 &times; 3% = $15 a week<br>$15 &times; 52 weeks = <strong>$780 a year</strong></p><p>An account that costs $5 a month is $60 a year.</p><h3>Ask the group</h3><ul><li>What else could $720 pay for?</li><li>What would make you trust a bank again?</li></ul><h3>Say this</h3><p>&ldquo;Banks check old bank accounts, not criminal records, when you open a basic account. If they say no, you can ask why.&rdquo;</p></div></div>
+  <p class="hs-local"><strong>Notes for your group:</strong></p>
+  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is. General education, not legal or financial advice. Rules differ by state. Checked December 2026.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="week-2">Print this page</button></div>
+<section class="hs pk-class" id="week-3">
+  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>Week 3: Debt and credit</h2></div><div class="hs-qr"><svg role="img" aria-label="QR code for hustlin.org/letters-and-scripts.html" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m2 0h1m1 0h1m6 0h4m1 0h1m2 0h7m-33 1h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m2 0h1m2 0h1m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h8m3 0h2m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h1m1 0h2m1 0h2m1 0h2m2 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h9m2 0h3m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h2m2 0h3m2 0h2m2 0h1m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-22 1h1m2 0h1m2 0h2m3 0h2m-23 1h3m1 0h2m2 0h1m2 0h1m2 0h4m2 0h1m1 0h1m6 0h2m-30 1h1m2 0h1m1 0h1m1 0h1m1 0h4m1 0h2m1 0h3m1 0h1m2 0h2m1 0h4m-31 1h1m3 0h1m3 0h1m1 0h3m1 0h1m1 0h1m3 0h2m1 0h5m1 0h2m-33 1h2m1 0h3m2 0h1m1 0h1m4 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-27 1h1m1 0h9m1 0h2m2 0h1m2 0h1m1 0h1m2 0h3m1 0h1m-31 1h2m1 0h2m7 0h2m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m-32 1h2m1 0h2m1 0h4m1 0h5m2 0h4m4 0h1m3 0h1m-31 1h1m2 0h3m1 0h1m1 0h2m3 0h1m1 0h1m3 0h2m1 0h4m1 0h3m-30 1h1m3 0h2m1 0h2m1 0h1m1 0h4m2 0h3m1 0h4m1 0h1m1 0h1m-30 1h2m1 0h2m1 0h1m2 0h1m3 0h1m2 0h2m3 0h5m1 0h2m1 0h2m-31 1h1m1 0h1m1 0h4m3 0h5m2 0h1m4 0h4m1 0h2m-32 1h4m1 0h1m1 0h3m5 0h2m2 0h1m2 0h1m2 0h2m1 0h1m3 0h1m-32 1h1m2 0h3m1 0h2m1 0h2m3 0h1m1 0h2m1 0h2m1 0h1m4 0h2m-31 1h1m1 0h1m1 0h2m1 0h2m2 0h2m2 0h3m1 0h2m2 0h1m1 0h2m3 0h1m1 0h1m-31 1h3m1 0h4m1 0h4m1 0h3m1 0h5m2 0h1m2 0h3m-32 1h1m6 0h1m2 0h3m1 0h2m2 0h2m1 0h2m1 0h1m2 0h1m2 0h1m-32 1h1m1 0h1m3 0h1m3 0h4m1 0h1m1 0h2m3 0h1m1 0h5m2 0h2m-25 1h2m1 0h1m1 0h5m1 0h1m1 0h1m2 0h1m3 0h2m1 0h1m-32 1h7m3 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h1m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h2m3 0h3m-31 1h1m1 0h3m1 0h1m2 0h2m1 0h1m3 0h3m2 0h8m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h4m5 0h4m3 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m3 0h6m1 0h2m-31 1h1m5 0h1m1 0h3m1 0h3m1 0h2m2 0h1m1 0h3m1 0h3m3 0h1m-33 1h7m2 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1"/></svg>Scan for the full page</div></div>
+  <div class="hs-grid"><div><h3>Goal</h3><p>Everyone can handle a collector&rsquo;s call and check their own credit for free.</p><h3>Bring</h3><ul><li>Handout: When a debt collector calls</li><li>Printed copies of the &ldquo;prove the debt&rdquo; letter from hustlin.org/letters-and-scripts</li></ul><h3>The hour</h3><ol><li><strong>5 min.</strong> Check in.</li><li><strong>20 min.</strong> Role play the call, at right. Switch sides.</li><li><strong>15 min.</strong> Fill in the letter together.</li><li><strong>15 min.</strong> How to get free credit reports at AnnualCreditReport.com and what to look for.</li><li><strong>5 min.</strong> One next step each.</li></ol></div><div><h3>Role play</h3><p><strong>Collector:</strong> &ldquo;You owe $840. I can take a payment right now and this goes away.&rdquo;</p><p><strong>You:</strong> &ldquo;What is your company and mailing address? Send me the details in writing. I am not agreeing that I owe this, and I am not paying today.&rdquo;</p><h3>Remember</h3><ul><li>Court papers are different. Always answer by the date on them.</li><li>You cannot be arrested for owing a card or medical bill.</li><li>Look for debts that are not yours and accounts listed twice.</li></ul><h3>Leader tip</h3><p>Do not collect or hold anyone&rsquo;s credit report or Social Security number.</p></div></div>
+  <p class="hs-local"><strong>Notes for your group:</strong></p>
+  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is. General education, not legal or financial advice. Rules differ by state. Checked December 2026.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="week-3">Print this page</button></div>
+<section class="hs pk-class" id="week-4">
+  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>Week 4: A budget and a cushion</h2></div><div class="hs-qr"><svg role="img" aria-label="QR code for hustlin.org/budget-calculator.html" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#000" d="M2 2.5h7m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h7m-29 1h1m5 0h1m1 0h2m3 0h2m1 0h3m3 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m1 0h2m3 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m1 0h1m1 0h5m1 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h2m3 0h1m1 0h4m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m2 0h2m1 0h1m1 0h5m-21 1h1m1 0h2m1 0h3m1 0h1m4 0h1m2 0h3m2 0h1m2 0h1m1 0h2m-29 1h2m3 0h1m6 0h2m2 0h1m1 0h7m3 0h1m-29 1h2m2 0h5m1 0h2m2 0h1m1 0h3m2 0h3m2 0h2m-28 1h1m2 0h1m1 0h1m1 0h2m1 0h4m2 0h1m1 0h1m1 0h1m1 0h2m4 0h1m-24 1h2m3 0h1m1 0h4m1 0h1m1 0h1m3 0h1m1 0h2m-27 1h1m1 0h1m1 0h2m3 0h1m1 0h2m2 0h6m1 0h1m3 0h3m-29 1h1m2 0h2m1 0h1m2 0h3m1 0h2m1 0h1m1 0h3m2 0h2m1 0h3m-28 1h1m2 0h2m2 0h1m2 0h1m3 0h2m1 0h3m3 0h1m2 0h1m-27 1h1m2 0h3m2 0h1m1 0h1m1 0h1m1 0h1m4 0h2m2 0h2m1 0h1m-26 1h1m5 0h2m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h3m-28 1h1m1 0h2m2 0h3m2 0h1m2 0h3m5 0h3m1 0h1m-20 1h1m2 0h3m3 0h5m1 0h1m3 0h1m-26 1h3m2 0h1m1 0h2m2 0h1m1 0h1m2 0h10m-19 1h1m1 0h2m1 0h1m2 0h1m1 0h3m3 0h5m-29 1h7m1 0h2m2 0h1m3 0h1m2 0h2m1 0h1m1 0h2m1 0h1m-28 1h1m5 0h1m1 0h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m3 0h2m-26 1h1m1 0h3m1 0h1m2 0h1m5 0h1m1 0h1m2 0h5m1 0h3m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h4m1 0h1m4 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m1 0h3m2 0h1m3 0h1m2 0h1m2 0h1m1 0h1m-29 1h1m5 0h1m3 0h1m1 0h5m3 0h1m1 0h1m1 0h2m1 0h1m-28 1h7m1 0h1m1 0h1m1 0h2m1 0h1m2 0h3m1 0h3m2 0h1"/></svg>Scan for the full page</div></div>
+  <div class="hs-grid"><div><h3>Goal</h3><p>Everyone leaves with a one-page budget and a small savings target.</p><h3>Bring</h3><ul><li>Phones or a computer, if you have them, for the free budget calculator</li><li>Paper for anyone who would rather write</li></ul><h3>The hour</h3><ol><li><strong>5 min.</strong> Check in.</li><li><strong>25 min.</strong> Build a budget. Use a made-up person if people would rather not use their own numbers.</li><li><strong>15 min.</strong> Pick a first savings goal and a day to move the money.</li><li><strong>10 min.</strong> Where to go next: Stage 1 of the free course.</li><li><strong>5 min.</strong> Thank everyone.</li></ol></div><div><h3>Practice budget</h3><p>Dana brings home <strong>$1,900</strong> a month.</p><ul><li>Rent $850</li><li>Food $320</li><li>Power and phone $190</li><li>Bus pass $70</li><li>Child support $250</li></ul><p>That adds up to $1,680. <strong>What is left? $220.</strong></p><p>Saving $25 a week is about $108 a month. Dana would reach $500 in <strong>20 weeks</strong> and still have about $112 a month for everything else.</p><h3>Ask the group</h3><ul><li>What is missing from Dana&rsquo;s list?</li><li>What happens the month the bus pass goes up?</li></ul><h3>Say this</h3><p>&ldquo;A budget is not a grade. If the number is negative, that is information, not failure.&rdquo;</p></div></div>
+  <p class="hs-local"><strong>Notes for your group:</strong></p>
+  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is. General education, not legal or financial advice. Rules differ by state. Checked December 2026.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="week-4">Print this page</button></div>
+<section class="nh-card nh-noprint">
+  <h2>Want your local numbers on it?</h2>
+  <p>Tell us your program and your city on the <a href="work-with-us.html">Work With Us</a> page and we will add them to the handouts, free. We would also like to hear what your group asked that we did not cover.</p>
+</section>
+
+</div>
+</main>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="work-with-us.html">Work With Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261224-1837"></script>
+<script src="app.js?v=20261224-1837"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

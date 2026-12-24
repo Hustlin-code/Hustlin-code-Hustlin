@@ -9,7 +9,7 @@
  *  Two injected pieces, both built here rather than pasted into eleven stage
  *  files (see course-shell.js for why that mattered last time):
  *
- *    1. A persistent SHARE BAR under the stage banner. Always visible, on every
+ *    1. A persistent SHARE BAR under the lesson (moved from above it 2026-12-24). Always visible, on every
  *       stage, because the ask is "tell a friend", not "tell a friend if you
  *       happen to finish".
  *
@@ -263,7 +263,11 @@
       qrBlock();
 
     if (mount) anchor.parentNode.replaceChild(bar, anchor);
-    else anchor.parentNode.insertBefore(bar, anchor);
+    /* After the lesson, not before it (2026-12-24). On a phone the bar pushed
+       Module 1 more than a screen down, and nobody shares what they have not
+       read. The end-of-stage panel is inserted right after .course-layout, so
+       it still lands above this bar. */
+    else anchor.parentNode.insertBefore(bar, anchor.nextSibling);
     wireShare(bar);
   }
 

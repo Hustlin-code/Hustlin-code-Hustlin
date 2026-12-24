@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1811">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -419,7 +419,7 @@
   <div class="policy-hero-inner">
     <div class="policy-eyebrow">Legal</div>
     <h1 class="policy-title">Privacy Policy</h1>
-    <div class="policy-meta">Hustlin' · hustlin.org · Last updated: 16 December 2026</div>
+    <div class="policy-meta">Hustlin' · hustlin.org · Last updated: 24 December 2026</div>
   </div>
 </section>
 
@@ -439,6 +439,8 @@
     <li><strong>Course progress on our servers</strong> — for account holders, completed modules and stages are also saved to our database so your progress follows you between devices.</li>
     <li><strong>No payment information</strong> — every course is free and nothing on the Site is for sale, so we do not collect card numbers, billing details or purchase information, and we do not use a payment processor.</li>
   </ul>
+  <p><strong>The "Was this helpful?" button.</strong> On pages that show it, your answer, the page you were on, the time, and any note you choose to write are saved to our database. We do not ask for your name or email, and we do not store your IP address with the answer. Please leave personal details out of the note.</p>
+  <p><strong>Letters, My Plan and the Deadline Finder.</strong> What you type or pick on these pages stays in your browser. It is not saved or sent.</p>
   <p><strong>Calculators are different.</strong> Every calculator on this Site runs entirely in your browser. The numbers you type into them are never sent anywhere. We do not see them, log them or save them. Close the tab and they are gone.</p>
 
   <h2>3. How We Use Your Information</h2>
@@ -473,9 +475,9 @@
   <p>We use the following third-party services that may collect data:</p>
   <ul>
     <li><strong>Google AdSense</strong> (advertising) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-    <li><strong>ConvertKit / Kit</strong> (email) — if you subscribe to our email list, your address is stored with ConvertKit. <a href="https://kit.com/privacy" target="_blank" rel="noopener">Kit Privacy Policy</a></li>
-    <li><strong>TradingView</strong> (embedded charts) — may load cookies for their embedded content. <a href="https://www.tradingview.com/privacy-policy/" target="_blank" rel="noopener">TradingView Privacy Policy</a></li>
-    <li><strong>YouTube</strong> (embedded videos) — Google's privacy policy applies to embedded YouTube videos. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    <li><strong>Formspree</strong> (forms) — when you sign up for email updates or send the form on our Work With Us page, what you type goes through Formspree, which delivers it to us and keeps a copy. <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree Privacy Policy</a></li>
+    <li><strong>Google Fonts</strong> (typefaces) — your browser loads our fonts from Google, which receives your IP address when it does. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    <li><strong>YouTube</strong> (links only) — we link to videos on YouTube. We do not embed them, so YouTube receives nothing from this Site unless you click through.</li>
     <li><strong>Supabase</strong> (accounts, database, course delivery) — hosts your account record and your saved course progress on servers in the United States. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
     <li><strong>GitHub Pages and Cloudflare</strong> (hosting and content delivery) — serve the pages you are reading and keep standard server logs, including IP addresses, for security and abuse prevention. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a> &middot; <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a></li>
   </ul>
@@ -562,7 +564,10 @@
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -626,11 +631,22 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261224-1811"></script>
+<script src="app.js?v=20261224-1837"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

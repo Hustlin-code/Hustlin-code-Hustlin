@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Necesita ayuda hoy? Renta, comida, luz y trabajo | Hustlin'</title>
+<meta name="description" content="A quién llamar, qué decir y qué tener listo si debe la renta, necesita comida, perdió su trabajo o le van a cortar la luz. Gratis.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://hustlin.org/ayuda-hoy.html">
+<meta property="og:title" content="¿Necesita ayuda hoy? Renta, comida, luz y trabajo">
+<meta property="og:description" content="A quién llamar, qué decir y qué tener listo si debe la renta, necesita comida, perdió su trabajo o le van a cortar la luz. Gratis.">
+<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:url" content="https://hustlin.org/ayuda-hoy.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Necesita ayuda hoy? Renta, comida, luz y trabajo">
+<meta name="twitter:description" content="A quién llamar, qué decir y qué tener listo si debe la renta, necesita comida, perdió su trabajo o le van a cortar la luz. Gratis.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
+<link rel="stylesheet" href="help.css?v=20261224-1837">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hustlin.org/ayuda-hoy.html",
+  "name": "¿Necesita ayuda hoy? Renta, comida, luz y trabajo",
+  "description": "A quién llamar, qué decir y qué tener listo si debe la renta, necesita comida, perdió su trabajo o le van a cortar la luz. Gratis.",
+  "inLanguage": "es-US",
+  "dateModified": "2026-12-24",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Sixty terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>13 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>7 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>5 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<!-- NAV:END -->
+
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Ayuda hoy</p>
+    <h1 class="hero-h1">¿Necesita ayuda hoy?<br><em>Empiece aquí.</em></h1>
+    <p class="nh-sub hero-sub">Elija su problema. Verá a quién llamar, qué decir y qué tener listo. Todas las llamadas son gratis.</p>
+    <div class="nh-row"><a class="nh-btn" href="tel:211">Llame al 211</a><a class="nh-btn nh-alt" href="#elija">Elegir mi problema</a></div>
+    <p class="nh-sub" style="margin:0"><strong style="color:#fff">211</strong> es una línea gratis que lo conecta con ayuda de renta, comida, servicios y refugio cerca de usted. Pida un intérprete de español.</p>
+  </div>
+</section>
+
+<main class="nh-body">
+<div class="nh-in-wrap">
+
+<div class="nh-danger nh-noprint" style="border-color:#7A4E00"><p><strong>Traducción en revisión.</strong> Una persona que habla español todavía no ha revisado esta página. Los números de teléfono son los mismos que en la <a href="need-help-today.html">página en inglés</a>.</p></div>
+
+<div class="nh-danger"><p><strong>¿Está en peligro ahora? Llame al <a href="tel:911">911</a>.</strong> ¿Piensa en quitarse la vida, o le preocupa alguien? Llame al <a href="tel:988">988</a> y oprima 2 para español, a cualquier hora.</p></div>
+
+<h2 class="nh-h2" id="elija" style="margin-top:0">¿Qué está pasando?</h2>
+<ul class="nh-tiles"><li><a class="nh-tile" href="#renta">Debo la renta</a></li><li><a class="nh-tile" href="#luz">Aviso de corte</a></li><li><a class="nh-tile" href="#comida">Necesito comida</a></li><li><a class="nh-tile" href="#dormir">No tengo dónde dormir</a></li><li><a class="nh-tile" href="#trabajo">Perdí mi trabajo</a></li><li><a class="nh-tile" href="#doctor">Necesito un doctor</a></li><li><a class="nh-tile" href="#cuenta">Cuenta congelada</a></li><li><a class="nh-tile" href="#cobrador">Cobrador o papeles de la corte</a></li><li><a class="nh-tile" href="#prestamo">Pensando en un préstamo de día de pago</a></li></ul>
+<div class="nh-row"><a class="nh-btn nh-alt" href="hojas-para-imprimir.html">Hojas para imprimir</a><a class="nh-btn nh-alt" href="need-help-today.html" lang="en">English</a></div>
+
+<section class="nh-card" id="renta">
+  <h2>Debo la renta</h2>
+  <p><strong>Hable con el dueño antes de la fecha de pago, o hoy mismo si ya pasó.</strong> Después llame para pedir ayuda con la renta. Si ya tiene papeles de la corte, llame primero a la ayuda legal.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:211">Llame al <span style="white-space:nowrap">211</span></a><a class="nh-btn" href="tel:8005694287">Consejero de vivienda: <span style="white-space:nowrap">800-569-4287</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-renta">&ldquo;Debo la renta y necesito ayuda esta semana para no perder mi vivienda. Mi código postal es ____. ¿Hay ayuda para la renta disponible ahora? ¿A quién más debo llamar?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-renta" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Su contrato y cualquier aviso que haya recibido</li><li>Cuánto debe y cuánto puede pagar hoy</li><li>Prueba de ingresos, o prueba de que bajaron</li><li>Identificación con foto</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>Vaya a la corte. Si falta a la audiencia, el dueño casi siempre gana.</li><li>En la mayoría de los estados el dueño tiene que ir a la corte antes de sacarlo. Si le cambiaron la cerradura, llame a la ayuda legal de inmediato.</li><li>La ayuda legal es gratis si usted califica. Busque su oficina en <a href="https://www.lawhelp.org/" target="_blank" rel="noopener">LawHelp.org</a>.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="luz">
+  <h2>Me van a cortar la luz, el gas o el agua</h2>
+  <p><strong>Llame a la compañía hoy, mientras todavía tiene servicio.</strong> Es más fácil evitar un corte que recuperar el servicio. Después llame a la línea de ayuda de energía.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:18666746327">Ayuda de energía: <span style="white-space:nowrap">1-866-674-6327</span></a><a class="nh-btn" href="tel:211">Llame al <span style="white-space:nowrap">211</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-luz">&ldquo;Tengo un aviso de corte y quiero mantener mi servicio. ¿Me pueden dar un plan de pagos? ¿Tienen un programa para personas con dificultades? ¿Pueden detener el corte mientras pido ayuda?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-luz" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>El aviso de corte y el número de cuenta</li><li>Una factura reciente</li><li>Prueba de ingresos de todos en el hogar</li><li>Si en el hogar vive un niño, una persona mayor o alguien que usa equipo médico</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>El programa federal se llama <strong>LIHEAP</strong>. Diga que es una <strong>&ldquo;crisis&rdquo;</strong> cuando llame. La línea atiende de lunes a viernes, de 9 a. m. a 7 p. m., hora del Este.</li><li>Muchos estados limitan los cortes cuando hace mucho frío o calor, o cuando alguien en el hogar está muy enfermo. Pregunte qué reglas se aplican a usted.</li><li>LIHEAP cubre calefacción y aire acondicionado. Para el agua, llame a la compañía de agua y al 211.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="comida">
+  <h2>Necesito comida</h2>
+  <p><strong>Puede conseguir comida esta semana sin esperar una solicitud.</strong> Primero vaya a un banco de comida. Solicite SNAP el mismo día.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:18778426273">Línea del Hambre en español: <span style="white-space:nowrap">1-877-842-6273</span></a><a class="nh-btn" href="tel:211">Llame al <span style="white-space:nowrap">211</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-comida">&ldquo;Necesito comida para ____ personas hoy. Mi código postal es ____. ¿Qué bancos de comida están abiertos? ¿Tengo que llevar algo?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-comida" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Su código postal y para cuántas personas es la comida</li><li>Identificación con foto, si tiene. Muchos lugares ayudan sin ella.</li><li>Para SNAP: ingresos, renta y servicios</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>La línea atiende de lunes a viernes, de 8 a. m. a 8 p. m., hora del Este.</li><li><strong>Pida &ldquo;SNAP acelerado&rdquo; (expedited SNAP).</strong> Puede recibir ayuda en 7 días si su hogar gana menos de $150 al mes y tiene $100 o menos en efectivo, o si la renta y los servicios cuestan más que sus ingresos y su efectivo juntos.</li><li>¿Está embarazada o tiene un niño menor de 5 años? Pregunte por <strong>WIC</strong>. ¿Tiene hijos en la escuela? Pregunte por las comidas gratis.</li><li><strong>¿Ya recibe SNAP?</strong> La mayoría de los adultos de 18 a 64 años que no viven con un niño menor de 14 deben mostrar <strong>80 horas al mes</strong> de trabajo, capacitación o voluntariado, o probar que están exentos.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="dormir">
+  <h2>No tengo dónde dormir</h2>
+  <p><strong>Llame al 211 y pida &ldquo;coordinated entry&rdquo;.</strong> Así se entra a los refugios y programas de vivienda en la mayoría de los lugares.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:211">Llame al <span style="white-space:nowrap">211</span></a><a class="nh-btn" href="tel:18774243838">Veteranos: <span style="white-space:nowrap">1-877-424-3838</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-dormir">&ldquo;No tengo un lugar seguro para dormir esta noche. Necesito una evaluación de coordinated entry. ¿A dónde voy? ¿Hay una cama o un centro abierto ahora?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-dormir" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Dónde está usted ahora</li><li>Quién está con usted, incluidos niños y mascotas</li><li>Cualquier problema de salud o discapacidad</li><li>Identificación, si tiene. Puede empezar sin ella.</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>Conteste todas las preguntas por completo. Las respuestas deciden a quién ayudan primero.</li><li>¿No está a salvo en casa por su pareja? Llame a la Línea Nacional contra la Violencia Doméstica, <a href="tel:18007997233">1-800-799-7233</a>, a cualquier hora.</li><li>Sus hijos pueden seguir en la misma escuela. Pregunte en la escuela por el &ldquo;McKinney-Vento liaison&rdquo;.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="trabajo">
+  <h2>Perdí mi trabajo o me quitaron horas</h2>
+  <p><strong>Solicite el desempleo esta semana.</strong> Hágalo en el estado donde trabajó. El primer pago suele tardar de dos a tres semanas.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:18778725627">Línea de trabajo: <span style="white-space:nowrap">1-877-872-5627</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-trabajo">&ldquo;Perdí mi trabajo el ____ y quiero solicitar el desempleo. ¿Dónde lo solicito y qué necesito tener listo?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-trabajo" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Número de Seguro Social e identificación</li><li>Nombre y dirección del empleador y las fechas en que trabajó</li><li>Sus últimos talones de pago</li><li>La razón por la que lo despidieron, por escrito si la tiene</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>La línea contesta preguntas y le dice cuál es la oficina de su estado. Usted presenta la solicitud ante el estado. Busque el sitio en <a href="https://www.careeronestop.org/LocalHelp/UnemploymentBenefits/find-unemployment-benefits.aspx" target="_blank" rel="noopener">CareerOneStop</a>. Es gratis.</li><li>¿Le quitaron horas? Muchos estados pagan beneficios parciales.</li><li>¿Perdió el seguro médico? Tiene <strong>60 días</strong> para elegir un plan del Mercado. Medicaid está abierto todo el año.</li><li>¿Se lo negaron? Apele. La fecha límite está en la carta y es corta.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="doctor">
+  <h2>Necesito un doctor o medicinas y no tengo seguro</h2>
+  <p><strong>En una emergencia, vaya a la sala de emergencias o llame al 911.</strong> Tienen que examinarlo y estabilizarlo, con o sin seguro. Para lo demás, un centro de salud comunitario cobra según sus ingresos.</p>
+  <div class="nh-row"><a class="nh-btn nh-alt" href="https://findahealthcenter.hrsa.gov/" target="_blank" rel="noopener">Busque un centro de salud</a><a class="nh-btn" href="tel:18774644772">Centros de salud: <span style="white-space:nowrap">1-877-464-4772</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-doctor">&ldquo;No tengo seguro médico. ¿Cobran según los ingresos? ¿Cuánto es lo mínimo que pagaría por una visita? ¿Cuándo es la próxima cita?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-doctor" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Prueba de ingresos, o una nota que diga que no tiene</li><li>Identificación y dirección, si las tiene</li><li>Una lista de sus medicinas y dosis</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>¿Se le acaba una medicina? Dígale al farmacéutico que no puede pagar el precio completo. Pregunte por genéricos, tarjetas de descuento y un suministro de emergencia. No deje de tomar una medicina ni reduzca la dosis sin preguntar.</li><li>¿Tiene una cuenta de hospital? Los hospitales sin fines de lucro deben tener un programa de ayuda, y usted tiene por lo menos <strong>240 días</strong> desde la primera factura para solicitarla.</li><li><strong>¿Tiene Medicaid?</strong> Desde 2027, algunos adultos de 19 a 64 años deben mostrar <strong>80 horas al mes</strong> o probar que están exentos. Abra todas las cartas. Tiene 30 días para contestar.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="cuenta">
+  <h2>Mi cuenta del banco está congelada</h2>
+  <p><strong>Llame primero a su banco y pregunte por qué.</strong> La solución depende de la razón: una orden de la corte, un posible fraude o un sobregiro.</p>
+  <div class="nh-row"><a class="nh-btn nh-alt" href="https://www.lawhelp.org/" target="_blank" rel="noopener">Busque ayuda legal gratis</a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-cuenta">&ldquo;¿Por qué está congelada mi cuenta? ¿Es un embargo, un posible fraude u otra cosa? ¿Quién lo pidió, cuál es el número de caso y cómo reclamo el dinero que está protegido?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-cuenta" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Cualquier carta del banco, de la corte o de un cobrador</li><li>Estados de cuenta que muestren de dónde viene su dinero</li><li>Cartas de beneficios, si recibe Seguro Social, SSI o beneficios de veteranos</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>Si recibe Seguro Social, SSI, beneficios de veteranos u otros beneficios federales por depósito directo, el banco debe proteger <strong>dos meses</strong> de beneficios de la mayoría de los cobradores.</li><li>La manutención de menores y las deudas con el gobierno siguen otras reglas.</li><li>Su estado puede proteger otro dinero, pero casi siempre hay que reclamarlo antes de una fecha límite. Llame a la ayuda legal el mismo día.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="cobrador">
+  <h2>Me llama un cobrador o recibí papeles de la corte</h2>
+  <p><strong>Los papeles de la corte van primero. Contéstelos antes de la fecha que dice la hoja.</strong> Si no contesta, el cobrador puede ganar sin probar nada y después ir por su sueldo o su cuenta.</p>
+  <div class="nh-row"><a class="nh-btn nh-alt" href="https://www.lawhelp.org/" target="_blank" rel="noopener">Busque ayuda legal gratis</a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-cobrador">&ldquo;No estoy aceptando que debo esto. Mándeme los detalles por escrito: a quién se le debía primero, la cantidad y cómo disputarla. Le contestaré por escrito.&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-cobrador" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>Los papeles y la fecha en que los recibió</li><li>El nombre de la compañía y la cantidad</li><li>Cualquier prueba de que ya pagó o de que la deuda no es suya</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li>Dispute por escrito dentro de los <strong>30 días</strong> de recibir el aviso, y el cobrador tiene que mandar pruebas antes de seguir cobrando.</li><li>No pague nada en el momento, ni $5. En una deuda vieja, un pago pequeño puede reiniciar el plazo en algunos estados.</li><li>No dé los datos de su banco a quien lo llame.</li><li>No lo pueden arrestar por deber una tarjeta de crédito o una cuenta médica. Ignorar una orden de presentarse en la corte es diferente, así que vaya siempre.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="prestamo">
+  <h2>Estoy por sacar un préstamo de día de pago o con el título del carro</h2>
+  <p><strong>Primero haga tres llamadas.</strong> La cuenta que quiere pagar muchas veces puede esperar si usted lo pide.</p>
+  <div class="nh-row"><a class="nh-btn" href="tel:211">Llame al <span style="white-space:nowrap">211</span></a></div>
+  <h3>Qué decir</h3>
+  <div class="nh-say"><p id="say-prestamo">&ldquo;No puedo pagar todo este mes. Puedo pagar $____ el ____. ¿Me pueden dar más tiempo o un plan de pagos, y ponerlo por escrito?&rdquo;</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="say-prestamo" data-done="Copiado">Copiar estas palabras</button></p>
+  <h3>Tenga esto a la mano</h3>
+  <ul><li>La cuenta que tiene que pagar y la fecha</li><li>Cuánto puede pagar ahora y cuándo puede pagar más</li></ul>
+  <h3>Bueno saber</h3>
+  <ul><li><strong>Llame a la compañía a la que le debe.</strong> Pida un plan por dificultades económicas (&ldquo;hardship plan&rdquo;).</li><li><strong>Llame a una cooperativa de crédito.</strong> Muchas cooperativas federales ofrecen préstamos pequeños con un interés máximo de 28%. Un préstamo de día de pago suele costar cerca de 400% al año.</li><li><strong>Pida a su empleador</strong> un adelanto por horas que ya trabajó.</li><li>Un préstamo con el título pone en riesgo su carro.</li></ul>
+  <p class="nh-up nh-noprint"><a href="#elija">Volver a la lista</a></p>
+</section>
+<section class="nh-card" id="orden">
+  <h2>¿No alcanza para pagar todo? Pague en este orden.</h2>
+  <ol><li><strong>Comida y medicinas.</strong></li><li><strong>Renta o hipoteca, y los servicios que hacen habitable el hogar.</strong></li><li><strong>El carro o el autobús para ir al trabajo,</strong> y el seguro del carro.</li><li><strong>Manutención de menores y pagos ordenados por la corte.</strong> Si no puede pagar, pida un cambio a la corte ahora.</li><li><strong>Tarjetas de crédito, cuentas médicas y deudas viejas al final.</strong></li></ol>
+</section>
+<p class="nh-note"><strong>Datos revisados el 24 de diciembre de 2026.</strong> Las fuentes están en la <a href="need-help-today.html">página en inglés</a>. Las reglas cambian según el estado. Esto es educación general, no consejo legal. ¿Un número no funciona? Escríbanos a <a href="mailto:info@hustlin.org">info@hustlin.org</a>.</p>
+
+</div>
+</main>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="work-with-us.html">Work With Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261224-1837"></script>
+<script src="app.js?v=20261224-1837"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

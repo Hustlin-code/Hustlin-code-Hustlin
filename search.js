@@ -12,7 +12,7 @@
     'light bill': 'utility', lights: 'utility', chex: 'chexsystems', felony: 'record prison', felon: 'record prison',
     parole: 'prison', probation: 'prison', widow: 'spouse', widower: 'spouse', 'section 8': 'voucher', 'garnished': 'garnishment',
     disabled: 'disability', stocks: 'stock', homeless: 'housing shelter', shelter: 'housing', broke: 'budget',
-    hungry: 'food', groceries: 'food', retire: 'retirement', repo: 'repossession', repossessed: 'repossession'
+    hungry: 'food', felonies: 'record prison', apartment: 'rent housing', overpayment: 'ssi',  groceries: 'food', retire: 'retirement', repo: 'repossession', repossessed: 'repossession'
   };
   var URGENT = /\b(rent|evict\w*|shut ?off|disconnect\w*|hungry|food|homeless|shelter|laid off|fired|lost (my )?job|unemploy\w*|garnish\w*|frozen|collector\w*|payday|help|emergency)\b/i;
   var CRISIS = /\b(suicid\w*|kill myself|end my life|self.?harm|want to die)\b/i;
@@ -38,8 +38,19 @@
   function hit(text, w) {
     return new RegExp('[^a-z0-9]' + w + (w.length > 4 ? '' : 's?(?![a-z0-9])')).test(' ' + text);
   }
-  function score(d, groups) {
-    var total = 0;
+  /* Common questions whose best answer uses different words than the question.
+     First match wins and goes on top. Hrefs may carry a #section. */
+  var BEST = [
+    [/student loan/i, 'stage-2-stabilize.html#m11', 'Education Without the Debt Trap', 'Free money first, then federal loans only, and what to know before you sign.'],
+    [/(title|payday|cash advance).{0,6}loan/i, 'need-help-today.html#payday', 'About to take a payday or title loan', 'Three calls to make first, and cheaper ways to borrow.'],
+    [/(buy|buying|afford|first).{0,10}(house|home)|down ?payment/i, 'mortgage-calculator.html', 'Mortgage Calculator', 'What the house really costs each month, with taxes, insurance and PMI.'],
+    [/over ?pa(id|yment)|appeal|deadline|denied (ssi|ssdi|disability|benefits|medicaid|snap|unemployment)/i, 'deadline-finder.html', 'Deadline Finder', 'Enter the date on your letter and see the day to act by.'],
+    [/80 ?hours?|work requirement/i, 'need-help-today.html#doctor', 'Medicaid and SNAP: the 80-hour rule', 'Who has to show hours, who is excused, and how long you have to answer.'],
+    [/repo(ssess\w*)?\b/i, 'need-help-today.html#order', 'What to pay first when you cannot pay everything', 'The car that gets you to work comes before credit cards.'],
+    [/court|sued|lawsuit|summons/i, 'need-help-today.html#collector', 'I got court papers', 'Answer by the date on the page. Free legal help and what to say.']
+  ];
+  function score(d, groups, loose) {
+    var total = 0, low = 99;
     for (var i = 0; i < groups.length; i++) {
       var best = 0;
       groups[i].forEach(function (w, n) {
@@ -48,9 +59,15 @@
         if (n) s *= 0.8;
         if (s > best) best = s;
       });
-      if (!best) return 0;          // every word has to match somewhere
+      if (!best) { if (!loose) return 0; low = 0; continue; }   // every word has to match somewhere
       total += best;
+      if (best < low) low = best;
     }
+    if (!total) return 0;
+    /* Reward a page where EVERY word is prominent. Without this, "student
+       loans" put the car-buying module first: "loan" in its title outscored a
+       page that is actually about student loans. */
+    if (groups.length > 1) total += low * 3;
     return total + (d.b || 0);
   }
   DOCS.forEach(function (d) { d._t = d.t.toLowerCase().replace(/[()]/g, ''); d._h = (d.h || '').toLowerCase().replace(/[()]/g, ''); d._d = (d.d || '').toLowerCase().replace(/[()]/g, ''); });
@@ -73,10 +90,22 @@
     var g = words(q), pinned = list.children.length > 0;
     var res = g.length ? DOCS.map(function (d) { return [score(d, g), d]; }).filter(function (r) { return r[0] > 0 && !(pinned && r[1].u === 'need-help-today.html'); })
       .sort(function (a, b) { return b[0] - a[0]; }) : [];
+    var top = null;
+    BEST.some(function (b) { if (b[0].test(q)) { top = b; return true; } return false; });
+    if (top) {
+      list.appendChild(item('Best match', top[2], top[1], top[3]));
+      res = res.filter(function (r) { return r[1].u !== top[1]; });
+    }
+    /* Nothing holds every word: show pages that hold some, and say so. */
+    var partial = false;
+    if (!res.length && !top && g.length > 1) {
+      partial = true;
+      res = DOCS.map(function (d) { return [score(d, g, true), d]; }).filter(function (r) { return r[0] > 5; }).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 8);
+    }
     var shown = res.slice(0, 20);
     shown.forEach(function (r) { list.appendChild(item(r[1].k, r[1].t, r[1].u, r[1].d)); });
-    status.textContent = res.length ? (res.length > 20 ? 'Top 20 of ' + res.length + ' results' : res.length + (res.length === 1 ? ' result' : ' results'))
-      : pinned ? '' : 'Nothing matched. Try one or two plain words, like "credit" or "bank account".';
+    status.textContent = partial && res.length ? 'No page has all of those words. These are close.' : res.length ? (res.length > 20 ? 'Top 20 of ' + res.length + ' results' : res.length + (res.length === 1 ? ' result' : ' results'))
+      : pinned || top ? '' : 'Nothing matched. Try one or two plain words, like "credit" or "bank account".';
   }
   var timer;
   box.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 160); });

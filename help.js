@@ -18,7 +18,7 @@
       t.remove(); say(btn, ok ? 'Copied' : 'Press and hold to copy');
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(function () { say(btn, 'Copied'); }, fallback);
+      navigator.clipboard.writeText(text).then(function () { say(btn, btn.getAttribute('data-done') || 'Copied'); }, fallback);
     } else fallback();
   }
   document.addEventListener('click', function (e) {

@@ -35,6 +35,8 @@ TARGET_DIRS = [
     # list, so "normalises" sat live in apr.html through two americanize runs.
     "learn-the-lingo",
 ]
+# Spanish pages: "cheque" is the right word there.
+SKIP_NAMES = {"ayuda-hoy.html", "hojas-para-imprimir.html"}
 SKIP_DIR_MARKERS = ("_backup-", "_deploy", "node_modules", ".git")
 
 # British / accented → American. Keys are matched whole-word, case-insensitively;
@@ -246,7 +248,7 @@ def targets():
             seen.add(p)
             yield p
     for p in sorted(ROOT.glob("*.html")):
-        if p in seen:
+        if p in seen or p.name in SKIP_NAMES:
             continue
         seen.add(p)
         yield p

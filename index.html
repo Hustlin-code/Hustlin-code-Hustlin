@@ -67,7 +67,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1811">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
 <style>
 /* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
    One job per section: hero (pick where you are) → the core course → guides →
@@ -718,14 +718,14 @@
       <p class="hp-eyebrow">Learn the lingo</p>
       <h2 class="hp-h2 hp-h2-sm">60 money terms in plain English</h2>
       <div class="hp-chips">
-        <a class="hp-chip" href="learn-the-lingo.html#g-credit-debt">Credit &amp; Debt &middot; 12</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-credit-debt">Credit &amp; Debt &middot; 13</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-saving-interest">Saving &amp; Interest &middot; 8</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-taxes">Taxes &amp; Inheritance &middot; 6</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-taxes">Taxes &amp; Inheritance &middot; 7</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-retirement">Retirement &middot; 3</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-investing">Investing &middot; 6</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-markets">Markets &amp; Trading &middot; 13</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-economy">The Economy &middot; 5</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-rights">Benefits &amp; Rights &middot; 4</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-rights">Benefits &amp; Rights &middot; 5</a>
       </div>
       <a class="hp-more" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
     </div>
@@ -808,7 +808,10 @@
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -872,6 +875,17 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
@@ -879,7 +893,7 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="app.js?v=20261224-1811"></script>
+<script src="app.js?v=20261224-1837"></script>
 
 </body>
 </html>

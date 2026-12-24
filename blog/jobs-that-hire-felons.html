@@ -65,7 +65,7 @@
         {
           "@type": "Question",
           "name": "What is the Work Opportunity Tax Credit?",
-          "acceptedAnswer": { "@type": "Answer", "text": "A federal tax credit that pays employers for hiring from certain groups, including people convicted of a felony who are hired within a year of conviction or release. It is worth up to $2,400 per qualifying hire when in force, but its authorization expired on 31 December 2025 and Congress has not renewed it, so state workforce agencies cannot currently certify claims. Employers should still file Form 8850 within 28 days of a start date, because past lapses have been closed retroactively and only employers who filed on time were able to claim." }
+          "acceptedAnswer": { "@type": "Answer", "text": "A federal tax credit that pays employers for hiring from certain groups, including people convicted of a felony who are hired within a year of conviction or release. It is worth up to $2,400 per qualifying hire when in force, but its authorization expired on 31 December 2025 and Congress has not renewed it, so there is nothing for an employer to claim on a new hire today. In March 2026 the IRS also marked the application, Form 8850, as no longer in use. Congress has renewed the credit after past lapses, so check IRS.gov for the current status. The Federal Bonding Program is still running and is free." }
         },
         {
           "@type": "Question",
@@ -89,8 +89,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261224-1811">
-<link rel="stylesheet" href="post.css?v=20261224-1811">
+<link rel="stylesheet" href="../styles.css?v=20261224-1837">
+<link rel="stylesheet" href="post.css?v=20261224-1837">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <!-- POST-HEAD:END -->
@@ -532,14 +532,12 @@
   including people convicted of a felony, hired within a year of conviction or release.
   Worth up to <b>$2,400 per qualifying hire</b> when it is in force.</p>
   <p><b>Its authorization expired on 31 December 2025 and Congress has not renewed it.</b>
-  State workforce agencies are still accepting employer certification requests but cannot
-  certify them while the lapse continues. That matters for how you use this: do not walk
-  into an interview offering an employer a credit that does not currently exist. What you
-  can accurately say is that you are a WOTC target group and that the employer should file
-  <b>Form 8850 within 28 days of your start date</b> to preserve the claim — every previous
-  lapse has eventually been closed retroactively, and an employer who filed on time got
-  paid while one who did not could not go back. Check the current status with your state
-  workforce agency before you rely on it either way.</p>
+  In March 2026 the IRS also marked the application,
+  <a href="https://www.irs.gov/forms-pubs/about-form-8850" target="_blank" rel="noopener">Form 8850, as no longer in use</a>. So do not
+  walk into an interview offering an employer a credit that does not currently exist.
+  Congress has renewed it after past lapses, sometimes reaching back to cover hires made in
+  the gap, but nothing guarantees that. If an employer asks, point them to IRS.gov or your
+  state workforce agency for the current status, and lead with bonding instead.</p>
   <p><b>Federal Bonding Program.</b> Free fidelity bonding from the US Department of Labor —
   insurance protecting the employer against theft or dishonesty by a specific employee.
   Free to both of you, typically covering the first six months. It answers the risk
@@ -654,7 +652,7 @@
       b.dataset.shareSub  = "Free to read, no account. Send it to one person.";
     })();
   </script>
-  <script src="../stage-outro.js?v=20261224-1811" defer></script>
+  <script src="../stage-outro.js?v=20261224-1837" defer></script>
   <!-- SHARE:END -->
   <div id="hfyShareMount"></div>
 
@@ -691,7 +689,10 @@
         <a href="../index.html">Home</a>
         <a href="../need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="../letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="../my-plan.html">My Plan</a>
+        <a href="../deadline-finder.html">Deadline Finder</a>
         <a href="../handouts.html">Printable Handouts</a>
+        <a href="../program-kit.html">Program Kit</a>
         <a href="../search.html">Search</a>
         <a href="../blog.html">Blog</a>
         <a href="../about.html">About</a>
@@ -755,10 +756,21 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = '../feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261224-1811"></script>
+<script src="../app.js?v=20261224-1837"></script>
 </body>
 </html>

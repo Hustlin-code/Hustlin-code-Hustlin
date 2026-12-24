@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1811">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -781,7 +781,10 @@
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -845,15 +848,26 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261224-1811"></script>
-<script src="app.js?v=20261224-1811"></script>
-<script src="rewards.js?v=20261224-1811"></script>
-<script src="auth.js?v=20261224-1811"></script>
+<script src="supabase-config.js?v=20261224-1837"></script>
+<script src="app.js?v=20261224-1837"></script>
+<script src="rewards.js?v=20261224-1837"></script>
+<script src="auth.js?v=20261224-1837"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
@@ -979,7 +993,7 @@ document.getElementById('ta-email').addEventListener('keydown', e => {
 .hfy-gate-card{border-color:rgba(47,167,255,.25)}
 .email-row:focus-within{border-color:rgba(47,167,255,.35);background:rgba(47,167,255,.03);box-shadow:0 0 16px rgba(47,167,255,.1)}
 .stat-highlight{background:rgba(47,167,255,.08);border-color:rgba(47,167,255,.4);box-shadow:0 0 20px rgba(47,167,255,.1)}
-.stat-highlight .stat-lbl{color:rgba(47,167,255,.7)}
+.stat-highlight .stat-lbl{color:rgba(47,167,255,.95)}
 .stat-bar-track{background:rgba(47,167,255,.15)}
 .stat-bar-fill{background:linear-gradient(90deg,#0d6fc4,var(--amber))}
 
@@ -989,7 +1003,7 @@ document.getElementById('ta-email').addEventListener('keydown', e => {
 .s-card[data-stage-card]:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(47,167,255,.35)}
 .s-card[data-stage-card] .s-tag{color:rgba(255,255,255,.65) !important}
 .s-card[data-stage-card] .s-num{color:rgba(47,167,255,.75) !important}
-.s-card[data-stage-card] .s-lock-caption{display:block;margin-top:10px;color:rgba(255,255,255,.4) !important}
+.s-card[data-stage-card] .s-lock-caption{display:block;margin-top:10px;color:rgba(255,255,255,.66) !important}
 .s-name-img{height:52px;width:auto;display:block;margin-bottom:8px}
 @media(max-width:600px){.s-name-img{height:44px}}
 

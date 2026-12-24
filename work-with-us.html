@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-1811">
+<link rel="stylesheet" href="styles.css?v=20261224-1837">
 <style>
 /* Cleaner headline — swap the heavy embossed "Impact" poster font (the
    shared .hero-h1 default) for the site's normal clean display font,
@@ -449,7 +449,7 @@
       </p>
       <div class="cta-row">
         <button class="btn-a" onclick="HFY.scrollTo('inquire')">Start a Conversation <span>→</span></button>
-        <button class="btn-b" onclick="HFY.scrollTo('who')">Who this is for →</button>
+        <a class="btn-b" href="program-kit.html">Get the free program kit →</a>
       </div>
     </div>
   </div>
@@ -485,12 +485,12 @@
         </div>
       </div>
       <div class="fw-panel">
-        <div class="fw-quote">We're early — and that's <em>on purpose.</em></div>
-        <div class="fw-body">Hustlin' For You just launched. We'd rather build the next version of this alongside a handful of organizations who actually work with the people it's for, than guess what you need from the outside. Founding partners get real input into what gets built next.</div>
+        <div class="fw-quote">Free to use. <em>Easy to hand out.</em></div>
+        <div class="fw-body">You do not need our permission, a contract or a login to use anything here. Start with the program kit. If your people keep asking about something we have not covered, tell us and we will put it on the list.</div>
         <div class="fw-checks">
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Free access for your clients during our founding partner phase</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Free for every client, with no account and no end date</div></div>
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Direct line to us — not a support ticket queue</div></div>
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">A say in what Stage 6 and beyond actually covers</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">A say in which handouts, letters and lessons we build next</div></div>
         </div>
       </div>
     </div>
@@ -503,7 +503,7 @@
     <div class="sec-eye">Let's Talk</div>
     <h2 class="sec-h2">Tell us about your organization.</h2>
     <p class="sec-sub">No sales pitch, no contract on the first call. Just tell us who you serve and we'll follow up directly.</p>
-    <p class="sec-sub">Need something for the front desk today? <a href="handouts.html" style="text-decoration:underline">Six free one-page handouts</a> are ready to print and copy.</p>
+    <p class="sec-sub">Need something today? The <a href="program-kit.html" style="text-decoration:underline">free program kit</a> has a four-week class outline, a poster with a QR code, and <a href="handouts.html" style="text-decoration:underline">six one-page handouts</a>.</p>
     <div class="tool-card">
       <form id="partner-form" onsubmit="return false">
         <input type="hidden" name="_subject" value="New B2B Partner Inquiry — Hustlin' For You">
@@ -581,7 +581,10 @@
         <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
@@ -645,11 +648,22 @@
     }
   });
 })();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261224-1811"></script>
+<script src="app.js?v=20261224-1837"></script>
 <script>
 const PARTNER_FORM_ENDPOINT = 'https://formspree.io/f/xvzeknrv';
 
