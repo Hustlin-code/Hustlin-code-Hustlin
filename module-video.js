@@ -17,7 +17,12 @@
   if (window.HFY_VIDEO) return;
 
   /* VIDEOS:START */
-  var VIDEOS = {};
+  var VIDEOS = {
+    "fl-1-m30": {
+      "id": "sHMJacM9hbQ",
+      "t": "Why We Hustle"
+    }
+  };
   /* VIDEOS:END */
 
   /* Modules that show Listen. Put 'all' in the list to turn it on everywhere. */
