@@ -9,8 +9,9 @@
      READY      safe to check and request     UNKNOWN  GitHub could not be read */
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFileSync, existsSync, statSync, readdirSync } from 'node:fs';
+import { readFileSync, existsSync, statSync, readdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), at = (f) => join(ROOT, f);
 const quiet = Number((process.argv.find((a) => a.startsWith('--quiet=')) || '--quiet=120').slice(8));
@@ -31,6 +32,18 @@ for (const e of tree) {
   const b = readFileSync(at(e.path)), sha = (x) => createHash('sha1').update(`blob ${x.length}\0`).update(x).digest('hex');
   if (sha(b) !== e.sha && sha(Buffer.from(b.toString('latin1').replace(/\r\n/g, '\n'), 'latin1')) !== e.sha) changed.push(e.path);
 }
+// Every deploy restamps ?v= on every page. Fetch the published copy of each candidate and ignore that.
+const norm = (x) => x.replace(/\?v=[\w.-]+/g, '').replace(/\r\n/g, '\n'), body = (x) => norm(x).replace(/<(nav|footer)\b[\s\S]*?<\/\1>/gi, '');
+const legal = /^(terms|privacy|dmca|disclaimer|cookie)|^(ads\.txt|robots\.txt|CNAME)$/i, hold = [], tmp = mkdtempSync(join(tmpdir(), 'pub-')), look = changed.filter((f) => have.has(f) && /\.(html|js|css|txt|xml|svg|json)$|^CNAME$/.test(f));
+if (look.length) {
+  writeFileSync(join(tmp, 'list'), look.map((f, i) => `url = "https://raw.githubusercontent.com/Hustlin-code/Hustlin-code-Hustlin/main/${f.split('/').map(encodeURIComponent).join('/')}"\noutput = "${join(tmp, String(i))}"`).join('\n'));
+  if (spawnSync('curl', ['-sSf', '-Z', '--retry', '2', '-m', '120', '-K', join(tmp, 'list')]).status !== 0) say('UNKNOWN');
+  look.forEach((f, i) => {
+    const pub = readFileSync(join(tmp, String(i)), 'utf8'), mine = readFileSync(at(f), 'utf8');
+    if (norm(pub) === norm(mine)) changed.splice(changed.indexOf(f), 1);
+    else if (legal.test(f) && body(pub) !== body(mine)) hold.push(f);
+  });
+}
 const stale = ['build-public-stages', 'build-public-course-stages'].some((t) => spawnSync(process.execPath, [`tools/${t}.mjs`, '--check'], { cwd: ROOT }).status !== 0);
 const masters = [];
 if (stale) for (const d of MASTERS) if (existsSync(at(d))) for (const f of readdirSync(at(d))) if (/^stage-\d.*\.html$/.test(f)) masters.push(`${d}/${f}`);
@@ -38,7 +51,7 @@ const age = (f) => (Date.now() - statSync(at(f)).mtimeMs) / 6e4;
 const o = { changed, removed, lessonsNotBuilt: stale, courses: stale || changed.some((f) => /(^|\/)stage-\d-/.test(f)) };
 if (!changed.length && !removed.length && !stale) say('NOTHING');
 o.minutesSinceLastEdit = Math.round(Math.min(...[...changed, ...masters].map(age), 1e6));
-const hold = changed.filter((f) => /^(terms|privacy|dmca|disclaimer|cookie)|^(ads\.txt|robots\.txt|CNAME)$/i.test(f));
+for (const f of changed) if (legal.test(f) && !have.has(f)) hold.push(f);
 if (hold.length || removed.length) say('ASK', { ...o, onlyAdam: hold });
 const lock = existsSync(at('_site-lock.json')) ? JSON.parse(readFileSync(at('_site-lock.json'), 'utf8')) : null;
 if (lock && Date.now() - new Date(lock.at) < 3 * 36e5) say('WAIT', { ...o, lock: lock.by });

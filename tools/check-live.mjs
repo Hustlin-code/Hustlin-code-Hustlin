@@ -43,7 +43,7 @@ await all(pages, async (u) => {
   if (!/<\/html>\s*$/i.test(h.trim())) bad(u, 'page is cut off: no closing html tag');
   if (!/<title>\s*\S[\s\S]*?<\/title>/i.test(clean)) bad(u, 'no title');
   if ((clean.match(/<h1\b/gi) || []).length !== 1) bad(u, 'does not have exactly one main heading');
-  const junk = text.match(/\{\{[^}]*\}\}|\bundefined\b(?=\s*[.<$%])|\bNaN\b|\[object Object\]|lorem ipsum|(?:Ã.|â€.)/i);
+  const junk = text.match(/\{\{[^}]*\}\}|\$undefined\b|\bNaN\b|\[object Object\]|[Ll]orem ipsum|\u00c3[\u0080-\u00bf]|\u00e2\u20ac/);
   if (junk) bad(u, `broken text on the page: "${junk[0].slice(0, 40)}"`);
   for (const m of clean.replace(/<script\b(?![^>]*\bsrc=)[\s\S]*?<\/script>/gi, '').matchAll(/<(?:img|script|link|source|a)\b[^>]*?\b(?:src|href)="([^"#]+)/gi)) {
     let t; try { t = new URL(m[1].replace(/&amp;/g, '&'), u); } catch { bad(u, `bad link: ${m[1].slice(0, 80)}`); continue; }

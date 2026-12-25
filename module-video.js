@@ -18,6 +18,10 @@
 
   /* VIDEOS:START */
   var VIDEOS = {
+    "fl-1-m1": {
+      "id": "cyP4E-k3RQ4",
+      "t": "Opening a Bank Account When You've Been Locked Out"
+    },
     "fl-1-m30": {
       "id": "sHMJacM9hbQ",
       "t": "Why We Hustle"
