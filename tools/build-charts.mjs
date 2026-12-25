@@ -761,11 +761,8 @@ function walk(dir, out = []) {
    this set. */
 const WITHDRAWN_CHARTS = new Set(['djia'])
 
-const WITHDRAWN_NOTE =
-  '<p style="margin:0;padding:14px 18px;border-left:3px solid currentColor;opacity:.72;' +
-  'font-size:14px;line-height:1.65"><strong>Withdrawn.</strong> This chart plotted an index ' +
-  'whose owner does not license us to republish it. We took it down rather than publish ' +
-  'something we cannot show a right to publish.</p>'
+// Empty since 2026-12-25: the "Withdrawn" box read like an error to someone taking the lesson.
+const WITHDRAWN_NOTE = ''
 
 let written = 0, same = 0, missing = []
 const names = Object.keys(CHARTS)

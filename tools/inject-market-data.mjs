@@ -1856,7 +1856,7 @@ function renderDrawdownStage4(d) {
 const WITHDRAWN = {
   drawdown:      'how far the S&P 500 sits below its record high',
   techDrawdown:  'how far the S&P 500 sits below its record high',
-  ddStage4:      'how far the S&P 500 sits below its record high',
+  ddStage4:      '',   // no box in the lesson since 2026-12-25; it read like an error
   sectors:       "the sector ETF table, ranked by today's move",
   econSectors:   'the sector ETF table with cycle context',
   fundSectors:   "the sector ETF table, ranked by today's move",
@@ -1875,6 +1875,7 @@ const WITHDRAWN = {
    whichever they are dropped into. No class, deliberately — a class with no
    rule anywhere would trip the shared-CSS gate on every page that used it. */
 function renderWithdrawn(what) {
+  if (!what) return ''
   return `<p style="margin:0;padding:14px 18px;border-left:3px solid currentColor;opacity:.72;font-size:14px;line-height:1.65">
       <strong>Withdrawn.</strong> This showed ${esc(what)}. It came from a source whose license
       does not permit us to republish it, so we took it down rather than publish a number we
