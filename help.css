@@ -171,3 +171,16 @@
 }
 /* This sheet carries one more item than the others; a shorter notes box keeps it on one page. */
 @media print{#coming-home.hs p.hs-local{min-height:58pt}#coming-home.hs li{margin-bottom:3pt}#coming-home.hs h3{margin-top:9pt}}
+/* money-calendar.html, what-changed.html and the calendar buttons (2026-12-25) */
+.mc-add{margin:10px 0 14px}
+.nh-card ul.mc-dates{list-style:none;padding:0;margin:0 0 6px}
+.nh-card .mc-dates li{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;margin:0;padding:10px 0;border-top:1px solid rgba(20,20,20,.12)}
+.mc-dates li:first-child{border-top:0}
+.mc-dates time{font-family:var(--f-body);font-weight:800;color:#141414}
+.mc-dates p{margin:0}
+.mc-dates li.is-past{display:none}
+.mc-group[hidden]{display:none}
+.nh-table{border-collapse:collapse;width:100%;font-family:var(--f-body);font-size:.96rem;color:#141414;margin:0 0 14px}
+.nh-table th{text-align:left;padding:8px 12px 8px 0;border-bottom:2px solid #141414}
+.nh-table td{padding:8px 12px 8px 0;border-bottom:1px solid #ddd;vertical-align:top}
+@media(max-width:600px){.nh-card .mc-dates li{grid-template-columns:1fr}}

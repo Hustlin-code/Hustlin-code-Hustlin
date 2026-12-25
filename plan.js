@@ -19,6 +19,12 @@
       week: ['Apply for energy help (LIHEAP). Say the word “crisis.”'],
       call: [['1-866-674-6327', 'energy help, weekdays 9 to 7 Eastern'], C211],
       link: [['Utility phone script', 'letters-and-scripts.html#call-utility']] },
+    { id: 'addiction', rank: 2.5, label: 'Drugs, alcohol or gambling',
+      now: ['Call the national helpline and ask who can see you soonest. No insurance? Ask for “state-funded treatment.”', 'Drink heavily every day, or take Xanax, Ativan or Klonopin? Do not stop all at once. Quitting suddenly can kill you. Get medical help to stop.'],
+      week: ['Get on every waiting list, and call back each morning.', 'Get naloxone if opioids are involved. No prescription needed, and health departments often give it away.'],
+      month: ['Apply for Medicaid if you have no insurance. It is open all year.'],
+      call: [['1-800-662-4357', 'drug and alcohol treatment, any hour'], ['1-800-697-3738', 'gambling, any hour']],
+      link: [['Addiction Help', 'addiction-help.html']] },
     { id: 'rent', rank: 4, label: 'Behind on rent',
       now: ['Tell your landlord what you can pay and on what day. Put it in writing.', 'Call 211 and ask for rent help.'],
       week: ['Talk to a free housing counselor.', 'If you get court papers, answer them and go to the hearing.'],
@@ -64,6 +70,12 @@
       month: ['Ask if your Medicaid was paused or ended, and apply for SNAP.', 'Open a bank account. Ask for a “Bank On” account.', 'Ask your state workforce agency about free federal bonding.'],
       call: [['211', 'reentry programs, housing, clothes, bus fare']],
       link: [['Coming Home After Prison', 'starting-over-after-prison.html']] },
+    { id: 'guest', rank: 12.5, label: 'Someone won’t leave my home',
+      now: ['Text them one clear move-out date. Do not change the locks, move their things or shut anything off.', 'Stop taking money from them. It can turn a guest into a tenant.'],
+      week: ['Call legal aid or the court clerk. Ask how much notice to give and how to deliver it.', 'Give them the written notice and keep a copy.'],
+      month: ['If the notice runs out and they are still there, file in court. Ask for a fee waiver if you cannot pay.'],
+      call: [['1-800-799-7233', 'if you are afraid of them, day or night']],
+      link: [['Unwanted House Guest: steps and a notice', 'unwanted-house-guest.html'], ['Free legal aid', 'https://www.lawhelp.org/']] },
     { id: 'spouse', rank: 13, label: 'My husband or wife died',
       now: ['Make sure this month’s bills can be paid. Almost everything else can wait.'],
       week: ['Order 10 to 15 certified death certificates.', 'Make sure Social Security knows, and do not spend the last payment.', 'Find the will and check who is named on each account.'],
@@ -126,6 +138,14 @@
     sheet.appendChild(lk);
     sheet.appendChild(el('p', 'Cannot pay everything? Food and medicine first. Then rent and utilities, then the car or bus to work, then court-ordered payments. Credit cards and old medical bills last.', 'hs-local mp-order'));
     sheet.appendChild(el('p', 'Free from Hustlin’ · General education, not legal or financial advice. Rules differ by state. Checked December 2026.', 'hs-foot'));
+    var rem = document.getElementById('mp-remind');
+    if (rem && window.HFYCal) {
+      var now = new Date(), t = 'Open your plan and check off what is done. Pick up the next step.\nhttps://hustlin.org/my-plan.html';
+      rem.textContent = '';
+      rem.appendChild(HFYCal.buttons([
+        { date: HFYCal.plus(now, 7), title: 'Check my plan', text: t, glabel: 'Google: in one week' },
+        { date: HFYCal.plus(now, 30), title: 'Check my plan', text: t, glabel: 'Google: in 30 days' }], 'check-my-plan.ics', 'Remind me in a week and in a month'));
+    }
     out.hidden = false;
     h.focus({ preventScroll: true });
     out.scrollIntoView({ block: 'start' });

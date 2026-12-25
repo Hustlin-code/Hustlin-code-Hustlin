@@ -86,6 +86,30 @@ const PAGES = [
     text: 'Behind on rent, out of food, or just lost a job? Who to call today and exactly what to say. Free.',
   },
   {
+    file: 'unwanted-house-guest.html',
+    lead: 'Somebody you know has a guest who won’t leave.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'A house guest who will not leave? What to do today, what can get you sued, and a notice you can print. Free.',
+  },
+  {
+    file: 'addiction-help.html',
+    lead: 'Somebody you know might need this.',
+    sub: 'Free and private. Send it to one person.',
+    text: 'Free help for drugs, alcohol or gambling. Who to call today, and how to get treatment with no insurance.',
+  },
+  {
+    file: 'money-calendar.html',
+    lead: 'Somebody you know is waiting on a check.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Every 2027 payment date for SSI, Social Security and VA disability. Put yours on your phone. Free.',
+  },
+  {
+    file: 'what-changed.html',
+    lead: 'Somebody you know missed this.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'What changed for your money this month, in plain English. Five minutes, free.',
+  },
+  {
     file: 'starting-over-after-prison.html',
     lead: 'Somebody coming home needs this.',
     sub: 'This guide is free. Send it to one person who is getting out.',

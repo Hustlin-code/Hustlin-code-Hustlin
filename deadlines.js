@@ -58,8 +58,10 @@
       box.appendChild(el('p', x[1], 'df-what')); box.appendChild(el('p', fmt(due), 'df-big'));
       box.appendChild(el('p', left > 1 ? left + ' days left' : left === 1 ? '1 day left' : left === 0 ? 'That is today' : 'This date has passed. Ask anyway, and say why you are late.', left < 8 ? 'df-late' : 'df-left'));
       box.appendChild(el('p', x[2].replace(/\{(\d+)\}/g, function (_, n) { return fmt(add(d, +n)); })));
+      if (left >= 0 && window.HFYCal) box.appendChild(HFYCal.buttons([{ date: due, title: 'Deadline: act on your letter', text: x[1] + '. The date on the letter wins if it is different.\nhttps://hustlin.org/deadline-finder.html', alarms: left > 3 ? ['-P2DT15H', 'PT9H'] : ['PT9H'] }], 'letter-deadline.ics'));
       out.appendChild(box);
     });
+    if (window.HFYCal && out.querySelector('.mc-add')) out.appendChild(el('p', 'We never see your date. The calendar title does not say what the letter is about, but the notes do say what to ask for, and anyone who shares your calendar can read them.', 'nh-note nh-noprint'));
     out.appendChild(el('p', r.note));
     if (r.link) { var p = el('p'), a = el('a', r.link[1]); a.href = r.link[0]; p.appendChild(a); out.appendChild(p); }
     var pr = el('button', 'Print this', 'nh-btn nh-alt nh-noprint'); pr.type = 'button'; pr.addEventListener('click', function () { window.print(); }); out.appendChild(pr);

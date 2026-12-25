@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>January 2027 Changes: SSI, Medicaid, Wages, Taxes | Hustlin'</title>
+<meta name="description" content="What changed for your money in January 2027: the 3.6% raise, Medicaid work rules, new minimum wages, a later health plan deadline and tax dates.">
+<link rel="canonical" href="https://hustlin.org/what-changed.html">
+<meta property="og:title" content="What Changed This Month: January 2027">
+<meta property="og:description" content="What changed for your money in January 2027: the 3.6% raise, Medicaid work rules, new minimum wages, a later health plan deadline and tax dates.">
+<meta property="og:image" content="https://hustlin.org/assets/social/get-help.png">
+<meta property="og:url" content="https://hustlin.org/what-changed.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Changed This Month: January 2027">
+<meta name="twitter:description" content="What changed for your money in January 2027: the 3.6% raise, Medicaid work rules, new minimum wages, a later health plan deadline and tax dates.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/get-help.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261225-0053">
+<link rel="stylesheet" href="help.css?v=20261225-0053">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "url": "https://hustlin.org/what-changed.html",
+  "name": "What Changed This Month: January 2027",
+  "description": "What changed for your money in January 2027: the 3.6% raise, Medicaid work rules, new minimum wages, a later health plan deadline and tax dates.",
+  "inLanguage": "en-US",
+  "dateModified": "2026-12-25",
+  "isAccessibleForFree": true,
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt triage, the first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, getting the door open</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>What compounding actually does</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, housing, income streams</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you actually are &mdash; all free</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-six calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Sixty-one terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>13 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>7 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>6 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
+<!-- NAV:END -->
+
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / What Changed This Month</p>
+    <h1 class="hero-h1">What changed this month.<br><em>January 2027.</em></h1>
+    <p class="nh-sub hero-sub">New rules, new amounts and the dates that matter, in plain English. It takes about five minutes.</p>
+    <div class="nh-row" style="margin:0"><a class="nh-btn" href="webcal://hustlin.org/assets/calendars/first-of-the-month.ics">Remind me on the 1st (iPhone, Mac)</a><a class="nh-btn nh-alt" href="https://calendar.google.com/calendar/render?cid=webcal%3A%2F%2Fhustlin.org%2Fassets%2Fcalendars%2Ffirst-of-the-month.ics" target="_blank" rel="noopener">Google Calendar</a></div>
+  </div>
+</section>
+
+<main class="nh-body">
+<div class="nh-in-wrap">
+
+<section class="nh-card">
+  <h2>Do these five things in January</h2>
+  <ol>
+    <li><strong>On SSI?</strong> Make the December 31 payment last until February 1. Nothing comes in between.</li>
+    <li><strong>On Medicaid?</strong> Open every letter. If one asks for proof of 80 hours, you have 30 days.</li>
+    <li><strong>No health coverage?</strong> Pick a plan on HealthCare.gov by January 31.</li>
+    <li><strong>Paid by the hour?</strong> Check your first January check against the new minimum wage below.</li>
+    <li><strong>Getting ready to file taxes?</strong> Put your ID, W-2s and bank account details in one place. W-2s are due to you by February 1.</li>
+  </ol>
+</section>
+
+<section class="nh-card" id="benefits">
+  <h2>Social Security, SSI and VA went up 3.6%</h2>
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Benefit amounts, 2026 and 2027">
+  <table class="nh-table"><tr><th>Each month</th><th>2026</th><th>2027</th></tr>
+  <tr><td>SSI, most one person can get</td><td>$994</td><td><strong>$1,029</strong></td></tr>
+  <tr><td>SSI, most a couple can get</td><td>$1,491</td><td><strong>$1,544</strong></td></tr>
+  <tr><td>Social Security, average retired worker</td><td>$2,095</td><td><strong>$2,170</strong></td></tr>
+  <tr><td>SSDI, average disabled worker</td><td>$1,642</td><td><strong>$1,701</strong></td></tr>
+  <tr><td>VA disability, 100%, no dependents</td><td>$3,938.58</td><td><strong>$4,080.37</strong></td></tr></table></div>
+  <ul>
+    <li>Your SSI may be lower if you have other income. Some states add to it.</li>
+    <li><strong>A raise can shrink other help.</strong> SNAP and housing programs count this income, so SNAP can drop a little or rent can rise. Read those letters too.</li>
+    <li>The amount of SSI savings you may have did not change: $2,000 for one person, $3,000 for a couple. <a href="blog/save-money-on-ssi.html">How to save on SSI without losing it</a>.</li>
+  </ul>
+  <p>All the payment days are on the <a href="money-calendar.html">Money Calendar</a>.</p>
+</section>
+
+<section class="nh-card" id="medicaid">
+  <h2>Medicaid now asks some adults for 80 hours a month</h2>
+  <p>This covers many adults 19 to 64 who got Medicaid when their state opened it to more people. You can count work, training, school or volunteering, or show $580 in income for the month. Many people are excused.</p>
+  <ul>
+    <li><strong>Eight states</strong> can end coverage over this starting January 1, and Iowa, Montana and Nebraska started in 2026. About 30 others are checking hours now but cannot cut anyone off for missing them before July 1.</li>
+    <li>Look up your state, see who is excused and print an hours log: <a href="blog/medicaid-snap-80-hour-rule.html">the 80-hour rules</a>.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="health">
+  <h2>You have longer to get a 2027 health plan</h2>
+  <p>HealthCare.gov moved its deadline from January 15 to <strong>January 31</strong>. Sign up by then and coverage starts February 1. If your state runs its own website, it sets its own date, so check there.</p>
+  <h3>On Medicare</h3>
+  <ul>
+    <li>The Part B premium is now <strong>$209.40</strong> a month, up from $202.90. It usually comes out of your Social Security check, so the raise will look smaller than 3.6%.</li>
+    <li>The Part B deductible is $292. The most you can pay out of pocket for covered drugs in 2027 is $2,400.</li>
+    <li>Already in a Medicare Advantage plan? You can switch once between January 1 and March 31.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="wages">
+  <h2>Minimum wage went up in 16 states</h2>
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="State minimum wages from January 1, 2027">
+  <table class="nh-table"><tr><th>State</th><th>An hour</th></tr>
+  <tr><td>Arizona</td><td><strong>$15.65</strong></td></tr>
+  <tr><td>California</td><td><strong>$17.40</strong></td></tr>
+  <tr><td>Colorado</td><td><strong>$15.71</strong></td></tr>
+  <tr><td>Connecticut</td><td><strong>$17.48</strong></td></tr>
+  <tr><td>Maine</td><td><strong>$15.70</strong></td></tr>
+  <tr><td>Michigan</td><td><strong>$15.00</strong></td></tr>
+  <tr><td>Minnesota</td><td><strong>$11.87</strong></td></tr>
+  <tr><td>Montana</td><td><strong>$11.20</strong></td></tr>
+  <tr><td>Nebraska</td><td><strong>$15.26</strong></td></tr>
+  <tr><td>New Jersey*</td><td><strong>$16.48</strong></td></tr>
+  <tr><td>Ohio*</td><td><strong>$11.40</strong></td></tr>
+  <tr><td>Rhode Island</td><td><strong>$17.00</strong></td></tr>
+  <tr><td>South Dakota</td><td><strong>$12.30</strong></td></tr>
+  <tr><td>Vermont</td><td><strong>$14.91</strong></td></tr>
+  <tr><td>Virginia</td><td><strong>$13.75</strong></td></tr>
+  <tr><td>Washington</td><td><strong>$17.73</strong></td></tr></table></div>
+  <p class="nh-note">*Some small employers can pay less in New Jersey and Ohio. Rules for tipped workers differ, and some cities pay more. The federal minimum is still $7.25.</p>
+  <p>Check too low? Show your boss the new rate first. If it is not fixed, call the U.S. Labor Department at <a href="tel:18664879243">1-866-487-9243</a> or your state labor office. See what a raise looks like after taxes with the <a href="paycheck-calculator.html">Paycheck Calculator</a>.</p>
+</section>
+
+<section class="nh-card" id="taxes">
+  <h2>Tax season is about to open</h2>
+  <ul>
+    <li><strong>The IRS had not announced its opening day when we checked.</strong> Last year it was January 26. The deadline is Thursday, April 15.</li>
+    <li><strong>Claiming the Earned Income Tax Credit?</strong> The IRS cannot send that refund before mid-February. Do not promise anyone that money for early February.</li>
+    <li><strong>Do not pay for a refund advance</strong> until you have looked at free filing. IRS-backed VITA sites prepare returns for free. Call <a href="tel:18009069887">1-800-906-9887</a> to find one. <a href="blog/eitc-money-people-dont-claim.html">See if you can claim the credit</a>.</li>
+    <li><strong>Did not file for 2023?</strong> For most people, April 15 is the last day to claim that refund. <a href="blog/havent-filed-taxes-in-years.html">Start here</a>.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="saving">
+  <h2>Saving limits for 2027</h2>
+  <ul>
+    <li><strong><a href="learn-the-lingo/401k.html">401(k)</a>:</strong> $25,500, up from $24,500. People 50 and older can add $8,500.</li>
+    <li><strong><a href="learn-the-lingo/roth-ira.html">IRA</a>:</strong> still $7,500, or $8,600 at 50 and older.</li>
+    <li><strong>Nowhere near those numbers?</strong> Most people are not. <a href="blog/how-to-save-your-first-1000.html">Start with the first $1,000</a>.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="same">
+  <h2>What did not change</h2>
+  <ul>
+    <li><strong>SNAP amounts.</strong> They change every October, not in January.</li>
+    <li><strong>Defaulted federal student loans.</strong> When we checked on December 24, taking wages and tax refunds was still paused. That can end, so <a href="blog/student-loan-default-what-to-do.html">use the time</a>.</li>
+  </ul>
+</section>
+
+<section class="nh-card">
+  <h2>Before you go</h2>
+  <p>If one of these changes leaves you short, do not wait for next month.</p>
+  <div class="nh-row" style="margin:0"><a class="nh-btn" href="my-plan.html">Make a plan</a><a class="nh-btn nh-alt" href="money-calendar.html">See all 2027 dates</a><a class="nh-btn nh-alt" href="need-help-today.html">Need help today</a></div>
+</section>
+
+<p class="nh-note"><strong>Checked December 25, 2026.</strong> Sources: <a href="https://www.ssa.gov/news/en/cola/factsheets/2027.html" target="_blank" rel="noopener">SSA 2027 fact sheet</a>; <a href="https://www.va.gov/disability/compensation-rates/veteran-rates/" target="_blank" rel="noopener">VA rates</a>; <a href="https://www.medicare.gov/basics/costs/medicare-costs" target="_blank" rel="noopener">Medicare costs</a>; <a href="https://www.healthcare.gov/" target="_blank" rel="noopener">HealthCare.gov</a>; <a href="https://www.irs.gov/publications/p509" target="_blank" rel="noopener">IRS Publication 509</a>; <a href="https://minimumwageguide.com/guides/minimum-wage-increases-january-2027" target="_blank" rel="noopener">state minimum wage list</a> (not a government list, so confirm yours with your <a href="https://www.dol.gov/agencies/whd/minimum-wage/state" target="_blank" rel="noopener">state labor office</a>). Medicaid sources are on the linked page. This is general education, not legal, tax or financial advice.</p>
+
+<!-- SHARE:START -->
+  <!-- Config for the share bar built by stage-outro.js. Attributes, not a
+       second copy of the markup: the buttons, the clipboard fallback and the
+       QR plate stay in one place. This only says which page is being shared
+       and in whose words. -->
+  <script>
+    (function () {
+      var b = document.body;
+      b.dataset.shareOnly = '';
+      b.dataset.shareUrl  = "https://hustlin.org/what-changed.html";
+      b.dataset.shareText = "What changed for your money this month, in plain English. Five minutes, free.";
+      b.dataset.shareLead = "Somebody you know missed this.";
+      b.dataset.shareSub  = "Free, no account. Send it to one person.";
+    })();
+  </script>
+  <script src="stage-outro.js?v=20261225-0053" defer></script>
+  <!-- SHARE:END -->
+<div id="hfyShareMount"></div>
+
+</div>
+</main>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free financial education for people building from the ground up. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="work-with-us.html">Work With Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @hustlin_org
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Hustlin'
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site. Videos we point to are hosted on YouTube by their own creators, including Khan Academy and Two Cents; we do not host, embed or modify them, and we are not affiliated with, endorsed by or sponsored by those creators. Khan Academy&rsquo;s material is free at <a href="https://www.khanacademy.org/" target="_blank" rel="noopener" style="color:#B9B2A2">khanacademy.org</a>.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  var s = document.createElement('script');
+  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
+  s.async = true;
+  document.body.appendChild(s);
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261225-0053"></script>
+<script src="app.js?v=20261225-0053"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

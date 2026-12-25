@@ -41,6 +41,10 @@
   /* Common questions whose best answer uses different words than the question.
      First match wins and goes on top. Hrefs may carry a #section. */
   var BEST = [
+    [/addict|rehab|detox|sober|alcohol|drinking|opioid|fentanyl|heroin|meth\b|narcan|naloxone|suboxone|drug (problem|help|treatment)|gambling/i, 'addiction-help.html', 'Addiction Help', 'Who to call today, how to get treatment with no insurance, and help for family.'],
+    [/(house ?)?guest|(won.?t|will not|refuses? to) leave|squatter|(evict|kick|get|remov)\w* .{0,25}(boyfriend|girlfriend|\bson\b|daughter|brother|sister|roommate|relative|family|\bex\b|friend)/i, 'unwanted-house-guest.html', 'Unwanted House Guest', 'The legal steps, a notice you can print, and what not to do.'],
+    [/(payment|pay|deposit|check) (date|day|schedule|calendar)|when (do|does|will|is) .{0,30}(ssi|ssdi|social security|va|check|payment|money)/i, 'money-calendar.html', '2027 Money Calendar', 'Payment days for SSI, Social Security and VA, plus tax and health coverage dates.'],
+    [/what.?s? (is )?(new|changed)|cola\b|minimum wage/i, 'what-changed.html', 'What Changed This Month', 'New amounts, rules and deadlines in plain English.'],
     [/student loan.{0,20}(default|garnish|collect|behind|late)|(default|garnish).{0,20}student loan|\bSAVE plan/i, 'blog/student-loan-default-what-to-do.html', 'Student Loans in Default? What to Do', 'Garnishment is paused, not over. The two ways out and what each costs.'],
     [/(gate|release) money/i, 'blog/release-money-by-state.html', 'Release Money by State', 'What you get at the gate, who gets left out, and what to ask first.'],
     [/(unfiled|back) tax|(haven.?t|didn.?t|never|not) filed?\b/i, 'blog/havent-filed-taxes-in-years.html', 'Haven’t Filed Taxes in Years? Start Here', 'You may be owed money. Which year to do first and how to replace lost W-2s.'],
