@@ -9,7 +9,7 @@
     overpay: { ask: 'Date printed on the letter', rows: [
       [30, 'Ask for a waiver or an appeal by this date', 'Social Security will not start taking the money while it decides. If you do nothing, it can keep half of each Social Security check, or 10% of an SSI payment.'],
       [60, 'Aim to file any appeal by this date', 'You have 60 days from the day you get the letter. Social Security assumes that is 5 days after the date on it, which makes the latest day {65}.']],
-      note: 'A waiver says “I should not have to pay this back” (Form SSA-632). There is no deadline to ask for one, but asking early stops the collection. An appeal says “this is wrong” (Form SSA-561). You can ask for both.' },
+      note: 'A waiver says “I should not have to pay this back” (Form SSA-632). There is no deadline to ask for one, but asking early stops the collection. An appeal says “this is wrong” (Form SSA-561). You can ask for both.', link: ['letters-and-scripts.html#ssa-waiver', 'Get the letter'] },
     ssicut: { ask: 'Date printed on the letter', rows: [
       [10, 'Appeal by this date to keep the same SSI payment', 'If you appeal within 10 days of getting the letter, your payment keeps coming while they decide. With 5 days for mail, the latest day is {15}.'],
       [60, 'Aim to file any appeal by this date', 'Counting 5 days for mail, the latest day is {65}. If you lose the appeal, you may have to pay back the extra.']],
@@ -27,7 +27,7 @@
       note: 'You can also just reapply. Medicaid is open all year.' },
     hours: { ask: 'Date printed on the letter', rows: [
       [30, 'Send proof by this date', 'You have 30 calendar days to show your 80 hours, or to show you are excused.']],
-      note: 'Proof can be pay stubs, a school or training letter, or a note from the place you volunteer. Excused groups include people who are pregnant, medically frail, in treatment, caring for a child 13 or under, or who were locked up in the last three months.' },
+      note: 'Proof can be pay stubs, a school or training letter, or a note from the place you volunteer. Excused groups include people who are pregnant, medically frail, in treatment, caring for a child 13 or under, or who were locked up in the last three months.', link: ['handouts.html#hours-log', 'Print a monthly hours log'] },
     collector: { ask: 'Date you got the collector’s notice', rows: [
       [30, 'Mail your dispute by this date', 'Dispute in writing within 30 days and the collector has to stop collecting until it sends proof.']],
       note: 'If you got court papers, this is not your deadline. Answer the court by the date on the papers.', link: ['letters-and-scripts.html#validation', 'Get the letter'] },

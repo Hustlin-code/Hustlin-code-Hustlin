@@ -22,7 +22,8 @@ export const SITUATIONS = [
       ['emergency-fund-calculator', 'How long to the first $500 cushion.'],
     ],
     posts: ['banking-after-incarceration', 'second-chance-bank-accounts',
-            'jobs-that-hire-felons', 'does-this-company-hire-felons'],
+            'jobs-that-hire-felons', 'does-this-company-hire-felons',
+            'release-money-by-state', 'havent-filed-taxes-in-years', 'medicaid-snap-80-hour-rule'],
     terms: ['wage-garnishment', 'secured-credit-card', 'credit-score', 'overdraft-fee'],
   },
   {
@@ -34,7 +35,8 @@ export const SITUATIONS = [
       ['budget-calculator', 'Find the exact monthly gap instead of a vague one.'],
       ['credit-utilization-calculator', 'The fastest-moving part of a credit score.'],
     ],
-    posts: ['behind-on-rent', 'lost-your-job', 'debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts'],
+    posts: ['behind-on-rent', 'lost-your-job', 'car-repossession-what-to-do', 'student-loan-default-what-to-do',
+            'refund-when-youre-behind-on-everything', 'debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts'],
     terms: ['charge-off', 'wage-garnishment', 'debt-to-income-ratio', 'secured-credit-card', 'credit-score'],
   },
   {
@@ -46,7 +48,7 @@ export const SITUATIONS = [
       ['paycheck-split-calculator', 'A split that fits a single paycheck.'],
       ['emergency-fund-calculator', 'Time to a real cushion, starting at $1,000.'],
     ],
-    posts: ['credit-utilization-explained', 'how-to-save-your-first-1000'],
+    posts: ['starting-over-in-january', 'credit-utilization-explained', 'how-to-save-your-first-1000'],
     terms: ['net-worth', 'credit-score', 'debt-to-income-ratio', '401k'],
   },
   {
@@ -82,7 +84,7 @@ export const SITUATIONS = [
       ['compound-interest-calculator', 'What small, steady saving becomes.'],
     ],
     posts: ['save-money-on-ssi'],
-    terms: ['ssi', 'able-account', 'roth-ira', 'index-fund'],
+    terms: ['ssi', 'ssa-overpayment-waiver', 'able-account', 'roth-ira', 'index-fund'],
   },
   {
     guide: 'retirement-withdrawal', short: 'making retirement money last', name: 'Making Retirement Money Last',

@@ -5574,6 +5574,11 @@ export const TERMS = [
     "label": "Roth IRA",
     "blurb": "Needs earned income, which changes the math",
     "slug": "roth-ira"
+   },
+   {
+    "label": "Overpayment Waiver",
+    "blurb": "How to ask Social Security to forgive money it says it paid you by mistake.",
+    "slug": "ssa-overpayment-waiver"
    }
   ],
   "next": [
@@ -10212,7 +10217,7 @@ export const TERMS = [
    {
     "id": "higher-caps",
     "h2": "The debts that break the 25% ceiling",
-    "html": "<p>The 25% cap is the rule for ordinary debt. Section 1673(b) exempts court orders for the support of any person, orders under a chapter 13 bankruptcy plan, and debts due for state or federal taxes. Those run on their own numbers.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Garnishment ceilings by type of debt\"><table class=\"gls-tab\"><thead><tr><th>Type of debt</th><th>Ceiling</th><th>Authority</th></tr></thead><tbody><tr><td>Consumer debt with a judgment</td><td>Lesser of 25% or the amount above $217.50 a week</td><td>15 U.S.C. &sect; 1673(a)</td></tr><tr><td>Support, where you support another spouse or child</td><td>50%, rising to 55% for arrears older than 12 weeks</td><td>15 U.S.C. &sect; 1673(b)(2)</td></tr><tr><td>Support, where you do not</td><td>60%, rising to 65% for arrears older than 12 weeks</td><td>15 U.S.C. &sect; 1673(b)(2)</td></tr><tr><td>Defaulted federal student loan</td><td>15% of disposable pay, and no more than the amount above 30 times the minimum wage</td><td>34 CFR 682.410(b)(9)</td></tr><tr><td>Federal tax levy</td><td>No percentage &mdash; an exempt amount is left to you instead</td><td>26 U.S.C. &sect; 6334</td></tr><tr><td>Chapter 13 plan payments</td><td>Set by the bankruptcy court</td><td>15 U.S.C. &sect; 1673(b)(1)(B)</td></tr></tbody></table></div><p>Those support figures are worth a second look: 65% of disposable earnings is life-altering, and entirely lawful.</p><p>The <b>student loan</b> rule is a smallest-of test, not a flat 15%: the amount stated in the order, 15% of disposable pay, or the amount by which disposable pay exceeds thirty times the minimum wage, whichever is smallest. The same regulation adds a protection worth knowing: a guaranty agency &ldquo;may not garnish the wages of a borrower whom it knows has been involuntarily separated from employment until the borrower has been reemployed continuously for at least 12 months.&rdquo;</p><p>The <b>IRS is structurally different</b>, and the direction of the difference is the thing to hold onto. A creditor takes a percentage and leaves you the rest. A federal tax levy takes everything <em>except</em> an exempt amount. Under <a href=\"https://www.law.cornell.edu/uscode/text/26/6334\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 6334</a>, wages are exempt only to the extent they do not exceed &ldquo;the applicable exempt amount,&rdquo; which is your standard deduction plus personal exemption deductions divided by the number of pay periods. The IRS publishes the resulting figures each year in <a href=\"https://www.irs.gov/pub/irs-pdf/p1494.pdf\" target=\"_blank\" rel=\"noopener\">Publication 1494</a>; the edition governing 2026 levies is Rev. 12-2025. Section 6334 also lists income the IRS cannot levy at all, including unemployment benefits, workers&rsquo; compensation and public assistance such as SSI.</p><p>One rule spans all of this: the Title III cap is written against <b>aggregate</b> disposable earnings, so two consumer judgments share one 25% ceiling rather than taking 50%.</p>"
+    "html": "<p>The 25% cap is the rule for ordinary debt. Section 1673(b) exempts court orders for the support of any person, orders under a chapter 13 bankruptcy plan, and debts due for state or federal taxes. Those run on their own numbers.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Garnishment ceilings by type of debt\"><table class=\"gls-tab\"><thead><tr><th>Type of debt</th><th>Ceiling</th><th>Authority</th></tr></thead><tbody><tr><td>Consumer debt with a judgment</td><td>Lesser of 25% or the amount above $217.50 a week</td><td>15 U.S.C. &sect; 1673(a)</td></tr><tr><td>Support, where you support another spouse or child</td><td>50%, rising to 55% for arrears older than 12 weeks</td><td>15 U.S.C. &sect; 1673(b)(2)</td></tr><tr><td>Support, where you do not</td><td>60%, rising to 65% for arrears older than 12 weeks</td><td>15 U.S.C. &sect; 1673(b)(2)</td></tr><tr><td>Defaulted federal student loan</td><td>15% of disposable pay, and no more than the amount above 30 times the minimum wage</td><td>34 CFR 682.410(b)(9)</td></tr><tr><td>Federal tax levy</td><td>No percentage &mdash; an exempt amount is left to you instead</td><td>26 U.S.C. &sect; 6334</td></tr><tr><td>Chapter 13 plan payments</td><td>Set by the bankruptcy court</td><td>15 U.S.C. &sect; 1673(b)(1)(B)</td></tr></tbody></table></div><p>Those support figures are worth a second look: 65% of disposable earnings is life-altering, and entirely lawful.</p><p>The <b>student loan</b> rule is a smallest-of test, not a flat 15%: the amount stated in the order, 15% of disposable pay, or the amount by which disposable pay exceeds thirty times the minimum wage, whichever is smallest. The same regulation adds a protection worth knowing: a guaranty agency &ldquo;may not garnish the wages of a borrower whom it knows has been involuntarily separated from employment until the borrower has been reemployed continuously for at least 12 months.&rdquo;</p><div class=\"gls-box\"><span class=\"gls-lbl\">Checked December 24, 2026</span><p><b>The Education Department is not garnishing wages right now.</b> It paused wage garnishment and tax refund seizures on January 16, 2026 and has not said when they will restart. Agencies that hold older FFEL loans are not covered by the pause. <a href=\"../blog/student-loan-default-what-to-do.html\">How to get out of default while it lasts</a>.</p></div><p>The <b>IRS is structurally different</b>, and the direction of the difference is the thing to hold onto. A creditor takes a percentage and leaves you the rest. A federal tax levy takes everything <em>except</em> an exempt amount. Under <a href=\"https://www.law.cornell.edu/uscode/text/26/6334\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 6334</a>, wages are exempt only to the extent they do not exceed &ldquo;the applicable exempt amount,&rdquo; which is your standard deduction plus personal exemption deductions divided by the number of pay periods. The IRS publishes the resulting figures each year in <a href=\"https://www.irs.gov/pub/irs-pdf/p1494.pdf\" target=\"_blank\" rel=\"noopener\">Publication 1494</a>; the edition governing 2026 levies is Rev. 12-2025. Section 6334 also lists income the IRS cannot levy at all, including unemployment benefits, workers&rsquo; compensation and public assistance such as SSI.</p><p>One rule spans all of this: the Title III cap is written against <b>aggregate</b> disposable earnings, so two consumer judgments share one 25% ceiling rather than taking 50%.</p>"
    },
    {
     "id": "your-job",
@@ -12085,6 +12090,8 @@ export const TERMS = [
    }
   ],
   "next": [
+   "<li><a href=\"../blog/eitc-money-people-dont-claim.html\">Go back and claim older years</a>. 2023 closes on April 15, 2027.</li>",
+   "<li><a href=\"../blog/havent-filed-taxes-in-years.html\">Haven&rsquo;t filed in years?</a> Which year to do first, and how to replace lost W-2s.</li>",
    "<li><a href=\"../starting-over-after-prison.html\">Starting over after prison</a> covers ID, banking and work for the first months home.</li>",
    "<li><a href=\"../blog/second-chance-bank-accounts.html\">Get a bank account</a> before you file, so the refund can go straight in.</li>",
    "<li><a href=\"../paycheck-calculator.html\">Run your paycheck</a> to see how much tax is coming out each week.</li>",
@@ -12326,6 +12333,201 @@ export const TERMS = [
   ],
   "tool": {
    "blurb": "Build a budget that keeps the next account above zero. Free, no account.",
+   "href": "../budget-calculator.html",
+   "label": "Budget calculator"
+  },
+  "reviewed": "24 December 2026"
+ },
+ {
+  "slug": "ssa-overpayment-waiver",
+  "group": "rights",
+  "term": "Social Security Overpayment Waiver",
+  "shortName": "Overpayment Waiver",
+  "indexBlurb": "asking Social Security to forgive money it says it paid you by mistake",
+  "letter": "S",
+  "title": "Social Security Overpayment Waiver: How to Ask for One",
+  "metaDesc": "Social Security says you were overpaid? A waiver asks it to forgive the debt. Who qualifies, the 30-day date that matters, and how to stop the cut.",
+  "ogTitle": "Social Security Overpayment Waiver &mdash; Learn the Lingo",
+  "ogDesc": "A letter says you owe Social Security thousands. You can ask it to forgive the debt, and asking within 30 days keeps your check whole while it decides.",
+  "eyebrow": "Benefits &amp; Disability",
+  "h1": "Social Security Overpayment Waiver",
+  "h1span": "",
+  "heroSub": "A request that Social Security forgive money it says it paid you by mistake. If you ask in time, it has to stop collecting while it decides.",
+  "aka": "waiver of overpayment recovery &middot; Form SSA-632 &middot; SSDI overpayment waiver &middot; SSI overpayment waiver",
+  "sourcedFrom": "the Social Security Administration and its staff manual",
+  "termDescription": "A Social Security overpayment waiver is a decision by the Social Security Administration not to collect money it paid someone in error. A person can ask for one at any time, usually on Form SSA-632-BK. The agency can grant it when the person was not at fault and either cannot afford to repay the money or it would be unfair to make them. It is different from an appeal, which argues that the overpayment or its amount is wrong.",
+  "alternateName": [
+   "Waiver of Overpayment Recovery",
+   "Form SSA-632 Waiver",
+   "SSI Overpayment Waiver"
+  ],
+  "articleHeadline": "Social Security Overpayment Waiver: How to Ask Social Security to Forgive the Debt",
+  "articleDescription": "A plain-language guide to asking Social Security to forgive an overpayment: how a waiver differs from an appeal, who qualifies, the 30-day and 60-day dates, how much can be withheld from SSDI and SSI, how to ask for a smaller deduction, and what to do if you are turned down.",
+  "shortVersion": [
+   "<strong>A waiver asks Social Security to let the debt go. You need two things: the overpayment was not your fault, and paying it back would leave you short on basics or be unfair.</strong>",
+   "Ask within 30 days of the letter and Social Security has to leave your check alone while it decides. You can still ask later, even years later, but it may already be taking the money."
+  ],
+  "keyTakeaways": [
+   "<b>A waiver and an appeal are different.</b> A waiver says &ldquo;I should not have to pay this.&rdquo; An appeal says &ldquo;this is wrong.&rdquo; You can ask for both.",
+   "<b>Thirty days is the date to beat.</b> After that, Social Security can hold back half of a Social Security check, or 10% of an SSI payment.",
+   "<b>There is no deadline to ask for a waiver.</b> There is one for an appeal: 60 days from when you get the letter.",
+   "<b>$2,000 or less?</b> You may be able to ask by phone, with no form.",
+   "<b>You can ask for a smaller deduction</b> even if you do not qualify for a waiver.",
+   "<b>If they already took money,</b> an approved waiver can get it back."
+  ],
+  "sections": [
+   {
+    "id": "definition",
+    "h2": "What a waiver is",
+    "html": "<p>An overpayment is money Social Security says it should not have sent you. The letter usually comes long after the fact, and the amount can be thousands of dollars. A waiver is how you ask the agency to forgive it.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"A waiver compared with an appeal\"><table class=\"gls-tab\"><thead><tr><th></th><th>Waiver</th><th>Appeal</th></tr></thead><tbody><tr><td>What you are saying</td><td>I may have been overpaid, but I should not have to pay it back</td><td>I was not overpaid, or the amount is wrong</td></tr><tr><td>Form</td><td>SSA-632</td><td>SSA-561</td></tr><tr><td>Deadline</td><td>None, but ask within 30 days</td><td>60 days from when you get the letter</td></tr><tr><td>Stops the cut to your check?</td><td>Yes, if you ask within 30 days</td><td>Yes, if you ask within 30 days</td></tr></tbody></table></div><p>Not sure which one fits? File both. If you win the appeal, there is nothing to forgive. If you lose it, the waiver is still there.</p>"
+   },
+   {
+    "id": "qualify",
+    "h2": "Who qualifies",
+    "html": "<p>Social Security asks two questions. You need a yes on the first and a yes on at least one part of the second.</p><h3>1. Were you without fault?</h3><p>That generally means you told them about changes when you were supposed to, gave correct information, and did not cash payments you knew were wrong. It can still be a yes when the mistake was theirs. The <a href=\"https://www.ecfr.gov/current/title-20/chapter-III/part-404/subpart-F\" target=\"_blank\" rel=\"noopener\">rules</a> say they have to look at your age, your health, how well you read English and anything else that made it hard to know.</p><h3>2. Would paying it back hurt you, or be unfair?</h3><ul><li><b>You cannot afford it.</b> You need your income for rent, food, medicine and other basics.</li><li><b>It would be unfair.</b> For example, you gave something up or signed a lease because you were counting on the money.</li></ul><div class=\"gls-box\"><span class=\"gls-lbl\">Say it this way</span><p>&ldquo;I reported my job on ____. I did not know the payments were wrong. I use my whole check for rent, food and medicine.&rdquo;</p></div>"
+   },
+   {
+    "id": "deadlines",
+    "h2": "The dates that matter",
+    "html": "<p>Go by the date printed on the letter.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Dates after an overpayment letter\"><table class=\"gls-tab\"><thead><tr><th>When</th><th>What it does</th></tr></thead><tbody><tr><td>Within 30 days</td><td>Ask for a waiver or appeal by now and <a href=\"https://www.ssa.gov/manage-benefits/resolve-overpayment\" target=\"_blank\" rel=\"noopener\">collection stops until there is a decision</a></td></tr><tr><td>Within 60 days</td><td>Last day to appeal, counted from when you get the letter. Social Security assumes that is five days after its date</td></tr><tr><td>Any time</td><td>You can ask for a waiver, even after <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0202250001\" target=\"_blank\" rel=\"noopener\">the money has been taken</a></td></tr></tbody></table></div><p>Social Security&rsquo;s staff instructions describe holding off for about 90 days before the cut begins. The public page says 30. Plan on 30.</p><p>Our <a href=\"../deadline-finder.html\">Deadline Finder</a> will count the days for you.</p>"
+   },
+   {
+    "id": "withholding",
+    "h2": "How much they can take",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Default withholding by benefit\"><table class=\"gls-tab\"><thead><tr><th>Your benefit</th><th>What they hold back if you do nothing</th></tr></thead><tbody><tr><td>Social Security: SSDI, retirement or survivors</td><td>50% of each check, for letters dated April 25, 2025 or later</td></tr><tr><td>SSI</td><td>10% of each payment, or the whole payment if that is less</td></tr></tbody></table></div><p>Those are <a href=\"https://www.ssa.gov/manage-benefits/resolve-overpayment\" target=\"_blank\" rel=\"noopener\">the current defaults</a>. They do not apply in cases of fraud. If you no longer get benefits, Social Security can go after your tax refund, some state payments or your wages.</p>"
+   },
+   {
+    "id": "example",
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>Rosa gets <b>$1,400</b> a month in SSDI. A letter says she was overpaid <b>$3,500</b> while she worked part time. She does nothing.</p></div><div class=\"gls-result\"><span class=\"gls-lbl\">What happens</span><p>Social Security holds back half: $1,400 &times; 50% = <b>$700</b>. She lives on $700 a month for five months, because $3,500 &divide; $700 = 5.</p></div><p>Now say she files a waiver on day 12. Her check stays at $1,400 while they decide. If they say no, she can still ask for a smaller deduction. Spread over 60 months, $3,500 is about <b>$58 a month</b> instead of $700. This is our arithmetic. Social Security has to agree to the amount.</p>"
+   },
+   {
+    "id": "how",
+    "h2": "How to ask",
+    "html": "<ol><li><b>Find the amount on the letter.</b> If it is <b>$2,000 or less</b> and was not your fault, call <a href=\"https://www.ssa.gov/ssi/text-overpay-ussi.htm\" target=\"_blank\" rel=\"noopener\">1-800-772-1213</a> and ask for a waiver by phone. You may not need a form.</li><li><b>Over $2,000?</b> Fill out <a href=\"https://www.ssa.gov/forms/ssa-632.html\" target=\"_blank\" rel=\"noopener\">Form SSA-632-BK</a>. It asks about your income, bills and what you own.</li><li><b>Send proof.</b> Rent, power bills, prescriptions, bank statements, and anything showing you reported the change.</li><li><b>Short on time?</b> Send our <a href=\"../letters-and-scripts.html#ssa-waiver\">waiver letter</a> now so your request is dated, and send the form right after.</li><li><b>Keep proof.</b> Hand it in at a local office and ask for a stamped copy, or use certified mail.</li><li><b>Watch your next check.</b> If it was cut anyway, call and say, &ldquo;I have a waiver request pending. Collection should be stopped.&rdquo;</li></ol>"
+   },
+   {
+    "id": "smaller",
+    "h2": "If you cannot get a waiver, ask for less",
+    "html": "<p>You can ask to pay a smaller amount each month on Form SSA-634. A 2024 policy change lets staff approve <a href=\"https://www.congress.gov/crs_external_products/IF/HTML/IF12632.web.html\" target=\"_blank\" rel=\"noopener\">a plan of up to 60 months</a> after you explain your finances, with less paperwork than before. Ask for a monthly number you can really pay, and say what you would have to give up at 50%.</p>"
+   },
+   {
+    "id": "denied",
+    "h2": "If they say no",
+    "html": "<p>For Social Security benefits, the agency is supposed to offer you a meeting, called a personal conference, before it turns down a waiver. Take it. You can go in person or by phone, see your file, and bring someone.</p><p>If the answer is still no, you can ask for a reconsideration and then a hearing with a judge. You have 60 days each time. Legal aid handles these cases for free: <a href=\"https://www.lawhelp.org/\" target=\"_blank\" rel=\"noopener\">LawHelp.org</a>.</p>"
+   },
+   {
+    "id": "ledger",
+    "h2": "What is confirmed and what is not",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Sourcing ledger for Social Security overpayment waivers\"><table class=\"gls-tab\"><thead><tr><th>Claim</th><th>Status</th><th>What stands behind it</th></tr></thead><tbody><tr><td>50% for Social Security and 10% for SSI</td><td><b>Confirmed</b></td><td>SSA&rsquo;s overpayment page and <a href=\"https://secure.ssa.gov/apps10/reference.nsf/links/08282025031929PM\" target=\"_blank\" rel=\"noopener\">emergency message EM-25029 REV</a>, read December 2026</td></tr><tr><td>Asking within 30 days stops collection</td><td><b>Confirmed</b></td><td>SSA&rsquo;s overpayment page</td></tr><tr><td>No deadline to ask, and money can be refunded</td><td><b>Confirmed</b></td><td>SSA staff manual, GN 02250.001</td></tr><tr><td>No form needed at $2,000 or less</td><td><b>Confirmed, with a catch</b></td><td>SSA says you &ldquo;may&rdquo; be able to ask by phone. An office can still ask for more</td></tr><tr><td>When the cut really starts</td><td><b>Sources differ</b></td><td>The public page says after 30 days. Staff instructions describe about 90</td></tr><tr><td>Plans up to 60 months</td><td><b>Confirmed as of 2024</b></td><td>Congressional Research Service. We did not find a later change</td></tr><tr><td>Your odds of getting one</td><td><b>Not covered here</b></td><td>We did not find a current approval rate we trust</td></tr></tbody></table></div>"
+   },
+   {
+    "id": "mistakes",
+    "h2": "What trips people up",
+    "html": "<p><b>Waiting because the letter looks wrong.</b> A wrong letter still turns into a smaller check. Answer it.</p><p><b>Asking for a waiver when the amount is wrong.</b> Appeal too. A waiver does not fix the math.</p><p><b>Leaving bills off the form.</b> List everything: bus fare, copays, diapers, phone. The form is how they decide if you can afford it.</p><p><b>Paying it with a credit card or a loan.</b> That adds interest and late fees to a debt you may be able to have forgiven.</p><p><b>Not reporting work now.</b> Report every job and pay change in writing and keep a copy. It prevents the next letter and helps show this one was not your fault.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between a waiver and an appeal?",
+    "a": "A waiver asks Social Security to forgive the debt even if you were overpaid. An appeal, called a reconsideration, says you were not overpaid or the amount is wrong. You can file both. An appeal has a 60-day deadline. A waiver has none."
+   },
+   {
+    "q": "Will Social Security stop taking money while it decides?",
+    "a": "Yes, if you ask for a waiver or an appeal within 30 days of the overpayment notice. If you ask later, it should stop collecting once it has your request, but some money may already be gone. An approved waiver can return money that was taken."
+   },
+   {
+    "q": "How much can Social Security take from my check for an overpayment?",
+    "a": "For SSDI, retirement and survivors benefits, the default is 50% of each check. For SSI it is 10%. You can ask for a smaller amount if that would leave you short on rent, food or medicine."
+   },
+   {
+    "q": "Can I get a waiver if the overpayment was Social Security’s mistake?",
+    "a": "Their mistake helps, but it is not enough by itself. You also have to show that you did not know the payments were wrong, and that paying the money back would leave you short on basics or be unfair."
+   },
+   {
+    "q": "Do I need a lawyer to ask for a waiver?",
+    "a": "No. Many people do it themselves with Form SSA-632, and by phone when the amount is $2,000 or less. If the amount is large, if they mention fraud, or if you were turned down, call legal aid."
+   }
+  ],
+  "related": [
+   {
+    "label": "SSI",
+    "blurb": "How the payment works, and the rules that lead to overpayments.",
+    "slug": "ssi"
+   },
+   {
+    "label": "ABLE Account",
+    "blurb": "Save more than $2,000 without going over the SSI limit.",
+    "slug": "able-account"
+   },
+   {
+    "label": "Wage Garnishment",
+    "blurb": "What can be taken from a paycheck, and what is protected.",
+    "slug": "wage-garnishment"
+   }
+  ],
+  "next": [
+   "<li><a href=\"../letters-and-scripts.html#ssa-waiver\">Waiver request letter</a>: fill it in, print it and send it today.</li>",
+   "<li><a href=\"../deadline-finder.html\">Deadline Finder</a> shows the day to act by.</li>",
+   "<li><a href=\"../disability-wealth-guide.html\">Disability Wealth Guide</a> covers working and saving without losing benefits.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a> lists who to call if a smaller check means you cannot pay rent.</li>"
+  ],
+  "sources": [
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/manage-benefits/resolve-overpayment\" target=\"_blank\" rel=\"noopener\">Resolve an overpayment</a> &mdash; the 30-day rule, 50% and 10% withholding, waivers and appeals.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/ssi/text-overpay-ussi.htm\" target=\"_blank\" rel=\"noopener\">Understanding SSI: Overpayments</a> &mdash; the SSI limit, the $2,000 phone option and appeal rights.</li>",
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0202250001\" target=\"_blank\" rel=\"noopener\">POMS GN 02250.001</a> &mdash; no time limit on a waiver request, and refunds of money already collected.</li>",
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/apps10/reference.nsf/links/08282025031929PM\" target=\"_blank\" rel=\"noopener\">EM-25029 REV</a> &mdash; the change to 50% for letters dated April 25, 2025 or later.</li>",
+   "<li>Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-20/chapter-III/part-404/subpart-F\" target=\"_blank\" rel=\"noopener\">20 CFR part 404, subpart F</a> &mdash; what &ldquo;without fault&rdquo; means, and the personal conference.</li>",
+   "<li>Congressional Research Service, <a href=\"https://www.congress.gov/crs_external_products/IF/HTML/IF12632.web.html\" target=\"_blank\" rel=\"noopener\">Social Security Overpayments</a> &mdash; the move from 36 to 60 months for repayment plans.</li>"
+  ],
+  "toc": [
+   {
+    "href": "#definition",
+    "label": "What a waiver is"
+   },
+   {
+    "href": "#qualify",
+    "label": "Who qualifies"
+   },
+   {
+    "href": "#deadlines",
+    "label": "The dates"
+   },
+   {
+    "href": "#withholding",
+    "label": "How much they take"
+   },
+   {
+    "href": "#example",
+    "label": "Worked example"
+   },
+   {
+    "href": "#how",
+    "label": "How to ask"
+   },
+   {
+    "href": "#smaller",
+    "label": "Asking for less"
+   },
+   {
+    "href": "#denied",
+    "label": "If they say no"
+   },
+   {
+    "href": "#ledger",
+    "label": "Confirmed vs. not"
+   },
+   {
+    "href": "#mistakes",
+    "label": "What trips people up"
+   },
+   {
+    "href": "#faq",
+    "label": "FAQ"
+   }
+  ],
+  "tool": {
+   "blurb": "See what a smaller check does to your month before it happens. Free, no account.",
    "href": "../budget-calculator.html",
    "label": "Budget calculator"
   },

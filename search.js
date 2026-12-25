@@ -41,12 +41,16 @@
   /* Common questions whose best answer uses different words than the question.
      First match wins and goes on top. Hrefs may carry a #section. */
   var BEST = [
+    [/student loan.{0,20}(default|garnish|collect|behind|late)|(default|garnish).{0,20}student loan|\bSAVE plan/i, 'blog/student-loan-default-what-to-do.html', 'Student Loans in Default? What to Do', 'Garnishment is paused, not over. The two ways out and what each costs.'],
+    [/(gate|release) money/i, 'blog/release-money-by-state.html', 'Release Money by State', 'What you get at the gate, who gets left out, and what to ask first.'],
+    [/(unfiled|back) tax|(haven.?t|didn.?t|never|not) filed?\b/i, 'blog/havent-filed-taxes-in-years.html', 'Haven’t Filed Taxes in Years? Start Here', 'You may be owed money. Which year to do first and how to replace lost W-2s.'],
     [/student loan/i, 'stage-2-stabilize.html#m11', 'Education Without the Debt Trap', 'Free money first, then federal loans only, and what to know before you sign.'],
     [/(title|payday|cash advance).{0,6}loan/i, 'need-help-today.html#payday', 'About to take a payday or title loan', 'Three calls to make first, and cheaper ways to borrow.'],
     [/(buy|buying|afford|first).{0,10}(house|home)|down ?payment/i, 'mortgage-calculator.html', 'Mortgage Calculator', 'What the house really costs each month, with taxes, insurance and PMI.'],
-    [/over ?pa(id|yment)|appeal|deadline|denied (ssi|ssdi|disability|benefits|medicaid|snap|unemployment)/i, 'deadline-finder.html', 'Deadline Finder', 'Enter the date on your letter and see the day to act by.'],
-    [/80 ?hours?|work requirement/i, 'need-help-today.html#doctor', 'Medicaid and SNAP: the 80-hour rule', 'Who has to show hours, who is excused, and how long you have to answer.'],
-    [/repo(ssess\w*)?\b/i, 'need-help-today.html#order', 'What to pay first when you cannot pay everything', 'The car that gets you to work comes before credit cards.'],
+    [/over ?pa(id|yment)/i, 'learn-the-lingo/ssa-overpayment-waiver.html', 'Social Security Overpayment Waiver', 'Ask within 30 days and they have to leave your check alone while they decide.'],
+    [/appeal|deadline|denied (ssi|ssdi|disability|benefits|medicaid|snap|unemployment)/i, 'deadline-finder.html', 'Deadline Finder', 'Enter the date on your letter and see the day to act by.'],
+    [/80 ?hours?|work requirement/i, 'blog/medicaid-snap-80-hour-rule.html', 'The 80-Hour Rules for Medicaid and SNAP', 'Is your state waiting, who is excused, what counts and how to prove it.'],
+    [/repo(ssess\w*)?\b/i, 'blog/car-repossession-what-to-do.html', 'Behind on the Car? Before and After Repossession', 'What stops it, what they cannot do, and how to get the car back.'],
     [/court|sued|lawsuit|summons/i, 'need-help-today.html#collector', 'I got court papers', 'Answer by the date on the page. Free legal help and what to say.']
   ];
   function score(d, groups, loose) {

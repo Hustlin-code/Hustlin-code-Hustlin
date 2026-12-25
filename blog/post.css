@@ -199,3 +199,10 @@ table.ptab td em{color:var(--text-muted)}
   table.ptab{font-size:.84rem}
   table.ptab th,table.ptab td{padding:9px 9px}
 }
+
+/* Tables with long words or five number columns, so they fit a 360px phone. */
+@media(max-width:480px){
+  table.ptab.ptab-tight{font-size:.74rem}
+  table.ptab.ptab-tight th{font-size:.58rem;letter-spacing:.02em}
+  table.ptab.ptab-tight th,table.ptab.ptab-tight td{padding:8px 4px}
+}
