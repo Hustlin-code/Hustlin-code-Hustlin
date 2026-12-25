@@ -57,6 +57,8 @@
       var due = add(d, x[0]), left = Math.round((due - today) / 864e5), box = el('div', '', 'df-row' + (left < 0 ? ' is-past' : ''));
       box.appendChild(el('p', x[1], 'df-what')); box.appendChild(el('p', fmt(due), 'df-big'));
       box.appendChild(el('p', left > 1 ? left + ' days left' : left === 1 ? '1 day left' : left === 0 ? 'That is today' : 'This date has passed. Ask anyway, and say why you are late.', left < 8 ? 'df-late' : 'df-left'));
+      var wd = due.getDay(), back = wd === 6 ? 1 : wd === 0 ? 2 : 0;
+      if (back && left > back && kind.value !== 'insurance') box.appendChild(el('p', 'That is a weekend, when most offices are closed. Aim for ' + fmt(add(due, -back)) + '.'));
       box.appendChild(el('p', x[2].replace(/\{(\d+)\}/g, function (_, n) { return fmt(add(d, +n)); })));
       if (left >= 0 && window.HFYCal) box.appendChild(HFYCal.buttons([{ date: due, title: 'Deadline: act on your letter', text: x[1] + '. The date on the letter wins if it is different.\nhttps://hustlin.org/deadline-finder.html', alarms: left > 3 ? ['-P2DT15H', 'PT9H'] : ['PT9H'] }], 'letter-deadline.ics'));
       out.appendChild(box);
