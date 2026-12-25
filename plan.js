@@ -22,7 +22,7 @@
     { id: 'rent', rank: 4, label: 'Behind on rent',
       now: ['Tell your landlord what you can pay and on what day. Put it in writing.', 'Call 211 and ask for rent help.'],
       week: ['Talk to a free housing counselor.', 'If you get court papers, answer them and go to the hearing.'],
-      call: [C211, ['800-569-4287', 'free housing counselor']],
+      call: [C211, ['800-569-4287', 'HUD recording: enter your ZIP code to find a housing counselor near you']],
       link: [['Letter to your landlord', 'letters-and-scripts.html#rent-plan'], ['Behind on rent: the full plan', 'blog/behind-on-rent.html']] },
     { id: 'food', rank: 5, label: 'Need food',
       now: ['Call the Hunger Hotline or 211 for a pantry that is open today.'],

@@ -439,6 +439,18 @@
      the lesson's own inline script are both in the document. */
   window.HFY_COURSE_SHELL = { init: init, selectModule: selectModule };
 
+  /* Lesson video + Listen button (2026-12-24). Loaded from here so every stage
+     page and the viewer get it with no edits to the masters. It borrows this
+     file's own ?v= token, so each deploy refreshes both. */
+  (function () {
+    var me = document.currentScript;
+    if (!IN_VIEWER && !/\/stage-\d-/.test(window.location.pathname)) return;
+    var s = document.createElement('script');
+    s.src = '/module-video.js' + ((me && me.src.match(/\?v=[\w-]+/)) || [''])[0];
+    s.async = true;
+    document.head.appendChild(s);
+  })();
+
   // On learn.html there is nothing to initialise at DOM ready — the lesson
   // hasn't been fetched yet, and HFY_COURSE doesn't exist. Wait to be called.
   if (IN_VIEWER) return;
