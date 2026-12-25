@@ -174,9 +174,9 @@ ${STATES.map(s => `          <option value="${s}"${s === 'Tennessee' ? ' selecte
   </div>
   <div class="cyh-out">
     <div class="cyh-stat gold"><b id="cyh-whNet">$0</b><span>Take-Home Per Check</span></div>
-    <div class="cyh-stat neg"><b id="cyh-whFed">$0</b><span>Federal Income Tax</span></div>
-    <div class="cyh-stat neg"><b id="cyh-whFica">$0</b><span>Social Security + Medicare</span></div>
-    <div class="cyh-stat neg"><b id="cyh-whStateTax">$0</b><span>State Income Tax</span></div>
+    <div class="cyh-stat"><b id="cyh-whFed">$0</b><span>Federal Income Tax</span></div>
+    <div class="cyh-stat"><b id="cyh-whFica">$0</b><span>Social Security + Medicare</span></div>
+    <div class="cyh-stat"><b id="cyh-whStateTax">$0</b><span>State Income Tax</span></div>
     <div class="cyh-stat"><b id="cyh-whRate">&ndash;</b><span>Effective Tax Rate</span></div>
     <div class="cyh-stat pos"><b id="cyh-whAnnual">$0</b><span>Take-Home Per Year</span></div>
   </div>
@@ -355,7 +355,7 @@ stepup: `<section class="cyh-tool" id="stepup">
   </div>
   <div class="cyh-out">
     <div class="cyh-stat pos"><b id="cyh-suInhTax">$0</b><span>Tax If Inherited</span></div>
-    <div class="cyh-stat neg"><b id="cyh-suGiftTax">$0</b><span>Tax If Gifted Instead</span></div>
+    <div class="cyh-stat"><b id="cyh-suGiftTax">$0</b><span>Tax If Gifted Instead</span></div>
     <div class="cyh-stat gold"><b id="cyh-suSaved">$0</b><span>Tax Saved By Inheriting</span></div>
     <div class="cyh-stat"><b id="cyh-suErased">$0</b><span>Gain Erased At Death</span></div>
   </div>
@@ -645,11 +645,11 @@ function page(c) {
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(c.title)}">
 <meta property="og:description" content="${esc(c.desc)}">
-<meta property="og:image" content="${SITE}/assets/social-preview.png">
+<meta property="og:image" content="${SITE}/assets/social/calculators.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(c.title)}">
 <meta name="twitter:description" content="${esc(c.desc)}">
-<meta name="twitter:image" content="${SITE}/assets/social-preview.png">
+<meta name="twitter:image" content="${SITE}/assets/social/calculators.png">
 
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}

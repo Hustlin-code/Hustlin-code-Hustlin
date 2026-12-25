@@ -10,13 +10,13 @@
 <!-- Social Preview -->
 <meta property="og:title" content="Fundamental Analysis Course — Read a 10-K and Value It | Hustlin'">
 <meta property="og:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, free with no account. Read a 10-K, value a business, and judge the people running it.">
-<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:image" content="https://hustlin.org/assets/social/market-track.png">
 <meta property="og:url" content="https://hustlin.org/fundamental-analysis.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fundamental Analysis Course — Read a 10-K and Value It | Hustlin'">
 <meta name="twitter:description" content="The Hustlin' Fundamental Analysis Course — the complete five-stage course, free with no account. Read a 10-K, value a business, and judge the people running it.">
-<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/market-track.png">
 <link rel="canonical" href="https://hustlin.org/fundamental-analysis.html">
 <!-- Course schema. Fundamental Analysis is free: all five stages open with no account
      since 2026-12-16 (courses.price_cents = 0, anon_stages = 5). Keep in
@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-2251">
+<link rel="stylesheet" href="styles.css?v=20261224-2305">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -187,38 +187,6 @@
   .email-row .nav-cta{width:100%;padding:12px;text-align:center}
 }
 
-/* ─ ALL-ACCESS CROSS-SELL ─ RETIRED 2026-12-16: every course is free and the
-   cross-sell markup is gone; these .xs-* rules are unused. History below.
-   Sits under the single-course buy panel and is deliberately quieter than it:
-   this page's job is still to sell this course. It exists because the bundle
-   was only ever visible on the home page, which is the wrong place — the
-   upgrade decision is made here, with a card already in hand.
-
-   The button carried data-hfy-buy (all). course-buy.js resolves ownership per
-   key, so on a page where the visitor already owns this course the bundle
-   button stays live and relabels itself "Upgrade to All-Access" rather than
-   collapsing to "Go to Course". */
-.xs-band{max-width:640px;margin:34px auto 0;padding:22px 26px;border-radius:16px;
-  background:linear-gradient(135deg,rgba(245,197,32,.07),rgba(245,197,32,.02));
-  border:1px solid rgba(245,197,32,.26);
-  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;
-  align-items:center;text-align:left}
-.xs-eye{font-size:.64rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase;
-  color:var(--amber);margin-bottom:7px}
-.xs-h{font-size:1.05rem;font-weight:800;color:#fff;margin:0 0 6px;line-height:1.3}
-.xs-p{font-size:.82rem;line-height:1.6;color:rgba(255,255,255,.58);margin:0}
-.xs-buy{text-align:center}
-.xs-was{font-size:.72rem;color:rgba(255,255,255,.34);text-decoration:line-through}
-.xs-price{font-family:'Space Mono',monospace;font-size:1.5rem;font-weight:700;
-  color:var(--amber);line-height:1.1}
-.xs-btn{display:inline-block;margin-top:10px;padding:10px 18px;border-radius:9px;
-  background:var(--amber);color:#0a0a0a;font-size:.84rem;font-weight:800;
-  text-decoration:none;white-space:nowrap}
-.xs-note{font-size:.74rem;line-height:1.6;color:rgba(255,255,255,.42);
-  margin:14px auto 0;max-width:640px;text-align:center}
-@media(max-width:620px){
-  .xs-band{grid-template-columns:1fr;text-align:center;gap:16px}
-}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
@@ -268,6 +236,7 @@
      height, those breakpoints move with it or the breadcrumb clipping on every
      blog post comes straight back.
      ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
        hints that reserve space before the image loads, not a resize: give them
@@ -581,6 +550,7 @@
   else start();
 })();
 </script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
 <!-- HERO -->
@@ -619,7 +589,6 @@
           <div class="stat-lbl">Your progress</div>
           <div class="stat-bar-track"><div class="stat-bar-fill" id="hero-pct-bar"></div></div>
         </div>
-        <div><div class="stat-val"><span>40</span></div><div class="stat-lbl">Modules</div></div>
       </div>
     </div>
 
@@ -1039,10 +1008,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261224-2251"></script>
-<script src="app.js?v=20261224-2251"></script>
-<script src="rewards.js?v=20261224-2251"></script>
-<script src="auth.js?v=20261224-2251"></script>
+<script src="supabase-config.js?v=20261224-2305"></script>
+<script src="app.js?v=20261224-2305"></script>
+<script src="rewards.js?v=20261224-2305"></script>
+<script src="auth.js?v=20261224-2305"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();

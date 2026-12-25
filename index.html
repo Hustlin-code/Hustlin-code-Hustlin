@@ -18,13 +18,13 @@
      tags, not the meta description, so they have to stand on their own. -->
 <meta property="og:title" content="Hustlin' — From your first budget to reading the market">
 <meta property="og:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
-<meta property="og:image" content="https://hustlin.org/assets/social-preview.png">
+<meta property="og:image" content="https://hustlin.org/assets/social/home.png">
 <meta property="og:url" content="https://hustlin.org/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hustlin' — From your first budget to reading the market">
 <meta name="twitter:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
-<meta name="twitter:image" content="https://hustlin.org/assets/social-preview.png">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/home.png">
 <link rel="canonical" href="https://hustlin.org/">
 <!-- Google reads the search-result icon from the HOMEPAGE only. Browsers find
      /favicon.ico on their own for every other page. Keep these URLs stable. -->
@@ -42,7 +42,7 @@
   "alternateName": "Hustlin.org",
   "url": "https://hustlin.org/",
   "logo": "https://hustlin.org/assets/hustlin-logo.png",
-  "image": "https://hustlin.org/assets/social-preview.png",
+  "image": "https://hustlin.org/assets/social/home.png",
   "description": "Free financial education for people building from the ground up. Structured, self-paced courses on banking, credit, budgeting, debt, investing and reading the market \u2014 in plain language, with no jargon and no judgment.",
   "email": "info@hustlin.org",
   "foundingDate": "2026",
@@ -67,7 +67,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-2251">
+<link rel="stylesheet" href="styles.css?v=20261224-2305">
 <style>
 /* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
    One job per section: hero (pick where you are) → the core course → guides →
@@ -86,7 +86,7 @@
 @media(max-width:480px){.hp-hero{padding:calc(64px + 32px) 18px 48px}}
 .hp-hero-grid{display:flex;flex-wrap:wrap;gap:48px 56px;align-items:flex-start}
 .hp-hero-copy{flex:1 1 440px;min-width:0}
-.hp-hero .hp-eyebrow{color:#5EDD5E;margin-bottom:20px}
+.hp-hero .hp-eyebrow{color:#F0C030;margin-bottom:20px}
 .hp-h1{margin:0;font-size:clamp(2.4rem,5vw,3.5rem);line-height:1.05;font-weight:800;letter-spacing:-.02em;color:#fff}
 .hp-h1 em{font-style:normal;color:#F0C030}
 .hp-sub{margin:24px 0 0;font-size:1.15rem;line-height:1.6;color:rgba(255,255,255,.8);max-width:520px}
@@ -105,12 +105,11 @@
 .hp-tile:hover,.hp-tile:focus-visible{border-color:rgba(240,192,48,.6);color:#fff}
 .hp-tile b{display:block;font-size:.98rem}
 .hp-tile span{display:block;margin-top:6px;font-size:.84rem;color:#F0C030}
-.hp-tile.hp-g span{color:#5EDD5E}
 .hp-continue{margin-bottom:24px}
 .hp-continue[hidden]{display:none}
-.hp-continue .hp-eyebrow{color:#5EDD5E;margin-bottom:10px}
+.hp-continue .hp-eyebrow{color:#F0C030;margin-bottom:10px}
 .hp-continue-card{display:block;padding:18px 20px;border-radius:14px;background:#F0C030;color:#0A0A0A;text-decoration:none}
-.hp-continue-card:hover,.hp-continue-card:focus-visible{background:#FFD65C;color:#0A0A0A}
+.hp-continue-card:hover,.hp-continue-card:focus-visible{background:#FFE668;color:#0A0A0A}
 .hp-continue-card small{display:block;font-family:'Space Mono',monospace;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#3A2C00}
 .hp-continue-card b{display:block;margin-top:6px;font-size:1.15rem}
 .hp-continue-card span{display:block;margin-top:4px;font-size:.9rem;color:#2A2210}
@@ -121,7 +120,6 @@
 .hp-dark{background:#0A0A0A;color:#fff}
 .hp-cream{background:#FBF7EC;color:#251F13}
 .hp-dark .hp-eyebrow{color:#F0C030}
-.hp-dark .hp-eyebrow.hp-eg{color:#5EDD5E}
 .hp-cream .hp-eyebrow{color:#7A4E00}
 .hp-h2{margin:10px 0 0;font-size:clamp(1.8rem,3.4vw,2.5rem);line-height:1.12;font-weight:800;letter-spacing:-.01em}
 .hp-dark .hp-h2{color:#fff}
@@ -252,6 +250,7 @@
      height, those breakpoints move with it or the breadcrumb clipping on every
      blog post comes straight back.
      ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
        hints that reserve space before the image loads, not a resize: give them
@@ -565,6 +564,7 @@
   else start();
 })();
 </script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
 <!-- ═══ HOMEPAGE — redesigned 2026-12-16 ═══════════════════════════════════
@@ -612,8 +612,8 @@
         <a class="hp-tile" href="stage-2-stabilize.html"><b>Digging out of debt</b><span>Stage 2 &middot; Stabilize &rarr;</span></a>
         <a class="hp-tile" href="stage-3-rebuild.html"><b>Fixing my credit</b><span>Stage 3 &middot; Rebuild &rarr;</span></a>
         <a class="hp-tile" href="stage-4-invest.html"><b>Ready to start investing</b><span>Stage 4 &middot; Invest &rarr;</span></a>
-        <a class="hp-tile hp-g" href="#guides"><b>My life just changed</b><span>Divorce, release, loss &rarr; Guides</span></a>
-        <a class="hp-tile hp-g" href="calculate-your-hustle.html"><b>I just need a number</b><span>26 calculators &rarr;</span></a>
+        <a class="hp-tile" href="#guides"><b>My life just changed</b><span>Divorce, release, loss &rarr; Guides</span></a>
+        <a class="hp-tile" href="calculate-your-hustle.html"><b>I just need a number</b><span>26 calculators &rarr;</span></a>
       </div>
     </div>
   </div>
@@ -674,7 +674,7 @@
 <!-- ─ GUIDES ─ -->
 <section class="hp-sec hp-dark" id="guides">
   <div class="hp-wrap">
-    <p class="hp-eyebrow hp-eg">Start where you actually are</p>
+    <p class="hp-eyebrow">Start where you actually are</p>
     <h2 class="hp-h2">When life just changed</h2>
     <p class="hp-lede">Seven guides for the moments a general course can't cover. Each one is complete on its own.</p>
     <div class="hp-grid">
@@ -893,7 +893,7 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="app.js?v=20261224-2251"></script>
+<script src="app.js?v=20261224-2305"></script>
 
 </body>
 </html>

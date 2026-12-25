@@ -205,36 +205,36 @@
     css.textContent = [
       '.hfy-toast-wrap{position:fixed;right:18px;bottom:18px;z-index:9000;display:flex;flex-direction:column;gap:10px;pointer-events:none}',
       '.hfy-toast{pointer-events:auto;min-width:250px;max-width:340px;background:linear-gradient(135deg,#141006,#0b0b0b);',
-      'border:1px solid rgba(245,197,32,.55);border-radius:14px;padding:14px 16px;color:#fff;',
-      'box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 0 1px rgba(245,197,32,.08);',
+      'border:1px solid rgba(240,192,48,.55);border-radius:14px;padding:14px 16px;color:#fff;',
+      'box-shadow:0 14px 40px rgba(0,0,0,.55),0 0 0 1px rgba(240,192,48,.08);',
       'transform:translateY(14px);opacity:0;transition:transform .34s cubic-bezier(.2,.9,.3,1.2),opacity .34s}',
       '.hfy-toast.in{transform:translateY(0);opacity:1}',
       '.hfy-toast-top{display:flex;align-items:center;gap:9px;margin-bottom:4px}',
       '.hfy-toast-ico{font-size:1.15rem}',
-      '.hfy-toast-title{font-size:.83rem;font-weight:800;letter-spacing:.02em;color:#f5c520}',
+      '.hfy-toast-title{font-size:.83rem;font-weight:800;letter-spacing:.02em;color:#F0C030}',
       '.hfy-toast-body{font-size:.82rem;line-height:1.5;color:rgba(255,255,255,.72)}',
       '.hfy-toast-meta{margin-top:7px;font-size:.7rem;color:rgba(255,255,255,.4)}',
       '.hfy-toast-bar{margin-top:9px;height:4px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}',
-      '.hfy-toast-fill{height:100%;width:0;border-radius:3px;background:linear-gradient(to right,#f5c520,#3ec83e);transition:width .8s ease}',
+      '.hfy-toast-fill{height:100%;width:0;border-radius:3px;background:linear-gradient(to right,#F0C030,#3ec83e);transition:width .8s ease}',
       '@media(max-width:560px){.hfy-toast-wrap{left:12px;right:12px;bottom:12px}.hfy-toast{max-width:none}}',
 
       '.hfy-cele{position:fixed;inset:0;z-index:9500;display:flex;align-items:center;justify-content:center;',
       'background:rgba(3,3,3,.82);opacity:0;transition:opacity .3s;padding:24px}',
       '.hfy-cele.in{opacity:1}',
       '.hfy-cele-card{position:relative;max-width:440px;width:100%;text-align:center;border-radius:20px;padding:38px 30px;',
-      'background:radial-gradient(ellipse at top,rgba(245,197,32,.14),transparent 62%),#0a0a0a;',
-      'border:1px solid rgba(245,197,32,.45);box-shadow:0 30px 80px rgba(0,0,0,.7);',
+      'background:radial-gradient(ellipse at top,rgba(240,192,48,.14),transparent 62%),#0a0a0a;',
+      'border:1px solid rgba(240,192,48,.45);box-shadow:0 30px 80px rgba(0,0,0,.7);',
       'transform:scale(.9);transition:transform .38s cubic-bezier(.2,.9,.3,1.25)}',
       '.hfy-cele.in .hfy-cele-card{transform:scale(1)}',
       '.hfy-cele-badge{font-size:3.2rem;line-height:1;margin-bottom:14px;display:block;',
-      'filter:drop-shadow(0 6px 22px rgba(245,197,32,.5))}',
+      'filter:drop-shadow(0 6px 22px rgba(240,192,48,.5))}',
       '.hfy-cele-eyebrow{font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#3ec83e;margin-bottom:9px}',
       '.hfy-cele-title{font-size:1.75rem;font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.18;margin-bottom:10px}',
-      '.hfy-cele-title em{font-style:normal;color:#f5c520;display:block}',
+      '.hfy-cele-title em{font-style:normal;color:#F0C030;display:block}',
       '.hfy-cele-line{font-size:.92rem;line-height:1.65;color:rgba(255,255,255,.66);margin-bottom:22px}',
       '.hfy-cele-actions{display:flex;flex-direction:column;gap:9px}',
       '.hfy-cele-btn{display:block;width:100%;padding:13px 18px;border-radius:11px;font-size:.88rem;font-weight:800;',
-      'text-decoration:none;cursor:pointer;border:none;background:linear-gradient(135deg,#f5c520,#e0a800);color:#0a0a0a}',
+      'text-decoration:none;cursor:pointer;border:none;background:linear-gradient(135deg,#F0C030,#e0a800);color:#0a0a0a}',
       '.hfy-cele-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.72)}',
       '.hfy-conf{position:fixed;inset:0;pointer-events:none;z-index:9600}',
       '@media(prefers-reduced-motion:reduce){.hfy-toast,.hfy-cele,.hfy-cele-card{transition:none}}'
@@ -284,7 +284,7 @@
     cvs.width = window.innerWidth; cvs.height = window.innerHeight;
     document.body.appendChild(cvs);
     var ctx = cvs.getContext('2d');
-    var colors = ['#f5c520', '#3ec83e', '#ffffff', '#e0a800', '#7dd87d'];
+    var colors = ['#F0C030', '#3ec83e', '#ffffff', '#e0a800', '#7dd87d'];
     var bits = [];
     for (var i = 0; i < 130; i++) {
       bits.push({
@@ -808,24 +808,24 @@
       // a plain rgba/hex first, then a color-mix() version. Browsers without
       // color-mix drop the second declaration and keep the working fallback.
       '.hfy-prog{display:flex;align-items:center;gap:18px;flex-wrap:wrap;max-width:1100px;margin:0 auto;',
-      'background:linear-gradient(135deg,rgba(245,197,32,.09),rgba(10,10,10,.9));',
-      'border:1px solid rgba(245,197,32,.32);border-radius:16px;padding:18px 22px}',
-      '.hfy-prog{background:linear-gradient(135deg,color-mix(in srgb,var(--amber,#f5c520) 9%,transparent),rgba(10,10,10,.9));',
-      'border-color:color-mix(in srgb,var(--amber,#f5c520) 32%,transparent)}',
+      'background:linear-gradient(135deg,rgba(240,192,48,.09),rgba(10,10,10,.9));',
+      'border:1px solid rgba(240,192,48,.32);border-radius:16px;padding:18px 22px}',
+      '.hfy-prog{background:linear-gradient(135deg,color-mix(in srgb,var(--amber,#F0C030) 9%,transparent),rgba(10,10,10,.9));',
+      'border-color:color-mix(in srgb,var(--amber,#F0C030) 32%,transparent)}',
       '.hfy-prog-main{flex:1;min-width:230px}',
       '.hfy-prog-eyebrow{font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;',
       'color:#3ec83e;margin-bottom:6px}',
       '.hfy-prog-line{font-size:1.02rem;font-weight:700;color:#fff;line-height:1.4}',
-      '.hfy-prog-line em{font-style:normal;color:var(--amber,#f5c520)}',
+      '.hfy-prog-line em{font-style:normal;color:var(--amber,#F0C030)}',
       '.hfy-prog-sub{margin-top:5px;font-size:.8rem;color:rgba(255,255,255,.5)}',
       '.hfy-prog-bar{margin-top:11px;height:6px;border-radius:4px;background:rgba(255,255,255,.1);overflow:hidden}',
       '.hfy-prog-fill{height:100%;width:0;border-radius:4px;',
-      'background:linear-gradient(to right,var(--amber,#f5c520),#3ec83e);transition:width 1s ease}',
+      'background:linear-gradient(to right,var(--amber,#F0C030),#3ec83e);transition:width 1s ease}',
       '.hfy-prog-cta{flex-shrink:0;display:inline-block;padding:12px 22px;border-radius:11px;font-size:.86rem;',
-      'font-weight:800;text-decoration:none;background:linear-gradient(135deg,#f5c520,#e0a800);color:#0a0a0a}',
-      '.hfy-prog-cta{background:linear-gradient(135deg,var(--amber,#f5c520),color-mix(in srgb,var(--amber,#f5c520) 78%,#000))}',
+      'font-weight:800;text-decoration:none;background:linear-gradient(135deg,#F0C030,#e0a800);color:#0a0a0a}',
+      '.hfy-prog-cta{background:linear-gradient(135deg,var(--amber,#F0C030),color-mix(in srgb,var(--amber,#F0C030) 78%,#000))}',
       '.hfy-prog-streak{flex-shrink:0;text-align:center;padding:0 4px}',
-      '.hfy-prog-streak b{display:block;font-size:1.5rem;color:var(--amber,#f5c520);line-height:1}',
+      '.hfy-prog-streak b{display:block;font-size:1.5rem;color:var(--amber,#F0C030);line-height:1}',
       '.hfy-prog-streak span{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.38)}',
       '@media(max-width:640px){.hfy-prog{padding:16px}.hfy-prog-cta{width:100%;text-align:center}}'
     ].join('');

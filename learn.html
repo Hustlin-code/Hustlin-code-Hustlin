@@ -66,7 +66,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261224-2251">
+<link rel="stylesheet" href="styles.css?v=20261224-2305">
 <style>
   #hfy-lesson-styles:empty { display: none }
   .hfy-learn-state {
@@ -75,10 +75,10 @@
   }
   .hfy-learn-h1 { font-family: var(--f-body); font-size: 1.35rem; font-weight: 800;
     color: #fff; letter-spacing: -.01em; margin: 0 0 10px }
-  .hfy-learn-card a { color: #f5c520 }
+  .hfy-learn-card a { color: #F0C030 }
   .hfy-learn-card {
     max-width: 460px; width: 100%; text-align: center;
-    background: #0b0b0b; border: 1px solid rgba(245,197,32,.28);
+    background: #0b0b0b; border: 1px solid rgba(240,192,48,.28);
     border-radius: 16px; padding: 38px 32px;
   }
   .hfy-learn-card h3 { margin: 0 0 10px; font-size: 1.4rem; color: #fff }
@@ -157,6 +157,7 @@
      height, those breakpoints move with it or the breadcrumb clipping on every
      blog post comes straight back.
      ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
 <nav class="nav" aria-label="Main">
   <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
        hints that reserve space before the image loads, not a resize: give them
@@ -470,6 +471,7 @@
   else start();
 })();
 </script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
 <div class="hfy-stage-tabs" id="hfy-stage-tabs"></div>
@@ -606,25 +608,25 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261224-2251"></script>
+<script src="app.js?v=20261224-2305"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261224-2251"></script>
-<script src="auth.js?v=20261224-2251"></script>
+<script src="supabase-config.js?v=20261224-2305"></script>
+<script src="auth.js?v=20261224-2305"></script>
 <!-- Module navigation, Next Module / Next Stage buttons, and the call to
      HFY.restoreStage() that arms the wins system. Every stage page loads this
      directly; the viewer must too, because the course-content Edge Function
      strips <script src> tags out of the lesson before sending it. Loaded
      BEFORE learn.js so HFY_COURSE_SHELL.init exists by the time the lesson
      lands; it self-suppresses its DOM-ready init on this page and waits. -->
-<script src="course-shell.js?v=20261224-2251"></script>
+<script src="course-shell.js?v=20261224-2305"></script>
 <!-- Share bar + stage-completion outro (congratulations, account prompt,
      course cross-sell). Same reason as course-shell.js above: the lesson's
      own <script src> tags are stripped, so the viewer has to carry this
      itself. It self-suppresses on DOM ready here and waits for learn.js to
      call HFY_STAGE_OUTRO.init() once the lesson has actually landed. -->
-<script src="stage-outro.js?v=20261224-2251"></script>
-<script src="learn.js?v=20261224-2251"></script>
+<script src="stage-outro.js?v=20261224-2305"></script>
+<script src="learn.js?v=20261224-2305"></script>
 <!-- Wins system. After app.js (completion hooks) and auth.js (account sync). -->
-<script src="rewards.js?v=20261224-2251"></script>
+<script src="rewards.js?v=20261224-2305"></script>
 </body>
 </html>

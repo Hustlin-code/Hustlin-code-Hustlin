@@ -1320,6 +1320,14 @@
     ['Credit cards', 'Car loan', 'Student loans']
       .forEach(function (l) { cyhAdd('cyh-liab', 'Liability', l); });
 
+    /* A $0 cost is not bad news, so it is not red until there is a cost. */
+    Array.prototype.forEach.call(document.querySelectorAll('.cyh-stat b'), function (b) {
+      var mark = function () { b.parentElement.classList.toggle('is-zero', /^\$0(\.00)?$/.test(b.textContent.trim())); };
+      new MutationObserver(mark).observe(b, { childList: true, characterData: true, subtree: true });
+      new MutationObserver(mark).observe(b.parentElement, { attributes: true, attributeFilter: ['class'] });
+      mark();
+    });
+
     cyhAll();
 
     /* The daily job refreshes the published 30-year average in the page; the

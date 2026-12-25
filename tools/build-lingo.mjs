@@ -154,11 +154,11 @@ function page(t) {
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${t.ogTitle}">
 <meta property="og:description" content="${t.ogDesc}">
-<meta property="og:image" content="${SITE}/assets/social-preview.png">
+<meta property="og:image" content="${SITE}/assets/social/learn-the-lingo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${t.ogTitle}">
 <meta name="twitter:description" content="${t.ogDesc}">
-<meta name="twitter:image" content="${SITE}/assets/social-preview.png">
+<meta name="twitter:image" content="${SITE}/assets/social/learn-the-lingo.png">
 
 <script type="application/ld+json">
 {
@@ -185,7 +185,7 @@ function page(t) {
       "headline": ${jstr(t.articleHeadline)},
       "description": ${jstr(t.articleDescription)},
       "url": "${url}",
-      "image": "${SITE}/assets/social-preview.png",
+      "image": "${SITE}/assets/social/learn-the-lingo.png",
       "datePublished": "2026-08-11", "dateModified": "${t.modified || '2026-08-11'}",
       "inLanguage": "en-US", "isAccessibleForFree": true,
       "about": { "@id": "${url}#term" },

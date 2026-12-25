@@ -5583,6 +5583,7 @@ export const TERMS = [
   ],
   "next": [
    "<li>Read the <a href=\"../disability-wealth-guide.html\">Disability Wealth Guide</a> next &mdash; SSDI, SSI, ABLE accounts and Special Needs Trusts in one place, with the 2026 and 2027 figures. Free, no account.</li>",
+   "<li>Learn <a href=\"../blog/save-money-on-ssi.html\">how to save money on SSI</a> without going over the $2,000 limit.</li>",
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> for banking, income and the next 30 days on a fixed check.</li>",
    "<li>Put your own numbers in the <a href=\"../budget-calculator.html\">budget calculator</a> and see what a part-time job actually leaves you.</li>",
    "<li>If you are rebuilding after incarceration, the <a href=\"../starting-over-after-prison.html\">starting over after prison guide</a> covers how ID, banking and benefits sequence together.</li>",
@@ -11312,6 +11313,7 @@ export const TERMS = [
    "<li>Find your real percentage: divide the net on your last stub by the gross on the same stub. That is your number, and it beats every rule of thumb.</li>",
    "<li>Build the month on it with the <a href=\"../budget-calculator.html\">budget calculator</a>, and split it across pay dates with the <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a>.</li>",
    "<li>Check the W-4 with the IRS <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener\">Tax Withholding Estimator</a> if last year produced a large refund or a surprise bill.</li>",
+   "<li>Working overtime? See <a href=\"../blog/no-tax-on-overtime-what-you-actually-get.html\">what the overtime tax break really gets you</a>.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, which builds the whole plan on take-home rather than on the headline salary.</li>"
   ],
   "sources": [

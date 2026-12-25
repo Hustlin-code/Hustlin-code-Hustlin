@@ -120,7 +120,7 @@ const SEO = {
     description:
       'Free: second-chance banking, ChexSystems, credit scores, zero-based budgeting, the paperwork that unlocks everything, and getting to work with no car.',
     datePublished: '2026-01-01',
-    dateModified: '2026-07-31',
+    dateModified: '2026-12-24',
     faq: [
       ['Can I open a bank account if I have been denied before?',
        'Yes. Being reported to ChexSystems does not lock you out of banking permanently. ' +
@@ -147,7 +147,7 @@ const SEO = {
     description:
       'Free: the $1,000 emergency fund, the debt avalanche, your rights with collectors, a resume from nothing, the GED, and side income without a car.',
     datePublished: '2026-03-01',
-    dateModified: '2026-07-31',
+    dateModified: '2026-12-24',
     faq: [
       ['What is the debt avalanche method?',
        'The avalanche method means paying minimums on every debt, then putting every spare dollar ' +
@@ -180,7 +180,7 @@ const SEO = {
     description:
       'Free: disputing credit errors, what compound interest really does, a first brokerage account, index funds, Roth vs traditional, and paying off 22% debt.',
     datePublished: '2026-04-01',
-    dateModified: '2026-07-31',
+    dateModified: '2026-12-24',
     faq: [
       ['How do I dispute an error on my credit report?',
        'Get your reports from all three bureaus, identify the specific inaccurate item, and file a ' +
@@ -214,7 +214,7 @@ const SEO = {
     description:
       'Free: what a share actually is, why markets exist, index funds, dollar-cost averaging, risk, and real returns on stocks, bonds, gold, cash and crypto.',
     datePublished: '2026-05-01',
-    dateModified: '2026-08-01',
+    dateModified: '2026-12-24',
     faq: [
       ['How does the stock market actually work?',
        'A share of stock is a small ownership stake in a real business. The market is simply where ' +
@@ -249,7 +249,7 @@ const SEO = {
     description:
       'Free: staying invested through crashes, the Dow since 1896, state income tax differences, buying a house, giving back, and your financial freedom number.',
     datePublished: '2026-06-01',
-    dateModified: '2026-08-01',
+    dateModified: '2026-12-24',
     faq: [
       ['What is my financial freedom number?',
        'It is the amount of invested assets that could cover your annual expenses indefinitely. A ' +
@@ -317,7 +317,7 @@ function seoHead(stage) {
       "headline": ${JSON.stringify(meta.headline)},
       "description": ${JSON.stringify(meta.description)},
       "url": "${url}",
-      "image": "${SITE}/assets/social-preview.png",
+      "image": "${SITE}/assets/social/financial-literacy.png",
       "datePublished": "${meta.datePublished}",
       "dateModified": "${meta.dateModified}",
       "inLanguage": "en-US",
@@ -440,6 +440,9 @@ function build(master, stage) {
     /<meta property="og:url" content="[^"]*">/,
     `<meta property="og:url" content="${SITE}/${stage.file}">`
   );
+
+  // 3b. Section share image. The masters still name the old sitewide one.
+  s = s.replace(/https:\/\/(?:www\.)?hustlin\.org\/assets\/social-preview\.png/g, () => `${SITE}/assets/social/financial-literacy.png`);
 
   // 4. Canonical + schema, straight after the last twitter: tag.
   s = s.replace(/(<meta name="twitter:image" content="[^"]*">\r?\n)/, (m) => m + seoHead(stage));

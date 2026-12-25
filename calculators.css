@@ -14,7 +14,7 @@
    Calculate Your Hustle - fully namespaced with cyh- to guarantee no
    collision with styles.css or any course page. Nothing here leaks.
    =================================================================== */
-.cyh-wrap{--gold:#F5C520;--green:#2DA02D;--ink:#060606;--red:#EF4444;
+.cyh-wrap{--gold:#F0C030;--green:#2DA02D;--ink:#060606;--red:#EF4444;
   --cream:#FAF7F0;--line:#E4DFD3;--mut:#6F6A5E;font-family:'Plus Jakarta Sans',sans-serif}
 
 /* The site-wide .nav is position:fixed at 108px tall (76px under 900px), so the
@@ -27,7 +27,7 @@
 .cyh-h1 em{font-style:italic;color:var(--gold)}
 .cyh-lede{font-size:17px;line-height:1.65;color:#c2c2c2;max-width:620px;margin:0 auto 30px}
 .cyh-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.cyh-badge{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(245,197,32,.35);border-radius:999px;padding:7px 15px}
+.cyh-badge{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(240,192,48,.35);border-radius:999px;padding:7px 15px}
 
 .cyh-body{background:var(--cream);padding:0 0 70px}
 .cyh-inner{max-width:1060px;margin:0 auto;padding:0 22px}
@@ -67,7 +67,7 @@
 .cyh-stat{text-align:center;padding:16px 10px;background:var(--cream);border-radius:12px}
 .cyh-stat b{display:block;font-family:'Space Mono',monospace;font-size:clamp(20px,3vw,27px);font-weight:700;color:var(--ink);margin-bottom:5px;word-break:break-word}
 .cyh-stat span{display:block;font-size:12px;color:var(--mut);font-weight:600}
-.cyh-stat.pos b{color:var(--green)} .cyh-stat.neg b{color:var(--red)} .cyh-stat.gold b{color:#7A5F00}
+.cyh-stat.pos b{color:var(--green)} .cyh-stat.neg b{color:var(--red)} .cyh-stat.neg.is-zero b{color:inherit} .cyh-stat.gold b{color:#7A5F00}
 
 .cyh-msg{margin-top:18px;padding:15px 18px;border-radius:11px;font-size:14px;line-height:1.6;border-left:3px solid var(--gold);background:#FFFBEF;color:#3d3a33}
 .cyh-msg b{color:var(--ink)}
@@ -88,7 +88,7 @@
 .cyh-link span{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin-right:2px}
 .cyh-link a{font-size:13px;font-weight:600;color:#3d3a33;text-decoration:none;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:#fff;transition:.15s}
 .cyh-link a:hover{border-color:var(--gold);color:var(--ink)}
-.cyh-link a.cyh-paid{border-color:rgba(245,197,32,.5);background:#FFFBEF}
+.cyh-link a.cyh-paid{border-color:rgba(240,192,48,.5);background:#FFFBEF}
 
 .cyh-note{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;margin:34px 0 0}
 .cyh-note h2{font-size:24px;font-weight:800;color:var(--ink);margin:0 0 16px}
@@ -140,10 +140,10 @@
   padding:9px 13px;border-radius:9px;border:1px solid transparent;line-height:1.35;
   transition:background .15s,border-color .15s,color .15s}
 .cyh-side a:hover{background:#fff;border-color:#E4DFD3;color:#060606}
-.cyh-side a[aria-current="page"]{background:#FFFBEF;border-color:rgba(245,197,32,.55);
+.cyh-side a[aria-current="page"]{background:#FFFBEF;border-color:rgba(240,192,48,.55);
   color:#060606;font-weight:700}
 .cyh-side a[aria-current="page"]::before{content:"";display:inline-block;width:3px;height:13px;
-  background:#F5C520;border-radius:2px;margin-right:9px;vertical-align:-2px}
+  background:#F0C030;border-radius:2px;margin-right:9px;vertical-align:-2px}
 
 /* Mobile: the rail becomes a collapsed <details> above the calculator.
    Keeping it in the DOM (rather than display:none) preserves the
@@ -172,9 +172,9 @@
 .cyh-art a{color:#8A6D08;font-weight:600}
 .cyh-art b,.cyh-art strong{color:#060606}
 .cyh-formula{font-family:'Space Mono',monospace;font-size:14px;line-height:1.75;background:#FAF7F0;
-  border:1px solid #E4DFD3;border-left:3px solid #F5C520;border-radius:10px;padding:16px 18px;
+  border:1px solid #E4DFD3;border-left:3px solid #F0C030;border-radius:10px;padding:16px 18px;
   margin:0 0 16px;color:#2f2c26;overflow-x:auto;white-space:pre-wrap}
-.cyh-example{background:#FFFBEF;border:1px solid rgba(245,197,32,.4);border-radius:12px;padding:18px 20px;margin:0 0 16px}
+.cyh-example{background:#FFFBEF;border:1px solid rgba(240,192,48,.4);border-radius:12px;padding:18px 20px;margin:0 0 16px}
 .cyh-example p:last-child{margin-bottom:0}
 .cyh-faq{border-top:1px solid #E4DFD3;padding-top:16px;margin-top:6px}
 .cyh-faq h3{margin-top:0;font-size:16px}
@@ -188,7 +188,7 @@
 
 .cyh-crumb{font-size:12.5px;color:#8B8577;margin:0 0 10px;font-family:'Space Mono',monospace}
 .cyh-crumb a{color:#c9bd9c;text-decoration:none}
-.cyh-crumb a:hover{color:#F5C520}
+.cyh-crumb a:hover{color:#F0C030}
 
 .cyh-ratebox{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;background:#FAF7F0;
   border:1px solid #E4DFD3;border-radius:11px;padding:13px 16px;margin:0 0 20px;font-size:13.5px;color:#5c574c}

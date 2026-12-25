@@ -155,7 +155,7 @@ const COURSES = [
 ];
 
 const SUFFIX = " | Hustlin'";
-const DATE_MODIFIED = '2026-12-16';
+const DATE_MODIFIED = '2026-12-24';
 
 /* ----------------------------------------------------------------- helpers */
 
@@ -184,7 +184,7 @@ function seoHead(course, stage, url) {
       "headline": ${JSON.stringify(stage.title)},
       "description": ${JSON.stringify(stage.description)},
       "url": "${url}",
-      "image": "${SITE}/assets/social-preview.png",
+      "image": "${SITE}/assets/social/market-track.png",
       "dateModified": "${DATE_MODIFIED}",
       "inLanguage": "en-US",
       "isAccessibleForFree": true,
@@ -285,6 +285,9 @@ function build(master, course, stage) {
     if (!re.test(s)) fail(`${course.masterDir}/${stage.file}: missing ${re}`);
     s = s.replace(re, () => val);
   }
+
+  // 3b. Section share image. The masters still name the old sitewide one.
+  s = s.replace(/https:\/\/(?:www\.)?hustlin\.org\/assets\/social-preview\.png/g, () => `${SITE}/assets/social/market-track.png`);
 
   // 4. Canonical + schema after the last twitter tag.
   if (!/<meta name="twitter:image" content="[^"]*">\r?\n/.test(s)) fail(`${stage.file}: no twitter:image anchor`);

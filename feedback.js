@@ -2,15 +2,14 @@
    Loaded by footer.template.html on every page; it shows itself only on pages
    someone reads or uses, never on sign-in, legal or index pages.
 
-   OFF until the database side exists. To turn it on: run
-   supabase/page-feedback.sql once in the Supabase SQL editor, then set
-   ON = true here and ship. While it is off nothing appears and nothing is sent.
+   ON since 2026-12-24. The database side is supabase/page-feedback.sql, applied that
+   day. To turn it off, set ON = false here and ship.
 
    What is sent: the page path, yes or no, and an optional note. No name, email
    or device id. Answers land in public.page_feedback. */
 (function () {
   'use strict';
-  var ON = false;
+  var ON = true;
   var URL_ = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/submit_page_feedback';
   // Public anon key, the same one supabase-config.js ships.
   var KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpkZHRvYnVkYXh5cm5kamd2aGZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ3MTkxNTAsImV4cCI6MjEwMDI5NTE1MH0.anaXZp2dikH5mnIJVLOkRgWMpkss3YlyKQy9Ma22lL4';
