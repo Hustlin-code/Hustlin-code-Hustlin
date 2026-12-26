@@ -675,7 +675,7 @@ ${NAV_BLOCK}
   <h1 class="cyh-h1">${esc(c.h1.replace(/ Calculator$/, ''))} <em>Calculator.</em></h1>
   <p class="cyh-lede">${c.lede}</p>
   <div class="cyh-badges">
-    <span class="cyh-badge">$0 Forever</span>
+    <span class="cyh-badge">Free</span>
     <span class="cyh-badge">No Signup</span>
     <span class="cyh-badge">Runs In Your Browser</span>
   </div>
