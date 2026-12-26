@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261225-1357">
+<link rel="stylesheet" href="styles.css?v=20261226-1127">
 <style>
 body{background:#060606;margin:0;min-height:100vh;display:flex;flex-direction:column}
 .e404-main{flex:1;display:flex;align-items:center;justify-content:center;padding:80px 24px}
@@ -180,16 +180,18 @@ body{background:#060606;margin:0;min-height:100vh;display:flex;flex-direction:co
     }
   });
 })();
-/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
    so the version token comes from the page's own styles.css link: a ?v= in this
    template would make every stamped footer look stale after a deploy. */
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  var s = document.createElement('script');
-  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
-  s.async = true;
-  document.body.appendChild(s);
+  ['feedback.js', 'listen.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
 })();
 </script>
 </footer>

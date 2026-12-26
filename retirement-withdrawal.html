@@ -93,7 +93,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261225-1357">
+<link rel="stylesheet" href="styles.css?v=20261226-1127">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -1174,22 +1174,24 @@
     }
   });
 })();
-/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
    so the version token comes from the page's own styles.css link: a ?v= in this
    template would make every stamped footer look stale after a deploy. */
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  var s = document.createElement('script');
-  s.src = 'feedback.js' + (m ? '?v=' + m[1] : '');
-  s.async = true;
-  document.body.appendChild(s);
+  ['feedback.js', 'listen.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
 })();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261225-1357"></script>
+<script src="app.js?v=20261226-1127"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1202,7 +1204,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261225-1357"></script>
+<script src="course-shell.js?v=20261226-1127"></script>
 
   <!-- SHARE:START -->
   <!-- Config for the share bar built by stage-outro.js. Attributes, not a
@@ -1219,7 +1221,7 @@
       b.dataset.shareSub  = "This guide is free and sells nothing. Send it to one person deciding when to claim.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261225-1357" defer></script>
+  <script src="stage-outro.js?v=20261226-1127" defer></script>
   <!-- SHARE:END -->
 </body>
 </html>

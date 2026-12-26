@@ -27,7 +27,7 @@
       "url": "https://hustlin.org/blog/medicaid-snap-80-hour-rule.html",
       "image": "https://hustlin.org/assets/social/blog.png",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-26",
       "inLanguage": "en-US",
       "isAccessibleForFree": true,
       "author": { "@id": "https://hustlin.org/about.html#author" },
@@ -127,8 +127,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261225-1357">
-<link rel="stylesheet" href="post.css?v=20261225-1357">
+<link rel="stylesheet" href="../styles.css?v=20261226-1127">
+<link rel="stylesheet" href="post.css?v=20261226-1127">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <!-- POST-HEAD:END -->
@@ -545,7 +545,8 @@
 <table class="ptab"><thead><tr><th>What is happening</th><th>States</th></tr></thead><tbody>
 <tr><td><strong>Already started in 2026</strong></td><td>Iowa, Montana, Nebraska</td></tr>
 <tr><td><strong>Starts January 1, and coverage can be cut</strong></td><td>Arkansas, Idaho, Indiana, Missouri, North Dakota, Oklahoma, South Dakota, Utah. Also Tennessee, for a small number of people.</td></tr>
-<tr><td><strong>Starts January 1, but no one is cut off for missing hours before July 1</strong></td><td>California, Colorado, Connecticut, Delaware, Georgia, Hawaii, Illinois, Kentucky*, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, Ohio, Oregon, Pennsylvania, Rhode Island, Vermont, Virginia, Washington, Washington, D.C., West Virginia, Wisconsin</td></tr>
+<tr><td><strong>Starts March 1, and no one is cut off for missing hours before July 1</strong></td><td>Virginia. If you apply or your renewal starts in January or February, the rule does not apply that time. (<a href="https://vamedicaid.dmas.virginia.gov/bulletin/federal-work-requirements-hold-harmless-option-phased-implementation" target="_blank" rel="noopener">Virginia Medicaid</a>)</td></tr>
+<tr><td><strong>Starts January 1, but no one is cut off for missing hours before July 1</strong></td><td>California, Colorado, Connecticut, Delaware, Georgia, Hawaii, Illinois, Kentucky*, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, Ohio, Oregon, Pennsylvania, Rhode Island, Vermont, Washington, Washington, D.C., West Virginia, Wisconsin</td></tr>
 <tr><td><strong>Start date pushed back</strong></td><td>Alaska (July 1 at the earliest) and Arizona (April 1 at the earliest)</td></tr>
 <tr><td><strong>No Medicaid work rule</strong></td><td>Alabama, Florida, Kansas, Mississippi, South Carolina, Texas, Wyoming</td></tr>
 </tbody></table>
@@ -666,7 +667,7 @@
       b.dataset.shareSub  = "Free to read, no account. Send it to one person.";
     })();
   </script>
-  <script src="../stage-outro.js?v=20261225-1357" defer></script>
+  <script src="../stage-outro.js?v=20261226-1127" defer></script>
   <!-- SHARE:END -->
   <div id="hfyShareMount"></div>
 
@@ -773,21 +774,23 @@
     }
   });
 })();
-/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
    so the version token comes from the page's own styles.css link: a ?v= in this
    template would make every stamped footer look stale after a deploy. */
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  var s = document.createElement('script');
-  s.src = '../feedback.js' + (m ? '?v=' + m[1] : '');
-  s.async = true;
-  document.body.appendChild(s);
+  ['feedback.js', 'listen.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '../' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
 })();
 </script>
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261225-1357"></script>
+<script src="../app.js?v=20261226-1127"></script>
 </body>
 </html>

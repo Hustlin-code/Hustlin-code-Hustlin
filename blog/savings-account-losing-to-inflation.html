@@ -26,7 +26,7 @@
       "description": "How to tell whether a savings account is gaining or losing buying power: the difference between nominal and real return, why APY is the number that matters, a worked example on an $8,000 emergency fund, and what taxes do to the result.",
       "url": "https://hustlin.org/blog/savings-account-losing-to-inflation.html",
       "image": "https://hustlin.org/assets/social/blog.png",
-      "datePublished": "2026-08-13", "dateModified": "2026-08-13",
+      "datePublished": "2026-08-13", "dateModified": "2026-12-26",
       "inLanguage": "en-US", "isAccessibleForFree": true,
       "author": { "@id": "https://hustlin.org/about.html#author" },
       "publisher": { "@id": "https://hustlin.org/#organization" },
@@ -94,8 +94,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261225-1357">
-<link rel="stylesheet" href="post.css?v=20261225-1357">
+<link rel="stylesheet" href="../styles.css?v=20261226-1127">
+<link rel="stylesheet" href="post.css?v=20261226-1127">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <!-- POST-HEAD:END -->
@@ -565,10 +565,21 @@
   Confirmed at the time of writing, and the single most perishable figure on this page.</p>
 </div>
 
+<div class="pbox">
+  <p><b>Update, December 26, 2026.</b> The gap is still there. Prices rose
+  <a href="https://www.bls.gov/news.release/cpi.nr0.htm" target="_blank" rel="noopener nofollow">3.7% over the 12 months through November</a>.
+  The average savings account pays
+  <a href="https://fred.stlouisfed.org/series/SNDR" target="_blank" rel="noopener nofollow">0.43%</a>,
+  so it is losing about 3.3% a year in buying power. Several online banks
+  <a href="https://www.nerdwallet.com/banking/best/high-yield-online-savings-accounts" target="_blank" rel="noopener nofollow">advertise about 4% or a little more</a>,
+  which just about keeps up. The math below still uses the August numbers.</p>
+</div>
+
 <p>
-  The reason the spread is this wide is the Federal Reserve. It has
-  <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a1.htm" target="_blank" rel="noopener nofollow">held its benchmark rate at 3.50%&ndash;3.75%</a>
-  for five consecutive meetings, most recently on July 29, 2026. Online banks pass a chunk of
+  The reason the spread is this wide is the Federal Reserve. In August its benchmark rate was
+  <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a1.htm" target="_blank" rel="noopener nofollow">3.50%&ndash;3.75%</a>.
+  It has gone up twice since then, to
+  <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener nofollow">4.00%&ndash;4.25% on December 10, 2026</a>. Online banks pass a chunk of
   that through because deposits are how they fund themselves. Large branch banks mostly
   haven't, and they don't have to &mdash; they're betting you won't move.
 </p>
@@ -726,6 +737,7 @@
     <li><a href="https://www.bls.gov/news.release/cpi.nr0.htm" target="_blank" rel="noopener nofollow">U.S. Bureau of Labor Statistics &mdash; Consumer Price Index Summary, July 2026 (released August 12, 2026)</a></li>
     <li><a href="https://www.fdic.gov/national-rates-and-rate-caps" target="_blank" rel="noopener nofollow">FDIC &mdash; National Rates and Rate Caps</a></li>
     <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a1.htm" target="_blank" rel="noopener nofollow">Federal Reserve &mdash; Implementation Note issued July 29, 2026</a></li>
+    <li><a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf" target="_blank" rel="noopener nofollow">Federal Reserve &mdash; Statement and Implementation Note, December 9, 2026</a></li>
     <li><a href="https://www.cnbc.com/2026/08/12/cpi-inflation-report-july-2026.html" target="_blank" rel="noopener nofollow">CNBC &mdash; CPI inflation report, July 2026</a></li>
     <li><a href="https://www.cnbc.com/2026/07/29/fed-rate-decision-july-2026.html" target="_blank" rel="noopener nofollow">CNBC &mdash; Divided Fed holds interest rates steady, July 29, 2026</a></li>
     <li><a href="https://www.nerdwallet.com/banking/best/high-yield-online-savings-accounts" target="_blank" rel="noopener nofollow">NerdWallet &mdash; Best high-yield online savings accounts, August 2026</a></li>
@@ -768,7 +780,7 @@
       b.dataset.shareSub  = "Free to read, no account. Send it to one person.";
     })();
   </script>
-  <script src="../stage-outro.js?v=20261225-1357" defer></script>
+  <script src="../stage-outro.js?v=20261226-1127" defer></script>
   <!-- SHARE:END -->
   <div id="hfyShareMount"></div>
 
@@ -876,16 +888,18 @@
     }
   });
 })();
-/* "Was this helpful?" (feedback.js). Loaded this way, not with a script tag,
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
    so the version token comes from the page's own styles.css link: a ?v= in this
    template would make every stamped footer look stale after a deploy. */
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  var s = document.createElement('script');
-  s.src = '../feedback.js' + (m ? '?v=' + m[1] : '');
-  s.async = true;
-  document.body.appendChild(s);
+  ['feedback.js', 'listen.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '../' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
 })();
 </script>
 </footer>

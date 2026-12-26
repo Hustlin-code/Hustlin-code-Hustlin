@@ -1,0 +1,250 @@
+/* =============================================================================
+   listen.js: the Listen button, on every page that is meant to be read.
+   Loaded by footer.template.html, so a new lesson, guide, post, glossary term
+   or help page gets it by itself. Nothing has to be generated or turned on.
+
+   - It uses the voice built into the reader's own device. There are no audio
+     files, so it always reads the words that are on the page right now.
+   - Course stages, guides and learn.html show one module at a time: each module
+     gets its own button (under the video, when module-video.js adds one).
+   - need-help-today gets one button per problem, because nobody in trouble
+     should have to sit through the other eight.
+   - No button on tools, forms, letters to fill in, lists of links, legal or
+     sign-in pages. To leave a page out, add it to NO_LISTEN. To leave out part
+     of a page, put data-no-listen on it.
+   - To turn it off everywhere, set ON = false.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var ON = true;
+  var NO_LISTEN = /\/(index|404|library|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
+  var synth = window.speechSynthesis;
+  var path = location.pathname.replace(/\/$/, '/index.html');
+  if (!ON || window.HFY_LISTEN || !synth || !window.SpeechSynthesisUtterance || NO_LISTEN.test(path)) return;
+
+  var es = /^es/i.test(document.documentElement.lang);
+  var W = es
+    ? { go: 'Escuchar', page: 'Escuchar esta página', stop: 'Pausa', more: 'Seguir escuchando', rate: 'Velocidad de lectura', close: 'Dejar de escuchar', none: 'Este navegador no puede leer en voz alta. Abra la página en Chrome o Safari.' }
+    : { go: 'Listen', page: 'Listen to this page', lesson: 'Listen to this lesson', section: 'Listen to this section', article: 'Listen to this article', explain: 'Listen to this explanation', stop: 'Pause', more: 'Keep listening', rate: 'Reading speed', close: 'Stop listening', none: 'This browser can\'t read aloud. Open the page in Chrome or Safari.' };
+
+  var CSS_TEXT =
+    '.ls-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0 22px}' +
+    '.mv + .ls-bar{margin-top:-12px}' +
+    '.ls-bar.on{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:900;margin:0;padding:10px;background:#060606;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.35);flex-wrap:nowrap}' +
+    '.ls-btn{min-height:44px;padding:9px 18px;border:2px solid #060606;border-radius:10px;background:#F0C030;color:#060606;font-family:inherit;font-size:1rem;line-height:1.2;white-space:nowrap;cursor:pointer}' +
+    '.ls-btn.alt{background:#fff;min-width:64px}' +
+    '.ls-btn.x{display:none;background:#060606;color:#fff;border-color:#5A5A5A;min-width:44px;padding:9px 12px}' +
+    '.ls-bar.on .ls-btn.x{display:block}' +
+    '.ls-btn:focus-visible{outline:3px solid #1F4FA3;outline-offset:2px}' +
+    '.ls-msg{flex-basis:100%;margin:0;font-size:.95rem;color:#251F13}' +
+    '.ls-now{background:#FFF3C4 !important;box-shadow:0 0 0 6px #FFF3C4;border-radius:3px;color:#251F13 !important}' +
+    '.ls-now *{color:inherit !important}' +
+    '::highlight(ls-word){background-color:#F0C030;color:#060606}' +
+    '@media print{.ls-bar{display:none}}';
+  function css() {
+    if (document.getElementById('ls-css')) return;
+    var s = document.createElement('style'); s.id = 'ls-css'; s.textContent = CSS_TEXT;
+    document.head.appendChild(s);
+  }
+
+  /* ------------------------------------------------------- what gets read */
+  var SKIP = 'script,style,svg,iframe,ins,nav,form,button,input,select,textarea,label,footer,[contenteditable="true"],[aria-hidden="true"],[data-no-listen],' +
+    '.ls-bar,.mv,.next-mod-wrap,.res-links,.vid-section,.tool-card,.chk-dot,.ms-box,.tr-chart,.example-chart,.data-pull,.cyh-xlink,.mod-xref,.disc-top,' +
+    '.pmeta,.pnext,.btn-a,.btn-b,.hfy-share-btn,.gls-rev,.gls-rel,.gls-next,.gls-src,.gls-toc,.cyh-link,.nh-tiles,.nh-row,.nh-noprint,.lt-fields,.lt-page,#hfyShareMount,.sh-back,.hfy-fb';
+  function shownNow(e) {
+    if (e.closest('details:not([open])') && !e.closest('summary')) return false;
+    return e.checkVisibility ? e.checkVisibility() : e.offsetParent !== null;
+  }
+  function inline(e) { return /^(inline|contents|ruby)/.test(getComputedStyle(e).display); }
+  /* The smallest blocks that hold words: a paragraph, a list item, a cell, a
+     plain div with text in it. Read by layout, not by a list of class names,
+     so a new kind of box on a page is read without a change here. */
+  function blocks(root) {
+    var out = [];
+    (function walk(e) {
+      if (e !== root && e.matches(SKIP)) return;
+      if (!shownNow(e)) return;
+      var kids = Array.prototype.filter.call(e.children, function (c) { return c.tagName !== 'BR' && !inline(c); });
+      var own = Array.prototype.some.call(e.childNodes, function (n) { return n.nodeType === 3 && /[a-z0-9]/i.test(n.data); });
+      if (!kids.length || own) { if (/[a-z0-9\u00c0-\u024f]/i.test(e.textContent)) out.push(e); return; }
+      Array.prototype.forEach.call(e.children, walk);
+    })(root);
+    return out;
+  }
+  /* What the voice says. Same length as the text on the page, so the word
+     being spoken can still be found and highlighted. */
+  function spoken(t) {
+    return t.replace(/[\s\u00a0_]/g, ' ')
+      .replace(/[\u2190-\u21ff\u00b7\u2022|]/g, ',')
+      .replace(/[\u2300-\u27bf\u25a0-\u25ff\u2b00-\u2bff\ufe0f]/g, ' ')
+      .replace(/[\ud83c-\ud83e][\udc00-\udfff]/g, '  ');
+  }
+  /* Sentences keep their offset in the block, for word highlighting. A period
+     ends one only when a space follows, so $3,938.58 and HealthCare.gov stay
+     whole. Long ones are cut at a comma, because Chrome goes silent on them. */
+  var ABBR = /(?:^|[\s("\u201c])(?:St|a|p|m|EE|UU|Ud|Dr|Mr|Mrs|Ms|vs|No|Inc|Co|Corp|Jr|Sr|e\.g|i\.e|etc|approx|(?:[A-Z]\.)*[A-Z])\.$/;
+  function sentences(el) {
+    var t = spoken(el.textContent), out = [], from = 0, r = /[.!?]+["'\u201d\u2019)]*(?=\s)|$/g, m;
+    while ((m = r.exec(t))) {
+      var end = m.index + m[0].length, s = t.slice(from, end);
+      if (m[0] && ABBR.test(s) && /^\s+\S/.test(t.slice(end))) continue;
+      while (s.length > 240) {
+        var cut = s.slice(0, 240).search(/[,;:\u2014][^,;:\u2014]*$/);
+        if (cut < 60) cut = s.lastIndexOf(' ', 240);
+        if (cut < 1) break;
+        out.push({ s: s.slice(0, cut + 1), o: from }); from += cut + 1; s = s.slice(cut + 1);
+      }
+      out.push({ s: s, o: from }); from = end;
+      if (!m[0]) break;
+    }
+    return out.filter(function (x) { return /[a-z0-9\u00c0-\u024f]/i.test(x.s); });
+  }
+  function voice() {
+    var v = synth.getVoices().filter(function (x) { return (es ? /^es[-_](US|MX)/i : /^en[-_]US/i).test(x.lang); });
+    if (es) return v[0] || null;
+    var want = [/Aria.*Natural/i, /Jenny.*Natural/i, /Samantha/i, /Ava/i, /Google US English/i, /Zira/i, /female/i];
+    for (var i = 0; i !== want.length; i++) {
+      var hit = v.filter(function (x) { return want[i].test(x.name); })[0];
+      if (hit) return hit;
+    }
+    return v[0] || null;
+  }
+
+  /* --------------------------------------------------------------- reading */
+  /* L is the bar that is reading, or was last. Only one reads at a time. */
+  var L = null, bars = [], rates = [1, 1.25, 1.5], rate = 0, wake = null;
+  function mark(el, from, len) {
+    if (!(window.CSS && CSS.highlights && window.Highlight)) return;
+    if (!el) { CSS.highlights.delete('ls-word'); return; }
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n, at = 0, r = document.createRange(), open = false;
+    while ((n = w.nextNode())) {
+      var end = at + n.data.length;
+      if (!open && end > from) { r.setStart(n, from - at); open = true; }
+      if (open && end >= from + len) { r.setEnd(n, from + len - at); CSS.highlights.set('ls-word', new Highlight(r)); return; }
+      at = end;
+    }
+  }
+  function label(x) {
+    x.btn.textContent = x.on ? W.stop : (x.b || x.s ? W.more : x.text);
+    /* Paused partway: the bar stays within reach instead of jumping back up the page. */
+    x.bar.classList.toggle('on', !!(x.on || x.b || x.s));
+  }
+  function clearNow(x) { if (x.now) { x.now.classList.remove('ls-now'); x.now = null; } mark(null); }
+  /* A phone that goes dark stops talking, so the screen stays on while reading. */
+  function awake(on) {
+    if (!on) { if (wake) { wake.release().catch(function () {}); wake = null; } return; }
+    if (wake || !navigator.wakeLock) return;
+    navigator.wakeLock.request('screen').then(function (k) {
+      if (L && L.on) { wake = k; k.addEventListener('release', function () { if (wake === k) wake = null; }); } else k.release();
+    }).catch(function () {});
+  }
+  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); synth.cancel(); awake(false); label(x); }
+  function speak(x) {
+    if (!x.on) return;
+    var el = x.list[x.b];
+    if (!el) { reset(x); return; }
+    if (!x.ss) x.ss = sentences(el);
+    var s = x.ss[x.s];
+    if (!s) { x.b++; x.s = 0; x.ss = null; return speak(x); }
+    if (x.now !== el) {
+      clearNow(x); x.now = el; el.classList.add('ls-now');
+      var r = el.getBoundingClientRect();
+      if (r.top < 110 || r.bottom > innerHeight - 130) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    }
+    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice();
+    if (v) u.voice = v;
+    u.lang = v ? v.lang : (es ? 'es-US' : 'en-US'); u.rate = rates[rate];
+    u.onstart = function () { x.heard = true; clearTimeout(x.t); };
+    u.onboundary = function (e) {
+      if (mine !== x.run || (e.name && e.name !== 'word')) return;
+      var w = /^\S+/.exec(s.s.slice(e.charIndex)); if (w) mark(el, s.o + e.charIndex, w[0].length);
+    };
+    u.onend = function () { if (x.on && mine === x.run) { x.s++; speak(x); } };
+    u.onerror = function (e) { if (mine === x.run && e.error !== 'interrupted' && e.error !== 'canceled') { if (x.heard) stop(x); else noVoice(x); } };
+    x.u = u; synth.speak(u);
+    if (!x.heard) { clearTimeout(x.t); x.t = setTimeout(function () { if (x.on && !x.heard) noVoice(x); }, 8000); }
+  }
+  /* Some browsers inside other apps have the feature but no voice to use. */
+  function noVoice(x) {
+    reset(x);
+    if (x.bar.querySelector('.ls-msg')) return;
+    var p = document.createElement('p'); p.className = 'ls-msg'; p.setAttribute('role', 'status'); p.textContent = W.none; x.bar.appendChild(p);
+  }
+  /* Android treats pause() as cancel(), so pausing stops and remembers the sentence. */
+  function play(x) {
+    if (L && L !== x) reset(L);
+    L = x;
+    var video = document.querySelector('.mv-frame iframe');
+    if (video && video.contentWindow) video.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":[]}', '*');
+    synth.cancel();
+    if (!x.b && !x.s) x.list = x.get();
+    x.on = true; label(x); awake(true); speak(x);
+  }
+  function reset(x) { stop(x); clearNow(x); x.b = x.s = 0; x.ss = null; label(x); }
+  function add(put, get, text) {
+    css();
+    var bar = document.createElement('div'); bar.className = 'ls-bar';
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'ls-btn';
+    var sp = document.createElement('button'); sp.type = 'button'; sp.className = 'ls-btn alt'; sp.setAttribute('aria-label', W.rate);
+    var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'ls-btn x'; cl.textContent = '\u00d7'; cl.setAttribute('aria-label', W.close);
+    bar.appendChild(b); bar.appendChild(sp); bar.appendChild(cl);
+    var x = { bar: bar, btn: b, sp: sp, get: get, text: text, list: [], ss: null, b: 0, s: 0, on: false, run: 0, now: null, heard: false };
+    sp.textContent = rates[rate] + 'x'; label(x); put(bar); bars.push(x);
+    b.onclick = function () { if (x.on) stop(x); else play(x); };
+    cl.onclick = function () { reset(x); b.focus({ preventScroll: true }); };
+    sp.onclick = function () {
+      rate = (rate + 1) % rates.length;
+      bars.forEach(function (y) { y.sp.textContent = rates[rate] + 'x'; });
+      if (x.on) { x.run++; synth.cancel(); speak(x); }
+    };
+    return x;
+  }
+  function removeAll() {
+    bars.forEach(function (x) { if (x.on) stop(x); clearNow(x); x.bar.remove(); });
+    bars = []; L = null;
+  }
+
+  /* ------------------------------------------------------ where it appears */
+  /* Course stages, guides and learn.html: follows the module that is open. */
+  var shown = null;
+  function sync() {
+    var mod = document.querySelector('.course-main .module.cs-visible');
+    if (mod === shown && (!mod || mod.querySelector('.ls-bar'))) return;
+    var body = mod && mod.querySelector('.mod-body');
+    removeAll(); shown = mod;
+    if (!body) return;
+    var lesson = /\/stage-\d-|\/learn(\.html)?$/.test(path);
+    add(function (bar) {
+      var v = body.querySelector('.mv'); body.insertBefore(bar, v ? v.nextSibling : body.firstChild);
+    }, function () { return blocks(body); }, lesson ? W.lesson : W.section);
+  }
+  function page() {
+    var q = function (s) { return document.querySelector(s); }, box;
+    if (/\/need-help-today(\.html)?$|\/ayuda-hoy(\.html)?$/.test(path)) {
+      Array.prototype.forEach.call(document.querySelectorAll('.nh-card'), function (c) {
+        var h = c.querySelector('h2'); if (!h || !c.querySelector('p')) return;
+        add(function (bar) { h.parentNode.insertBefore(bar, h.nextSibling); }, function () { return blocks(c); }, W.go);
+      });
+    } else if ((box = q('.pw .pmeta'))) {
+      add(function (bar) { box.parentNode.insertBefore(bar, box.nextSibling); }, function () { return blocks(box.parentNode); }, W.article);
+    } else if ((box = q('article.gls-body') || q('article.cyh-art') || q('.nh-body .nh-in-wrap') || q('.ab-wrap'))) {
+      add(function (bar) {
+        var first = box.firstElementChild;
+        /* Emergency numbers stay first on the page. */
+        if (first && first.matches('.nh-danger')) first = first.nextElementSibling;
+        else if (first && first.tagName === 'H2' && box.matches('.cyh-art')) first = first.nextElementSibling;
+        box.insertBefore(bar, first);
+      }, function () { return blocks(box); }, box.matches('.cyh-art') ? W.explain : W.page);
+    }
+  }
+  function start() {
+    if (synth.getVoices) synth.getVoices();
+    window.addEventListener('pagehide', function () { if (L && L.on) stop(L); });
+    if (document.querySelector('.course-main,#hfy-lesson')) {
+      new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
+      sync();
+    } else page();
+  }
+  window.HFY_LISTEN = { blocks: blocks, sentences: sentences, bars: function () { return bars; } };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
