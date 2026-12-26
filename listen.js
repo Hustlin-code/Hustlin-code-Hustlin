@@ -12,11 +12,14 @@
    - No button on tools, forms, letters to fill in, lists of links, legal or
      sign-in pages. To leave a page out, add it to NO_LISTEN. To leave out part
      of a page, put data-no-listen on it.
+   - Each first press on a page or module adds 1 to that page's count for the day
+     (supabase/listen-counts.sql). Nothing about the reader is sent or kept.
+     To stop counting, set COUNT = false.
    - To turn it off everywhere, set ON = false.
    ========================================================================== */
 (function () {
   'use strict';
-  var ON = true;
+  var ON = true, COUNT = true;
   var NO_LISTEN = /\/(index|404|library|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
   var synth = window.speechSynthesis;
   var path = location.pathname.replace(/\/$/, '/index.html');
@@ -154,7 +157,7 @@
     var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice();
     if (v) u.voice = v;
     u.lang = v ? v.lang : (es ? 'es-US' : 'en-US'); u.rate = rates[rate];
-    u.onstart = function () { x.heard = true; clearTimeout(x.t); };
+    u.onstart = function () { if (!x.heard) tally(); x.heard = true; clearTimeout(x.t); };
     u.onboundary = function (e) {
       if (mine !== x.run || (e.name && e.name !== 'word')) return;
       var w = /^\S+/.exec(s.s.slice(e.charIndex)); if (w) mark(el, s.o + e.charIndex, w[0].length);
@@ -163,6 +166,19 @@
     u.onerror = function (e) { if (mine === x.run && e.error !== 'interrupted' && e.error !== 'canceled') { if (x.heard) stop(x); else noVoice(x); } };
     x.u = u; synth.speak(u);
     if (!x.heard) { clearTimeout(x.t); x.t = setTimeout(function () { if (x.on && !x.heard) noVoice(x); }, 8000); }
+  }
+  /* Adds 1 to this page's count, once a voice has really started. */
+  var URL_ = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/count_listen';
+  // Public anon key, the same one supabase-config.js ships.
+  var KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpkZHRvYnVkYXh5cm5kamd2aGZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ3MTkxNTAsImV4cCI6MjEwMDI5NTE1MH0.anaXZp2dikH5mnIJVLOkRgWMpkss3YlyKQy9Ma22lL4';
+  function tally() {
+    if (!COUNT || location.hostname !== 'hustlin.org') return;
+    var q = new URLSearchParams(location.search), mod = document.querySelector('.course-main .module.cs-visible');
+    var p = path.replace(/\.html$/, '') + (q.get('course') ? '/' + q.get('course') + '-' + q.get('stage') : '');
+    try {
+      fetch(URL_, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: KEY, Authorization: 'Bearer ' + KEY },
+        body: JSON.stringify({ p_page: p.toLowerCase() + (mod ? '#' + mod.id : '') }) }).catch(function () {});
+    } catch (e) {}
   }
   /* Some browsers inside other apps have the feature but no voice to use. */
   function noVoice(x) {
