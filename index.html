@@ -3,27 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- The old description was pure brand voice — "free financial education...
-     no jargon, no judgment" — which contains none of the words anyone types
-     into a search box. It never said course, budgeting, credit, investing or
-     market. This version leads with the searched terms and still closes on
-     the free hook. Keep it between 120 and 158 characters: Google truncates
-     around 160 and a stub under 120 wastes the slot. -->
-<meta name="description" content="Free financial literacy course — budgeting, credit, debt and investing, from your first budget to reading the market. Five courses, no account needed.">
-<title>Hustlin' | Financial Education That Levels the Field</title>
+<!-- Rewritten 2026-12-26 (Adam): the homepage speaks first to people in a hard
+     month, so the search and share text says what they get help with. Keep the
+     description between 120 and 158 characters. -->
+<meta name="description" content="Behind on rent, out of work or starting over? Who to call, what to say, and free money lessons in plain words. No account and no judgment.">
+<title>Hustlin' | Money Help for Hard Times and Starting Over</title>
 
-<!-- Social Preview -->
-<!-- og:title was the bare word "Hustlin'", which tells someone scrolling a
-     shared link nothing about why they should click. Social cards read these
-     tags, not the meta description, so they have to stand on their own. -->
-<meta property="og:title" content="Hustlin' — From your first budget to reading the market">
-<meta property="og:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
+<!-- Social Preview. Share cards read these, not the meta description. -->
+<meta property="og:title" content="Hustlin' — Hard month? Start here.">
+<meta property="og:description" content="Who to call, what to say, and free money lessons in plain words for anyone struggling or starting over. No account needed.">
 <meta property="og:image" content="https://hustlin.org/assets/social/home.png">
 <meta property="og:url" content="https://hustlin.org/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hustlin' — From your first budget to reading the market">
-<meta name="twitter:description" content="Five free courses, in order, from absolute zero: budgeting, credit, debt, investing and the market. No account needed.">
+<meta name="twitter:title" content="Hustlin' — Hard month? Start here.">
+<meta name="twitter:description" content="Who to call, what to say, and free money lessons in plain words for anyone struggling or starting over. No account needed.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social/home.png">
 <link rel="canonical" href="https://hustlin.org/">
 <!-- Google reads the search-result icon from the HOMEPAGE only. Browsers find
@@ -68,16 +62,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261226-1157">
+<link rel="stylesheet" href="styles.css?v=20261226-1227">
 <style>
-/* ── INDEX PAGE ONLY ── homepage redesign 2026-12-16.
-   One job per section: hero (pick where you are) → the core course → guides →
-   calculators → the four market courses → glossary + blog → about.
-   The old hero (mascot, QR, social row, $0 line, depth strip), the course
-   card grid, the cream "featured" band and the mission quote were retired.
-   Colors are explicit hex on purpose (project rule). The hero top padding is
-   the fixed nav's height at each breakpoint (108 / 76 / 64) plus a gap: the
-   two move together or the hero slides under the bar. */
+/* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
+   Order of need: what is going on today → why being broke costs more → things
+   to use tonight → the course → life guides → calculators → words and posts →
+   the market courses → about. Colors are explicit hex on purpose (project
+   rule). The hero top padding is the fixed nav's height at each breakpoint
+   (108 / 76 / 64) plus a gap: the two move together or the hero slides under. */
 .hp-wrap{max-width:1200px;margin:0 auto}
 .hp-eyebrow{font-family:'Space Mono',monospace;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0}
 
@@ -95,20 +87,20 @@
 .hp-btn{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;padding:12px 24px;border-radius:12px;font-weight:800;font-size:1rem;text-decoration:none;transition:background .15s,border-color .15s}
 .hp-btn-ghost{border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:600}
 .hp-btn-ghost:hover{border-color:#F0C030;color:#fff}
-.hp-counts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:40px 0 0;padding:0;list-style:none;font-size:.9rem;color:rgba(255,255,255,.66)}
-.hp-counts b{color:#fff;font-size:1.25rem;margin-right:4px}
-.hp-pick{flex:1 1 460px;min-width:0;background:#121212;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:28px}
-.hp-pick-h{margin:0 0 6px;font-size:1.35rem;color:#fff}
-.hp-pick-p{margin:0 0 20px;font-size:.95rem;line-height:1.5;color:rgba(255,255,255,.66)}
-.hp-tile.hp-now{margin:0 0 10px;border-color:#F0C030;background:rgba(240,192,48,.12)}
-.hp-pick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.hp-tile{display:block;padding:16px;border-radius:14px;background:#181818;border:1px solid rgba(255,255,255,.08);color:#fff;text-decoration:none;transition:border-color .15s}
-.hp-tile:hover,.hp-tile:focus-visible{border-color:rgba(240,192,48,.6);color:#fff}
-.hp-tile b{display:block;font-size:.98rem}
-.hp-tile span{display:block;margin-top:6px;font-size:.84rem;color:#F0C030}
+.hp-safe{margin:28px 0 0;font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72);max-width:520px}
+.hp-safe a{color:#F0C030;font-weight:700;white-space:nowrap}
+.hp-pick{flex:1 1 460px;min-width:0;box-sizing:border-box;background:#FBF7EC;border-radius:20px;padding:28px}
+.hp-pick-h{margin:0 0 6px;font-size:1.5rem;line-height:1.2;color:#251F13}
+.hp-pick-p{margin:0 0 18px;font-size:.98rem;line-height:1.5;color:#5E5645}
+.hp-pick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.hp-tile{display:block;padding:14px 16px;border-radius:14px;background:#fff;border:1px solid #E6DCC2;color:#251F13;text-decoration:none;transition:border-color .15s}
+.hp-tile:hover,.hp-tile:focus-visible{border-color:#251F13;color:#251F13}
+.hp-tile b{display:block;font-size:1rem;line-height:1.3}
+.hp-tile span{display:block;margin-top:4px;font-size:.86rem;line-height:1.4;color:#5E5645}
+.hp-tile.hp-now{margin:10px 0 0;border-color:#F0C030;background:#FFF1C2}
 .hp-continue{margin-bottom:24px}
 .hp-continue[hidden]{display:none}
-.hp-continue .hp-eyebrow{color:#F0C030;margin-bottom:10px}
+.hp-continue .hp-eyebrow{color:#7A4E00;margin-bottom:10px}
 .hp-continue-card{display:block;padding:18px 20px;border-radius:14px;background:#F0C030;color:#0A0A0A;text-decoration:none}
 .hp-continue-card:hover,.hp-continue-card:focus-visible{background:#FFE668;color:#0A0A0A}
 .hp-continue-card small{display:block;font-family:'Space Mono',monospace;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#3A2C00}
@@ -142,12 +134,19 @@
 .hp-stage-n{display:block;font-family:'Space Mono',monospace;font-size:.8rem;color:#7A4E00}
 .hp-stage-t{display:block;margin-top:10px;font-size:1.3rem;font-weight:800}
 .hp-stage-d{display:block;margin-top:6px;font-size:.88rem;line-height:1.5;color:#5E5645}
-.hp-taste{margin-top:28px;display:flex;flex-wrap:wrap;gap:28px;background:#0A0A0A;color:#fff;border-radius:20px;padding:32px}
-.hp-taste-q{flex:1 1 380px;min-width:0}
-.hp-taste .hp-eyebrow{color:#F0C030}
-.hp-quote{margin:14px 0 0;font-size:1.35rem;line-height:1.5;font-weight:600;color:#fff}
-.hp-taste-side{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:20px}
-.hp-taste-side p{margin:0;font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.74)}
+
+/* ─ WHAT BEING BROKE COSTS ─ */
+.hp-costs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:36px}
+.hp-cost{display:block;background:#fff;border:1px solid #E6DCC2;border-radius:16px;padding:24px;color:#251F13;text-decoration:none;transition:border-color .15s}
+.hp-cost:hover,.hp-cost:focus-visible{border-color:#251F13;color:#251F13}
+.hp-cost b{display:block;font-size:1.7rem;line-height:1.15;font-weight:800;letter-spacing:-.01em}
+.hp-cost b em{font-style:normal;color:#B3261E}
+.hp-cost span{display:block;margin-top:10px;font-size:.98rem;line-height:1.55;color:#5E5645}
+.hp-cost u{display:inline-block;margin-top:14px;font-weight:700;color:#7A4E00;text-underline-offset:3px}
+.hp-help{margin-top:28px;padding:24px;border:1px solid rgba(240,192,48,.45);border-radius:16px}
+.hp-help p{margin:0;font-size:1.02rem;line-height:1.65;color:rgba(255,255,255,.8)}
+.hp-help p b{color:#fff}
+.hp-help a{color:#F0C030}
 
 /* ─ CARD GRIDS ─ */
 .hp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:36px}
@@ -195,9 +194,10 @@
 
 @media(max-width:600px){
   .hp-sec{padding:56px 18px}
-  .hp-pick{padding:20px}
-  .hp-taste{padding:24px}
-  .hp-quote{font-size:1.15rem}
+  .hp-card,.hp-cost{padding:16px 18px}
+  .hp-grid,.hp-costs{gap:10px;margin-top:26px}
+  .hp-pick{padding:20px 16px}
+  .hp-tile{padding:13px 12px}
   .hp-btn{width:100%;justify-content:center}
   .hp-btns a.btn-a{width:100%}
   .hp-about .hp-btns a.btn-a{width:auto}
@@ -568,30 +568,26 @@
 <span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
-<!-- ═══ HOMEPAGE — redesigned 2026-12-16 ═══════════════════════════════════
-     The old page showed the six courses and nothing else; the guides,
-     calculators, glossary and blog were only reachable through the nav. This
-     version shows the whole site in order of need. Counts on this page
-     (5 stages, 19/12/14/18/15 modules, 7 guides, 26 calculators, 61 terms)
-     must match the stage pages, check-calc-count.mjs and build-lingo.mjs. -->
+<!-- ═══ HOMEPAGE — rewritten 2026-12-26 at Adam's request: more empathetic,
+     and centered on people who have the least. The first screen asks what is
+     going on, not what they want to study. Voice: speak to the reader as an
+     equal. Never "the less fortunate", never pity, never a promise. The joke
+     or the blame is on the fee, not the person. Counts on this page (5 stages,
+     19/12/14/18/15 modules, 26 calculators, 61 terms) must match the stage
+     pages, check-calc-count.mjs and build-lingo.mjs. -->
 
 <!-- ─ HERO ─ -->
 <section class="hp-hero">
   <div class="hp-wrap hp-hero-grid">
     <div class="hp-hero-copy">
       <p class="hp-eyebrow">Free &middot; No account needed</p>
-      <h1 class="hp-h1">Legally hustle.<br><em>Own something.</em></h1>
-      <p class="hp-sub">Plain-language lessons, guides and calculators for people starting from zero or starting over. Every course is free, start to finish.</p>
+      <h1 class="hp-h1">Let's get you <em>through this month.</em></h1>
+      <p class="hp-sub">Maybe the rent is late. Maybe the lights are about to go off, or you're starting over with nothing. Tell us what's going on, and we'll show you who to call and what to say.</p>
       <div class="hp-btns">
-        <a class="btn-a" href="stage-1-survive.html">Start with Stage 1: Survive &rarr;</a>
-        <a class="hp-btn hp-btn-ghost" href="#courses">See the whole path</a>
+        <a class="btn-a" href="need-help-today.html">Get help today &rarr;</a>
+        <a class="hp-btn hp-btn-ghost" href="#courses">I'm okay. Show me the lessons</a>
       </div>
-      <ul class="hp-counts" aria-label="What's on the site">
-        <li><b>5</b>courses</li>
-        <li><b>7</b>life guides</li>
-        <li><b>26</b>calculators</li>
-        <li><b>61</b>terms explained</li>
-      </ul>
+      <p class="hp-safe">In danger right now? Call <a href="tel:911">911</a>. Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour.</p>
     </div>
     <div class="hp-pick">
       <!-- Shown only to returning readers: filled from the last module opened
@@ -605,20 +601,21 @@
           <em>Pick up where you left off &rarr;</em>
         </a>
       </div>
-      <h2 class="hp-pick-h" id="hp-pick-h">Where are you right now?</h2>
-      <p class="hp-pick-p">Pick the one that sounds like you. We'll take you to the right page.</p>
-      <a class="hp-tile hp-now" href="need-help-today.html"><b>I need help today</b><span>Rent, food, a shutoff notice, a lost job &rarr; Who to call</span></a>
+      <h2 class="hp-pick-h" id="hp-pick-h">What's going on?</h2>
+      <p class="hp-pick-p">Pick the closest one. We won't ask your name.</p>
       <div class="hp-pick-grid">
-        <a class="hp-tile" href="stage-1-survive.html"><b>Getting through this month</b><span>Stage 1 &middot; Survive &rarr;</span></a>
-        <a class="hp-tile" href="stage-2-stabilize.html"><b>Digging out of debt</b><span>Stage 2 &middot; Stabilize &rarr;</span></a>
-        <a class="hp-tile" href="stage-3-rebuild.html"><b>Fixing my credit</b><span>Stage 3 &middot; Rebuild &rarr;</span></a>
-        <a class="hp-tile" href="stage-4-invest.html"><b>Ready to start investing</b><span>Stage 4 &middot; Invest &rarr;</span></a>
-        <a class="hp-tile" href="#guides"><b>My life just changed</b><span>Divorce, release, loss &rarr; Guides</span></a>
-        <a class="hp-tile" href="calculate-your-hustle.html"><b>I just need a number</b><span>26 calculators &rarr;</span></a>
-        <a class="hp-tile" href="money-calendar.html"><b>When does my money come?</b><span>2027 payment dates &rarr;</span></a>
-        <a class="hp-tile" href="what-changed.html"><b>What changed this month?</b><span>Rules, amounts, deadlines &rarr;</span></a>
-        <a class="hp-tile" href="addiction-help.html"><b>Drugs, alcohol or gambling</b><span>Free help &rarr; Who to call</span></a>
+        <a class="hp-tile" href="need-help-today.html#rent"><b>Behind on rent</b><span>Before it becomes an eviction</span></a>
+        <a class="hp-tile" href="need-help-today.html#power"><b>Shutoff notice</b><span>Power, gas or water</span></a>
+        <a class="hp-tile" href="need-help-today.html#food"><b>Need food</b><span>You can get some this week</span></a>
+        <a class="hp-tile" href="need-help-today.html#sleep"><b>Nowhere to sleep</b><span>How to ask for shelter</span></a>
+        <a class="hp-tile" href="need-help-today.html#job"><b>Lost my job</b><span>What to do first</span></a>
+        <a class="hp-tile" href="need-help-today.html#collector"><b>Collectors or court papers</b><span>Your rights and what to say</span></a>
+        <a class="hp-tile" href="starting-over-after-prison.html"><b>Home from prison or jail</b><span>ID, a bank account, work</span></a>
+        <a class="hp-tile" href="addiction-help.html"><b>Drugs, alcohol, gambling</b><span>Free, private help</span></a>
+        <a class="hp-tile" href="money-calendar.html"><b>When does my check come?</b><span>SSI, Social Security, VA</span></a>
+        <a class="hp-tile" href="deadline-finder.html"><b>I got a scary letter</b><span>Find the day to act by</span></a>
       </div>
+      <a class="hp-tile hp-now" href="my-plan.html"><b>More than one of these? &rarr;</b><span>Pick them all and get one page of steps, in order.</span></a>
     </div>
   </div>
 </section>
@@ -639,56 +636,76 @@
     $('hp-continue-tag').textContent = String(p.tag || '');
     $('hp-continue-page').textContent = String(p.page || 'Your last lesson');
     $('hp-continue-mod').textContent = [p.num, p.title].filter(Boolean).join(' \u00b7 ');
-    $('hp-pick-h').textContent = 'Or start somewhere new';
+    $('hp-pick-h').textContent = 'Or tell us what\'s going on';
     $('hp-continue').hidden = false;
   } catch (e) {}
 })();
 </script>
+
+<!-- ─ WHAT BEING BROKE COSTS ─ Each number is worked out on the page it links
+     to: overdraft-fee (the $18/$72 example) and Stage 1, The Traps ($345-400). -->
+<section class="hp-sec hp-cream" id="not-your-fault">
+  <div class="hp-wrap">
+    <h2 class="hp-h2" style="max-width:760px">Being broke is expensive. It isn't a character flaw.</h2>
+    <p class="hp-lede">The less money you have, the more things cost you. You can work hard, do your best and still get hit by a system that charges the most to the people with the least.</p>
+    <div class="hp-costs">
+      <a class="hp-cost" href="learn-the-lingo/overdraft-fee.html"><b>$18 can cost <em>$72</em></b><span>That's two small purchases and two $27 overdraft fees. You can tell your bank to turn those fees off for your debit card.</span><u>How to turn them off</u></a>
+      <a class="hp-cost" href="need-help-today.html#payday"><b>$300 can cost <em>$345 or more</em></b><span>That's a payday loan, due in two weeks. Before you sign, there are other people to call.</span><u>Who to call first</u></a>
+      <a class="hp-cost" href="blog/second-chance-bank-accounts.html"><b>One old mistake, <em>no bank account</em></b><span>An overdraft from years ago can get you turned down today. Some banks and credit unions will still say yes.</span><u>Where to open one</u></a>
+    </div>
+  </div>
+</section>
+
+<!-- ─ USE THESE TONIGHT ─ -->
+<section class="hp-sec hp-dark" id="tonight">
+  <div class="hp-wrap">
+    <h2 class="hp-h2">You don't have to find the words yourself</h2>
+    <p class="hp-lede">Asking for help is hard, and harder when you're worn out. So we wrote it down for you. Read it off the page.</p>
+    <div class="hp-grid">
+      <a class="hp-card" href="letters-and-scripts.html"><b>Letters and phone scripts</b><span>What to say to a landlord, a hospital, a card company or a collector.</span></a>
+      <a class="hp-card" href="my-plan.html"><b>A one-page plan</b><span>Pick every problem you have. Print the steps, in order.</span></a>
+      <a class="hp-card" href="handouts.html"><b>Pages to print</b><span>Help numbers and next steps, for you or someone you love.</span></a>
+      <a class="hp-card" href="what-changed.html"><b>What changed this month</b><span>New rules, amounts and deadlines for benefits, taxes and bills.</span></a>
+    </div>
+  </div>
+</section>
 
 <!-- ─ THE CORE COURSE ─ id="courses" because the nav's "Every course is free"
      link points at index.html#courses. #bundle keeps old links landing. -->
 <section class="hp-sec hp-cream" id="courses">
   <div id="bundle"></div>
   <div class="hp-wrap">
-    <p class="hp-eyebrow">The core course</p>
+    <p class="hp-eyebrow">Legally hustle. Own something.</p>
     <div class="hp-head-row">
-      <h2 class="hp-h2" style="max-width:660px">Financial Literacy: five stages, from the next 30 days to owning the market.</h2>
-      <p class="hp-lede">78 modules in order. Start at Stage 1, or jump to the stage that fits. <a href="financial-literacy.html" style="color:#7A4E00;font-weight:700">Course overview &rarr;</a></p>
+      <h2 class="hp-h2" style="max-width:660px">When you can breathe again, here's the way up.</h2>
+      <p class="hp-lede">Our free Financial Literacy course has five stages. Start wherever you are, go at your own speed, and stop when you need to. <a href="financial-literacy.html" style="color:#7A4E00;font-weight:700">See the whole course &rarr;</a></p>
     </div>
     <ol class="hp-stages">
       <li><a class="hp-stage" href="stage-1-survive.html"><span class="hp-stage-n">01 &middot; 19 modules</span><span class="hp-stage-t">Survive</span><span class="hp-stage-d">Banking, income, the next 30 days</span></a></li>
-      <li><a class="hp-stage" href="stage-2-stabilize.html"><span class="hp-stage-n">02 &middot; 12 modules</span><span class="hp-stage-t">Stabilize</span><span class="hp-stage-d">Bills, debt triage, the first cushion</span></a></li>
-      <li><a class="hp-stage" href="stage-3-rebuild.html"><span class="hp-stage-n">03 &middot; 14 modules</span><span class="hp-stage-t">Rebuild</span><span class="hp-stage-d">Credit, records, getting the door open</span></a></li>
-      <li><a class="hp-stage" href="stage-4-invest.html"><span class="hp-stage-n">04 &middot; 18 modules</span><span class="hp-stage-t">Invest</span><span class="hp-stage-d">What compounding actually does</span></a></li>
-      <li><a class="hp-stage" href="stage-5-wealth.html"><span class="hp-stage-n">05 &middot; 15 modules</span><span class="hp-stage-t">Build Wealth</span><span class="hp-stage-d">Taxes, housing, income streams</span></a></li>
+      <li><a class="hp-stage" href="stage-2-stabilize.html"><span class="hp-stage-n">02 &middot; 12 modules</span><span class="hp-stage-t">Stabilize</span><span class="hp-stage-d">Bills, debt and a first cushion</span></a></li>
+      <li><a class="hp-stage" href="stage-3-rebuild.html"><span class="hp-stage-n">03 &middot; 14 modules</span><span class="hp-stage-t">Rebuild</span><span class="hp-stage-d">Credit, records, better work</span></a></li>
+      <li><a class="hp-stage" href="stage-4-invest.html"><span class="hp-stage-n">04 &middot; 18 modules</span><span class="hp-stage-t">Invest</span><span class="hp-stage-d">Making a little money grow</span></a></li>
+      <li><a class="hp-stage" href="stage-5-wealth.html"><span class="hp-stage-n">05 &middot; 15 modules</span><span class="hp-stage-t">Build Wealth</span><span class="hp-stage-d">Taxes, a home, something to pass on</span></a></li>
     </ol>
-    <div class="hp-taste">
-      <div class="hp-taste-q">
-        <p class="hp-eyebrow">From Stage 1, Module 01 &middot; Why We Hustle</p>
-        <blockquote class="hp-quote">&ldquo;There is one thing you own that a billionaire cannot buy more of, and right now you are selling it by the hour.&rdquo;</blockquote>
-      </div>
-      <div class="hp-taste-side">
-        <p>Every module is written like this: plain words, real numbers, no lecture. Read the first one before you decide anything.</p>
-        <a class="btn-a" href="stage-1-survive.html#m30">Read Module 01 &rarr;</a>
-      </div>
-    </div>
   </div>
 </section>
 
 <!-- ─ GUIDES ─ -->
 <section class="hp-sec hp-dark" id="guides">
   <div class="hp-wrap">
-    <p class="hp-eyebrow">Start where you actually are</p>
-    <h2 class="hp-h2">When life just changed</h2>
-    <p class="hp-lede">Seven guides for the moments a general course can't cover. Each one is complete on its own.</p>
+    <h2 class="hp-h2">When life knocks you down</h2>
+    <p class="hp-lede">Some things turn everything upside down at once. Each of these seven guides starts at day one and takes it a step at a time.</p>
     <div class="hp-grid">
-      <a class="hp-card" href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, banking, benefits, child support</span></a>
-      <a class="hp-card" href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Splits, joint debt, survivor rules</span></a>
-      <a class="hp-card" href="after-financial-collapse.html"><b>After Financial Collapse</b><span>Bankruptcy, collectors, rebuilding</span></a>
-      <a class="hp-card" href="starting-late.html"><b>Starting Late</b><span>The honest arithmetic at 30, 40, 50</span></a>
-      <a class="hp-card" href="disability-wealth-guide.html"><b>Living With a Disability</b><span>SSDI, SSI, ABLE, Special Needs Trusts</span></a>
-      <a class="hp-card" href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>Survivor benefits, debts, timing</span></a>
-      <a class="hp-card" href="retirement-withdrawal.html"><b>Spending It Down</b><span>Withdrawal rates, order, RMDs at 73/75</span></a>
+      <a class="hp-card" href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>Your ID, a bank account, work and child support</span></a>
+      <a class="hp-card" href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Untangling shared money and debt</span></a>
+      <a class="hp-card" href="after-financial-collapse.html"><b>After Financial Collapse</b><span>After bankruptcy, or after losing it all</span></a>
+      <a class="hp-card" href="starting-late.html"><b>Starting Late</b><span>It's later than you wanted. Here's what still works</span></a>
+      <a class="hp-card" href="disability-wealth-guide.html"><b>Living With a Disability</b><span>How to save without losing SSI or SSDI</span></a>
+      <a class="hp-card" href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What has to happen now, and what can wait</span></a>
+      <a class="hp-card" href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+    </div>
+    <div class="hp-help">
+      <p><b>Helping someone else?</b> If you work at a shelter, church, library or reentry program, or you're just the one everybody calls, you can print our <a href="handouts.html">one-page handouts</a> or teach from the <a href="program-kit.html">free class kit</a>.</p>
     </div>
   </div>
 </section>
@@ -699,8 +716,8 @@
     <div class="hp-head-row">
       <div>
         <p class="hp-eyebrow">Calculate your hustle</p>
-        <h2 class="hp-h2">Run your real numbers</h2>
-        <p class="hp-lede">26 calculators. Everything runs in your browser, so nothing you type leaves your device.</p>
+        <h2 class="hp-h2">See where you stand</h2>
+        <p class="hp-lede">Looking at the numbers can be the scariest part. Nobody sees what you type, and nothing is saved.</p>
       </div>
       <a class="hp-more" href="calculate-your-hustle.html">All 26 calculators &rarr;</a>
     </div>
@@ -720,7 +737,7 @@
   <div class="hp-wrap hp-two">
     <div id="lingo">
       <p class="hp-eyebrow">Learn the lingo</p>
-      <h2 class="hp-h2 hp-h2-sm">61 money terms in plain English</h2>
+      <h2 class="hp-h2 hp-h2-sm">61 money words, in plain English</h2>
       <div class="hp-chips">
         <a class="hp-chip" href="learn-the-lingo.html#g-credit-debt">Credit &amp; Debt &middot; 13</a>
         <a class="hp-chip" href="learn-the-lingo.html#g-saving-interest">Saving &amp; Interest &middot; 8</a>
@@ -737,9 +754,9 @@
       <p class="hp-eyebrow">From the blog</p>
       <h2 class="hp-h2 hp-h2-sm">Real questions, answered</h2>
       <div class="hp-posts">
-        <a class="hp-post" href="blog/does-this-company-hire-felons.html"><small>REENTRY</small><b>Does This Company Hire Felons?</b><span>We checked 31 employers the &ldquo;felon-friendly&rdquo; lists keep naming.</span></a>
+        <a class="hp-post" href="blog/behind-on-rent.html"><small>RENT</small><b>Behind on Rent? What to Do First</b><span>Steps to take before it turns into an eviction.</span></a>
+        <a class="hp-post" href="blog/does-this-company-hire-felons.html"><small>WORK</small><b>Does This Company Hire Felons?</b><span>We checked 31 employers the &ldquo;felon-friendly&rdquo; lists keep naming.</span></a>
         <a class="hp-post" href="blog/how-to-save-your-first-1000.html"><small>SAVING</small><b>How to Save Your First $1,000</b><span>The money usually comes from fees you're already paying.</span></a>
-        <a class="hp-post" href="blog/credit-utilization-explained.html"><small>CREDIT</small><b>Credit Utilization Explained</b><span>Why the date you pay matters more than the amount.</span></a>
       </div>
       <a class="hp-more" href="blog.html">All posts &rarr;</a>
     </div>
@@ -751,8 +768,8 @@
 <section class="hp-sec hp-cream" id="market-track">
   <div class="hp-wrap">
     <p class="hp-eyebrow">The Market Track &middot; also free</p>
-    <h2 class="hp-h2">Ready for the market side?</h2>
-    <p class="hp-lede">Four five-stage courses for when the basics are handled. Take them in this order: understand a business before you read its chart.</p>
+    <h2 class="hp-h2">For later, when the bills are handled</h2>
+    <p class="hp-lede">There's no rush, and you don't need any of this to get through a hard month. When you're ready to learn how investing works, these four courses are free too.</p>
     <div class="hp-grid">
       <a class="hp-card hp-c-fund" href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business: its statements, its quality and what it's worth.</span><small>Course 1 of 4 &middot; 40 modules</small></a>
       <a class="hp-card hp-c-econ" href="economics.html"><b>Economics for Traders</b><span>Inflation, interest rates and the indicators that move markets.</span><small>Course 2 of 4 &middot; 40 modules</small></a>
@@ -903,7 +920,7 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="app.js?v=20261226-1157"></script>
+<script src="app.js?v=20261226-1227"></script>
 
 </body>
 </html>

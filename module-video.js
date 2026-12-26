@@ -1,6 +1,9 @@
 /* =============================================================================
    module-video.js: the lesson video on course modules.
    Loaded by course-shell.js, so every stage page and learn.html gets it.
+   Also loaded by help.js on the Get Help pages (2026-12-26), where the video
+   sits under "Who to call" as a button. Nothing from YouTube loads until it is
+   tapped: many readers there pay for data, and the phone numbers come first.
 
    - The block between VIDEOS:START and VIDEOS:END is written by
      Scripts/Video Pipeline/engine/track.py. Do not edit it by hand.
@@ -41,6 +44,8 @@
     '.mv{margin:22px 0 24px}' +
     '.mv-frame{position:relative;width:100%;aspect-ratio:16/9;background:#060606;border-radius:12px;overflow:hidden}' +
     '.mv-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
+    '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-family:inherit;font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer}' +
+    '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
     '@media(max-width:600px){.mv-frame{width:auto;margin:0 -20px;border-radius:8px}}';
   function css() {
     if (document.getElementById('mv-css')) return;
@@ -79,6 +84,34 @@
     });
   }
 
+  /* ---------------------------------------------------------------- Get Help pages */
+  var HELP_PAGES = { 'need-help-today': '', 'addiction-help': 'addiction', 'unwanted-house-guest': 'guest' };
+  function helpVideos() {
+    var name = location.pathname.split('/').pop().replace(/\.html$/, ''), one = HELP_PAGES[name];
+    if (one === undefined) return false;
+    Object.keys(VIDEOS).forEach(function (k) {
+      if (k.indexOf('help-1-') !== 0) return;
+      var id = k.slice(7), after;
+      if (one) { if (id !== one) return; after = document.querySelector('.nh-danger'); }
+      else { var card = document.getElementById(id); after = card && card.querySelector('.nh-calls'); }
+      if (!after) return;
+      css();
+      var box = document.createElement('div'), b = document.createElement('button'), n = document.createElement('p');
+      box.className = 'hv nh-noprint';
+      box.setAttribute('data-no-listen', '');
+      b.type = 'button'; b.className = 'hv-btn'; b.textContent = '\u25B6 Watch a short video about this';
+      b.setAttribute('aria-label', 'Watch a short video: ' + VIDEOS[k].t);
+      n.className = 'hv-note'; n.textContent = 'Video uses data. Everything in it is also written on this page.';
+      box.appendChild(b); box.appendChild(n);
+      b.addEventListener('click', function () {
+        document.querySelectorAll('.hv .mv-frame').forEach(function (f) { f.parentNode.querySelector('.hv-btn').hidden = false; f.remove(); });
+        b.hidden = true; addPlayer(box, VIDEOS[k]);
+      });
+      after.insertAdjacentElement('afterend', box);
+    });
+    return true;
+  }
+
   /* ---------------------------------------------------------------- wiring */
   var shown = null;
   function close() {
@@ -96,6 +129,7 @@
     addPlayer(box, v);
   }
   function start() {
+    if (helpVideos()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);
     sync();

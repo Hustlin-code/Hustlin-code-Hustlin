@@ -50,6 +50,12 @@
       });
     });
   });
+  /* Short videos on the Get Help pages. module-video.js adds a button only where one is public. */
+  if (/\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/.test(location.pathname)) {
+    var me = document.querySelector('script[src*="help.js"]'), v = document.createElement('script');
+    v.src = '/module-video.js' + ((me && me.src.match(/\?v=[\w-]+/)) || [''])[0];
+    document.head.appendChild(v);
+  }
   var d = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
   document.querySelectorAll('[data-today]').forEach(function (s) { s.textContent = d; s.classList.remove('lt-blank'); });
 })();
