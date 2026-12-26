@@ -551,7 +551,7 @@ function sidebar(currentSlug) {
       var d = document.currentScript.parentNode;
       var m = window.matchMedia ? window.matchMedia('(max-width:940px)') : null;
       if (!m) return;
-      d.open = !m.matches;
+      d.open = !m.matches || /calculate-your-hustle/.test(location.pathname);
       if (m.addEventListener) m.addEventListener('change', function(e){ d.open = !e.matches; });
     })();
     </script>

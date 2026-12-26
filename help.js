@@ -56,6 +56,13 @@
     v.src = '/module-video.js' + ((me && me.src.match(/\?v=[\w-]+/)) || [''])[0];
     document.head.appendChild(v);
   }
+  /* The copy sw.js keeps on the phone, shown when there is no signal. */
+  if (/\/need-help-today(\.html)?$/.test(location.pathname) && navigator.onLine === false) {
+    var top = document.querySelector('.nh-in-wrap'), note = document.createElement('div'), says = document.createElement('p');
+    note.className = 'nh-danger'; note.appendChild(says);
+    says.textContent = 'You have no internet right now. This is the copy saved on your phone. You can still call these numbers if you have phone service.';
+    if (top) top.insertBefore(note, top.firstChild);
+  }
   var d = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
   document.querySelectorAll('[data-today]').forEach(function (s) { s.textContent = d; s.classList.remove('lt-blank'); });
 })();

@@ -228,3 +228,17 @@
 main#calc{scroll-margin-top:126px}
 @media(max-width:900px){ main#calc{scroll-margin-top:88px} }
 @media(max-width:720px){ main#calc{scroll-margin-top:76px} }
+
+/* PHONES (2026-12-26). The hub is a list of 26 on a phone, not 26 calculators end to end (it was 70 screens).
+   A #address still opens that one here. */
+@media(max-width:720px){
+  .cyh-row{grid-template-columns:minmax(0,1fr) 88px 36px}
+  .cyh-row-debt{grid-template-columns:repeat(3,minmax(0,1fr)) 36px}
+  .cyh-x{min-height:44px;font-size:24px;color:#6F6A5E}
+  .cyh-add{min-height:44px;font-size:15px}
+  .cyh-side a{padding:12px 13px;font-size:15px}
+  .cyh-side summary,.cyh-note summary{min-height:44px;box-sizing:border-box}
+}
+@supports selector(:has(*)){@media screen and (max-width:720px){
+  .cyh-hub .cyh-tool:not(:target):not(:has(:target)){display:none}
+}}

@@ -13,6 +13,8 @@
    - The course shell shows one module at a time. The player is added when a
      module opens and removed when it closes, so only one ever loads.
    - The Listen button is separate: listen.js, on every page since 2026-12-26.
+   - "intro" is the "What is Hustlin.org?" video (2026-12-26). Only the homepage
+     uses it: the section with id="hp-intro" stays hidden until it is public.
    ========================================================================== */
 (function () {
   'use strict';
@@ -24,9 +26,17 @@
       "id": "cyP4E-k3RQ4",
       "t": "Opening a Bank Account When You've Been Locked Out"
     },
+    "fl-1-m2": {
+      "id": "0MYiJvXm_Vc",
+      "t": "Understanding Your Credit Score — and What It Really Means"
+    },
     "fl-1-m30": {
       "id": "sHMJacM9hbQ",
       "t": "Why We Hustle"
+    },
+    "fl-1-m31": {
+      "id": "CCjpS1J3l4w",
+      "t": "The Paperwork Is the Hustle"
     }
   };
   /* VIDEOS:END */
@@ -112,6 +122,21 @@
     return true;
   }
 
+  /* ---------------------------------------------------------------- homepage */
+  function introVideo() {
+    var sec = document.getElementById('hp-intro'), slot = document.getElementById('hp-intro-video'), v = VIDEOS.intro;
+    if (!sec || !slot) return false;
+    if (!v) return true;
+    css();
+    sec.hidden = false;
+    /* The picture is ours. YouTube loads only once the video is nearly on screen. */
+    var go = function () { addPlayer(slot, v); };
+    if (!('IntersectionObserver' in window)) { go(); return true; }
+    var o = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { o.disconnect(); go(); } }, { rootMargin: '150px' });
+    o.observe(slot);
+    return true;
+  }
+
   /* ---------------------------------------------------------------- wiring */
   var shown = null;
   function close() {
@@ -129,7 +154,7 @@
     addPlayer(box, v);
   }
   function start() {
-    if (helpVideos()) return;
+    if (introVideo() || helpVideos()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);
     sync();

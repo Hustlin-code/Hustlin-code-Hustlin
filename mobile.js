@@ -1,0 +1,50 @@
+/* mobile.js - phone experience, on every page with the shared footer (2026-12-26).
+   The footer loads it. The bottom bar itself is plain HTML in footer.template.html,
+   so it works without this file. This file:
+     1. lights up the tab for the page you are on
+     2. shows a number pad on number boxes
+     3. lets people put Hustlin' on their home screen
+     4. keeps a copy of the Get Help page on the phone, for when there is no signal (sw.js)
+   Nothing about the reader is stored or sent. */
+(function () {
+  'use strict';
+  var me = document.querySelector('script[src*="mobile.js"]'), base = me ? me.src.replace(/mobile\.js.*$/, '') : '/';
+  var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
+  function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
+  if (/^(need-help-today|letters-and-scripts|addiction-help|unwanted-house-guest|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy)$/.test(page)) on('help');
+  else if (/calculator$|^calculate-your-hustle$/.test(page)) on('calc');
+  else if (page === 'my-plan') on('plan');
+  else if (page === 'search') on('search');
+  else if (/^stage-\d|^learn$|^(financial-literacy|economics|fundamental-analysis|technical-analysis|trading-psychology)$/.test(page)) on('learn');
+
+  /* A number pad with a decimal point. Boxes that can go below zero keep the full keyboard, because the pad has no minus sign. */
+  document.addEventListener('focusin', function (e) {
+    var t = e.target;
+    if (t.matches && t.matches('input[type="number"]:not([inputmode])') && t.min !== '' && Number(t.min) >= 0) t.setAttribute('inputmode', 'decimal');
+  });
+
+  /* Home screen */
+  function link(rel, href) { if (document.querySelector('link[rel="' + rel + '"]')) return; var l = document.createElement('link'); l.rel = rel; l.href = href; document.head.appendChild(l); }
+  link('manifest', base + 'assets/site.webmanifest');
+  link('apple-touch-icon', base + 'assets/apple-touch-icon.png');
+  var box = document.querySelector('.hfy-ft-brand'), ask = null;
+  var installed = navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+  function add(text, act) {
+    if (!box || installed || box.querySelector('.hfy-add')) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'hfy-add'; b.textContent = 'Add Hustlin\u2019 to your home screen';
+    var p = document.createElement('p'); p.className = 'hfy-add-how'; p.hidden = true; p.textContent = text; p.setAttribute('role', 'status');
+    b.addEventListener('click', function () { act(p); });
+    box.appendChild(b); box.appendChild(p);
+  }
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); ask = e;
+    add('', function () { if (ask) { ask.prompt(); ask = null; } });
+  });
+  if (/iPhone|iPod/.test(navigator.userAgent)) add('Tap the Share button in your browser, then \u201CAdd to Home Screen.\u201D', function (p) { p.hidden = !p.hidden; });
+
+  /* No signal: sw.js shows the saved Get Help page. Skipped when the reader has asked the phone to save data. */
+  var saver = navigator.connection && navigator.connection.saveData;
+  if ('serviceWorker' in navigator && location.protocol === 'https:' && !saver) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
+})();

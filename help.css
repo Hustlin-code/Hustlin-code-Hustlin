@@ -186,3 +186,17 @@
 @media(max-width:600px){.nh-card .mc-dates li{grid-template-columns:1fr}}
 /* The menu bar is fixed. Without this it covers the "My plan" title. */
 #mp-out{scroll-margin-top:126px}
+
+/* PHONES (2026-12-26): one problem at a time. Pages marked nh-pick show the list first, and only
+   the part that was tapped (its #address). No script, so links from other pages, the back button and
+   printing all work. Browsers without :has() show everything, as before. */
+@supports selector(:has(*)){@media screen and (max-width:720px){
+  .nh-pick :is(.nh-card,.hs):is([data-pick],.hs):not(:target):not(:has(:target)),
+  .nh-pick .hs:not(:target):not(:has(:target)) + .hs-act,
+  .nh-pick .nh-only-wide{display:none}
+  .mc-pick-first:not(:has(#mc-pick input:checked)):not(:has(.mc-group:target)) .mc-group{display:none}
+}}
+@media screen and (max-width:720px){
+  .nh-card,.hs{scroll-margin-top:80px}
+  .nh-up a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:700}
+}
