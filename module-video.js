@@ -13,6 +13,8 @@
    - The course shell shows one module at a time. The player is added when a
      module opens and removed when it closes, so only one ever loads.
    - The Listen button is separate: listen.js, on every page since 2026-12-26.
+   - "show" and "show-next" are Hustlin' Weekly (2026-12-26), homepage only, in the
+     section with id="hp-show".
    - "intro" is the "What is Hustlin.org?" video (2026-12-26). Only the homepage
      uses it: the section with id="hp-intro" stays hidden until it is public.
    ========================================================================== */
@@ -123,6 +125,21 @@
   }
 
   /* ---------------------------------------------------------------- homepage */
+  /* Hustlin' Weekly. "show" is the newest public episode. "show-next" is already on
+     YouTube with a release time, so the page switches to it by itself at "from". */
+  function showVideo() {
+    var sec = document.getElementById('hp-show'), slot = document.getElementById('hp-show-video');
+    if (!sec || !slot) return;
+    var n = VIDEOS['show-next'], v = n && Date.now() >= Date.parse(n.from) ? n : VIDEOS.show;
+    if (!v) return;
+    css();
+    document.getElementById('hp-show-title').textContent = v.t;
+    sec.hidden = false;
+    var go = function () { addPlayer(slot, v); };
+    if (!('IntersectionObserver' in window)) { go(); return; }
+    var o = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { o.disconnect(); go(); } }, { rootMargin: '150px' });
+    o.observe(slot);
+  }
   function introVideo() {
     var sec = document.getElementById('hp-intro'), slot = document.getElementById('hp-intro-video'), v = VIDEOS.intro;
     if (!sec || !slot) return false;
@@ -154,6 +171,7 @@
     addPlayer(box, v);
   }
   function start() {
+    showVideo();
     if (introVideo() || helpVideos()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);

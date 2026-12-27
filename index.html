@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261226-2057">
+<link rel="stylesheet" href="styles.css?v=20261226-2327">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -115,6 +115,8 @@
 .hp-intro-video{flex:1.6 1 460px;min-width:0;border-radius:12px;background:#060606 url(assets/intro-video-poster.webp) center/cover no-repeat}
 .hp-intro-video .mv-frame{margin:0;background:transparent}
 .hp-intro-video:empty{aspect-ratio:16/9}
+.hp-show-video{background:#060606}
+.hp-show .hp-btns{margin-top:20px}
 @media(max-width:600px){.hp-intro-copy,.hp-intro-video{flex:1 1 100%}}
 
 /* ─ SECTIONS ─ */
@@ -632,6 +634,7 @@
         <a class="hp-tile" href="deadline-finder.html"><b>I got a scary letter</b><span>Find the day to act by</span></a>
       </div>
       <a class="hp-tile hp-now" href="my-plan.html"><b>More than one of these? &rarr;</b><span>Pick them all and get one page of steps, in order.</span></a>
+      <a class="hp-tile hp-now" href="free-stuff-and-deals.html"><b>Just trying to save money? &rarr;</b><span>Free stuff, weekly store ads and how to coupon.</span></a>
     </div>
   </div>
 </section>
@@ -657,6 +660,25 @@
   } catch (e) {}
 })();
 </script>
+
+<!-- ─ HUSTLIN' WEEKLY ─ The newest episode of the Sunday show (Adam, 2026-12-26).
+     Hidden until one is public. Nothing here is edited each week: module-video.js
+     fills it from the "show" entries track.py writes. -->
+<section class="hp-sec hp-dark hp-intro hp-show" id="hp-show" hidden>
+  <div class="hp-wrap">
+    <div class="hp-intro-copy">
+      <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
+      <h2 class="hp-h2">Money news for people with bills</h2>
+      <p class="hp-lede"><strong id="hp-show-title"></strong></p>
+      <p class="hp-lede">Prices, markets, benefits and deadlines, and what to do about them this week. Captions are built in.</p>
+      <div class="hp-btns">
+        <a class="btn-a" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">Subscribe, it's free</a>
+        <a class="hp-btn hp-btn-ghost" href="what-changed.html">See this month's changes</a>
+      </div>
+    </div>
+    <div class="hp-intro-video hp-show-video" id="hp-show-video"></div>
+  </div>
+</section>
 
 <!-- ─ INTRO VIDEO ─ "What is Hustlin.org?", the same video that greets people
      on the YouTube channel. Hidden until YouTube has it public: module-video.js
@@ -988,8 +1010,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261226-2057" defer></script>
-<script src="app.js?v=20261226-2057"></script>
+<script src="module-video.js?v=20261226-2327" defer></script>
+<script src="app.js?v=20261226-2327"></script>
 
 </body>
 </html>

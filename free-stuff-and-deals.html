@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Stuff, Coupons and Weekly Store Ads, No Scams | Hustlin'</title>
+<meta name="description" content="Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.">
+<link rel="canonical" href="https://hustlin.org/free-stuff-and-deals.html">
+<meta property="og:title" content="Free Stuff and Deals That Are Real">
+<meta property="og:description" content="Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.">
+<meta property="og:image" content="https://hustlin.org/assets/social/get-help.png">
+<meta property="og:url" content="https://hustlin.org/free-stuff-and-deals.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Stuff and Deals That Are Real">
+<meta name="twitter:description" content="Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/get-help.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261226-2327">
+<link rel="stylesheet" href="help.css?v=20261226-2327">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Free Stuff and Deals That Are Real",
+  "description": "Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.",
+  "url": "https://hustlin.org/free-stuff-and-deals.html",
+  "mainEntityOfPage": "https://hustlin.org/free-stuff-and-deals.html",
+  "image": "https://hustlin.org/assets/social/get-help.png",
+  "inLanguage": "en-US",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "Adam",
+    "url": "https://hustlin.org/about.html#author"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use coupons and sale prices when I pay with SNAP?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Stores that take SNAP have to give you the same prices and terms as everyone else, so a sale price is your price too. They also cannot charge sales tax on food you buy with SNAP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the store is out of the sale item?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask for a rain check, which lets you buy it later at the sale price. A federal rule covers food stores that advertise a price and do not have the item. A store can also offer a similar item at a similar discount. If the ad said supplies were limited, you may get nothing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it okay to buy coupons online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Coupons for sale may be fake or stolen, and using a fake one can get you in legal trouble. Real coupons are free."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a smartphone for digital coupons?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often not. Many stores let you add coupons on a computer, including one at the library. Then you give your phone number or card at the register. You can also ask customer service if they have a paper version."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Hustlin' get paid for these links?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. No store or program paid to be here, and we get nothing if you click or buy."
+      }
+    }
+  ]
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar and first in the phone drawer. Added
+         2026-12-24. The person who needs this page most is the one with the
+         least patience for a menu, so it is never inside a panel. -->
+    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width and
+         CSS order moves the icon to the end; on a phone it sits near the top. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you are. All free.</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, a bank account, work, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Untangling shared money and debt</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>After bankruptcy, or losing it all</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>What still works at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Twenty-seven calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Sixty-one terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>13 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>7 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>6 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   The drawer shows every panel expanded rather than as tap-to-open accordions.
+   One more tap between someone and a calculator is the tap where they leave,
+   and the whole point of this nav is that the breadth is visible. It scrolls;
+   that is fine and it is honest.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  function setOpen(open){
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      setOpen(false); btn.focus();
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
+<!-- NAV:END -->
+
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Free Stuff and Deals</p>
+    <h1 class="hero-h1">Free stuff and deals.<br><em>The real ones.</em></h1>
+    <p class="nh-sub hero-sub">Everybody knows there are deals out there. Finding them is the hard part. Here is what is really free, where the store ads are, and how to use coupons without it taking over your week.</p>
+    <div class="nh-row" style="margin:0"><a class="nh-btn" href="#free">Show me the free stuff</a><a class="nh-btn nh-alt" href="#ads">Find my store&rsquo;s ad</a></div>
+  </div>
+</section>
+
+<main class="nh-body">
+<div class="nh-in-wrap">
+
+<ul class="nh-tiles"><li><a class="nh-tile" href="#free">Really free</a></li><li><a class="nh-tile" href="#card">Deals with an EBT or Medicaid card</a></li><li><a class="nh-tile" href="#ads">Store ads and stores near me</a></li><li><a class="nh-tile" href="#coupons">How to coupon</a></li><li><a class="nh-tile" href="#price-list">Price list to print</a></li><li><a class="nh-tile" href="#scams">Spot a fake</a></li></ul>
+
+<div class="nh-say"><p><strong>Out of food right now?</strong> Skip the coupons. <a href="need-help-today.html#food">Get food this week</a>, then come back.</p></div>
+
+<section class="nh-card" id="free">
+  <h2>Really free</h2>
+  <p>No card number, no trial that turns into a bill. Some have rules about who can get them, and those are listed.</p>
+  <h3>For anybody</h3>
+  <ul>
+    <li><strong>Books, audiobooks and magazines.</strong> Get a library card, then use the <a href="https://www.overdrive.com/apps/libby" target="_blank" rel="noopener">Libby app</a>. Ask your library what else you can borrow. Some lend tools, games or museum passes.</li>
+    <li><strong>Furniture, clothes, baby things, dishes.</strong> Neighbors give them away on <a href="https://buynothingproject.org/" target="_blank" rel="noopener">Buy Nothing</a> and <a href="https://www.freecycle.org/" target="_blank" rel="noopener">Freecycle</a>. Both are free to join, and you can ask for what you need. Meet in a public place when you can.</li>
+    <li><strong>Your credit reports, every week.</strong> Use <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener">AnnualCreditReport.com</a>. Other sites with similar names may charge you.</li>
+    <li><strong>National parks on five days in 2027.</strong> Parks that charge to get in are free for U.S. citizens and residents on February 15, June 14, August 25, October 27 and November 11. Many parks never charge. <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">See the park list and passes</a>.</li>
+  </ul>
+  <h3>If it fits you</h3>
+  <ul>
+    <li><strong>Taxes done free.</strong> IRS-trained volunteers help people who generally make about $70,244 or less, people with disabilities, and people who need help in another language. A separate program focuses on age 60 and up. Call <a href="tel:18009069887">800-906-9887</a> or <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">find a site</a>.</li>
+    <li><strong>A free book in the mail each month</strong> for kids from birth to age 5, from Dolly Parton&rsquo;s Imagination Library. Income does not matter, but it is not in every area. <a href="https://imaginationlibrary.com/check-availability/" target="_blank" rel="noopener">Check yours</a>.</li>
+    <li><strong>A park pass for a year</strong> for any fourth grader, and it gets the family in too. <a href="https://www.everykidoutdoors.gov/" target="_blank" rel="noopener">Every Kid Outdoors</a>.</li>
+    <li><strong>A park pass for life</strong> if you have a permanent disability, or you are a veteran. Same <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">parks page</a> as above. Getting a plastic card mailed to you may cost a few dollars.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="card">
+  <h2>Deals that come with an EBT or Medicaid card</h2>
+  <p>If you already get help, these are often sitting there unused.</p>
+  <ul>
+    <li><strong>Museums, zoos and aquariums.</strong> More than 1,600 places let you in for $5 or less, and some are free. Show your EBT card and a photo ID. It covers up to four people. <a href="https://museums4all.org/" target="_blank" rel="noopener">Find one at Museums for All</a>.</li>
+    <li><strong>Twice the fruits and vegetables.</strong> Double Up Food Bucks matches what you spend with SNAP on fresh produce at certain stores and farmers markets. It is in more than 25 states. <a href="https://doubleupamerica.org/" target="_blank" rel="noopener">Look up your state</a>.</li>
+    <li><strong>Money off your phone or internet.</strong> Lifeline takes up to $9.25 a month off, or up to $34.25 on Tribal lands. SNAP or Medicaid can qualify you, and so can low income. <a href="https://www.lifelinesupport.org/" target="_blank" rel="noopener">Apply at LifelineSupport.org</a> or call <a href="tel:18002349473">800-234-9473</a>.</li>
+    <li><strong>Half-price Walmart+.</strong> It is $6.47 a month or $49 a year with SNAP, WIC, Medicaid and some other programs. <a href="https://www.walmart.com/plus/assist" target="_blank" rel="noopener">See Walmart+ Assist</a>. Amazon has a cheaper Prime plan too, called Prime Access.</li>
+  </ul>
+  <div class="nh-first"><h3>Before you join a paid membership</h3><p>Half price is still a bill. It only saves money if it replaces something you already pay for, like delivery fees or gas to the store. Both start with a free trial that charges you when it ends.</p></div>
+</section>
+
+<section class="nh-card" id="ads">
+  <h2>Weekly store ads, all in one place</h2>
+  <div class="nh-near nh-noprint" id="near"><h3>Stores near you</h3><div class="nh-row"><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=grocery+store+near+me" target="_blank" rel="noopener">Grocery stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=dollar+store+near+me" target="_blank" rel="noopener">Dollar stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=thrift+store+near+me" target="_blank" rel="noopener">Thrift stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=farmers+market+near+me" target="_blank" rel="noopener">Farmers markets</a></div><p>See which ones are close, then look up their ad below. Check the hours before you go. Got an EBT card? Ask the farmers market if they take it and if they match it.</p><p class="nh-note">Opens Google Maps. It gets your ZIP code if you typed one, or it may ask for your location. We never see either one or save it.</p></div>
+  <p>The links below go to each store&rsquo;s own site. Put in your ZIP code or pick your store there, because prices change from one town to the next. Many grocery ads start on a Wednesday.</p>
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Weekly ads by store">
+  <table class="nh-table"><tr><th>Store</th><th>What you will find</th></tr>
+  <tr><td><strong><a href="https://www.aldi.us/store/aldi/flyers" target="_blank" rel="noopener">ALDI</a></strong></td><td>This week&rsquo;s ad and a preview of the next one</td></tr>
+  <tr><td><strong><a href="https://www.cvs.com/weeklyad" target="_blank" rel="noopener">CVS</a></strong></td><td>Weekly ad</td></tr>
+  <tr><td><strong><a href="https://www.dollargeneral.com/deals/weekly-ads" target="_blank" rel="noopener">Dollar General</a></strong></td><td>Weekly ad, plus <a href="https://www.dollargeneral.com/deals/coupons" target="_blank" rel="noopener">digital coupons</a></td></tr>
+  <tr><td><strong><a href="https://www.kroger.com/weeklyad" target="_blank" rel="noopener">Kroger</a></strong></td><td>Weekly ad, plus <a href="https://www.kroger.com/savings/cl/coupons/" target="_blank" rel="noopener">digital coupons</a></td></tr>
+  <tr><td><strong><a href="https://www.meijer.com/shopping/weekly-ad.html" target="_blank" rel="noopener">Meijer</a></strong></td><td>Weekly ad you can download</td></tr>
+  <tr><td><strong><a href="https://www.publix.com/savings/weekly-ad" target="_blank" rel="noopener">Publix</a></strong></td><td>Weekly ad</td></tr>
+  <tr><td><strong><a href="https://www.safeway.com/weeklyad" target="_blank" rel="noopener">Safeway</a></strong></td><td>Weekly ad</td></tr>
+  <tr><td><strong><a href="https://www.target.com/weeklyad" target="_blank" rel="noopener">Target</a></strong></td><td>Weekly ad for the store you pick</td></tr>
+  <tr><td><strong><a href="https://www.walgreens.com/offers/offers.jsp?view=weeklyad" target="_blank" rel="noopener">Walgreens</a></strong></td><td>Weekly ad</td></tr></table></div>
+  <p><strong>Do not see your store?</strong> Go to its website or app and look for &ldquo;Weekly Ad,&rdquo; &ldquo;Savings&rdquo; or &ldquo;Coupons.&rdquo; No internet at home? There is usually a stack of paper ads by the front door.</p>
+  <h3>How to read an ad in two minutes</h3>
+  <ul>
+    <li><strong>Start with the front page.</strong> Stores put their deepest cuts there to get you in the door.</li>
+    <li><strong>Check for &ldquo;with digital coupon.&rdquo;</strong> You pay full price unless you add that coupon first.</li>
+    <li><strong>&ldquo;10 for $10&rdquo; usually does not mean buy 10.</strong> Many stores give you one for $1. If you must buy a certain number, the small print says so.</li>
+    <li><strong>&ldquo;Buy one, get one&rdquo; is only a deal</strong> if you will use both and the first one is not marked up. Your price list below will tell you.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="coupons">
+  <h2>How to coupon in 30 minutes a week</h2>
+  <p>The people on TV with 60 bottles of mustard are putting on a show. What works is smaller: buy what you already use, when it is on sale, with a coupon on top.</p>
+  <ol>
+    <li><strong>Look in the kitchen first.</strong> Write down what you have and what you are out of. Food you already own is the cheapest food there is.</li>
+    <li><strong>Pick one or two stores.</strong> Driving to five burns up what you saved.</li>
+    <li><strong>Plan meals around the ad.</strong> If chicken and potatoes are on sale, that is dinner twice.</li>
+    <li><strong>Add the coupons for your list only.</strong> Get them free from your store&rsquo;s app or site, <a href="https://www.coupons.com/" target="_blank" rel="noopener">Coupons.com</a> to print at home or the library, and <a href="https://pgbrandsaver.com/" target="_blank" rel="noopener">P&amp;G brandSAVER</a> for brands like Tide, Crest and Bounty. That last one needs a free account.</li>
+    <li><strong>Stack them.</strong> A <em>store coupon</em> comes from the store. A <em>manufacturer coupon</em> comes from the brand. Some stores let you use one of each on the same item. <a href="https://www.publix.com/faq/savings/coupon-policy/coupon-stacking" target="_blank" rel="noopener">Publix does</a>. Search your store&rsquo;s name and &ldquo;coupon policy.&rdquo;</li>
+    <li><strong>Watch the screen at checkout.</strong> If a coupon does not come off, say so before you pay.</li>
+  </ol>
+  <h3>What stacking looks like</h3>
+  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Example of stacking a sale and two coupons">
+  <table class="nh-table"><tr><th>One box of cereal (made-up prices)</th><th>You pay</th></tr>
+  <tr><td>Regular price</td><td>$4.50</td></tr>
+  <tr><td>On sale this week</td><td>$3.00</td></tr>
+  <tr><td>Minus a 50&cent; store coupon</td><td>$2.50</td></tr>
+  <tr><td>Minus a $1 manufacturer coupon</td><td><strong>$1.50</strong></td></tr></table></div>
+  <p>That is a third of the regular price. But if the store brand is $1.40 every day, the store brand still wins. <strong>A coupon is only a deal if it beats the cheapest one on the shelf.</strong></p>
+  <h3>Check the price per ounce</h3>
+  <p>Look for the small &ldquo;unit price&rdquo; on the shelf tag. Say an 18-ounce jar is $3.60. That is 20 cents an ounce. The 28-ounce jar is $7.00, or 25 cents an ounce. The big one costs more for the same thing. No tag? Divide the price by the ounces on your phone.</p>
+  <h3>Receipt apps</h3>
+  <p>Some apps give you a little money back for a photo of your receipt. In trade, they learn what you buy. That may be fine with you. Just do not buy something to get the points.</p>
+  <h3>When to stock up</h3>
+  <p>Only when it is a price you know is low, it will not go bad, and the bills are covered. Two or three extra is plenty. Never put a stock-up trip on a credit card you cannot pay off. A <a href="sinking-fund-calculator.html">small set-aside</a> of $5 or $10 a week works better.</p>
+</section>
+
+<section class="hs" id="price-list">
+  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>My price list</h2></div></div>
+  <p>Write down the things you buy most and what you usually pay. When you see a sale, you will know if it is a real one.</p>
+  <div class="hs-log"><table><thead><tr><th style="width:32%">What I buy</th><th style="width:22%">Size</th><th style="width:20%">I usually pay</th><th style="width:26%">Best price, and where</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is.</p>
+</section>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="price-list">Print this list</button></div>
+
+<section class="nh-card" id="scams">
+  <h2>How to spot a fake deal</h2>
+  <div class="nh-first" style="margin-top:0"><h3>Close it if you see any of these</h3><ul>
+    <li>You have to pay &ldquo;shipping&rdquo; or a &ldquo;fee&rdquo; to get something free</li>
+    <li>They want a card number for a prize or a gift card</li>
+    <li>Someone is selling coupons</li>
+    <li>A big coupon, like $100 off groceries, that a friend shared on social media</li>
+    <li>You have to share it with 10 friends before you get it</li>
+  </ul></div>
+  <p><strong>Free trials are not free stuff.</strong> If you try one, find out how to cancel before you sign up, and put the last day on your phone calendar.</p>
+  <p><strong>Not sure about a coupon?</strong> Look for it on the store&rsquo;s or brand&rsquo;s own site. The <a href="https://www.couponinformationcenter.com/" target="_blank" rel="noopener">Coupon Information Center</a> also posts news about fake ones.</p>
+  <p><strong>Already gave them your card?</strong> Call the number on the back of it, dispute the charge and ask for a new card. Then report it at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">ReportFraud.ftc.gov</a>.</p>
+  <p><strong>Want samples and birthday freebies?</strong> Sign up on the brand&rsquo;s own site with a second email address you only use for that. It keeps the junk away from mail you need.</p>
+</section>
+
+<section class="nh-card" id="saved">
+  <h2>Make the savings count</h2>
+  <p>Money you do not spend at the store tends to disappear somewhere else. Look at the &ldquo;you saved&rdquo; line on your receipt, and if it was money you really would have spent, move some of it that day. Even $5.</p>
+  <ul>
+    <li>Behind on something? <a href="need-help-today.html">Put it there first</a>.</li>
+    <li>Caught up? Start on your <a href="blog/how-to-save-your-first-1000.html">first $1,000</a>.</li>
+    <li>Not sure what groceries should cost you? Try the <a href="budget-calculator.html">budget calculator</a>.</li>
+  </ul>
+</section>
+
+<section class="nh-card" id="questions">
+  <h2>Common questions</h2>
+  <h3>Can I use coupons and sale prices when I pay with SNAP?</h3>
+  <p>Stores that take SNAP have to give you the same prices and terms as everyone else, so a sale price is your price too. They also cannot charge sales tax on food you buy with SNAP.</p>
+  <h3>What if the store is out of the sale item?</h3>
+  <p>Ask for a rain check, which lets you buy it later at the sale price. A federal rule covers food stores that advertise a price and do not have the item. A store can also offer a similar item at a similar discount. If the ad said supplies were limited, you may get nothing.</p>
+  <h3>Is it okay to buy coupons online?</h3>
+  <p>No. Coupons for sale may be fake or stolen, and using a fake one can get you in legal trouble. Real coupons are free.</p>
+  <h3>Do I need a smartphone for digital coupons?</h3>
+  <p>Often not. Many stores let you add coupons on a computer, including one at the library. Then you give your phone number or card at the register. You can also ask customer service if they have a paper version.</p>
+  <h3>Does Hustlin&rsquo; get paid for these links?</h3>
+  <p>No. No store or program paid to be here, and we get nothing if you click or buy.</p>
+</section>
+
+<section class="nh-card" id="tell-us">
+  <h2>Know a good one?</h2>
+  <p>If something here is dead, or you know a real freebie we missed, <a href="contact.html">tell us</a>. We check it before it goes up.</p>
+</section>
+
+<p class="nh-note"><strong>Checked December 26, 2026.</strong> Sources: <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">National Park Service, passes and free days</a>; <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">IRS, free tax help</a>; <a href="https://museums4all.org/about/" target="_blank" rel="noopener">Museums for All</a>; <a href="https://www.fcc.gov/lifeline-consumer" target="_blank" rel="noopener">FCC, Lifeline</a>; <a href="https://www.fna.usda.gov/snap/retailer/training/notice/equal-treatment-rule" target="_blank" rel="noopener">USDA, equal treatment for SNAP shoppers</a>; <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-424" target="_blank" rel="noopener">federal rule on advertised food prices</a>; <a href="https://consumer.ftc.gov/getting-out-free-trials-auto-renewals-negative-option-subscriptions" target="_blank" rel="noopener">FTC, free trials</a>; <a href="https://consumer.ftc.gov/articles/fake-prize-sweepstakes-lottery-scams" target="_blank" rel="noopener">FTC, prize scams</a>. Offers change and stores set their own rules, so check before you make a trip. Store names belong to their owners. None of them paid to be here. This is general education, not financial advice.</p>
+
+<!-- SHARE:START -->
+  <!-- Config for the share bar built by stage-outro.js. Attributes, not a
+       second copy of the markup: the buttons, the clipboard fallback and the
+       QR plate stay in one place. This only says which page is being shared
+       and in whose words. -->
+  <script>
+    (function () {
+      var b = document.body;
+      b.dataset.shareOnly = '';
+      b.dataset.shareUrl  = "https://hustlin.org/free-stuff-and-deals.html";
+      b.dataset.shareText = "Real free stuff, weekly store ads in one place, and how to coupon in 30 minutes a week. No scams. Free.";
+      b.dataset.shareLead = "Somebody you know is stretching a grocery budget.";
+      b.dataset.shareSub  = "Free, no account. Send it to one person.";
+    })();
+  </script>
+  <script src="stage-outro.js?v=20261226-2327" defer></script>
+  <!-- SHARE:END -->
+<div id="hfyShareMount"></div>
+
+</div>
+</main>
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free help getting through a hard month, and free lessons for what comes next. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="handouts.html">Printable Handouts</a>
+        <a href="program-kit.html">Program Kit</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="work-with-us.html">Work With Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <a class="hfy-ft-fb" href="https://www.facebook.com/profile.php?id=61591642476224" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          Facebook
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </a>
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+  
+  <div class="hfy-tabs" role="navigation" aria-label="Quick links">
+    <a data-tab="help" href="need-help-today.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Get Help</a>
+    <a data-tab="learn" href="index.html#courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Lessons</a>
+    <a data-tab="calc" href="calculate-your-hustle.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg>Calculators</a>
+    <a data-tab="plan" href="my-plan.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H6a1 1 0 0 0-1 1v15h14V6a1 1 0 0 0-1-1h-3M9 3h6v4H9zM9 14l2 2 4-4"/></svg>My Plan</a>
+    <a data-tab="search" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
+  </div>
+<script>
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261226-2327"></script>
+<script src="app.js?v=20261226-2327"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

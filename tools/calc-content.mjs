@@ -76,7 +76,7 @@ Savings Rate  = Breathing Room ÷ Total Income × 100`,
   <p>Living expenses are what it costs to get through a normal month. Go through your bank statement and sort each charge into one of three piles:</p>
   <ul>
     <li><b>Same every month:</b> rent, car payment, insurance, phone, internet.</li>
-    <li><b>Changes every month:</b> groceries, gas, electric, medicine, eating out. Add up the last three months and divide by three.</li>
+    <li><b>Changes every month:</b> groceries, gas, electric, medicine, eating out. Add up the last three months and divide by three. To bring groceries down, see <a href="free-stuff-and-deals.html">free stuff and store deals</a>.</li>
     <li><b>Comes once in a while:</b> car tags, school costs, tires, holidays. Add up a year and divide by 12.</li>
   </ul>
   <p>Paid by the week, or paying a bill every two weeks? A month is a little longer than four weeks, so turn the amount into a monthly one first.</p>

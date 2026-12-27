@@ -50,6 +50,32 @@
       });
     });
   });
+  /* Map buttons (.nh-near): "near me" comes up empty when location is off, so a typed ZIP can take its
+     place. One box per card, all kept the same. Nothing typed is saved or sent to us. */
+  var zips = [];
+  function nearZip(v) {
+    v = v.trim();
+    var ok = /^[0-9]{5}$/.test(v);
+    document.querySelectorAll('.nh-pin[data-near]').forEach(function (a) {
+      var u = a.getAttribute('data-near');
+      a.setAttribute('href', ok ? u.replace('+near+me', '+near+' + v) : u);
+    });
+  }
+  document.querySelectorAll('.nh-near').forEach(function (box) {
+    var pins = box.querySelectorAll('.nh-pin[href*="+near+me"]');
+    if (!pins.length) return;
+    pins.forEach(function (a) { a.setAttribute('data-near', a.getAttribute('href')); });
+    var wrap = document.createElement('div'), label = document.createElement('label'), z = document.createElement('input');
+    wrap.className = 'lt-fields'; wrap.style.maxWidth = '420px';
+    label.textContent = 'Your ZIP code, if your phone\u2019s location is off';
+    z.className = 'nh-in'; z.type = 'text'; z.inputMode = 'numeric'; z.maxLength = 5; z.autocomplete = 'postal-code'; z.placeholder = '5 numbers';
+    ['input', 'change'].forEach(function (ev) {
+      z.addEventListener(ev, function () { zips.forEach(function (o) { if (o !== z) o.value = z.value; }); nearZip(z.value); });
+    });
+    label.appendChild(z); wrap.appendChild(label); zips.push(z);
+    box.insertBefore(wrap, box.querySelector('.nh-row'));
+  });
+  window.addEventListener('pageshow', function () { if (zips.length) { zips.forEach(function (o) { o.value = zips[0].value; }); nearZip(zips[0].value); } });
   /* Short videos on the Get Help pages. module-video.js adds a button only where one is public. */
   if (/\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/.test(location.pathname)) {
     var me = document.querySelector('script[src*="help.js"]'), v = document.createElement('script');

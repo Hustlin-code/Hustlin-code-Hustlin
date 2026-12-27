@@ -98,6 +98,12 @@ const PAGES = [
     text: 'Free help for drugs, alcohol or gambling. Who to call today, and how to get treatment with no insurance.',
   },
   {
+    file: 'free-stuff-and-deals.html',
+    lead: 'Somebody you know is stretching a grocery budget.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Real free stuff, weekly store ads in one place, and how to coupon in 30 minutes a week. No scams. Free.',
+  },
+  {
     file: 'money-calendar.html',
     lead: 'Somebody you know is waiting on a check.',
     sub: 'Free, no account. Send it to one person.',

@@ -4,7 +4,8 @@
      1. lights up the tab for the page you are on
      2. shows a number pad on number boxes
      3. lets people put Hustlin' on their home screen
-     4. keeps a copy of the Get Help page on the phone, for when there is no signal (sw.js)
+     4. loads holiday.js, the 48-hour holiday look (its own comment has the rules)
+     5. keeps a copy of the Get Help page on the phone, for when there is no signal (sw.js)
    Nothing about the reader is stored or sent. */
 (function () {
   'use strict';
@@ -41,6 +42,10 @@
     add('', function () { if (ask) { ask.prompt(); ask = null; } });
   });
   if (/iPhone|iPod/.test(navigator.userAgent)) add('Tap the Share button in your browser, then \u201CAdd to Home Screen.\u201D', function (p) { p.hidden = !p.hidden; });
+
+  /* Holiday look: holiday.js decides by date and page. Most days it does nothing. */
+  var hol = document.createElement('script'); hol.async = true; hol.src = base + 'holiday.js' + (me && me.src.indexOf('?') > 0 ? me.src.slice(me.src.indexOf('?')) : '');
+  document.body.appendChild(hol);
 
   /* No signal: sw.js shows the saved Get Help page. Skipped when the reader has asked the phone to save data. */
   var saver = navigator.connection && navigator.connection.saveData;

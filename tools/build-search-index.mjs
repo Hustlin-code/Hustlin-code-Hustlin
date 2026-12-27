@@ -35,7 +35,7 @@ function kind(f) {
   if (f.startsWith('economics')) return 'Economics';
   if (f.startsWith('fundamental-analysis')) return 'Fundamental Analysis';
   if (f.startsWith('trading-psychology')) return 'Trading Psychology';
-  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help)/.test(f)) return 'Get help';
+  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|free-stuff-and-deals)/.test(f)) return 'Get help';
   return 'Page';
 }
 /* Small nudge so a direct tool outranks a passing mention. */
