@@ -52,29 +52,43 @@
   });
   /* Map buttons (.nh-near): "near me" comes up empty when location is off, so a typed ZIP can take its
      place. One box per card, all kept the same. Nothing typed is saved or sent to us. */
-  var zips = [];
-  function nearZip(v) {
+  var zips = [], says = [];
+  function el(tag, cls, text) { var n = document.createElement(tag); n.className = cls; if (text) n.textContent = text; return n; }
+  function nearZip(v, warn) {
     v = v.trim();
     var ok = /^[0-9]{5}$/.test(v);
     document.querySelectorAll('.nh-pin[data-near]').forEach(function (a) {
       var u = a.getAttribute('data-near');
       a.setAttribute('href', ok ? u.replace('+near+me', '+near+' + v) : u);
+      a.querySelector('.nh-where').textContent = ok ? ' near ' + v : ' near me';
+    });
+    says.forEach(function (p) {
+      p.classList.toggle('is-bad', !!warn);
+      p.textContent = warn ? 'A ZIP code has 5 numbers. Finish it, or clear the box.' : 'Or leave it blank to use your phone\u2019s location.';
     });
   }
-  document.querySelectorAll('.nh-near').forEach(function (box) {
-    var pins = box.querySelectorAll('.nh-pin[href*="+near+me"]');
+  document.querySelectorAll('.nh-near').forEach(function (box, i) {
+    var pins = box.querySelectorAll('.nh-pin[href*="+near+me"]'), row = box.querySelector('.nh-row');
     if (!pins.length) return;
-    pins.forEach(function (a) { a.setAttribute('data-near', a.getAttribute('href')); });
-    var wrap = document.createElement('div'), label = document.createElement('label'), z = document.createElement('input');
-    wrap.className = 'lt-fields'; wrap.style.maxWidth = '420px';
-    label.textContent = 'Your ZIP code, if your phone\u2019s location is off';
-    z.className = 'nh-in'; z.type = 'text'; z.inputMode = 'numeric'; z.maxLength = 5; z.autocomplete = 'postal-code'; z.placeholder = '5 numbers';
+    var label = el('label', 'nh-step', '1. Type your ZIP code'), z = el('input', 'nh-in nh-zip'), p = el('p', 'nh-zip-say');
+    z.type = 'text'; z.inputMode = 'numeric'; z.maxLength = 5; z.autocomplete = 'postal-code'; z.placeholder = 'ZIP code';
+    z.id = 'nh-zip-' + i; label.htmlFor = z.id; p.id = z.id + '-say'; p.setAttribute('aria-live', 'polite'); z.setAttribute('aria-describedby', p.id);
+    pins.forEach(function (a) {
+      a.setAttribute('data-near', a.getAttribute('href'));
+      a.appendChild(el('span', 'nh-where'));
+      a.addEventListener('click', function (e) {
+        var v = z.value.trim();
+        if (v && !/^[0-9]{5}$/.test(v)) { e.preventDefault(); nearZip(v, true); z.focus(); }
+      });
+    });
     ['input', 'change'].forEach(function (ev) {
       z.addEventListener(ev, function () { zips.forEach(function (o) { if (o !== z) o.value = z.value; }); nearZip(z.value); });
     });
-    label.appendChild(z); wrap.appendChild(label); zips.push(z);
-    box.insertBefore(wrap, box.querySelector('.nh-row'));
+    z.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (/^[0-9]{5}$/.test(z.value.trim())) pins[0].focus(); else nearZip(z.value, !!z.value.trim()); } });
+    zips.push(z); says.push(p);
+    [label, z, p, el('p', 'nh-step', '2. Tap what you need')].forEach(function (n) { box.insertBefore(n, row); });
   });
+  if (zips.length) nearZip('');
   window.addEventListener('pageshow', function () { if (zips.length) { zips.forEach(function (o) { o.value = zips[0].value; }); nearZip(zips[0].value); } });
   /* Short videos on the Get Help pages. module-video.js adds a button only where one is public. */
   if (/\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/.test(location.pathname)) {

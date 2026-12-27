@@ -8,18 +8,18 @@
 <link rel="canonical" href="https://hustlin.org/free-stuff-and-deals.html">
 <meta property="og:title" content="Free Stuff and Deals That Are Real">
 <meta property="og:description" content="Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.">
-<meta property="og:image" content="https://hustlin.org/assets/social/get-help.png">
+<meta property="og:image" content="https://hustlin.org/assets/social/home.png">
 <meta property="og:url" content="https://hustlin.org/free-stuff-and-deals.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free Stuff and Deals That Are Real">
 <meta name="twitter:description" content="Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.">
-<meta name="twitter:image" content="https://hustlin.org/assets/social/get-help.png">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/home.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261226-2327">
-<link rel="stylesheet" href="help.css?v=20261226-2327">
+<link rel="stylesheet" href="styles.css?v=20261226-2357">
+<link rel="stylesheet" href="help.css?v=20261226-2357">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,7 +28,7 @@
   "description": "Real free stuff, how to use coupons without it taking over your week, and the official weekly ads for big stores. No scams.",
   "url": "https://hustlin.org/free-stuff-and-deals.html",
   "mainEntityOfPage": "https://hustlin.org/free-stuff-and-deals.html",
-  "image": "https://hustlin.org/assets/social/get-help.png",
+  "image": "https://hustlin.org/assets/social/home.png",
   "inLanguage": "en-US",
   "datePublished": "2026-12-26",
   "dateModified": "2026-12-26",
@@ -185,6 +185,10 @@
          drawer use. On desktop the word is visually hidden to save width and
          CSS order moves the icon to the end; on a phone it sits near the top. -->
     <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). High in the
+         phone drawer; on desktop CSS order puts it after Blog. -->
+    <li class="nav-item nav-item-flat nav-item-deals"><a class="nav-top" href="free-stuff-and-deals.html">Deals</a></li>
 
     <li class="nav-item">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
@@ -463,19 +467,20 @@
     <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Free Stuff and Deals</p>
     <h1 class="hero-h1">Free stuff and deals.<br><em>The real ones.</em></h1>
     <p class="nh-sub hero-sub">Everybody knows there are deals out there. Finding them is the hard part. Here is what is really free, where the store ads are, and how to use coupons without it taking over your week.</p>
-    <div class="nh-row" style="margin:0"><a class="nh-btn" href="#free">Show me the free stuff</a><a class="nh-btn nh-alt" href="#ads">Find my store&rsquo;s ad</a></div>
+    <div class="nh-row" style="margin:0"><a class="nh-btn" href="#ads">Find my store&rsquo;s ad</a><a class="nh-btn nh-alt" href="#free">Show me the free stuff</a></div>
   </div>
 </section>
 
-<main class="nh-body">
+<main class="nh-body nh-pick">
 <div class="nh-in-wrap">
 
-<ul class="nh-tiles"><li><a class="nh-tile" href="#free">Really free</a></li><li><a class="nh-tile" href="#card">Deals with an EBT or Medicaid card</a></li><li><a class="nh-tile" href="#ads">Store ads and stores near me</a></li><li><a class="nh-tile" href="#coupons">How to coupon</a></li><li><a class="nh-tile" href="#price-list">Price list to print</a></li><li><a class="nh-tile" href="#scams">Spot a fake</a></li></ul>
+<h2 class="nh-h2" id="pick" style="margin-top:0">What are you looking for?</h2>
+<ul class="nh-tiles"><li><a class="nh-tile" href="#ads">My store&rsquo;s weekly ad</a></li><li><a class="nh-tile" href="#near">Stores near me</a></li><li><a class="nh-tile" href="#free">Free stuff</a></li><li><a class="nh-tile" href="#card">Deals with an EBT or Medicaid card</a></li><li><a class="nh-tile" href="#coupons">How to coupon</a></li><li><a class="nh-tile" href="#price-list">Price list to print</a></li><li><a class="nh-tile" href="#scams">Is this deal fake?</a></li><li><a class="nh-tile" href="#questions">Common questions</a></li></ul>
 
 <div class="nh-say"><p><strong>Out of food right now?</strong> Skip the coupons. <a href="need-help-today.html#food">Get food this week</a>, then come back.</p></div>
 
-<section class="nh-card" id="free">
-  <h2>Really free</h2>
+<section class="nh-card" data-pick id="free">
+  <h2>Free stuff that is really free</h2>
   <p>No card number, no trial that turns into a bill. Some have rules about who can get them, and those are listed.</p>
   <h3>For anybody</h3>
   <ul>
@@ -491,9 +496,10 @@
     <li><strong>A park pass for a year</strong> for any fourth grader, and it gets the family in too. <a href="https://www.everykidoutdoors.gov/" target="_blank" rel="noopener">Every Kid Outdoors</a>.</li>
     <li><strong>A park pass for life</strong> if you have a permanent disability, or you are a veteran. Same <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">parks page</a> as above. Getting a plastic card mailed to you may cost a few dollars.</li>
   </ul>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
-<section class="nh-card" id="card">
+<section class="nh-card" data-pick id="card">
   <h2>Deals that come with an EBT or Medicaid card</h2>
   <p>If you already get help, these are often sitting there unused.</p>
   <ul>
@@ -503,34 +509,34 @@
     <li><strong>Half-price Walmart+.</strong> It is $6.47 a month or $49 a year with SNAP, WIC, Medicaid and some other programs. <a href="https://www.walmart.com/plus/assist" target="_blank" rel="noopener">See Walmart+ Assist</a>. Amazon has a cheaper Prime plan too, called Prime Access.</li>
   </ul>
   <div class="nh-first"><h3>Before you join a paid membership</h3><p>Half price is still a bill. It only saves money if it replaces something you already pay for, like delivery fees or gas to the store. Both start with a free trial that charges you when it ends.</p></div>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
-<section class="nh-card" id="ads">
-  <h2>Weekly store ads, all in one place</h2>
-  <div class="nh-near nh-noprint" id="near"><h3>Stores near you</h3><div class="nh-row"><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=grocery+store+near+me" target="_blank" rel="noopener">Grocery stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=dollar+store+near+me" target="_blank" rel="noopener">Dollar stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=thrift+store+near+me" target="_blank" rel="noopener">Thrift stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=farmers+market+near+me" target="_blank" rel="noopener">Farmers markets</a></div><p>See which ones are close, then look up their ad below. Check the hours before you go. Got an EBT card? Ask the farmers market if they take it and if they match it.</p><p class="nh-note">Opens Google Maps. It gets your ZIP code if you typed one, or it may ask for your location. We never see either one or save it.</p></div>
-  <p>The links below go to each store&rsquo;s own site. Put in your ZIP code or pick your store there, because prices change from one town to the next. Many grocery ads start on a Wednesday.</p>
-  <div style="overflow-x:auto" tabindex="0" role="region" aria-label="Weekly ads by store">
-  <table class="nh-table"><tr><th>Store</th><th>What you will find</th></tr>
-  <tr><td><strong><a href="https://www.aldi.us/store/aldi/flyers" target="_blank" rel="noopener">ALDI</a></strong></td><td>This week&rsquo;s ad and a preview of the next one</td></tr>
-  <tr><td><strong><a href="https://www.cvs.com/weeklyad" target="_blank" rel="noopener">CVS</a></strong></td><td>Weekly ad</td></tr>
-  <tr><td><strong><a href="https://www.dollargeneral.com/deals/weekly-ads" target="_blank" rel="noopener">Dollar General</a></strong></td><td>Weekly ad, plus <a href="https://www.dollargeneral.com/deals/coupons" target="_blank" rel="noopener">digital coupons</a></td></tr>
-  <tr><td><strong><a href="https://www.kroger.com/weeklyad" target="_blank" rel="noopener">Kroger</a></strong></td><td>Weekly ad, plus <a href="https://www.kroger.com/savings/cl/coupons/" target="_blank" rel="noopener">digital coupons</a></td></tr>
-  <tr><td><strong><a href="https://www.meijer.com/shopping/weekly-ad.html" target="_blank" rel="noopener">Meijer</a></strong></td><td>Weekly ad you can download</td></tr>
-  <tr><td><strong><a href="https://www.publix.com/savings/weekly-ad" target="_blank" rel="noopener">Publix</a></strong></td><td>Weekly ad</td></tr>
-  <tr><td><strong><a href="https://www.safeway.com/weeklyad" target="_blank" rel="noopener">Safeway</a></strong></td><td>Weekly ad</td></tr>
-  <tr><td><strong><a href="https://www.target.com/weeklyad" target="_blank" rel="noopener">Target</a></strong></td><td>Weekly ad for the store you pick</td></tr>
-  <tr><td><strong><a href="https://www.walgreens.com/offers/offers.jsp?view=weeklyad" target="_blank" rel="noopener">Walgreens</a></strong></td><td>Weekly ad</td></tr></table></div>
-  <p><strong>Do not see your store?</strong> Go to its website or app and look for &ldquo;Weekly Ad,&rdquo; &ldquo;Savings&rdquo; or &ldquo;Coupons.&rdquo; No internet at home? There is usually a stack of paper ads by the front door.</p>
+<section class="nh-card" data-pick id="ads">
+  <h2>My store&rsquo;s weekly ad</h2>
+  <p>Tap your store. It opens the store&rsquo;s own site, where you pick your location. Prices change from town to town.</p>
+  <ul class="nh-tiles nh-stores"><li><a class="nh-tile" href="https://www.aldi.us/store/aldi/flyers" target="_blank" rel="noopener">ALDI</a></li><li><a class="nh-tile" href="https://www.cvs.com/weeklyad" target="_blank" rel="noopener">CVS</a></li><li><a class="nh-tile" href="https://www.dollargeneral.com/deals/weekly-ads" target="_blank" rel="noopener">Dollar General</a></li><li><a class="nh-tile" href="https://www.kroger.com/weeklyad" target="_blank" rel="noopener">Kroger</a></li><li><a class="nh-tile" href="https://www.meijer.com/shopping/weekly-ad.html" target="_blank" rel="noopener">Meijer</a></li><li><a class="nh-tile" href="https://www.publix.com/savings/weekly-ad" target="_blank" rel="noopener">Publix</a></li><li><a class="nh-tile" href="https://www.safeway.com/weeklyad" target="_blank" rel="noopener">Safeway</a></li><li><a class="nh-tile" href="https://www.target.com/weeklyad" target="_blank" rel="noopener">Target</a></li><li><a class="nh-tile" href="https://www.walgreens.com/offers/offers.jsp?view=weeklyad" target="_blank" rel="noopener">Walgreens</a></li></ul>
+  <p><strong>Digital coupons:</strong> <a href="https://www.kroger.com/savings/cl/coupons/" target="_blank" rel="noopener">Kroger</a> and <a href="https://www.dollargeneral.com/deals/coupons" target="_blank" rel="noopener">Dollar General</a>.</p>
+  <p><strong>Do not see your store?</strong> Go to its website or app and look for &ldquo;Weekly Ad&rdquo; or &ldquo;Coupons.&rdquo; Most stores also keep paper ads by the front door. Not sure what is close? <a href="#near">Find stores near you</a>.</p>
   <h3>How to read an ad in two minutes</h3>
   <ul>
     <li><strong>Start with the front page.</strong> Stores put their deepest cuts there to get you in the door.</li>
     <li><strong>Check for &ldquo;with digital coupon.&rdquo;</strong> You pay full price unless you add that coupon first.</li>
     <li><strong>&ldquo;10 for $10&rdquo; usually does not mean buy 10.</strong> Many stores give you one for $1. If you must buy a certain number, the small print says so.</li>
-    <li><strong>&ldquo;Buy one, get one&rdquo; is only a deal</strong> if you will use both and the first one is not marked up. Your price list below will tell you.</li>
+    <li><strong>&ldquo;Buy one, get one&rdquo; is only a deal</strong> if you will use both and the first one is not marked up. Your <a href="#price-list">price list</a> will tell you.</li>
   </ul>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
-<section class="nh-card" id="coupons">
+<section class="nh-card" data-pick id="near">
+  <h2>Stores near me</h2>
+  <div class="nh-near nh-noprint"><div class="nh-row"><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=grocery+store+near+me" target="_blank" rel="noopener">Grocery stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=dollar+store+near+me" target="_blank" rel="noopener">Dollar stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=thrift+store+near+me" target="_blank" rel="noopener">Thrift stores</a><a class="nh-btn nh-alt nh-pin" href="https://www.google.com/maps/search/?api=1&amp;query=farmers+market+near+me" target="_blank" rel="noopener">Farmers markets</a></div><p class="nh-note">Opens Google Maps, which gets your ZIP code or location. We never see it or save it.</p></div>
+  <p>Check the hours before you go. Once you know which stores are close, <a href="#ads">look up their weekly ad</a>.</p>
+  <p><strong>Got an EBT card?</strong> Ask the farmers market if they take it, and if they match what you spend.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+
+<section class="nh-card" data-pick id="coupons">
   <h2>How to coupon in 30 minutes a week</h2>
   <p>The people on TV with 60 bottles of mustard are putting on a show. What works is smaller: buy what you already use, when it is on sale, with a coupon on top.</p>
   <ol>
@@ -555,6 +561,7 @@
   <p>Some apps give you a little money back for a photo of your receipt. In trade, they learn what you buy. That may be fine with you. Just do not buy something to get the points.</p>
   <h3>When to stock up</h3>
   <p>Only when it is a price you know is low, it will not go bad, and the bills are covered. Two or three extra is plenty. Never put a stock-up trip on a credit card you cannot pay off. A <a href="sinking-fund-calculator.html">small set-aside</a> of $5 or $10 a week works better.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
 <section class="hs" id="price-list">
@@ -563,10 +570,10 @@
   <div class="hs-log"><table><thead><tr><th style="width:32%">What I buy</th><th style="width:22%">Size</th><th style="width:20%">I usually pay</th><th style="width:26%">Best price, and where</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table></div>
   <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is.</p>
 </section>
-<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="price-list">Print this list</button></div>
+<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="price-list">Print this list</button><a class="nh-btn nh-alt" href="#pick">Back to the list</a></div>
 
-<section class="nh-card" id="scams">
-  <h2>How to spot a fake deal</h2>
+<section class="nh-card" data-pick id="scams">
+  <h2>Is this deal fake?</h2>
   <div class="nh-first" style="margin-top:0"><h3>Close it if you see any of these</h3><ul>
     <li>You have to pay &ldquo;shipping&rdquo; or a &ldquo;fee&rdquo; to get something free</li>
     <li>They want a card number for a prize or a gift card</li>
@@ -578,6 +585,7 @@
   <p><strong>Not sure about a coupon?</strong> Look for it on the store&rsquo;s or brand&rsquo;s own site. The <a href="https://www.couponinformationcenter.com/" target="_blank" rel="noopener">Coupon Information Center</a> also posts news about fake ones.</p>
   <p><strong>Already gave them your card?</strong> Call the number on the back of it, dispute the charge and ask for a new card. Then report it at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">ReportFraud.ftc.gov</a>.</p>
   <p><strong>Want samples and birthday freebies?</strong> Sign up on the brand&rsquo;s own site with a second email address you only use for that. It keeps the junk away from mail you need.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
 <section class="nh-card" id="saved">
@@ -590,7 +598,7 @@
   </ul>
 </section>
 
-<section class="nh-card" id="questions">
+<section class="nh-card" data-pick id="questions">
   <h2>Common questions</h2>
   <h3>Can I use coupons and sale prices when I pay with SNAP?</h3>
   <p>Stores that take SNAP have to give you the same prices and terms as everyone else, so a sale price is your price too. They also cannot charge sales tax on food you buy with SNAP.</p>
@@ -602,6 +610,7 @@
   <p>Often not. Many stores let you add coupons on a computer, including one at the library. Then you give your phone number or card at the register. You can also ask customer service if they have a paper version.</p>
   <h3>Does Hustlin&rsquo; get paid for these links?</h3>
   <p>No. No store or program paid to be here, and we get nothing if you click or buy.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
 <section class="nh-card" id="tell-us">
@@ -626,7 +635,7 @@
       b.dataset.shareSub  = "Free, no account. Send it to one person.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261226-2327" defer></script>
+  <script src="stage-outro.js?v=20261226-2357" defer></script>
   <!-- SHARE:END -->
 <div id="hfyShareMount"></div>
 
@@ -645,11 +654,12 @@
 
     
     <div>
-      <div class="hfy-ft-col-title">Courses</div>
+      <div class="hfy-ft-col-title">Courses and Tools</div>
       <div class="hfy-ft-links">
         <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
         <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
         <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="free-stuff-and-deals.html"><strong>Free Stuff and Deals</strong></a>
         <a href="fundamental-analysis.html">Fundamental Analysis</a>
         <a href="economics.html">Economics for Traders</a>
         <a href="technical-analysis.html">Technical Analysis</a>
@@ -660,14 +670,25 @@
 
     
     <div>
-      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-col-title">Get Help</div>
       <div class="hfy-ft-links">
-        <a href="index.html">Home</a>
         <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
         <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
         <a href="my-plan.html">My Plan</a>
         <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="money-calendar.html">Money Calendar</a>
+        <a href="what-changed.html">What Changed This Month</a>
+        <a href="unwanted-house-guest.html">Unwanted House Guest</a>
+        <a href="addiction-help.html">Addiction Help</a>
         <a href="handouts.html">Printable Handouts</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
         <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
@@ -761,8 +782,8 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261226-2327"></script>
-<script src="app.js?v=20261226-2327"></script>
+<script src="help.js?v=20261226-2357"></script>
+<script src="app.js?v=20261226-2357"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>
