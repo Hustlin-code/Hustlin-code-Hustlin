@@ -1272,6 +1272,45 @@
     show($('cyh-auMsg'), m);
   };
 
+  /* ---------- SSI and work ---------- */
+  /* 2027 federal amounts, from SSA. Change every January, together with the
+     copy in tools/calc-content.mjs and the widget in build-calculators.mjs. */
+  var SSI_2027 = { one: 1029, couple: 1544, student: 2500 };
+  var cents = function (n) {
+    return '$' + n.toLocaleString('en-US', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+  };
+  window.cyhSsi = function () {
+    var pos = function (id) { return Math.max(0, num($(id))); };
+    var full = $('cyh-ssWho').value === 'couple' ? SSI_2027.couple : SSI_2027.one;
+    var wage = pos('cyh-ssWage'), other = pos('cyh-ssOther'), cost = pos('cyh-ssCost');
+    var student = $('cyh-ssStudent').value === 'yes' ? SSI_2027.student : 0;
+
+    /* Order matters: student wages, then $20 (other income first), then $65,
+       then disability work costs, then half. */
+    var twenty = Math.min(20, other), unearned = other - twenty;
+    var countedWage = Math.max(0, wage - student - (20 - twenty) - 65 - cost) / 2;
+    var counted = Math.round((unearned + countedWage) * 100) / 100;
+    var check = Math.max(0, full - counted), total = check + wage + other;
+    var zero = unearned >= full ? NaN : (full - unearned) * 2 + 65 + (20 - twenty) + cost + student;
+
+    $('cyh-ssCheck').textContent = cents(check);
+    $('cyh-ssTotal').textContent = cents(total);
+    $('cyh-ssCount').textContent = cents(counted);
+    $('cyh-ssZero').textContent = isFinite(zero) ? cents(zero) : EMDASH;
+
+    var idle = Math.max(0, full - unearned) + other, m;
+    if (unearned >= full) m = '<b>Your other income alone brings the federal check to $0.</b> You may still get a ' +
+      'state payment or Medicaid. Ask Social Security at <a href="tel:18007721213">1-800-772-1213</a>.';
+    else if (check === 0) m = '<b>At these wages the federal check is $0, and you have ' + cents(total) + ' a month before taxes.</b> ' +
+      'Your case can usually stay open for up to 12 months in a row, and many people keep Medicaid. Keep reporting your wages, ' +
+      'and call a free benefits counselor at <a href="tel:18669687842">1-866-968-7842</a> before you count on it.';
+    else if (wage === 0) m = '<b>With no wages, your check is about ' + cents(check) + '.</b> Type in a monthly wage to see what a job would change.';
+    else if (total - idle >= wage) m = '<b>These wages do not lower your check at all.</b> You keep all ' + cents(wage) + ', before taxes. Report the wages anyway.';
+    else m = '<b>Working puts about ' + cents(total - idle) + ' more a month in your hands, before taxes.</b> You earn ' + cents(wage) +
+      ' and your check goes down by ' + cents(wage - (total - idle)) + '. Report your wages by the 10th of the next month.';
+    show($('cyh-ssMsg'), m);
+  };
+
   /* ---------- recalc everything ---------- */
   function cyhAll() {
     cyhBudget(); cyhSF(); cyhDebt(); cyhNW();
@@ -1345,7 +1384,7 @@
      ['cyh-ffSpend', cyhFreedom], ['cyh-whGross', cyhWithhold],
      ['cyh-mgPrice', cyhMortgage], ['cyh-auPrice', cyhAuto],
      ['cyh-rcAmt', cyhRoth], ['cyh-rwBal', cyhRetDraw],
-     ['cyh-suCost', cyhStepUp]]
+     ['cyh-suCost', cyhStepUp], ['cyh-ssWage', cyhSsi]]
       .forEach(function (pair) { if (has(pair[0])) { try { pair[1](); } catch (e) {} } });
   });
 })();

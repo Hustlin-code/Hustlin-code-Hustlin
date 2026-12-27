@@ -79,6 +79,7 @@ export const SITUATIONS = [
     guide: 'disability-wealth-guide', short: 'building wealth with a disability', name: 'Building Wealth With a Disability',
     stage: ['stage-2-stabilize', 'Stage 2: Stabilize', 'Budgeting and saving without losing benefits.'],
     calcs: [
+      ['ssi-income-limit-calculator', 'What a job would do to your SSI check.'],
       ['budget-calculator', 'A budget built for a fixed income.'],
       ['emergency-fund-calculator', 'A cushion sized to what you can hold.'],
       ['compound-interest-calculator', 'What small, steady saving becomes.'],

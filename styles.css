@@ -1677,6 +1677,9 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .hfy-sharebar-txt strong{font-size:.98rem;font-weight:800;color:var(--text-dark)}
 .hfy-sharebar-txt span{font-size:.82rem;color:var(--text-muted)}
 .hfy-sharebar-btns{display:flex;flex-wrap:wrap;gap:8px}
+/* Follow links under the share buttons, a full row of their own. */
+.hfy-follow{flex:1 1 100%;margin:0;padding-top:10px;border-top:1px solid rgba(240,192,48,.42);font-size:.85rem;line-height:1.5;color:var(--text-muted)}
+.hfy-follow a{display:inline-block;padding:6px 0;margin-left:10px;font-weight:700;color:var(--amber-ink);text-decoration:underline;text-underline-offset:2px}
 
 /* QR in the share bar. For the case the buttons cannot cover: you are next to
    someone, they will not type a URL, and neither of you wants to swap phone
@@ -3685,6 +3688,11 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
   .hfy-ft-social{display:flex!important;flex-direction:row!important;flex-wrap:nowrap;gap:12px}
   .hfy-ft-social a{width:48px;height:48px;padding:0!important;justify-content:center;font-size:0!important;gap:0!important}
   .hfy-ft-social svg{width:20px;height:20px}
+  /* Follow icons right under the logo, not below two long lists of links. */
+  .hfy-ft-brand{order:-2}
+  .hfy-ft-top>div:has(.hfy-ft-social){order:-1}
+  .hfy-follow span{display:block}
+  .hfy-follow a{padding:12px 0;margin:0 16px 0 0}
   .hfy-add{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;padding:8px 16px;border-radius:12px;border:1px solid rgba(240,192,48,.55);background:none;color:#F0C030;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
   .hfy-add-how:not([hidden]){display:block;margin-top:10px}
 }

@@ -183,6 +183,59 @@ ${STATES.map(s => `          <option value="${s}"${s === 'Tennessee' ? ' selecte
   <div class="cyh-msg" id="cyh-whMsg" style="display:none"></div>
 </section>`,
 
+/* SSI and work (2026-12-26). Federal rules for an adult: 20 CFR 416.1112 and
+   416.1124. The yearly numbers live in SSI_2027 in calculators.js and in the
+   copy in calc-content.mjs. Every January: check ssa.gov/oact/cola/SSI.html
+   and studentEIE.html, then change both. */
+ssi: `<section class="cyh-tool" id="ssi">
+  <span class="cyh-num">Calculator 06</span>
+  <h2>SSI Income Limit Calculator</h2>
+  <p class="cyh-sub">What happens to your SSI check if you work. Uses the 2027 federal amounts.</p>
+  <div class="cyh-grid">
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-ssWho">Who gets SSI?</label>
+        <select id="cyh-ssWho" onchange="cyhSsi()">
+          <option value="one" selected>One person</option>
+          <option value="couple">A couple, and both get SSI</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-ssWage">Wages per month, before taxes ($)</label>
+        <input type="number" id="cyh-ssWage" value="1000" min="0" inputmode="decimal" oninput="cyhSsi()">
+        <div class="cyh-hint">For a couple, add both together.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-ssOther">Other income per month ($)</label>
+        <input type="number" id="cyh-ssOther" value="0" min="0" inputmode="decimal" oninput="cyhSsi()">
+        <div class="cyh-hint">SSDI, a pension, unemployment, cash gifts. Leave out SSI and SNAP.</div>
+      </div>
+    </div>
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-ssCost">Disability costs you pay so you can work ($)</label>
+        <input type="number" id="cyh-ssCost" value="0" min="0" inputmode="decimal" oninput="cyhSsi()">
+        <div class="cyh-hint">Per month, and not paid back to you. Special transportation or equipment, for example.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-ssStudent">Under 22 and in school?</label>
+        <select id="cyh-ssStudent" onchange="cyhSsi()">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes</option>
+        </select>
+        <div class="cyh-hint">Yes leaves out up to $2,500 of wages a month, until you reach $10,080 for the year.</div>
+      </div>
+    </div>
+  </div>
+  <div class="cyh-out">
+    <div class="cyh-stat gold"><b id="cyh-ssCheck">$571.50</b><span>Your SSI Check</span></div>
+    <div class="cyh-stat pos"><b id="cyh-ssTotal">$1,571.50</b><span>Total Cash, Before Taxes</span></div>
+    <div class="cyh-stat"><b id="cyh-ssCount">$457.50</b><span>Income That Counts</span></div>
+    <div class="cyh-stat"><b id="cyh-ssZero">$2,143</b><span>Wages Where The Check Hits $0</span></div>
+  </div>
+  <div class="cyh-msg" id="cyh-ssMsg"></div>
+</section>`,
+
 mortgage: `<section class="cyh-tool" id="mortgage">
   <span class="cyh-num">Calculator 13</span>
   <h2>Mortgage Calculator</h2>
@@ -741,7 +794,7 @@ ${faqVisible}
   </div>
 
   <h3>What this calculator is not</h3>
-  <p>It is an educational model, not a projection and certainly not advice. It knows nothing about your income, your state, your debts or your benefits status, and it ignores taxes and fees unless the page says otherwise. If you receive SSI or SSDI some of this math works differently and getting it wrong can cost you eligibility &mdash; start with the <a href="disability-wealth-guide.html">Disability Wealth Guide</a> instead. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.</p>
+  <p>${c.notThis || `It is an educational model, not a projection and certainly not advice. It knows nothing about your income, your state, your debts or your benefits status, and it ignores taxes and fees unless the page says otherwise. If you receive SSI or SSDI some of this math works differently and getting it wrong can cost you eligibility &mdash; start with the <a href="disability-wealth-guide.html">Disability Wealth Guide</a> instead. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.`}</p>
   <p><b>Nothing here is stored.</b> Every calculation runs in your browser. No numbers are transmitted, logged or saved to any server, and no account is required. Close the tab and it is gone.</p>
 </article>
 

@@ -52,7 +52,49 @@ Savings Rate  = Breathing Room ÷ Total Income × 100`,
     'Read the Breathing Room figure. Negative is information, not a verdict.'
   ],
   example:`Take-home of <b>$2,800</b> a month against <b>$3,050</b> of expenses gives breathing room of <b>−$250</b> and a savings rate of <b>−8.9%</b>. That is a $250 monthly gap, which is a specific, solvable number — very different from the vague sense that money is tight. Two levers close it and you usually need both: cut one category without misery, and raise income. Before either, call <a href="tel:211"><b>211</b></a>, which connects you to local rent, utility and food assistance most people have never heard of.`,
+  quickTable:{
+    h:'A sample monthly budget',
+    intro:'Here is the $3,050 from the example above, line by line. The numbers are made up to show how a real month adds up. They are not averages and not a target. Copy the lines, then put in your own amounts.',
+    body:`    <table class="cyh-tbl">
+      <thead><tr><th>Living expense</th><th>Per month</th><th>Share of $2,800 pay</th></tr></thead>
+      <tbody>
+      <tr><td>Rent</td><td>$1,200</td><td>43%</td></tr>
+      <tr><td>Electric, gas and water</td><td>$180</td><td>6%</td></tr>
+      <tr><td>Phone and internet</td><td>$110</td><td>4%</td></tr>
+      <tr><td>Groceries</td><td>$480</td><td>17%</td></tr>
+      <tr><td>Gas, car insurance and repairs</td><td>$420</td><td>15%</td></tr>
+      <tr><td>Doctor and medicine</td><td>$120</td><td>4%</td></tr>
+      <tr><td>Household and personal items</td><td>$130</td><td>5%</td></tr>
+      <tr><td>Minimum debt payments</td><td>$160</td><td>6%</td></tr>
+      <tr><td>Bills that come once or twice a year</td><td>$150</td><td>5%</td></tr>
+      <tr><td>Everything else</td><td>$100</td><td>4%</td></tr>
+      <tr class="cyh-hi"><td>Total</td><td>$3,050</td><td>109%</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px">A total over 100% means more is going out than coming in. Here that is the $250 gap. If this is your month, cover housing, food, power and the ride to work first. Then see <a href="need-help-today.html">where to get help today</a>.</p>
+  <h3>How to figure out your monthly living expenses</h3>
+  <p>Living expenses are what it costs to get through a normal month. Go through your bank statement and sort each charge into one of three piles:</p>
+  <ul>
+    <li><b>Same every month:</b> rent, car payment, insurance, phone, internet.</li>
+    <li><b>Changes every month:</b> groceries, gas, electric, medicine, eating out. Add up the last three months and divide by three.</li>
+    <li><b>Comes once in a while:</b> car tags, school costs, tires, holidays. Add up a year and divide by 12.</li>
+  </ul>
+  <p>Paid by the week, or paying a bill every two weeks? A month is a little longer than four weeks, so turn the amount into a monthly one first.</p>
+    <table class="cyh-tbl">
+      <thead><tr><th>Amount</th><th>If weekly, per month</th><th>If every two weeks, per month</th></tr></thead>
+      <tbody>
+      <tr><td>$50</td><td>$217</td><td>$108</td></tr>
+      <tr><td>$100</td><td>$433</td><td>$217</td></tr>
+      <tr><td>$250</td><td>$1,083</td><td>$542</td></tr>
+      <tr><td>$500</td><td>$2,167</td><td>$1,083</td></tr>
+      <tr><td>$750</td><td>$3,250</td><td>$1,625</td></tr>
+      <tr><td>$1,000</td><td>$4,333</td><td>$2,167</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px">The math is the amount times 52 weeks (or 26 paychecks), divided by 12. Only know your salary? The <a href="paycheck-calculator.html">paycheck calculator</a> turns it into take-home pay. If your pay changes a lot, skip this table and use your lowest recent month.</p>`
+  },
   faq:[
+    {q:'What counts as living expenses?',a:'Everything it takes to get through a normal month: housing, utilities, food, transportation, insurance, medical costs, phone and internet, household items and minimum debt payments. Include a monthly share of bills that only come once or twice a year, such as car tags or school costs.'},
     {q:'What is a good savings rate?',a:'Any positive number is a working budget when you are starting out. Around 10% is a solid early target and 20% is the common long-term guideline, but the first goal is simply getting the number above zero. A savings rate calculated on take-home pay is more useful than one calculated on gross, because take-home is the money that actually exists.'},
     {q:'Should I budget on gross or net income?',a:'Net — your actual take-home after tax and deductions. Budgeting on gross salary is one of the most common reasons people end up short, because it counts money that never reaches the account. If you only know your gross salary, run it through the paycheck calculator first.'},
     {q:'What if my income is different every month?',a:'Budget against your lowest recent month rather than the average. Treat anything above that as a surplus to assign deliberately — to the buffer, to debt, or to a tax set-aside if you are self-employed. Averaging irregular income guarantees that roughly half your months break the plan.'},
@@ -185,7 +227,78 @@ Each bucket = take-home pay × that percentage`,
   stages:['s1']
 },
 {
-  id:'debtlist', slug:'debt-overview-calculator', num:'06', group:'Debt',
+  id:'ssi', slug:'ssi-income-limit-calculator', num:'06', group:'Benefits',
+  title:"SSI Income Limit Calculator 2027: Work and SSI | Hustlin'",
+  desc:"See what your SSI check would be if you work. Enter your monthly wages and get your 2027 payment, total cash and the income limit. Free, no account.",
+  h1:'SSI Income Limit Calculator',
+  lede:'Enter what you earn in a month. See about what your SSI check would be, and how much you would have in all.',
+  formula:`Wages that count = (Wages − $20 − $65 − disability work costs) ÷ 2
+Other income that counts = Other income − $20
+  (the $20 comes off once, from other income first)
+SSI check = $1,029 for one person, or $1,544 for a couple, − income that counts`,
+  how:[
+    'Pick one person or a couple. Choose the couple only if <em>both</em> of you get SSI.',
+    'Enter your wages for one month <em>before</em> taxes. Social Security counts the full amount, not your take-home.',
+    'Add other monthly income, such as SSDI, a pension or unemployment. It lowers the check much faster than wages do.',
+    'If you pay for something you need in order to work because of your disability, enter it. Social Security has to approve these costs, so keep your receipts.',
+    'Look at Total Cash, not just the check. The check goes down when you work, but the total goes up.'
+  ],
+  example:`One person on SSI takes a part-time job paying <b>$1,000</b> a month before taxes. Take off $20, then $65, and <b>$915</b> is left. Half of that, <b>$457.50</b>, counts. The check goes from $1,029 to <b>$571.50</b>, and total cash goes from $1,029 to <b>$1,571.50</b>. That is <b>$542.50</b> more a month, before payroll taxes come out of the wages.`,
+  quickTable:{
+    h:'SSI income limits for 2027',
+    intro:'SSI has no single income limit. The check shrinks as income goes up, and the &ldquo;limit&rdquo; is the point where it reaches $0. These are federal amounts. Many states add money on top, which can move the limit higher.',
+    body:`    <table class="cyh-tbl">
+      <thead><tr><th>2027, per month</th><th>One person</th><th>Couple, both on SSI</th></tr></thead>
+      <tbody>
+      <tr><td>Most SSI pays</td><td>$1,029</td><td>$1,544</td></tr>
+      <tr class="cyh-hi"><td>Check reaches $0 if you only have wages</td><td>$2,143</td><td>$3,173</td></tr>
+      <tr><td>Check reaches $0 if you only have other income</td><td>$1,049</td><td>$1,564</td></tr>
+      <tr><td>Savings and other countable resources</td><td>$2,000</td><td>$3,000</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px">In 2026 the top payment for one person was $994, and the check reached $0 at $2,073 in wages. The 2027 amounts start with the payment sent December 31, 2026. Payment and savings figures are from Social Security&rsquo;s <a href="https://www.ssa.gov/news/en/cola/factsheets/2027.html" target="_blank" rel="noopener">2027 fact sheet</a>. The $0 points are our arithmetic, using its counting rules.</p>
+  <h3>How much can I make on SSI? A chart for one person</h3>
+  <p>Wages only, before taxes, with no other income and no state payment.</p>
+    <table class="cyh-tbl">
+      <thead><tr><th>Monthly wages</th><th>SSI check</th><th>Total cash</th></tr></thead>
+      <tbody>
+      <tr><td>$0</td><td>$1,029</td><td>$1,029</td></tr>
+      <tr><td>$85</td><td>$1,029</td><td>$1,114</td></tr>
+      <tr><td>$200</td><td>$971.50</td><td>$1,171.50</td></tr>
+      <tr><td>$300</td><td>$921.50</td><td>$1,221.50</td></tr>
+      <tr><td>$400</td><td>$871.50</td><td>$1,271.50</td></tr>
+      <tr><td>$500</td><td>$821.50</td><td>$1,321.50</td></tr>
+      <tr><td>$750</td><td>$696.50</td><td>$1,446.50</td></tr>
+      <tr class="cyh-hi"><td>$1,000</td><td>$571.50</td><td>$1,571.50</td></tr>
+      <tr><td>$1,250</td><td>$446.50</td><td>$1,696.50</td></tr>
+      <tr><td>$1,500</td><td>$321.50</td><td>$1,821.50</td></tr>
+      <tr><td>$1,750</td><td>$196.50</td><td>$1,946.50</td></tr>
+      <tr><td>$2,000</td><td>$71.50</td><td>$2,071.50</td></tr>
+      <tr><td>$2,143</td><td>$0</td><td>$2,143</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top:16px">Look down the last column. It never drops. The first $85 of wages does not touch the check, and after that each extra dollar takes away 50 cents.</p>
+  <h3>Before you take the job</h3>
+  <ul>
+    <li><b>Medicaid is a separate question.</b> Many people keep it after wages end the check, under a rule called 1619(b). Your state sets how much you can earn. Read <a href="https://www.ssa.gov/redbook/eng/ssi-only-employment-supports.htm" target="_blank" rel="noopener">Social Security&rsquo;s page on it</a>.</li>
+    <li><b>Report your wages</b> as soon as you can, and no later than 10 days after the month ends. Late reports are how people end up owing money back.</li>
+    <li><b>Watch your savings.</b> More than $2,000 in countable money at the start of a month can stop that month&rsquo;s check. An <a href="learn-the-lingo/able-account.html">ABLE account</a> can hold more. See <a href="blog/save-money-on-ssi.html">how to save money on SSI</a>.</li>
+    <li><b>Talk to a benefits counselor first. It is free.</b> Call <a href="tel:18669687842"><b>1-866-968-7842</b></a> or use <a href="https://choosework.ssa.gov/findhelp/" target="_blank" rel="noopener">Find Help</a>. They can check your state and your own case.</li>
+  </ul>`
+  },
+  faq:[
+    {q:'How much money can I make on SSI in 2027?',a:'If wages are your only income, the federal SSI check reaches $0 at about $2,143 a month before taxes for one person, or $3,173 for a couple who both get SSI. Below that you get a smaller check. The first $85 of wages each month does not count, and only half of the rest does.'},
+    {q:'What is the income limit for SSI?',a:'It depends on the kind of income. For one person in 2027 it is about $2,143 a month if the income is all wages, and $1,049 a month if it is all other income, such as SSDI or a pension. State payments and special work rules can raise it.'},
+    {q:'Will I lose my SSI if I get a job?',a:'Not right away for most people. The check gets smaller as wages go up, and your total cash goes up. If wages bring the check to $0, your case can usually stay open for up to 12 months in a row, so payments can start again without a new application.'},
+    {q:'Does SSI count my pay before or after taxes?',a:'Before taxes. Social Security uses your gross wages, so your take-home will be a little less than the total shown here.'},
+    {q:'What if I am a student?',a:'If you are under 22 and regularly attend school, up to $2,500 a month of wages does not count in 2027, with a yearly cap of $10,080. Choose Yes in the student box to include it. Once you reach the yearly cap, set it back to No.'},
+    {q:'Is this calculator for SSDI?',a:'No. SSDI has different rules. If you get both, enter your SSDI as other income to see the SSI part. The <a href="disability-wealth-guide.html">Disability Wealth Guide</a> explains how the two differ.'}
+  ],
+  notThis:'It is an estimate for learning, not a decision from Social Security and not advice. It covers federal SSI for an adult. It leaves out state payments, a spouse or parent whose income counts toward yours, and the cut that can apply when someone else pays for your housing. Your check for a month is also usually based on your income from two months before. Only Social Security can tell you your real amount: <a href="tel:18007721213">1-800-772-1213</a>. For the full rules in plain words, read <a href="learn-the-lingo/ssi.html">Supplemental Security Income (SSI)</a>. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.',
+  stages:['dw','s1','s2']
+},
+{
+  id:'debtlist', slug:'debt-overview-calculator', num:'07', group:'Debt',
   title:"Debt Calculator — See Every Debt and What to Attack | Hustlin'",
   desc:"Put every debt in one place: total balance, monthly minimums, yearly interest cost, and which one to attack first using the avalanche method.",
   h1:'Debt Overview Calculator',
@@ -209,7 +322,7 @@ Attack first     = the debt with the HIGHEST APR
   stages:['s2','av']
 },
 {
-  id:'payoff', slug:'debt-payoff-calculator', num:'07', group:'Debt',
+  id:'payoff', slug:'debt-payoff-calculator', num:'08', group:'Debt',
   title:"Debt Payoff Calculator — What $25 Extra a Month Saves | Hustlin'",
   desc:"See how long a card or loan takes to pay off on your current payment, and how much time and interest an extra $25 a month saves. Free, no account.",
   h1:'Debt Payoff Calculator',
@@ -245,7 +358,7 @@ part-payment as a full one.`,
   stages:['s2','av']
 },
 {
-  id:'util', slug:'credit-utilization-calculator', num:'08', group:'Credit',
+  id:'util', slug:'credit-utilization-calculator', num:'09', group:'Credit',
   title:"Credit Utilization Calculator — Get Under 30% and 10% | Hustlin'",
   desc:"Credit utilization is about 30% of a FICO score and resets monthly. See your ratio and how much to pay down to reach 30% and 10%. Free, no account.",
   h1:'Credit Utilization Calculator',
@@ -289,7 +402,7 @@ To reach a target:
   stages:['s1','s3']
 },
 {
-  id:'compound', slug:'compound-interest-calculator', num:'09', group:'Growth',
+  id:'compound', slug:'compound-interest-calculator', num:'10', group:'Growth',
   title:"Compound Interest Calculator — Start With $25 a Month | Hustlin'",
   desc:"See what small, steady investing becomes, even from $25 a month. Enter a starting amount, monthly amount, years and return rate. Free, no account.",
   h1:'Compound Interest Calculator',
@@ -316,7 +429,7 @@ Growth = Future value − total contributed`,
   stages:['s3','s4']
 },
 {
-  id:'invest', slug:'investment-growth-calculator', num:'10', group:'Growth',
+  id:'invest', slug:'investment-growth-calculator', num:'11', group:'Growth',
   title:"Investment Growth Calculator — Three Market Scenarios | Hustlin'",
   desc:"Project investment growth against conservative, moderate and optimistic returns at once, because real markets never deliver the average. Free, no account.",
   h1:'Investment Growth Calculator',
@@ -343,7 +456,7 @@ Treat the optimistic one as upside, never as the plan.`,
   stages:['s4','s5']
 },
 {
-  id:'networth', slug:'net-worth-calculator', num:'11', group:'Growth',
+  id:'networth', slug:'net-worth-calculator', num:'12', group:'Growth',
   title:"Net Worth Calculator — Even When It Starts Negative | Hustlin'",
   desc:"Everything you own minus everything you owe. Negative is normal when you are starting over. Track the direction it moves. Free, no account, nothing saved.",
   h1:'Net Worth Calculator',
@@ -363,7 +476,7 @@ Treat the optimistic one as upside, never as the plan.`,
   stages:['s5','dw']
 },
 {
-  id:'freedom', slug:'financial-freedom-calculator', num:'12', group:'Growth',
+  id:'freedom', slug:'financial-freedom-calculator', num:'13', group:'Growth',
   title:"Financial Freedom Calculator — Your FIRE Number | Hustlin'",
   desc:"The invested amount that could cover your life indefinitely. Driven by what you spend, not what you earn. Free financial independence calculator, no account.",
   h1:'Financial Freedom Number Calculator',
@@ -401,7 +514,7 @@ Two things this holds fixed, so you can adjust for them:
   stages:['s5']
 },
 {
-  id:'roth', slug:'roth-conversion-calculator', num:'13', group:'Retirement',
+  id:'roth', slug:'roth-conversion-calculator', num:'14', group:'Retirement',
   title:"Roth Conversion Calculator — Tax Cost and Break-Even | Hustlin'",
   desc:"Free Roth conversion calculator. See the marginal tax a conversion really costs, how much bracket room you have left, and whether converting beats waiting.",
   h1:'Roth Conversion Calculator',
@@ -433,7 +546,7 @@ Do not convert: conversion × (1 + return)^years × (1 − future rate)
   stages:['s3','s5']
 },
 {
-  id:'retdraw', slug:'retirement-withdrawal-calculator', num:'14', group:'Retirement',
+  id:'retdraw', slug:'retirement-withdrawal-calculator', num:'15', group:'Retirement',
   title:"Retirement Distribution Calculator — 401(k) & IRA | Hustlin'",
   desc:"Free 401(k) and IRA withdrawal calculator, no signup. See the age your savings run out, what a bad first decade does, and the RMDs the IRS requires at 73 or 75.",
   h1:'Retirement Withdrawal Calculator',
@@ -471,7 +584,7 @@ Starting withdrawal rate = year-one withdrawal / balance today`,
   stages:['s4','s5']
 },
 {
-  id:'stepup', slug:'step-up-in-basis-calculator', num:'15', group:'Retirement',
+  id:'stepup', slug:'step-up-in-basis-calculator', num:'16', group:'Retirement',
   alsoKnownAs:'inherited stock cost basis calculator, capital gains on inherited property calculator, stepped up basis calculator, inheritance tax basis calculator',
   title:"Step-Up in Basis Calculator \u2014 Tax on Inherited Stock | Hustlin'",
   desc:"Free step-up in basis calculator. See the capital gains tax an heir avoids when an asset passes at death instead of being gifted during your lifetime.",
@@ -505,7 +618,7 @@ Tax saved by inheriting = tax on the carried-over basis \u2212 tax on the steppe
   stages:['s5']
 },
 {
-  id:'mortgage', slug:'mortgage-calculator', num:'16', group:'Big purchases',
+  id:'mortgage', slug:'mortgage-calculator', num:'17', group:'Big purchases',
   title:"Mortgage Calculator With PMI, Taxes & Insurance | Hustlin'",
   desc:"Free mortgage calculator with PMI: principal, interest, property tax, insurance and HOA in one payment. Starts from a recent 30-year rate. No signup.",
   h1:'Mortgage Calculator',
@@ -539,7 +652,7 @@ automatically at 78% loan-to-value.`,
   stages:['s3','s5']
 },
 {
-  id:'auto', slug:'auto-loan-calculator', num:'17', group:'Big purchases',
+  id:'auto', slug:'auto-loan-calculator', num:'18', group:'Big purchases',
   title:"Auto Loan Calculator — Car Payment & 20/4/10 Rule | Hustlin'",
   desc:"Car payment calculator with sales tax and trade-in. Checks your deal against the 20/4/10 rule and shows what a long loan term really costs. Free, no account.",
   h1:'Auto Loan Calculator',
@@ -584,7 +697,7 @@ The 20/4/10 rule
    calculator that flattens those three into one "tax savings" figure is
    wrong for most readers. Business Loan links to IRS Pub 334 instead. */
 {
-  id:'pricing', slug:'pricing-breakeven-calculator', num:'18', group:'Business',
+  id:'pricing', slug:'pricing-breakeven-calculator', num:'19', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'breakeven calculator, profit margin calculator',
   title:"Breakeven Calculator \u2014 Price, Margin & Units | Hustlin'",
@@ -613,7 +726,7 @@ Margin of safety    = (Your volume \u2212 Breakeven units) \u00f7 Your volume \u
   stages:['s2','s5']
 },
 {
-  id:'locpayoff', slug:'line-of-credit-payoff-calculator', num:'19', group:'Business',
+  id:'locpayoff', slug:'line-of-credit-payoff-calculator', num:'20', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'revolving credit payoff, business line of credit calculator',
   title:"Line of Credit Payoff Calculator \u2014 Free | Hustlin'",
@@ -642,7 +755,7 @@ Never clears when:  Payment \u2264 Interest + New charges`,
 }
 ,
 {
-  id:'bizloan', slug:'business-loan-calculator', num:'20', group:'Business',
+  id:'bizloan', slug:'business-loan-calculator', num:'21', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'business loan payment calculator, DSCR calculator, merchant cash advance APR',
   title:"Business Loan Calculator \u2014 Real APR & DSCR | Hustlin'",
@@ -671,7 +784,7 @@ Advance APR    = the same solve, on the advance's remittance and net proceeds`,
   stages:['s5']
 },
 {
-  id:'bizcash', slug:'business-cash-flow-calculator', num:'21', group:'Business',
+  id:'bizcash', slug:'business-cash-flow-calculator', num:'22', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'cash flow calculator, runway calculator',
   title:"Business Cash Flow Calculator \u2014 Free | Hustlin'",
@@ -702,7 +815,7 @@ Runway     = Ending cash \u00f7 Monthly net loss   (only while you are losing mo
 }
 ,
 {
-  id:'bizratios', slug:'business-ratios-calculator', num:'22', group:'Business',
+  id:'bizratios', slug:'business-ratios-calculator', num:'23', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'financial ratios calculator, working capital calculator, current ratio calculator',
   title:"Business Ratios & Working Capital Calculator | Hustlin'",
@@ -734,7 +847,7 @@ Extra working capital to grow = Working capital \u00d7 Growth %`,
   stages:['s5']
 },
 {
-  id:'bizlease', slug:'equipment-lease-vs-buy-calculator', num:'23', group:'Business',
+  id:'bizlease', slug:'equipment-lease-vs-buy-calculator', num:'24', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'lease vs buy calculator, equipment financing calculator',
   title:"Equipment Lease vs. Buy Calculator \u2014 Free | Hustlin'",
@@ -774,7 +887,7 @@ Breakeven resale = the resale value at which the two costs are equal`,
    sensitivity grid but is decided by two assumptions nobody has, so it
    waits for a decision rather than shipping as a verdict. */
 {
-  id:'rental', slug:'rental-property-calculator', num:'24', group:'Real estate',
+  id:'rental', slug:'rental-property-calculator', num:'25', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'rental property analyzer, cash flow calculator, cap rate calculator',
   title:"Rental Property Calculator \u2014 Cash Flow & Cap Rate | Hustlin'",
@@ -805,7 +918,7 @@ Debt coverage  = NOI \u00f7 Mortgage payments`,
   stages:['s5']
 },
 {
-  id:'flip', slug:'fix-and-flip-calculator', num:'25', group:'Real estate',
+  id:'flip', slug:'fix-and-flip-calculator', num:'26', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'70 percent rule calculator, house flipping calculator, ARV calculator',
   title:"Fix and Flip Calculator \u2014 70% Rule & Profit | Hustlin'",
@@ -834,7 +947,7 @@ Breakeven    = (All costs except selling) \u00f7 (1 \u2212 Selling cost %)`,
   stages:['s5']
 },
 {
-  id:'brrrr', slug:'brrrr-calculator', num:'26', group:'Real estate',
+  id:'brrrr', slug:'brrrr-calculator', num:'27', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'buy rehab rent refinance repeat calculator, cash out refinance calculator',
   title:"BRRRR Calculator \u2014 Cash Left In & Cash Flow | Hustlin'",

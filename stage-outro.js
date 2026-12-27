@@ -160,13 +160,8 @@
          if it comes back it is 'https://www.snapchat.com/scan?attachmentUrl='
          + u — `attachmentUrl` is the parameter that carries the link, and
          without it the Snap posts with no way back to us. */
-      /* Instagram is a FOLLOW link, not a share link, and that is not an
-         oversight. Instagram exposes no share intent for third-party URLs and
-         does not make links in captions tappable, so a "Share to Instagram"
-         button cannot do what its label promises. Pointing at the profile is
-         the honest version. Anyone who wants to put us in a Story can use
-         Copy link, which is the actual supported path. */
-      case 'ig':    return 'https://www.instagram.com/hustlin_org/';
+      /* No Instagram case: it has no share link for outside pages. Following
+         us is a separate thing and has its own line, followLine() below. */
       default: return SHARE_URL;
     }
   }
@@ -203,10 +198,27 @@
       '<a class="hfy-share-btn" href="' + shareHref('sms') + '">💬 Text it</a>' +
       '<a class="hfy-share-btn" href="' + shareHref('x') + '" target="_blank" rel="noopener">𝕏 Post</a>' +
       '<a class="hfy-share-btn" href="' + shareHref('fb') + '" target="_blank" rel="noopener">📘 Facebook</a>' +
-      // Labelled "Follow", never "Share" — see shareHref('ig') for why the
-      // distinction is load-bearing rather than pedantic.
-      '<a class="hfy-share-btn" href="' + shareHref('ig') + '" target="_blank" rel="noopener">📸 Follow on IG</a>' +
       (compact ? '' : '<a class="hfy-share-btn" href="' + shareHref('email') + '">✉️ Email</a>');
+  }
+
+  /* Where to follow us, on its own line under the share buttons (2026-12-26).
+     Same accounts and order as footer.template.html, index.html #follow and
+     blog.html. Left off the pages people open in the middle of an emergency:
+     nothing there should compete with the phone numbers. */
+  var FOLLOW = [
+    ['Instagram', 'https://www.instagram.com/hustlin_org/'],
+    ['Facebook',  'https://www.facebook.com/profile.php?id=61591642476224'],
+    ['YouTube',   'https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A'],
+    ['X',         'https://x.com/hustlin_org']
+  ];
+  var NO_FOLLOW = /\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/i;
+
+  function followLine() {
+    if (NO_FOLLOW.test(location.pathname)) return '';
+    return '<p class="hfy-follow"><span>A little money help, every day:</span> ' +
+      FOLLOW.map(function (f) {
+        return '<a href="' + f[1] + '" target="_blank" rel="noopener">' + f[0] + '</a>';
+      }).join(' ') + '</p>';
   }
 
   /* The QR block. Exists for the in-person case the buttons cannot cover:
@@ -260,7 +272,8 @@
         '<span>' + esc(SHARE_SUB) + '</span>' +
       '</div>' +
       '<div class="hfy-sharebar-btns">' + shareButtons(true) + '</div>' +
-      qrBlock();
+      qrBlock() +
+      followLine();
 
     if (mount) anchor.parentNode.replaceChild(bar, anchor);
     /* After the lesson, not before it (2026-12-24). On a phone the bar pushed
@@ -336,7 +349,7 @@
       ? '🏆 That is the whole thing. All five stages, start to finish.'
       : '🏆 Stage ' + info.num + ': ' + info.name + ' — complete.';
     var sub = info.last
-      ? 'Most people who open a financial course never finish one module. You finished forty. Nobody handed you that. You did the work, every action step, all the way through.'
+      ? 'Most people who open a financial course never finish one module. You finished every one. Nobody handed you that. You did the work, every action step, all the way through.'
       : 'You did not skim it — you ticked every action step in the stage. That is discipline, and discipline is the only thing this whole system actually runs on.';
 
     var el = document.createElement('div');

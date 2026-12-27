@@ -41,6 +41,9 @@ on:
     - cron: '13 6 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 concurrency:
   group: check-edge-functions
   cancel-in-progress: false
