@@ -33,7 +33,8 @@ for (const e of tree) {
   if (sha(b) !== e.sha && sha(Buffer.from(b.toString('latin1').replace(/\r\n/g, '\n'), 'latin1')) !== e.sha) changed.push(e.path);
 }
 // Every deploy restamps ?v= on every page. Fetch the published copy of each candidate and ignore that.
-const norm = (x) => x.replace(/\?v=[\w.-]+/g, '').replace(/\r\n/g, '\n'), body = (x) => norm(x).replace(/<(nav|footer)\b[\s\S]*?<\/\1>/gi, '');
+// The daily market refresh rewrites the MKT: and CHART: blocks on GitHub only (mortgage rate, charts). Not an edit.
+const norm = (x) => x.replace(/\?v=[\w.-]+/g, '').replace(/\r\n/g, '\n').replace(/<!--\s*((?:MKT|CHART):[\w:-]+):START[\s\S]*?<!--\s*\1:END\s*-->/g, ''), body = (x) => norm(x).replace(/<(nav|footer)\b[\s\S]*?<\/\1>/gi, '');
 const legal = /^(terms|privacy|dmca|disclaimer|cookie)|^(ads\.txt|robots\.txt|CNAME)$/i, hold = [], tmp = mkdtempSync(join(tmpdir(), 'pub-')), look = changed.filter((f) => have.has(f) && /\.(html|js|css|txt|xml|svg|json)$|^CNAME$/.test(f));
 if (look.length) {
   writeFileSync(join(tmp, 'list'), look.map((f, i) => `url = "https://raw.githubusercontent.com/Hustlin-code/Hustlin-code-Hustlin/main/${f.split('/').map(encodeURIComponent).join('/')}"\noutput = "${join(tmp, String(i))}"`).join('\n'));

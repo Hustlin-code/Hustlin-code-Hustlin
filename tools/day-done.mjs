@@ -14,13 +14,15 @@ const ny = (o) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York
 const today = ny({ year: 'numeric', month: '2-digit', day: '2-digit' }), wd = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short' }).format(now);
 const need = ['Lesson Videos'];
 if (!['Sat', 'Sun'].includes(wd)) need.push('Site Manager');
+if (wd === 'Tue') need.push('Style Check');
+if (wd === 'Wed') need.push('Security Check');
 if (wd === 'Thu') need.push('Site Scan');
 if (wd === 'Fri') need.push('Friday Review');
 let d = { day: today, done: {} };
 try { const old = JSON.parse(readFileSync(FILE, 'utf8')); if (old.day === today) d = old; } catch {}
 const who = process.argv[2];
 if (who) {
-  if (!['Lesson Videos', 'Site Manager', 'Site Scan', 'Friday Review'].includes(who)) { console.error('unknown task: ' + who); process.exit(1); }
+  if (!['Lesson Videos', 'Site Manager', 'Style Check', 'Security Check', 'Site Scan', 'Friday Review'].includes(who)) { console.error('unknown task: ' + who); process.exit(1); }
   d.done[who] = now.toISOString(); writeFileSync(FILE, JSON.stringify(d));
 }
 const left = need.filter((t) => !d.done[t]);
