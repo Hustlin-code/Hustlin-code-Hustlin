@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261227-1227">
+<link rel="stylesheet" href="styles.css?v=20261227-1327">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -116,7 +116,20 @@
 .hp-intro-video .mv-frame{margin:0;background:transparent}
 .hp-intro-video:empty{aspect-ratio:16/9}
 .hp-show-video{background:#060606}
-.hp-show .hp-btns{margin-top:20px}
+/* The weekly show sits in the hero: left column under the 911/988 line on wide
+   screens, after the help list when the two columns stack. */
+.hp-show{flex:1 1 100%;min-width:0}
+.hp-show[hidden]{display:none}
+.hp-hero .hp-show .hp-eyebrow{margin-bottom:8px}
+.hp-show-h{margin:0 0 14px;font-size:1.2rem;line-height:1.35;font-weight:700;color:#fff}
+.hp-show-links{display:flex;flex-wrap:wrap;gap:0 24px;margin:6px 0 0}
+.hp-show-links a{display:inline-flex;align-items:center;min-height:44px;color:#F0C030;font-weight:700;font-size:.95rem}
+@media(min-width:1004px){
+  .hp-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:32px 56px}
+  .hp-hero-copy{grid-column:1;grid-row:1}
+  .hp-pick{grid-column:2;grid-row:1/3}
+  .hp-show{grid-column:1;grid-row:2}
+}
 @media(max-width:600px){.hp-intro-copy,.hp-intro-video{flex:1 1 100%}}
 
 /* ─ SECTIONS ─ */
@@ -645,6 +658,17 @@
       </div>
       <a class="hp-tile hp-now" href="my-plan.html"><b>More than one of these? &rarr;</b><span>Pick them all and get one page of steps, in order.</span></a>
     </div>
+    <!-- HUSTLIN' WEEKLY: the newest episode of the Sunday show. In the hero since
+         2026-12-27 (Adam): under the 911/988 line on wide screens, after the help
+         list on phones, so help stays first. Hidden until an episode is public.
+         Nothing here is edited each week: module-video.js fills it from the "show"
+         entries track.py writes. -->
+    <div class="hp-show" id="hp-show" hidden>
+      <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
+      <h2 class="hp-show-h" id="hp-show-title"></h2>
+      <div class="hp-intro-video hp-show-video" id="hp-show-video"></div>
+      <p class="hp-show-links"><a href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">Subscribe, it's free</a><a href="what-changed.html">See this month's changes</a></p>
+    </div>
   </div>
 </section>
 
@@ -669,25 +693,6 @@
   } catch (e) {}
 })();
 </script>
-
-<!-- ─ HUSTLIN' WEEKLY ─ The newest episode of the Sunday show (Adam, 2026-12-26).
-     Hidden until one is public. Nothing here is edited each week: module-video.js
-     fills it from the "show" entries track.py writes. -->
-<section class="hp-sec hp-dark hp-intro hp-show" id="hp-show" hidden>
-  <div class="hp-wrap">
-    <div class="hp-intro-copy">
-      <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
-      <h2 class="hp-h2">Money news for people with bills</h2>
-      <p class="hp-lede"><strong id="hp-show-title"></strong></p>
-      <p class="hp-lede">Prices, markets, benefits and deadlines, and what to do about them this week. Captions are built in.</p>
-      <div class="hp-btns">
-        <a class="btn-a" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">Subscribe, it's free</a>
-        <a class="hp-btn hp-btn-ghost" href="what-changed.html">See this month's changes</a>
-      </div>
-    </div>
-    <div class="hp-intro-video hp-show-video" id="hp-show-video"></div>
-  </div>
-</section>
 
 <!-- ─ INTRO VIDEO ─ "What is Hustlin.org?", the same video that greets people
      on the YouTube channel. Hidden until YouTube has it public: module-video.js
@@ -1045,8 +1050,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261227-1227" defer></script>
-<script src="app.js?v=20261227-1227"></script>
+<script src="module-video.js?v=20261227-1327" defer></script>
+<script src="app.js?v=20261227-1327"></script>
 
 </body>
 </html>
