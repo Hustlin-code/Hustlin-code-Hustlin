@@ -32,6 +32,10 @@
       "id": "0MYiJvXm_Vc",
       "t": "Understanding Your Credit Score — and What It Really Means"
     },
+    "fl-1-m3": {
+      "id": "9-cEkQHqQkw",
+      "t": "Building Your Budget Step by Step"
+    },
     "fl-1-m30": {
       "id": "sHMJacM9hbQ",
       "t": "Why We Hustle"
@@ -39,6 +43,10 @@
     "fl-1-m31": {
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
+    },
+    "show": {
+      "id": "Vt4XabAcXbQ",
+      "t": "Student Loan Auto Pay Deadline, One SSI Check for 32 Days"
     }
   };
   /* VIDEOS:END */
