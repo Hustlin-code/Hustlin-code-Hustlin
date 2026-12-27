@@ -463,6 +463,7 @@ export const POSTS = [
     dek: 'Your record isn\'t what stops you — banks don\'t run criminal checks to open checking. Missing ID and the wrong branch are the real obstacles. What to bring, what address works from a halfway house, and what to walk away from.',
     category: 'reentry',
     date: '2026-08-01',
+    lastmod: '2026-12-27',
     read: 9,
   },
   {
