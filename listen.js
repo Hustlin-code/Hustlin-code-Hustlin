@@ -154,18 +154,28 @@
       var r = el.getBoundingClientRect();
       if (r.top < 110 || r.bottom > innerHeight - 130) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
-    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice();
+    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice(), t0 = Date.now();
     if (v) u.voice = v;
     u.lang = v ? v.lang : (es ? 'es-US' : 'en-US'); u.rate = rates[rate];
-    u.onstart = function () { if (!x.heard) tally(); x.heard = true; clearTimeout(x.t); };
+    u.onstart = function () { heard(x); };
     u.onboundary = function (e) {
       if (mine !== x.run || (e.name && e.name !== 'word')) return;
       var w = /^\S+/.exec(s.s.slice(e.charIndex)); if (w) mark(el, s.o + e.charIndex, w[0].length);
     };
-    u.onend = function () { if (x.on && mine === x.run) { x.s++; speak(x); } };
+    u.onend = function () {
+      if (!x.on || mine !== x.run) return;
+      /* Some browsers list voices but have none that work: each sentence "ends" at once and never started. */
+      if (!x.heard) { if (Date.now() - t0 < s.s.length * 20) { noVoice(x); return; } heard(x); }
+      x.s++; speak(x);
+    };
     u.onerror = function (e) { if (mine === x.run && e.error !== 'interrupted' && e.error !== 'canceled') { if (x.heard) stop(x); else noVoice(x); } };
     x.u = u; synth.speak(u);
     if (!x.heard) { clearTimeout(x.t); x.t = setTimeout(function () { if (x.on && !x.heard) noVoice(x); }, 8000); }
+  }
+  function heard(x) {
+    var m = x.bar.querySelector('.ls-msg'); if (m) m.remove();
+    if (!x.heard) tally();
+    x.heard = true; clearTimeout(x.t);
   }
   /* Adds 1 to this page's count, once a voice has really started. */
   var URL_ = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/count_listen';

@@ -2,6 +2,12 @@
    letters-and-scripts.html. Nothing typed here is stored or sent. */
 (function () {
   'use strict';
+  /* data-until="YYYY-MM-DD": the last day a dated box or line shows. The day after, on the reader's
+     own clock, it is gone. Facts Watch still deletes it from the page (RECHECK-LIST). */
+  var now = new Date(), day = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
+  document.querySelectorAll('[data-until]').forEach(function (n) {
+    if (day > n.getAttribute('data-until')) n.remove();
+  });
   function say(btn, text) {
     var old = btn.getAttribute('data-label') || btn.textContent;
     btn.setAttribute('data-label', old);
