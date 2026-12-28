@@ -45,9 +45,13 @@
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
     },
-    "show": {
-      "id": "Vt4XabAcXbQ",
-      "t": "Student Loan Auto Pay Deadline, One SSI Check for 32 Days"
+    "fl-1-m5": {
+      "id": "HCKstn7LiuM",
+      "t": "Every Dollar Gets a Destination — Zero-Based Budgeting"
+    },
+    "fl-1-m7": {
+      "id": "zKKMiICLNX0",
+      "t": "Your Three-Tier Safety Net"
     }
   };
   /* VIDEOS:END */
@@ -174,6 +178,46 @@
   /* Hustlin' Weekly, from our own files. Nothing downloads but the picture until play is pressed.
      The homepage shows only the newest episode; show.html lists every one still on the site. */
   function showsOut() { return SHOWS.filter(function (s) { return Date.now() >= Date.parse(s.from); }); }
+  /* Adds 1 to an episode's daily totals: started, half of it watched, nearly all of it watched (2026-12-28).
+     Only the episode, the day, that step and the kind of site the visit came from. Nothing about the viewer,
+     nothing kept in the browser. Table and function: supabase/show-counts.sql. The Privacy Policy says so, so
+     change both together. To stop counting, set SHOW_COUNT = false. If it fails, the video still plays. */
+  var SHOW_COUNT = true;
+  var COUNT_URL = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/count_show';
+  // Public anon key, the same one supabase-config.js ships.
+  var COUNT_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpkZHRvYnVkYXh5cm5kamd2aGZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ3MTkxNTAsImV4cCI6MjEwMDI5NTE1MH0.anaXZp2dikH5mnIJVLOkRgWMpkss3YlyKQy9Ma22lL4';
+  function cameFrom() {
+    var h = '', u = navigator.userAgent || '';
+    try { h = new URL(document.referrer).hostname.toLowerCase(); } catch (e) {}
+    if (/(^|\.)instagram\.com$/.test(h) || /Instagram/.test(u)) return 'instagram';
+    if (/(^|\.)(facebook\.com|fb\.com|fb\.me)$/.test(h) || /FBA[NV]/.test(u)) return 'facebook';
+    if (/^(t\.co|(.+\.)?twitter\.com|(.+\.)?x\.com)$/.test(h)) return 'x';
+    if (/(^|\.)google\.[a-z]{2,3}(\.[a-z]{2})?$/.test(h)) return 'google';
+    return 'other';
+  }
+  function showCount(v, ep) {
+    if (!SHOW_COUNT || location.hostname !== 'hustlin.org') return;
+    var sent = {};
+    function send(step) {
+      if (sent[step]) return;
+      sent[step] = true;
+      try {
+        fetch(COUNT_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: COUNT_KEY, Authorization: 'Bearer ' + COUNT_KEY },
+          body: JSON.stringify({ p_ep: ep, p_step: step, p_src: cameFrom() }) }).catch(function () {});
+      } catch (e) {}
+    }
+    /* Seconds really watched, so skipping ahead does not count as watching. */
+    function look() {
+      var n = 0, i;
+      if (!(v.duration > 0) || sent.finished) return;
+      for (i = 0; i < v.played.length; i++) n += v.played.end(i) - v.played.start(i);
+      if (n >= v.duration * 0.5) send('half');
+      if (n >= v.duration * 0.9) send('finished');
+    }
+    v.addEventListener('playing', function () { send('started'); });
+    v.addEventListener('timeupdate', look);
+    v.addEventListener('ended', look);
+  }
   function showPlayer(slot, s) {
     var base = '/assets/show/' + s.file, q = '?v=' + s.v;
     var f = document.createElement('div'), v = document.createElement('video'), t = document.createElement('track'), b = document.createElement('button');
@@ -182,6 +226,7 @@
     v.poster = base + '.webp' + q; v.setAttribute('aria-label', "Hustlin' Weekly: " + s.t);
     t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = base + '.vtt' + q;
     v.src = base + '.mp4' + q; v.appendChild(t);
+    showCount(v, s.ep);
     b.type = 'button'; b.className = 'sw-play'; b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19L21 12z"/></svg>';
     b.setAttribute('aria-label', 'Watch ' + s.t);
     b.addEventListener('click', function () {
