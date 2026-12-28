@@ -90,6 +90,65 @@
   });
   if (zips.length) nearZip('');
   window.addEventListener('pageshow', function () { if (zips.length) { zips.forEach(function (o) { o.value = zips[0].value; }); nearZip(zips[0].value); } });
+  /* Deals page: which of two items costs less for the same amount. Runs on the phone; nothing is kept. */
+  var dc = document.getElementById('dc');
+  if (dc) (function () {
+    var out = document.getElementById('dc-out'), start = out.innerHTML, sameUnit = true;
+    /* what it measures, how many base units (ounce, fluid ounce, one) are in it */
+    var U = { oz: ['w', 1], lb: ['w', 16], g: ['w', 1 / 28.349523], floz: ['v', 1], qt: ['v', 32], gal: ['v', 128], ml: ['v', 1 / 29.573530], l: ['v', 1000 / 29.573530], ct: ['c', 1] };
+    var NAME = { w: 'an ounce', v: 'a fluid ounce', c: 'each' };
+    function f(k, n) { return dc.querySelector('[data-dc="' + k + '"] [data-f="' + n + '"]'); }
+    function num(e) { var v = e.value.replace(/[$,\s]/g, ''); return v === '' ? null : /^\d*\.?\d+$|^\d+\.$/.test(v) ? parseFloat(v) : NaN; }
+    function money(n) { return '$' + n.toFixed(2); }
+    function per(n) { return n >= 1 ? money(n) : (Math.round(n * 1000) / 10) + ' cents'; }
+    function read(k) {
+      var r = { price: num(f(k, 'price')), off: num(f(k, 'off')) || 0, qty: num(f(k, 'qty')), size: num(f(k, 'size')), u: U[f(k, 'unit').value] };
+      if (f(k, 'off').value.trim() && isNaN(num(f(k, 'off')))) r.off = NaN;
+      if (r.qty === null) r.qty = 1;
+      r.bad = [r.price, r.off, r.qty, r.size].some(function (v) { return v !== null && isNaN(v); }) || r.qty === 0 || r.size === 0;
+      r.ready = r.price !== null && r.size !== null;
+      if (r.ready && !r.bad) { r.pay = Math.max(0, r.price - r.off); r.each = r.pay / (r.qty * r.size * r.u[1]); }
+      return r;
+    }
+    function show(lines) {
+      out.textContent = '';
+      lines.forEach(function (x, i) { var p = document.createElement('p'); if (i === 0 && lines.length > 1) p.className = 'dc-big'; p.textContent = x; out.appendChild(p); });
+    }
+    function win(k) { dc.querySelectorAll('[data-dc]').forEach(function (b) { b.classList.toggle('is-win', b.getAttribute('data-dc') === k); }); }
+    function run() {
+      var a = read('a'), b = read('b'); win('');
+      if (a.bad || b.bad) { show(['One of those is not a number we can use. Use plain numbers above zero, like 3.60.']); return; }
+      if (!a.ready || !b.ready) { out.innerHTML = start; return; }
+      if (a.u[0] !== b.u[0]) { show(['These two can\u2019t be compared. Use weight for both, liquid for both, or a count for both.']); return; }
+      var n = NAME[a.u[0]], line = 'A costs ' + per(a.each) + ' ' + n + '. B costs ' + per(b.each) + ' ' + n + '.';
+      var hi = Math.max(a.each, b.each), lo = Math.min(a.each, b.each), pct = hi ? Math.round((hi - lo) / hi * 100) : 0;
+      if (hi - lo <= hi * 0.005) { show(['They cost the same.', line, 'Get the smaller one, unless you will use it all.']); return; }
+      var k = a.each === lo ? 'a' : 'b', w = k === 'a' ? a : b, o = k === 'a' ? b : a;
+      var lines = ['Item ' + k.toUpperCase() + ' is the better deal' + (pct ? ', by ' + pct + '%.' : '.'), line];
+      if (w.pay - o.pay >= 0.005) lines.push('But it takes ' + money(w.pay - o.pay) + ' more out of your pocket today. It is only a deal if you will use it all and the bills are covered.');
+      win(k); show(lines);
+    }
+    dc.addEventListener('input', function (e) {
+      if (e.target === f('b', 'unit')) sameUnit = false;
+      if (e.target === f('a', 'unit') && sameUnit) f('b', 'unit').value = e.target.value;
+      run();
+    });
+    document.getElementById('dc-clear').addEventListener('click', function () {
+      dc.querySelectorAll('input').forEach(function (i) { i.value = i.getAttribute('data-f') === 'qty' ? '1' : ''; });
+      dc.querySelectorAll('select').forEach(function (s) { s.value = 'oz'; });
+      sameUnit = true; run(); f('a', 'price').focus();
+    });
+    run();
+  })();
+  /* Get Help and Deals: mark the part that is open in the list beside it. */
+  var picks = document.querySelectorAll('.nh-list .nh-tile[href^="#"]');
+  function markPick() {
+    picks.forEach(function (a) {
+      if (location.hash && a.getAttribute('href') === location.hash) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  if (picks.length) { markPick(); window.addEventListener('hashchange', markPick); }
   /* Short videos on the Get Help pages. module-video.js adds a button only where one is public. */
   if (/\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/.test(location.pathname)) {
     var me = document.querySelector('script[src*="help.js"]'), v = document.createElement('script');

@@ -29,6 +29,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CALCS } from './calc-content.mjs';
 import { TERMS } from './lingo-content.mjs';
+import { CATEGORIES, POSTS } from './blog-content.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -117,6 +118,15 @@ export const LINGO_GROUPS = GROUPS
   })
   .join('\n');
 
+/* The Blog panel's rows (2026-12-27): every category with a listed post, in the
+   manifest's own order. No counts, so an ordinary new post leaves the menu alone.
+   The first post in a new category changes the menu: run stamp-nav,
+   stamp-post-shell, build-calculators and build-lingo after it. */
+export const BLOG_CATS = CATEGORIES
+  .filter((c) => POSTS.some((p) => p.category === c.key && !p.archived))
+  .map((c) => `          <a href="blog.html#cat-${c.key}">${c.name.replace(/&/g, '&amp;')}</a>`)
+  .join('\n');
+
 /** Fill the count tokens in any string. */
 export function fillCounts(s) {
   return s
@@ -129,7 +139,8 @@ export function fillCounts(s) {
     /* LINGO_GROUPS last: it is the only token whose value is itself markup, and
        it must not be re-scanned for tokens. A function replacement, not a string
        - a literal $ in the markup would otherwise be read as a capture group. */
-    .replace(/^\{\{LINGO_GROUPS\}\}$/m, () => LINGO_GROUPS);
+    .replace(/^\{\{LINGO_GROUPS\}\}$/m, () => LINGO_GROUPS)
+    .replace(/^\{\{BLOG_CATS\}\}$/m, () => BLOG_CATS);
 }
 
 /** nav.template.html, resolved, written from the repo root. */

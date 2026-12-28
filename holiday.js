@@ -92,6 +92,9 @@
     '.hol-note{background:#F0C030;color:#0A0A0A;text-align:center;padding:14px 20px;font-size:1rem;line-height:1.5}' +
     '.hol-note a{color:#0A0A0A;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 4px}' +
     '.hol-note.calm{background:#111;color:#F6F1E4;border-top:1px solid #5a4a1c;border-bottom:1px solid #5a4a1c}.hol-note.calm a{color:#F0C030}' +
+    '.hol-note.hol-top{margin:108px 0 0;padding:8px 20px}.hol-top a{padding:6px 4px}.hol-top + .hp-hero{position:relative;padding-top:64px}.hp-hero>.hol-strip{top:0}' +
+    '@media(min-width:1004px){.hol-top + .hp-hero{padding-top:44px}}@media(max-width:900px){.hol-note.hol-top{margin-top:76px}.hol-top + .hp-hero{padding-top:40px}}' +
+    '@media(max-width:480px){.hol-note.hol-top{margin-top:64px;padding:8px 16px;font-size:.9rem;line-height:1.4}.hol-top + .hp-hero{padding-top:32px}}' +
     '@media(prefers-reduced-motion:reduce){.hol-strip i{animation:none}}@media print{.hol-strip,.hol-note{display:none}}';
   document.head.appendChild(css);
 
@@ -105,6 +108,7 @@
     var p = document.createElement('p'), s = document.createElement('strong'), a = document.createElement('a');
     p.className = 'hol-note' + (it.calm ? ' calm' : ''); p.setAttribute('data-no-listen', ''); s.textContent = it.hi; a.href = it.to; a.textContent = it.go;
     p.appendChild(s); p.appendChild(document.createTextNode(' ' + it.say + ' ')); p.appendChild(a);
-    hero.parentNode.insertBefore(p, hero.nextSibling);
+    /* Right under the menu, so it is seen without scrolling (Adam, 2026-12-27). The drawings move below it. */
+    p.classList.add('hol-top'); hero.parentNode.insertBefore(p, hero); hero.appendChild(strip);
   }
 })();

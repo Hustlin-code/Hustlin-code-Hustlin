@@ -219,3 +219,75 @@
   .nh-card,.hs{scroll-margin-top:80px}
   .nh-up a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:700}
 }
+
+/* GET HELP AND DEALS (2026-12-27): main.nh-split. The list is sorted into groups with icons. On a wide
+   screen, picking one opens that part alone, with the list kept beside it. CSS only, like the phone rules
+   above; help.js only marks which one is open. Browsers without :has() show everything. */
+.nh-gh{font-size:.95rem !important;font-weight:800;color:#7A4E00 !important;margin:0 0 8px !important}
+.nh-ic{flex:0 0 auto;width:22px;height:22px;fill:none;stroke:#7A4E00;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nh-split .nh-tile{gap:12px;height:100%;box-sizing:border-box}
+.nh-split .nh-tile span{min-width:0}
+.nh-split .nh-list .nh-tiles{margin:0}
+.nh-list{margin:0 0 30px}
+.nh-groups{display:grid;gap:22px;margin:0 0 22px}
+.nh-tools .nh-tile{background:#FFF6D8}
+.nh-tools .nh-tile:hover{background:#FFE9A3}
+.nh-tile[aria-current]{background:#141414;border-color:#141414;color:#fff}
+.nh-tile[aria-current] .nh-ic{stroke:#F0C030}
+.nh-card ul.nh-rows{list-style:none;padding:0;margin:0 0 20px}
+.nh-card .nh-rows li{display:grid;grid-template-columns:1fr 210px;gap:20px;align-items:center;margin:0;padding:14px 0;border-top:1px solid rgba(20,20,20,.12)}
+.nh-card .nh-rows li:first-child{border-top:0;padding-top:4px}
+.nh-rows p{margin:0}
+.nh-go{display:grid;gap:8px}
+.nh-go .nh-btn{padding:10px 12px;font-size:.94rem;line-height:1.25;text-align:center}
+@media(max-width:720px){
+  .nh-card .nh-rows li{grid-template-columns:1fr;gap:10px}
+  .nh-go{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+  .nh-row.nh-two{display:grid;grid-template-columns:1fr 1fr}
+  .nh-two .nh-btn{padding:8px 10px;font-size:.95rem;line-height:1.25;text-align:center}
+  .nh-groups{gap:16px;margin:0 0 16px}
+  .nh-split .nh-tile{gap:9px;padding:9px 10px}
+  .nh-ic{width:20px;height:20px}
+}
+@media screen and (min-width:721px){
+  .nh-pair{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+  .nh-split .hs{scroll-margin-top:126px}
+}
+@media screen and (min-width:1000px){
+  .nh-hero-in:has(.nh-two),.nh-split .nh-in-wrap{max-width:1120px}
+  .nh-groups{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .nh-tools .nh-tiles{grid-template-columns:repeat(4,1fr)}
+  .nh-groups:has(> :nth-child(3)) .nh-tiles{grid-template-columns:1fr}
+  .nh-groups:not(:has(> :nth-child(3))) .nh-tiles{grid-template-columns:1fr 1fr}
+}
+@supports selector(:has(*)){@media screen and (min-width:721px){
+  .nh-split :is([data-pick],.hs):not(:target):not(:has(:target)),
+  .nh-split .hs:not(:target):not(:has(:target)) + .hs-act{display:none}
+}
+@media screen and (min-width:1000px){
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target){display:grid;grid-template-columns:270px minmax(0,1fr);column-gap:28px;align-items:start}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) > *{grid-column:2;min-width:0}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) > :is(.nh-danger,.nh-say,.ls-bar):not(.nh-list ~ *){grid-column:1/-1}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) > .nh-list{grid-column:1;grid-row:auto/span 40;position:sticky;top:122px;max-height:calc(100vh - 136px);overflow-y:auto;margin:0;padding:3px}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list :is(.nh-groups,.nh-tiles){grid-template-columns:1fr;gap:5px}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list .nh-groups{gap:14px;margin:0 0 14px}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list .nh-h2{font-size:1.05rem}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list .nh-gh{font-size:.85rem !important;margin:0 0 5px !important}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list .nh-tile{min-height:44px;padding:7px 10px;font-size:.9rem;gap:9px;border-radius:9px}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) .nh-list .nh-ic{width:18px;height:18px}
+  .nh-split .nh-in-wrap:has(> :is([data-pick],.hs):target,> :is([data-pick],.hs) :target) :is(.nh-up,.hs-act .nh-alt){display:none}
+}}
+
+/* WHICH ONE IS THE BETTER DEAL (2026-12-27): #price-list on the Deals page. Math is in help.js. */
+.dc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 14px}
+.dc-item{min-width:0;margin:0;padding:12px 16px 16px;border:2px solid rgba(122,78,0,.25);border-radius:14px;background:#FBF7EC;display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+.dc-item legend{font-family:var(--f-body);font-weight:800;font-size:1.08rem;color:#141414;padding:0 6px}
+.dc-item label{font-family:var(--f-body);font-weight:700;font-size:.92rem;line-height:1.3;color:#141414;min-width:0}
+.dc-item .dc-wide{grid-column:1/-1}
+.dc-item.is-win{border-color:#1B6E1B;background:#F1F8EC}
+.dc-out{background:#FFF6D8;border-left:4px solid #F0C030;border-radius:0 12px 12px 0;padding:14px 16px;margin:0 0 14px}
+.dc-out p{margin:0;color:#141414}
+.dc-out p + p{margin-top:8px}
+.dc-out .dc-big{font-size:1.2rem;font-weight:800}
+@media(max-width:560px){.dc{gap:10px}.dc-item{padding:10px 12px 12px;gap:8px 10px}}
+@media(max-width:560px){.dc{grid-template-columns:1fr}}

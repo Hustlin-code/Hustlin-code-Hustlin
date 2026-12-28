@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261227-2027">
+<link rel="stylesheet" href="styles.css?v=20261227-2127">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -204,21 +204,41 @@
          Nothing was deleted — every link that was under Courses is still here,
          and index.html#courses is still reachable from the footer
          and the homepage. -->
-    <!-- GET HELP - first in the bar and first in the phone drawer. Added
-         2026-12-24. The person who needs this page most is the one with the
-         least patience for a menu, so it is never inside a panel. -->
-    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+    <!-- GET HELP - first in the bar. Added 2026-12-24. The words are always a
+         plain link to the page: the person who needs it most has the least
+         patience for a menu. The panel (Adam, 2026-12-27) is a shortcut to each
+         problem, and it is where My Plan lives on desktop. The # links are the
+         ids of the cards on the page: rename one there, rename it here. -->
+    <li class="nav-item nav-item-help">
+      <a class="nav-top" href="need-help-today.html">Get Help</a>
+      <div class="nav-panel nav-panel-wide">
+        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+        <p class="nav-panel-h">What is happening?</p>
+        <div class="nav-cols">
+          <a href="need-help-today.html#rent">Behind on rent</a>
+          <a href="need-help-today.html#power">Shutoff notice</a>
+          <a href="need-help-today.html#food">Need food</a>
+          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+          <a href="need-help-today.html#job">Lost my job</a>
+          <a href="need-help-today.html#doctor">Need a doctor</a>
+          <a href="need-help-today.html#legal">Need a lawyer</a>
+          <a href="need-help-today.html#frozen">Bank account frozen</a>
+          <a href="need-help-today.html#collector">Debt collector or court papers</a>
+          <a href="need-help-today.html#payday">About to take a payday loan</a>
+          <a href="need-help-today.html#ride">No way to get there</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Tools</p>
+        <div class="nav-cols">
+          <a href="letters-and-scripts.html">Letters and scripts</a>
+          <a href="deadline-finder.html">Deadline Finder</a>
+          <a href="money-calendar.html">Money Calendar</a>
+          <a href="handouts.html">Pages to print</a>
+        </div>
+        <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
+      </div>
+    </li>
 
-    <!-- The icon is decoration; the word is what screen readers and the phone
-         drawer use. On desktop the word is visually hidden to save width and
-         CSS order moves the icon to the end; on a phone it sits near the top. -->
-    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
-
-    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). High in the
-         phone drawer; on desktop CSS order puts it after Blog. -->
-    <li class="nav-item nav-item-flat nav-item-deals"><a class="nav-top" href="free-stuff-and-deals.html">Deals</a></li>
-
-    <li class="nav-item">
+    <li class="nav-item nav-item-learn">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
@@ -236,6 +256,7 @@
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
             <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
@@ -258,6 +279,7 @@
         <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
         <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
         <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+        <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
       </div>
     </li>
 
@@ -266,7 +288,7 @@
          stubs to the homepage). The glossary's "Markets & Trading"
          group is unaffected — it lives under Learn the Lingo. -->
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-calc">
       <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
@@ -297,7 +319,7 @@
       </div>
     </li>
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-end">
       <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
       <!-- THE TERM LIST IS GENERATED, NOT TYPED.
            The rows below are filled by tools/nav-template.mjs from TERMS in
@@ -328,7 +350,51 @@
       </div>
     </li>
 
-    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+    <!-- BLOG - the category rows come from tools/blog-content.mjs through
+         tools/nav-template.mjs. A category shows up here with its first post. -->
+    <li class="nav-item nav-item-blog nav-item-end">
+      <a class="nav-top" href="blog.html">Blog</a>
+      <div class="nav-panel nav-panel-mid">
+        <p class="nav-panel-h">Short reads, by topic</p>
+        <div class="nav-cols">
+          <a href="blog.html#latest">Latest</a>
+          <a href="blog.html#cat-housing">Housing</a>
+          <a href="blog.html#cat-work">Work</a>
+          <a href="blog.html#cat-benefits">Benefits</a>
+          <a href="blog.html#cat-banking">Banking</a>
+          <a href="blog.html#cat-credit">Credit</a>
+          <a href="blog.html#cat-debt">Debt</a>
+          <a href="blog.html#cat-saving">Saving</a>
+          <a href="blog.html#cat-taxes">Taxes</a>
+          <a href="blog.html#cat-reentry">Reentry</a>
+          <a href="blog.html#cat-disability">Disability Finance</a>
+          <a href="blog.html#cat-markets">Markets</a>
+        </div>
+        <a class="nav-panel-all" href="blog.html">All posts &rarr;</a>
+      </div>
+    </li>
+
+    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). The # links
+         are the ids of the cards on the page. -->
+    <li class="nav-item nav-item-deals nav-item-end">
+      <a class="nav-top" href="free-stuff-and-deals.html">Deals</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Spend less this week</p>
+        <a href="free-stuff-and-deals.html#ads">My store&rsquo;s weekly ad</a>
+        <a href="free-stuff-and-deals.html#near">Stores near me</a>
+        <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
+        <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#free">Free stuff</a>
+        <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
+        <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
+        <a class="nav-panel-all" href="free-stuff-and-deals.html">All free stuff and deals &rarr;</a>
+      </div>
+    </li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width. Phones
+         have Search in the bottom bar, so their menu leaves it out. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
   </ul>
 
   <!-- The brand button, not a flat pill. The generic yellow rectangle was the
@@ -374,10 +440,11 @@
    reach the sixteen calculators or the six guides. That was the original
    problem left unsolved on most of the traffic.
 
-   The drawer shows every panel expanded rather than as tap-to-open accordions.
-   One more tap between someone and a calculator is the tap where they leave,
-   and the whole point of this nav is that the breadth is visible. It scrolls;
-   that is fine and it is honest.
+   Until 2026-12-27 the drawer showed every panel spread open: about five
+   phone screens, with Blog at the bottom. Adam asked for it to be fixed. Now each
+   section is a button that opens its own links, one at a time, so the whole
+   menu fits one screen. Every link is still in the HTML. If this script stops
+   early, the sections stay open, as they were before.
 
    No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
    nothing — get it wrong and a keyboard user is stuck in a menu with no way
@@ -388,7 +455,41 @@
   var btn = nav && nav.querySelector('.nav-burger');
   if (!nav || !btn) return;
 
+  var items = [].slice.call(nav.querySelectorAll('.nav-item')).filter(function(li){ return li.querySelector('.nav-panel'); });
+  function openSection(li){
+    items.forEach(function(o){
+      var on = o === li;
+      o.classList.toggle('is-sec', on);
+      o.querySelector('.nav-tog').setAttribute('aria-expanded', String(on));
+    });
+  }
+  items.forEach(function(li, n){
+    var top = li.querySelector('.nav-top'), panel = li.querySelector('.nav-panel'), b = document.createElement('button');
+    b.type = 'button'; b.className = 'nav-tog'; b.textContent = top.textContent;
+    panel.id = 'nav-panel-' + n;
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', panel.id);
+    b.addEventListener('click', function(){
+      var on = li.classList.contains('is-sec') === false;
+      openSection(on ? li : null);
+      if (on) li.parentNode.scrollTop = li.offsetTop;
+    });
+    li.insertBefore(b, panel);
+    // Desktop: a panel put away with Escape, or by picking a link on this
+    // same page, stays away until the pointer or the focus has left it.
+    function back(){ li.classList.remove('is-shut'); }
+    li.addEventListener('mouseleave', function(){ if (li.contains(document.activeElement) === false) back(); });
+    li.addEventListener('focusout', function(e){
+      if (li.contains(e.relatedTarget) === false && li.matches(':hover') === false) back();
+    });
+    panel.addEventListener('click', function(e){
+      var a = e.target.closest('a');
+      if (a && li.matches(':hover')){ li.classList.add('is-shut'); a.blur(); }
+    });
+  });
+  nav.classList.add('nav-acc');
+
   function setOpen(open){
+    if (open === false) openSection(null);
     nav.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
@@ -403,6 +504,13 @@
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && nav.classList.contains('is-open')){
       setOpen(false); btn.focus();
+    } else if (e.key === 'Escape'){
+      items.forEach(function(li){
+        if (li.matches(':hover') || li.contains(document.activeElement)){
+          if (li.querySelector('.nav-panel').contains(document.activeElement)) li.querySelector('.nav-top').focus();
+          li.classList.add('is-shut');
+        }
+      });
     }
   });
 
@@ -793,6 +901,7 @@
         <a href="deadline-finder.html">Deadline Finder</a>
         <a href="money-calendar.html">Money Calendar</a>
         <a href="what-changed.html">What Changed This Month</a>
+        <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
         <a href="addiction-help.html">Addiction Help</a>
         <a href="handouts.html">Printable Handouts</a>
@@ -898,10 +1007,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261227-2027"></script>
-<script src="app.js?v=20261227-2027"></script>
-<script src="rewards.js?v=20261227-2027"></script>
-<script src="auth.js?v=20261227-2027"></script>
+<script src="supabase-config.js?v=20261227-2127"></script>
+<script src="app.js?v=20261227-2127"></script>
+<script src="rewards.js?v=20261227-2127"></script>
+<script src="auth.js?v=20261227-2127"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();

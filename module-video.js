@@ -14,7 +14,7 @@
      module opens and removed when it closes, so only one ever loads.
    - The Listen button is separate: listen.js, on every page since 2026-12-26.
    - Hustlin' Weekly plays from our own site, never YouTube (Adam, 2026-12-27). It is the
-     SHOWS list below, homepage only, in the section with id="hp-show". Any "show" or
+     SHOWS list below: the newest in id="hp-show" on the homepage, all of them on show.html. Any "show" or
      "show-next" that track.py still writes in VIDEOS is ignored.
    - "intro" is the "What is Hustlin.org?" video (2026-12-26). Only the homepage
      uses it: the section with id="hp-intro" stays hidden until it is public.
@@ -52,9 +52,9 @@
   };
   /* VIDEOS:END */
 
-  /* Hustlin' Weekly, newest first, at most 4. Files are in assets/show/: a, b, c and d take
-     turns (episode 1 = a, 2 = b, 3 = c, 4 = d, 5 = a again), each with .mp4, .webp and .vtt,
-     written over, never deleted. "from" is when an episode may show; the page switches by
+  /* Hustlin' Weekly, newest first, at most 8. Files are in assets/show/: a to h take turns
+     (episode 1 = a, 2 = b ... 8 = h, 9 = a again), each with .mp4, .webp and .vtt, written
+     over, never deleted, so the folder can never grow past 8 episodes. "from" is when an episode may show; the page switches by
      itself. "v" changes with every new file, so nobody gets the old one. Between the markers: JSON. */
   /* SHOWS:START */
   var SHOWS = [
@@ -63,6 +63,7 @@
       "file": "a",
       "v": "e001",
       "mb": 22,
+      "min": 8,
       "from": "2026-12-27T17:00:00Z",
       "t": "Student Loan Auto Pay Deadline, One SSI Check for 32 Days"
     }
@@ -84,6 +85,10 @@
     '.mv-frame iframe,.mv-frame video{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
     '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-family:inherit;font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer}' +
     '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
+    '.sw-play{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:clamp(64px,13%,88px);aspect-ratio:1;padding:0;border:3px solid #060606;border-radius:50%;background:#F5C520;color:#060606;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.6)}.sw-play svg{display:block;width:46%;margin:0 auto;transform:translateX(9%);fill:currentColor}.sw-play:hover{background:#FFE668}.sw-play:focus-visible{outline:3px solid #fff;outline-offset:3px}' +
+    '.sw-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.sw-lbl{font-size:.92rem;font-weight:700;margin-right:2px}' +
+    '.sw-share button,.sw-share a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:1 1 auto;padding:8px 14px;border:1px solid #F0C030;border-radius:100px;background:#F0C030;color:#0A0A0A;font-family:inherit;font-size:.92rem;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer}' +
+    '.sw-share button:hover,.sw-share a:hover{background:#FFE07A;color:#0A0A0A}.sw-share button:focus-visible,.sw-share a:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.hp-show .sw-share :focus-visible{outline-color:#fff}' +
     '@media(max-width:600px){.mv-frame{width:auto;margin:0 -20px;border-radius:8px}}';
   function css() {
     if (document.getElementById('mv-css')) return;
@@ -151,40 +156,76 @@
   }
 
   /* ---------------------------------------------------------------- homepage */
-  /* Hustlin' Weekly, from our own files. Nothing downloads but the picture until play is pressed. */
+  /* Hustlin' Weekly, from our own files. Nothing downloads but the picture until play is pressed.
+     The homepage shows only the newest episode; show.html lists every one still on the site. */
+  function showsOut() { return SHOWS.filter(function (s) { return Date.now() >= Date.parse(s.from); }); }
+  function showPlayer(slot, s) {
+    var base = '/assets/show/' + s.file, q = '?v=' + s.v;
+    var f = document.createElement('div'), v = document.createElement('video'), t = document.createElement('track'), b = document.createElement('button');
+    f.className = 'mv-frame'; f.setAttribute('data-no-listen', '');
+    v.preload = 'none'; v.setAttribute('playsinline', '');
+    v.poster = base + '.webp' + q; v.setAttribute('aria-label', "Hustlin' Weekly: " + s.t);
+    t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = base + '.vtt' + q;
+    v.src = base + '.mp4' + q; v.appendChild(t);
+    b.type = 'button'; b.className = 'sw-play'; b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19L21 12z"/></svg>';
+    b.setAttribute('aria-label', 'Watch ' + s.t);
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.mv-frame video').forEach(function (o) { if (o !== v) o.pause(); });
+      b.remove(); v.controls = true; v.focus();
+      var p = v.play(); if (p) p.catch(function () {});
+    });
+    f.appendChild(v); f.appendChild(b); slot.textContent = ''; slot.appendChild(f);
+  }
+  /* Share buttons right under the player (Adam, 2026-12-27). Phones get their own share sheet; everyone can copy
+     the link. It opens show.html at that episode. Plain links, no outside scripts. */
+  function shareRow(slot, s) {
+    var url = 'https://hustlin.org/show.html#e' + s.ep, text = "Hustlin' Weekly: " + s.t, e = encodeURIComponent;
+    var row = document.createElement('div'); row.className = 'sw-share'; row.setAttribute('data-no-listen', '');
+    function add(tag, label) { var b = document.createElement(tag); b.textContent = label; if (tag === 'button') b.type = 'button'; row.appendChild(b); return b; }
+    function link(label, href) { var a = add('a', label); a.href = href; if (href.indexOf('http') === 0) { a.target = '_blank'; a.rel = 'noopener'; } }
+    if (navigator.share) {
+      add('button', 'Share this episode').addEventListener('click', function () { navigator.share({ title: text, url: url }).catch(function () {}); });
+    } else {
+      var l = add('span', 'Share this episode:'); l.className = 'sw-lbl';
+    }
+    var c = add('button', 'Copy link'); c.setAttribute('aria-live', 'polite');
+    c.addEventListener('click', function () {
+      function say(x) { c.textContent = x; setTimeout(function () { c.textContent = 'Copy link'; }, 2200); }
+      function ask() { window.prompt('Copy this link:', url); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { say('Copied'); }, ask); else ask();
+    });
+    if (!navigator.share) {
+      link('Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + e(url));
+      link('X', 'https://twitter.com/intent/tweet?text=' + e(text) + '&url=' + e(url));
+      link('Email', 'mailto:?subject=' + e(text) + '&body=' + e('Watch it free: ' + url));
+    }
+    slot.insertAdjacentElement('afterend', row);
+  }
   function showVideo() {
     var sec = document.getElementById('hp-show'), slot = document.getElementById('hp-show-video');
-    if (!sec || !slot) return;
-    var on = SHOWS.filter(function (s) { return Date.now() >= Date.parse(s.from); }).slice(0, 4);
-    if (!on.length) return;
+    var s = showsOut()[0], note = document.getElementById('hp-show-note');
+    if (!sec || !slot || !s) return;
     css();
-    var title = document.getElementById('hp-show-title'), note = document.getElementById('hp-show-note');
-    var past = document.getElementById('hp-show-past');
-    function put(s, play) {
-      var base = '/assets/show/' + s.file, q = '?v=' + s.v;
-      var f = document.createElement('div'), v = document.createElement('video'), t = document.createElement('track');
-      f.className = 'mv-frame';
-      v.controls = true; v.preload = 'none'; v.setAttribute('playsinline', '');
-      v.poster = base + '.webp' + q; v.setAttribute('aria-label', "Hustlin' Weekly: " + s.t);
-      t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = base + '.vtt' + q;
-      v.src = base + '.mp4' + q; v.appendChild(t); f.appendChild(v);
-      slot.textContent = ''; slot.appendChild(f);
-      title.textContent = s.t;
-      if (note) note.textContent = 'About ' + s.mb + ' MB of data if you watch it all. Adam, Nina and Alfonso are AI characters. Education, not financial advice.';
-      if (past) Array.prototype.forEach.call(past.children, function (b) { b.hidden = b.getAttribute('data-ep') === String(s.ep); });
-      if (play) { var p = v.play(); if (p) p.catch(function () {}); }
-    }
-    if (past && on.length > 1) {
-      on.forEach(function (s) {
-        var b = document.createElement('button');
-        b.type = 'button'; b.setAttribute('data-ep', s.ep); b.textContent = '\u25B6 ' + s.t;
-        b.addEventListener('click', function () { put(s, true); title.scrollIntoView({ block: 'nearest' }); });
-        past.appendChild(b);
-      });
-      past.hidden = false;
-    }
-    put(on[0]);
+    document.getElementById('hp-show-title').textContent = s.t;
+    if (note) note.textContent = (s.min ? s.min + ' minutes, about ' : 'About ') + s.mb + ' MB of data. Adam, Nina and Alfonso are AI characters. Education, not financial advice.';
+    showPlayer(slot, s); shareRow(slot, s);
     sec.hidden = false;
+  }
+  function showList() {
+    var box = document.getElementById('show-list');
+    if (!box) return;
+    css(); box.textContent = '';
+    showsOut().forEach(function (s, i) {
+      var a = document.createElement('section'), p = document.createElement('p'), h = document.createElement('h2'), v = document.createElement('div'), n = document.createElement('p');
+      a.className = 'nh-card'; a.id = 'e' + s.ep;
+      p.className = 'sw-when';
+      p.textContent = (i ? '' : 'Newest \u00b7 ') + 'Episode ' + s.ep + ' \u00b7 ' + new Date(s.from).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+      h.textContent = s.t; n.className = 'sw-note'; n.textContent = (s.min ? s.min + ' minutes, about ' : 'About ') + s.mb + ' MB of data.' + (i ? ' Prices, rates and deadlines were right that week.' : '');
+      a.appendChild(p); a.appendChild(h); a.appendChild(v); a.appendChild(n); box.appendChild(a);
+      showPlayer(v, s); shareRow(v, s);
+    });
+    var hit = /^#e\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+    if (hit) hit.scrollIntoView();
   }
   function introVideo() {
     var sec = document.getElementById('hp-intro'), slot = document.getElementById('hp-intro-video'), v = VIDEOS.intro;
@@ -217,7 +258,7 @@
     addPlayer(box, v);
   }
   function start() {
-    showVideo();
+    showVideo(); showList();
     if (introVideo() || helpVideos()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);

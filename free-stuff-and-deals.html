@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261227-2027">
-<link rel="stylesheet" href="help.css?v=20261227-2027">
+<link rel="stylesheet" href="styles.css?v=20261227-2127">
+<link rel="stylesheet" href="help.css?v=20261227-2127">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -176,21 +176,41 @@
          Nothing was deleted — every link that was under Courses is still here,
          and index.html#courses is still reachable from the footer
          and the homepage. -->
-    <!-- GET HELP - first in the bar and first in the phone drawer. Added
-         2026-12-24. The person who needs this page most is the one with the
-         least patience for a menu, so it is never inside a panel. -->
-    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+    <!-- GET HELP - first in the bar. Added 2026-12-24. The words are always a
+         plain link to the page: the person who needs it most has the least
+         patience for a menu. The panel (Adam, 2026-12-27) is a shortcut to each
+         problem, and it is where My Plan lives on desktop. The # links are the
+         ids of the cards on the page: rename one there, rename it here. -->
+    <li class="nav-item nav-item-help">
+      <a class="nav-top" href="need-help-today.html">Get Help</a>
+      <div class="nav-panel nav-panel-wide">
+        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+        <p class="nav-panel-h">What is happening?</p>
+        <div class="nav-cols">
+          <a href="need-help-today.html#rent">Behind on rent</a>
+          <a href="need-help-today.html#power">Shutoff notice</a>
+          <a href="need-help-today.html#food">Need food</a>
+          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+          <a href="need-help-today.html#job">Lost my job</a>
+          <a href="need-help-today.html#doctor">Need a doctor</a>
+          <a href="need-help-today.html#legal">Need a lawyer</a>
+          <a href="need-help-today.html#frozen">Bank account frozen</a>
+          <a href="need-help-today.html#collector">Debt collector or court papers</a>
+          <a href="need-help-today.html#payday">About to take a payday loan</a>
+          <a href="need-help-today.html#ride">No way to get there</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Tools</p>
+        <div class="nav-cols">
+          <a href="letters-and-scripts.html">Letters and scripts</a>
+          <a href="deadline-finder.html">Deadline Finder</a>
+          <a href="money-calendar.html">Money Calendar</a>
+          <a href="handouts.html">Pages to print</a>
+        </div>
+        <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
+      </div>
+    </li>
 
-    <!-- The icon is decoration; the word is what screen readers and the phone
-         drawer use. On desktop the word is visually hidden to save width and
-         CSS order moves the icon to the end; on a phone it sits near the top. -->
-    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
-
-    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). High in the
-         phone drawer; on desktop CSS order puts it after Blog. -->
-    <li class="nav-item nav-item-flat nav-item-deals"><a class="nav-top" href="free-stuff-and-deals.html">Deals</a></li>
-
-    <li class="nav-item">
+    <li class="nav-item nav-item-learn">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
@@ -208,6 +228,7 @@
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
             <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
@@ -230,6 +251,7 @@
         <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
         <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
         <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+        <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
       </div>
     </li>
 
@@ -238,7 +260,7 @@
          stubs to the homepage). The glossary's "Markets & Trading"
          group is unaffected — it lives under Learn the Lingo. -->
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-calc">
       <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
@@ -269,7 +291,7 @@
       </div>
     </li>
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-end">
       <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
       <!-- THE TERM LIST IS GENERATED, NOT TYPED.
            The rows below are filled by tools/nav-template.mjs from TERMS in
@@ -300,7 +322,51 @@
       </div>
     </li>
 
-    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+    <!-- BLOG - the category rows come from tools/blog-content.mjs through
+         tools/nav-template.mjs. A category shows up here with its first post. -->
+    <li class="nav-item nav-item-blog nav-item-end">
+      <a class="nav-top" href="blog.html">Blog</a>
+      <div class="nav-panel nav-panel-mid">
+        <p class="nav-panel-h">Short reads, by topic</p>
+        <div class="nav-cols">
+          <a href="blog.html#latest">Latest</a>
+          <a href="blog.html#cat-housing">Housing</a>
+          <a href="blog.html#cat-work">Work</a>
+          <a href="blog.html#cat-benefits">Benefits</a>
+          <a href="blog.html#cat-banking">Banking</a>
+          <a href="blog.html#cat-credit">Credit</a>
+          <a href="blog.html#cat-debt">Debt</a>
+          <a href="blog.html#cat-saving">Saving</a>
+          <a href="blog.html#cat-taxes">Taxes</a>
+          <a href="blog.html#cat-reentry">Reentry</a>
+          <a href="blog.html#cat-disability">Disability Finance</a>
+          <a href="blog.html#cat-markets">Markets</a>
+        </div>
+        <a class="nav-panel-all" href="blog.html">All posts &rarr;</a>
+      </div>
+    </li>
+
+    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). The # links
+         are the ids of the cards on the page. -->
+    <li class="nav-item nav-item-deals nav-item-end">
+      <a class="nav-top" href="free-stuff-and-deals.html">Deals</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Spend less this week</p>
+        <a href="free-stuff-and-deals.html#ads">My store&rsquo;s weekly ad</a>
+        <a href="free-stuff-and-deals.html#near">Stores near me</a>
+        <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
+        <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#free">Free stuff</a>
+        <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
+        <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
+        <a class="nav-panel-all" href="free-stuff-and-deals.html">All free stuff and deals &rarr;</a>
+      </div>
+    </li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width. Phones
+         have Search in the bottom bar, so their menu leaves it out. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
   </ul>
 
   <!-- The brand button, not a flat pill. The generic yellow rectangle was the
@@ -346,10 +412,11 @@
    reach the sixteen calculators or the six guides. That was the original
    problem left unsolved on most of the traffic.
 
-   The drawer shows every panel expanded rather than as tap-to-open accordions.
-   One more tap between someone and a calculator is the tap where they leave,
-   and the whole point of this nav is that the breadth is visible. It scrolls;
-   that is fine and it is honest.
+   Until 2026-12-27 the drawer showed every panel spread open: about five
+   phone screens, with Blog at the bottom. Adam asked for it to be fixed. Now each
+   section is a button that opens its own links, one at a time, so the whole
+   menu fits one screen. Every link is still in the HTML. If this script stops
+   early, the sections stay open, as they were before.
 
    No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
    nothing — get it wrong and a keyboard user is stuck in a menu with no way
@@ -360,7 +427,41 @@
   var btn = nav && nav.querySelector('.nav-burger');
   if (!nav || !btn) return;
 
+  var items = [].slice.call(nav.querySelectorAll('.nav-item')).filter(function(li){ return li.querySelector('.nav-panel'); });
+  function openSection(li){
+    items.forEach(function(o){
+      var on = o === li;
+      o.classList.toggle('is-sec', on);
+      o.querySelector('.nav-tog').setAttribute('aria-expanded', String(on));
+    });
+  }
+  items.forEach(function(li, n){
+    var top = li.querySelector('.nav-top'), panel = li.querySelector('.nav-panel'), b = document.createElement('button');
+    b.type = 'button'; b.className = 'nav-tog'; b.textContent = top.textContent;
+    panel.id = 'nav-panel-' + n;
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', panel.id);
+    b.addEventListener('click', function(){
+      var on = li.classList.contains('is-sec') === false;
+      openSection(on ? li : null);
+      if (on) li.parentNode.scrollTop = li.offsetTop;
+    });
+    li.insertBefore(b, panel);
+    // Desktop: a panel put away with Escape, or by picking a link on this
+    // same page, stays away until the pointer or the focus has left it.
+    function back(){ li.classList.remove('is-shut'); }
+    li.addEventListener('mouseleave', function(){ if (li.contains(document.activeElement) === false) back(); });
+    li.addEventListener('focusout', function(e){
+      if (li.contains(e.relatedTarget) === false && li.matches(':hover') === false) back();
+    });
+    panel.addEventListener('click', function(e){
+      var a = e.target.closest('a');
+      if (a && li.matches(':hover')){ li.classList.add('is-shut'); a.blur(); }
+    });
+  });
+  nav.classList.add('nav-acc');
+
   function setOpen(open){
+    if (open === false) openSection(null);
     nav.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
@@ -375,6 +476,13 @@
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && nav.classList.contains('is-open')){
       setOpen(false); btn.focus();
+    } else if (e.key === 'Escape'){
+      items.forEach(function(li){
+        if (li.matches(':hover') || li.contains(document.activeElement)){
+          if (li.querySelector('.nav-panel').contains(document.activeElement)) li.querySelector('.nav-top').focus();
+          li.classList.add('is-shut');
+        }
+      });
     }
   });
 
@@ -467,15 +575,22 @@
     <p class="nh-crumb"><a href="index.html">Hustlin'</a> / Free Stuff and Deals</p>
     <h1 class="hero-h1">Free stuff and deals.<br><em>The real ones.</em></h1>
     <p class="nh-sub hero-sub">Everybody knows there are deals out there. Finding them is the hard part. Here is what is really free, where the store ads are, and how to use coupons without it taking over your week.</p>
-    <div class="nh-row" style="margin:0"><a class="nh-btn" href="#ads">Find my store&rsquo;s ad</a><a class="nh-btn nh-alt" href="#free">Show me the free stuff</a></div>
+    <div class="nh-row nh-two" style="margin:0"><a class="nh-btn" href="#ads">Find my store&rsquo;s ad</a><a class="nh-btn nh-alt" href="#free">Show me the free stuff</a></div>
   </div>
 </section>
 
-<main class="nh-body nh-pick">
+<main class="nh-body nh-pick nh-split">
 <div class="nh-in-wrap">
 
+<div class="nh-list nh-noprint">
 <h2 class="nh-h2" id="pick" style="margin-top:0">What are you looking for?</h2>
-<ul class="nh-tiles"><li><a class="nh-tile" href="#ads">My store&rsquo;s weekly ad</a></li><li><a class="nh-tile" href="#near">Stores near me</a></li><li><a class="nh-tile" href="#free">Free stuff</a></li><li><a class="nh-tile" href="#card">Deals with an EBT or Medicaid card</a></li><li><a class="nh-tile" href="#coupons">How to coupon</a></li><li><a class="nh-tile" href="#price-list">Price list to print</a></li><li><a class="nh-tile" href="#scams">Is this deal fake?</a></li><li><a class="nh-tile" href="#questions">Common questions</a></li></ul>
+<div class="nh-groups">
+  <div class="nh-group"><p class="nh-gh" id="nh-g1">Save at the store</p>
+  <ul class="nh-tiles" aria-labelledby="nh-g1"><li><a class="nh-tile" href="#ads"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>My store&rsquo;s weekly ad</span></a></li><li><a class="nh-tile" href="#near"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>Stores near me</span></a></li><li><a class="nh-tile" href="#coupons"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 7.700L20 17M8.500 16.300L20 7"/></svg><span>How to coupon</span></a></li><li><a class="nh-tile" href="#price-list"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Which one is the better deal?</span></a></li></ul></div>
+  <div class="nh-group"><p class="nh-gh" id="nh-g2">Free stuff and other deals</p>
+  <ul class="nh-tiles" aria-labelledby="nh-g2"><li><a class="nh-tile" href="#free"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S7 7 7 4.500 11 3 12 7c1-4 5-5 5-2.500S12 7 12 7z"/></svg><span>Free stuff</span></a></li><li><a class="nh-tile" href="#card"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Deals with an EBT or Medicaid card</span></a></li><li><a class="nh-tile" href="#scams"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L2 20h20zM12 10v4M12 17h.01"/></svg><span>Is this deal fake?</span></a></li><li><a class="nh-tile" href="#questions"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 17h.01"/></svg><span>Common questions</span></a></li></ul></div>
+</div>
+</div>
 
 <div class="nh-say"><p><strong>Out of food right now?</strong> Skip the coupons. <a href="need-help-today.html#food">Get food this week</a>, then come back.</p></div>
 
@@ -483,18 +598,18 @@
   <h2>Free stuff that is really free</h2>
   <p>No card number, no trial that turns into a bill. Some have rules about who can get them, and those are listed.</p>
   <h3>For anybody</h3>
-  <ul>
-    <li><strong>Books, audiobooks and magazines.</strong> Get a library card, then use the <a href="https://www.overdrive.com/apps/libby" target="_blank" rel="noopener">Libby app</a>. Ask your library what else you can borrow. Some lend tools, games or museum passes.</li>
-    <li><strong>Furniture, clothes, baby things, dishes.</strong> Neighbors give them away on <a href="https://buynothingproject.org/" target="_blank" rel="noopener">Buy Nothing</a> and <a href="https://www.freecycle.org/" target="_blank" rel="noopener">Freecycle</a>. Both are free to join, and you can ask for what you need. Meet in a public place when you can.</li>
-    <li><strong>Your credit reports, every week.</strong> Use <a href="https://www.annualcreditreport.com/" target="_blank" rel="noopener">AnnualCreditReport.com</a>. Other sites with similar names may charge you.</li>
-    <li><strong>National parks on five days in 2027.</strong> Parks that charge to get in are free for U.S. citizens and residents on February 15, June 14, August 25, October 27 and November 11. Many parks never charge. <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">See the park list and passes</a>.</li>
+  <ul class="nh-rows">
+    <li><p><strong>Books, audiobooks and magazines.</strong> Get a library card, then use the Libby app. Ask your library what else you can borrow. Some lend tools, games or museum passes.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.overdrive.com/apps/libby" target="_blank" rel="noopener">Get the Libby app</a></div></li>
+    <li><p><strong>Furniture, clothes, baby things, dishes.</strong> Neighbors give them away on Buy Nothing and Freecycle. Both are free to join, and you can ask for what you need. Meet in a public place when you can.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://buynothingproject.org/" target="_blank" rel="noopener">Buy Nothing</a><a class="nh-btn nh-alt" href="https://www.freecycle.org/" target="_blank" rel="noopener">Freecycle</a></div></li>
+    <li><p><strong>Your credit reports, every week.</strong> Use AnnualCreditReport.com. Other sites with similar names may charge you.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.annualcreditreport.com/" target="_blank" rel="noopener">Get my reports</a></div></li>
+    <li><p><strong>National parks on five days in 2027.</strong> Parks that charge to get in are free for U.S. citizens and residents on February 15, June 14, August 25, October 27 and November 11. Many parks never charge.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">See the park list</a></div></li>
   </ul>
   <h3>If it fits you</h3>
-  <ul>
-    <li><strong>Taxes done free.</strong> IRS-trained volunteers help people who generally make about $70,244 or less, people with disabilities, and people who need help in another language. A separate program focuses on age 60 and up. Call <a href="tel:18009069887">800-906-9887</a> or <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">find a site</a>.</li>
-    <li><strong>A free book in the mail each month</strong> for kids from birth to age 5, from Dolly Parton&rsquo;s Imagination Library. Income does not matter, but it is not in every area. <a href="https://imaginationlibrary.com/check-availability/" target="_blank" rel="noopener">Check yours</a>.</li>
-    <li><strong>A park pass for a year</strong> for any fourth grader, and it gets the family in too. <a href="https://www.everykidoutdoors.gov/" target="_blank" rel="noopener">Every Kid Outdoors</a>.</li>
-    <li><strong>A park pass for life</strong> if you have a permanent disability, or you are a veteran. Same <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">parks page</a> as above. Getting a plastic card mailed to you may cost a few dollars.</li>
+  <ul class="nh-rows">
+    <li><p><strong>Taxes done free.</strong> IRS-trained volunteers help people who generally make about $70,244 or less, people with disabilities, and people who need help in another language. A separate program focuses on age 60 and up.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">Find a tax site</a><a class="nh-btn nh-alt" href="tel:18009069887">Call 800-906-9887</a></div></li>
+    <li><p><strong>A free book in the mail each month</strong> for kids from birth to age 5, from Dolly Parton&rsquo;s Imagination Library. Income does not matter, but it is not in every area.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://imaginationlibrary.com/check-availability/" target="_blank" rel="noopener">Check my area</a></div></li>
+    <li><p><strong>A park pass for a year</strong> for any fourth grader, and it gets the family in too.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.everykidoutdoors.gov/" target="_blank" rel="noopener">Every Kid Outdoors</a></div></li>
+    <li><p><strong>A park pass for life</strong> if you have a permanent disability, or you are a veteran. Getting a plastic card mailed to you may cost a few dollars.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">See the park passes</a></div></li>
   </ul>
   <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
@@ -502,11 +617,11 @@
 <section class="nh-card" data-pick id="card">
   <h2>Deals that come with an EBT or Medicaid card</h2>
   <p>If you already get help, these are often sitting there unused.</p>
-  <ul>
-    <li><strong>Museums, zoos and aquariums.</strong> More than 1,600 places let you in for $5 or less, and some are free. Show your EBT card and a photo ID. It covers up to four people. <a href="https://museums4all.org/" target="_blank" rel="noopener">Find one at Museums for All</a>.</li>
-    <li><strong>Twice the fruits and vegetables.</strong> Double Up Food Bucks matches what you spend with SNAP on fresh produce at certain stores and farmers markets. It is in more than 25 states. <a href="https://doubleupamerica.org/" target="_blank" rel="noopener">Look up your state</a>.</li>
-    <li><strong>Money off your phone or internet.</strong> Lifeline takes up to $9.25 a month off, or up to $34.25 on Tribal lands. SNAP or Medicaid can qualify you, and so can low income. <a href="https://www.lifelinesupport.org/" target="_blank" rel="noopener">Apply at LifelineSupport.org</a> or call <a href="tel:18002349473">800-234-9473</a>.</li>
-    <li><strong>Half-price Walmart+.</strong> It is $6.47 a month or $49 a year with SNAP, WIC, Medicaid and some other programs. <a href="https://www.walmart.com/plus/assist" target="_blank" rel="noopener">See Walmart+ Assist</a>. Amazon has a cheaper Prime plan too, called Prime Access.</li>
+  <ul class="nh-rows">
+    <li><p><strong>Museums, zoos and aquariums.</strong> More than 1,600 places let you in for $5 or less, and some are free. Show your EBT card and a photo ID. It covers up to four people.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://museums4all.org/" target="_blank" rel="noopener">Find a museum</a></div></li>
+    <li><p><strong>Twice the fruits and vegetables.</strong> Double Up Food Bucks matches what you spend with SNAP on fresh produce at certain stores and farmers markets. It is in more than 25 states.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://doubleupamerica.org/" target="_blank" rel="noopener">Look up my state</a></div></li>
+    <li><p><strong>Money off your phone or internet.</strong> Lifeline takes up to $9.25 a month off, or up to $34.25 on Tribal lands. SNAP or Medicaid can qualify you, and so can low income.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.lifelinesupport.org/" target="_blank" rel="noopener">Apply for Lifeline</a><a class="nh-btn nh-alt" href="tel:18002349473">Call 800-234-9473</a></div></li>
+    <li><p><strong>Half-price Walmart+.</strong> It is $6.47 a month or $49 a year with SNAP, WIC, Medicaid and some other programs. Amazon has a cheaper Prime plan too, called Prime Access.</p><div class="nh-go"><a class="nh-btn nh-alt" href="https://www.walmart.com/plus/assist" target="_blank" rel="noopener">See Walmart+ Assist</a></div></li>
   </ul>
   <div class="nh-first"><h3>Before you join a paid membership</h3><p>Half price is still a bill. It only saves money if it replaces something you already pay for, like delivery fees or gas to the store. Both start with a free trial that charges you when it ends.</p></div>
   <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
@@ -523,7 +638,7 @@
     <li><strong>Start with the front page.</strong> Stores put their deepest cuts there to get you in the door.</li>
     <li><strong>Check for &ldquo;with digital coupon.&rdquo;</strong> You pay full price unless you add that coupon first.</li>
     <li><strong>&ldquo;10 for $10&rdquo; usually does not mean buy 10.</strong> Many stores give you one for $1. If you must buy a certain number, the small print says so.</li>
-    <li><strong>&ldquo;Buy one, get one&rdquo; is only a deal</strong> if you will use both and the first one is not marked up. Your <a href="#price-list">price list</a> will tell you.</li>
+    <li><strong>&ldquo;Buy one, get one&rdquo; is only a deal</strong> if you will use both and the first one is not marked up. <a href="#price-list">Check it against the other brand.</a></li>
   </ul>
   <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
@@ -556,7 +671,7 @@
   <tr><td>Minus a $1 manufacturer coupon</td><td><strong>$1.50</strong></td></tr></table></div>
   <p>That is a third of the regular price. But if the store brand is $1.40 every day, the store brand still wins. <strong>A coupon is only a deal if it beats the cheapest one on the shelf.</strong></p>
   <h3>Check the price per ounce</h3>
-  <p>Look for the small &ldquo;unit price&rdquo; on the shelf tag. Say an 18-ounce jar is $3.60. That is 20 cents an ounce. The 28-ounce jar is $7.00, or 25 cents an ounce. The big one costs more for the same thing. No tag? Divide the price by the ounces on your phone.</p>
+  <p>Look for the small &ldquo;unit price&rdquo; on the shelf tag. Say an 18-ounce jar is $3.60. That is 20 cents an ounce. The 28-ounce jar is $7.00, or 25 cents an ounce. The big one costs more for the same thing. No tag? <a href="#price-list">Type in both and we do the math.</a></p>
   <h3>Receipt apps</h3>
   <p>Some apps give you a little money back for a photo of your receipt. In trade, they learn what you buy. That may be fine with you. Just do not buy something to get the points.</p>
   <h3>When to stock up</h3>
@@ -564,13 +679,34 @@
   <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
-<section class="hs" id="price-list">
-  <div class="hs-top"><div><p class="hs-brand">HUSTLIN&rsquo; &middot; hustlin.org</p><h2>My price list</h2></div></div>
-  <p>Write down the things you buy most and what you usually pay. When you see a sale, you will know if it is a real one.</p>
-  <div class="hs-log"><table><thead><tr><th style="width:32%">What I buy</th><th style="width:22%">Size</th><th style="width:20%">I usually pay</th><th style="width:26%">Best price, and where</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table></div>
-  <p class="hs-foot">Free from Hustlin' &middot; hustlin.org &middot; Copy and share this page as is.</p>
+<section class="nh-card" data-pick id="price-list">
+  <h2>Which one is the better deal?</h2>
+  <p>Type what the shelf tag says for two things. It works for a big one and a small one, two brands, or a &ldquo;buy one, get one.&rdquo; Nothing you type is saved or sent.</p>
+  <div class="dc" id="dc">
+    <fieldset class="dc-item" data-dc="a"><legend>Item A</legend>
+      <label>Total price<input class="nh-in" data-f="price" type="text" inputmode="decimal" autocomplete="off" placeholder="$"></label>
+      <label>Coupon (if any)<input class="nh-in" data-f="off" type="text" inputmode="decimal" autocomplete="off" placeholder="$"></label>
+      <label>How many you get<input class="nh-in" data-f="qty" type="text" inputmode="numeric" autocomplete="off" value="1"></label>
+      <label>Size of each one<input class="nh-in" data-f="size" type="text" inputmode="decimal" autocomplete="off" placeholder="18"></label>
+      <label class="dc-wide">Size is in<select class="nh-in" data-f="unit"><option value="oz">ounces (oz)</option><option value="lb">pounds (lb)</option><option value="g">grams (g)</option><option value="floz">fluid ounces (fl oz)</option><option value="qt">quarts (qt)</option><option value="gal">gallons (gal)</option><option value="ml">milliliters (mL)</option><option value="l">liters (L)</option><option value="ct">count (rolls, diapers, eggs)</option></select></label>
+    </fieldset>
+    <fieldset class="dc-item" data-dc="b"><legend>Item B</legend>
+      <label>Total price<input class="nh-in" data-f="price" type="text" inputmode="decimal" autocomplete="off" placeholder="$"></label>
+      <label>Coupon (if any)<input class="nh-in" data-f="off" type="text" inputmode="decimal" autocomplete="off" placeholder="$"></label>
+      <label>How many you get<input class="nh-in" data-f="qty" type="text" inputmode="numeric" autocomplete="off" value="1"></label>
+      <label>Size of each one<input class="nh-in" data-f="size" type="text" inputmode="decimal" autocomplete="off" placeholder="18"></label>
+      <label class="dc-wide">Size is in<select class="nh-in" data-f="unit"><option value="oz">ounces (oz)</option><option value="lb">pounds (lb)</option><option value="g">grams (g)</option><option value="floz">fluid ounces (fl oz)</option><option value="qt">quarts (qt)</option><option value="gal">gallons (gal)</option><option value="ml">milliliters (mL)</option><option value="l">liters (L)</option><option value="ct">count (rolls, diapers, eggs)</option></select></label>
+    </fieldset>
+  </div>
+  <div class="dc-out" id="dc-out" role="status" aria-live="polite"><p>Fill in the price and size for both, and the answer shows up here.</p></div>
+  <noscript><p>This needs JavaScript. By hand: divide the price by the ounces. The lower number wins.</p></noscript>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" id="dc-clear">Start over</button></p>
+  <h3>Buy one, get one free?</h3>
+  <p>Put in what you pay in total, and 2 for how many you get. For &ldquo;2 for $5,&rdquo; put in 5 and 2.</p>
+  <h3>Want to know if a sale is real?</h3>
+  <p>Keep a short list of what you usually pay for the things you buy most. <a href="handouts.html#price-list">Print our blank price list</a> and stick it on the fridge.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
-<div class="nh-row hs-act"><button class="nh-btn" type="button" data-print="price-list">Print this list</button><a class="nh-btn nh-alt" href="#pick">Back to the list</a></div>
 
 <section class="nh-card" data-pick id="scams">
   <h2>Is this deal fake?</h2>
@@ -635,7 +771,7 @@
       b.dataset.shareSub  = "Free, no account. Send it to one person.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261227-2027" defer></script>
+  <script src="stage-outro.js?v=20261227-2127" defer></script>
   <!-- SHARE:END -->
 <div id="hfyShareMount"></div>
 
@@ -678,6 +814,7 @@
         <a href="deadline-finder.html">Deadline Finder</a>
         <a href="money-calendar.html">Money Calendar</a>
         <a href="what-changed.html">What Changed This Month</a>
+        <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
         <a href="addiction-help.html">Addiction Help</a>
         <a href="handouts.html">Printable Handouts</a>
@@ -782,8 +919,8 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261227-2027"></script>
-<script src="app.js?v=20261227-2027"></script>
+<script src="help.js?v=20261227-2127"></script>
+<script src="app.js?v=20261227-2127"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

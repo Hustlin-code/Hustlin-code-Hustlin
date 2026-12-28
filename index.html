@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261227-2027">
+<link rel="stylesheet" href="styles.css?v=20261227-2127">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -80,7 +80,7 @@
 .hp-hero-grid{display:flex;flex-wrap:wrap;gap:48px 56px;align-items:flex-start}
 .hp-hero-copy{flex:1 1 440px;min-width:0}
 .hp-hero .hp-eyebrow{color:#F0C030;margin-bottom:20px}
-.hp-h1{margin:0;font-size:clamp(2.4rem,5vw,3.5rem);line-height:1.05;font-weight:800;letter-spacing:-.02em;color:#fff}
+.hp-h1{margin:0;font-size:clamp(2.1rem,4vw,3rem);line-height:1.08;font-weight:800;letter-spacing:-.02em;color:#fff}
 .hp-h1 em{font-style:normal;color:#F0C030}
 .hp-sub{margin:24px 0 0;font-size:1.15rem;line-height:1.6;color:rgba(255,255,255,.8);max-width:520px}
 .hp-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
@@ -116,28 +116,37 @@
 .hp-intro-video .mv-frame{margin:0;background:transparent}
 .hp-intro-video:empty{aspect-ratio:16/9}
 .hp-show-video{background:#060606}
-/* The weekly show sits in the hero: left column under the 911/988 line on wide
-   screens, after the help list when the two columns stack. */
+/* The weekly show is the biggest thing in the hero after the headline (Adam, 2026-12-27). */
 .hp-show{flex:1 1 100%;min-width:0}
 .hp-show[hidden]{display:none}
 .hp-hero .hp-show .hp-eyebrow{margin-bottom:8px}
-.hp-show-h{margin:0 0 14px;font-size:1.2rem;line-height:1.35;font-weight:700;color:#fff}
+.hp-show-h{margin:0 0 14px;font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.3;font-weight:700;color:#fff}
 .hp-show-note{margin:8px 0 0;color:#C9C3B4;font-size:.82rem;line-height:1.5}
-.hp-show-past{display:grid;gap:8px;margin:12px 0 0}
-.hp-show-past[hidden],.hp-show-past button[hidden]{display:none}
-.hp-show-past button{min-height:44px;padding:10px 14px;border-radius:10px;border:1px solid rgba(240,192,48,.45);background:transparent;color:#fff;font:inherit;font-size:.92rem;line-height:1.35;text-align:left;cursor:pointer}
-.hp-show-past button:hover,.hp-show-past button:focus-visible{border-color:#F0C030;color:#F0C030}
 .hp-show .hp-show-follow{margin:14px 0 0;gap:8px}
 .hp-show-follow .hfy-ft-yt{background:#CC0000;border-color:#CC0000;color:#fff}
 .hp-show .hp-show-follow a{flex:1 1 auto;justify-content:center;gap:6px;padding:10px 9px;font-size:.88rem}
-@media(max-width:600px){.hp-show .hp-show-follow .hfy-ft-yt{flex-basis:100%}}
+.hp-show .hp-show-follow .hfy-ft-yt{flex-basis:100%}
 .hp-show-links{display:flex;flex-wrap:wrap;gap:0 24px;margin:6px 0 0}
 .hp-show-links a{display:inline-flex;align-items:center;min-height:44px;color:#F0C030;font-weight:700;font-size:.95rem}
 @media(min-width:1004px){
-  .hp-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:32px 56px}
+  .hp-hero{padding-top:calc(108px + 44px)}
+  .hp-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:36px 52px}
   .hp-hero-copy{grid-column:1;grid-row:1}
-  .hp-pick{grid-column:2;grid-row:1/3}
-  .hp-show{grid-column:1;grid-row:2}
+  .hp-show{grid-column:2;grid-row:1}
+  .hp-pick{grid-column:1/-1;grid-row:2}
+  .hp-show:not([hidden]) + .hp-pick .hp-pick-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .hp-show[hidden] + .hp-pick{grid-column:2;grid-row:1}
+}
+@media(max-width:1003px){.hp-hero-grid{gap:32px}}
+/* Phones: headline, Get Help, 911/988, then the show, all on the first screen. The lessons button
+   and the paragraph come back when there is no episode; Lessons is in the bottom bar either way. */
+@media(max-width:600px){
+  .hp-hero-grid{gap:22px}
+  .hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-sub,.hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-btn-ghost{display:none}
+  .hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-eyebrow{margin-bottom:12px}
+  .hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-h1{font-size:1.85rem}
+  .hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-btns{margin-top:18px}
+  .hp-hero-copy:has(+ .hp-show:not([hidden])) .hp-safe{margin-top:14px;font-size:.88rem;line-height:1.5}
 }
 @media(max-width:600px){.hp-intro-copy,.hp-intro-video{flex:1 1 100%}}
 
@@ -216,7 +225,7 @@
 .hp-follow-row{display:flex;flex-wrap:wrap;gap:10px}
 .hp-follow-row a{display:inline-flex;align-items:center;gap:9px;min-height:48px;box-sizing:border-box;padding:10px 18px;border-radius:100px;font-size:.95rem;font-weight:700;text-decoration:none}
 .hp-follow-row svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
-.hp-posts{margin:20px 0}
+.hp-posts{margin:20px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 32px}
 .hp-post{display:block;padding:16px 0;border-bottom:1px solid #E6DCC2;color:#251F13;text-decoration:none}
 .hp-post:hover b,.hp-post:focus-visible b{text-decoration:underline}
 .hp-post small{display:block;font-family:'Space Mono',monospace;font-size:.75rem;color:#7A4E00}
@@ -332,21 +341,41 @@
          Nothing was deleted — every link that was under Courses is still here,
          and index.html#courses is still reachable from the footer
          and the homepage. -->
-    <!-- GET HELP - first in the bar and first in the phone drawer. Added
-         2026-12-24. The person who needs this page most is the one with the
-         least patience for a menu, so it is never inside a panel. -->
-    <li class="nav-item nav-item-flat nav-item-help"><a class="nav-top" href="need-help-today.html">Get Help</a></li>
+    <!-- GET HELP - first in the bar. Added 2026-12-24. The words are always a
+         plain link to the page: the person who needs it most has the least
+         patience for a menu. The panel (Adam, 2026-12-27) is a shortcut to each
+         problem, and it is where My Plan lives on desktop. The # links are the
+         ids of the cards on the page: rename one there, rename it here. -->
+    <li class="nav-item nav-item-help">
+      <a class="nav-top" href="need-help-today.html">Get Help</a>
+      <div class="nav-panel nav-panel-wide">
+        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+        <p class="nav-panel-h">What is happening?</p>
+        <div class="nav-cols">
+          <a href="need-help-today.html#rent">Behind on rent</a>
+          <a href="need-help-today.html#power">Shutoff notice</a>
+          <a href="need-help-today.html#food">Need food</a>
+          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+          <a href="need-help-today.html#job">Lost my job</a>
+          <a href="need-help-today.html#doctor">Need a doctor</a>
+          <a href="need-help-today.html#legal">Need a lawyer</a>
+          <a href="need-help-today.html#frozen">Bank account frozen</a>
+          <a href="need-help-today.html#collector">Debt collector or court papers</a>
+          <a href="need-help-today.html#payday">About to take a payday loan</a>
+          <a href="need-help-today.html#ride">No way to get there</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Tools</p>
+        <div class="nav-cols">
+          <a href="letters-and-scripts.html">Letters and scripts</a>
+          <a href="deadline-finder.html">Deadline Finder</a>
+          <a href="money-calendar.html">Money Calendar</a>
+          <a href="handouts.html">Pages to print</a>
+        </div>
+        <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
+      </div>
+    </li>
 
-    <!-- The icon is decoration; the word is what screen readers and the phone
-         drawer use. On desktop the word is visually hidden to save width and
-         CSS order moves the icon to the end; on a phone it sits near the top. -->
-    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
-
-    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). High in the
-         phone drawer; on desktop CSS order puts it after Blog. -->
-    <li class="nav-item nav-item-flat nav-item-deals"><a class="nav-top" href="free-stuff-and-deals.html">Deals</a></li>
-
-    <li class="nav-item">
+    <li class="nav-item nav-item-learn">
       <a class="nav-top" href="financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
@@ -364,6 +393,7 @@
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
             <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
           </div>
         </div>
@@ -386,6 +416,7 @@
         <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
         <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
         <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+        <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
       </div>
     </li>
 
@@ -394,7 +425,7 @@
          stubs to the homepage). The glossary's "Markets & Trading"
          group is unaffected — it lives under Learn the Lingo. -->
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-calc">
       <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
@@ -425,7 +456,7 @@
       </div>
     </li>
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-end">
       <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
       <!-- THE TERM LIST IS GENERATED, NOT TYPED.
            The rows below are filled by tools/nav-template.mjs from TERMS in
@@ -456,7 +487,51 @@
       </div>
     </li>
 
-    <li class="nav-item nav-item-flat"><a class="nav-top" href="blog.html">Blog</a></li>
+    <!-- BLOG - the category rows come from tools/blog-content.mjs through
+         tools/nav-template.mjs. A category shows up here with its first post. -->
+    <li class="nav-item nav-item-blog nav-item-end">
+      <a class="nav-top" href="blog.html">Blog</a>
+      <div class="nav-panel nav-panel-mid">
+        <p class="nav-panel-h">Short reads, by topic</p>
+        <div class="nav-cols">
+          <a href="blog.html#latest">Latest</a>
+          <a href="blog.html#cat-housing">Housing</a>
+          <a href="blog.html#cat-work">Work</a>
+          <a href="blog.html#cat-benefits">Benefits</a>
+          <a href="blog.html#cat-banking">Banking</a>
+          <a href="blog.html#cat-credit">Credit</a>
+          <a href="blog.html#cat-debt">Debt</a>
+          <a href="blog.html#cat-saving">Saving</a>
+          <a href="blog.html#cat-taxes">Taxes</a>
+          <a href="blog.html#cat-reentry">Reentry</a>
+          <a href="blog.html#cat-disability">Disability Finance</a>
+          <a href="blog.html#cat-markets">Markets</a>
+        </div>
+        <a class="nav-panel-all" href="blog.html">All posts &rarr;</a>
+      </div>
+    </li>
+
+    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). The # links
+         are the ids of the cards on the page. -->
+    <li class="nav-item nav-item-deals nav-item-end">
+      <a class="nav-top" href="free-stuff-and-deals.html">Deals</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Spend less this week</p>
+        <a href="free-stuff-and-deals.html#ads">My store&rsquo;s weekly ad</a>
+        <a href="free-stuff-and-deals.html#near">Stores near me</a>
+        <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
+        <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#free">Free stuff</a>
+        <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
+        <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
+        <a class="nav-panel-all" href="free-stuff-and-deals.html">All free stuff and deals &rarr;</a>
+      </div>
+    </li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width. Phones
+         have Search in the bottom bar, so their menu leaves it out. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
   </ul>
 
   <!-- The brand button, not a flat pill. The generic yellow rectangle was the
@@ -502,10 +577,11 @@
    reach the sixteen calculators or the six guides. That was the original
    problem left unsolved on most of the traffic.
 
-   The drawer shows every panel expanded rather than as tap-to-open accordions.
-   One more tap between someone and a calculator is the tap where they leave,
-   and the whole point of this nav is that the breadth is visible. It scrolls;
-   that is fine and it is honest.
+   Until 2026-12-27 the drawer showed every panel spread open: about five
+   phone screens, with Blog at the bottom. Adam asked for it to be fixed. Now each
+   section is a button that opens its own links, one at a time, so the whole
+   menu fits one screen. Every link is still in the HTML. If this script stops
+   early, the sections stay open, as they were before.
 
    No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
    nothing — get it wrong and a keyboard user is stuck in a menu with no way
@@ -516,7 +592,41 @@
   var btn = nav && nav.querySelector('.nav-burger');
   if (!nav || !btn) return;
 
+  var items = [].slice.call(nav.querySelectorAll('.nav-item')).filter(function(li){ return li.querySelector('.nav-panel'); });
+  function openSection(li){
+    items.forEach(function(o){
+      var on = o === li;
+      o.classList.toggle('is-sec', on);
+      o.querySelector('.nav-tog').setAttribute('aria-expanded', String(on));
+    });
+  }
+  items.forEach(function(li, n){
+    var top = li.querySelector('.nav-top'), panel = li.querySelector('.nav-panel'), b = document.createElement('button');
+    b.type = 'button'; b.className = 'nav-tog'; b.textContent = top.textContent;
+    panel.id = 'nav-panel-' + n;
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', panel.id);
+    b.addEventListener('click', function(){
+      var on = li.classList.contains('is-sec') === false;
+      openSection(on ? li : null);
+      if (on) li.parentNode.scrollTop = li.offsetTop;
+    });
+    li.insertBefore(b, panel);
+    // Desktop: a panel put away with Escape, or by picking a link on this
+    // same page, stays away until the pointer or the focus has left it.
+    function back(){ li.classList.remove('is-shut'); }
+    li.addEventListener('mouseleave', function(){ if (li.contains(document.activeElement) === false) back(); });
+    li.addEventListener('focusout', function(e){
+      if (li.contains(e.relatedTarget) === false && li.matches(':hover') === false) back();
+    });
+    panel.addEventListener('click', function(e){
+      var a = e.target.closest('a');
+      if (a && li.matches(':hover')){ li.classList.add('is-shut'); a.blur(); }
+    });
+  });
+  nav.classList.add('nav-acc');
+
   function setOpen(open){
+    if (open === false) openSection(null);
     nav.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
@@ -531,6 +641,13 @@
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && nav.classList.contains('is-open')){
       setOpen(false); btn.focus();
+    } else if (e.key === 'Escape'){
+      items.forEach(function(li){
+        if (li.matches(':hover') || li.contains(document.activeElement)){
+          if (li.querySelector('.nav-panel').contains(document.activeElement)) li.querySelector('.nav-top').focus();
+          li.classList.add('is-shut');
+        }
+      });
     }
   });
 
@@ -619,7 +736,7 @@
 <!-- NAV:END -->
 
 <!-- ═══ HOMEPAGE — rewritten 2026-12-26 at Adam's request: more empathetic,
-     and centered on people who have the least. The first screen asks what is
+     and centered on people who have the least. Headline and section order: Adam, 2026-12-27. The first screen asks what is
      going on, not what they want to study. Voice: speak to the reader as an
      equal. Never "the less fortunate", never pity, never a promise. The joke
      or the blame is on the fee, not the person. Counts on this page (5 stages,
@@ -631,13 +748,44 @@
   <div class="hp-wrap hp-hero-grid">
     <div class="hp-hero-copy">
       <p class="hp-eyebrow">Free &middot; No account needed</p>
-      <h1 class="hp-h1">Let's get you <em>through this month.</em></h1>
-      <p class="hp-sub">Maybe the rent is late. Maybe the lights are about to go off, or you're starting over with nothing. Tell us what's going on, and we'll show you who to call and what to say.</p>
+      <h1 class="hp-h1">Let's start where you are <em>and take you to where you never thought you could be.</em></h1>
+      <p class="hp-sub">Bills due, starting over, or ready to build something of your own: it's all here, and it's free. Get help with today, learn how money works in plain words, and move up one step at a time.</p>
       <div class="hp-btns">
         <a class="btn-a" href="need-help-today.html">Get help today &rarr;</a>
         <a class="hp-btn hp-btn-ghost" href="#courses">I'm okay. Show me the lessons</a>
       </div>
       <p class="hp-safe">In danger right now? Call <a href="tel:911">911</a>. Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour.</p>
+    </div>
+    <!-- HUSTLIN' WEEKLY: the newest episode only. Big, at the top (Adam, 2026-12-27): beside the
+         headline on wide screens, right after the Get Help button and 911/988 line on phones, and
+         before the help list. Hidden until an episode is out; the help list then moves up beside the
+         headline. Nothing here is edited each week: module-video.js fills it from its SHOWS list,
+         and older episodes are on show.html. Plays from assets/show/, never YouTube. -->
+    <div class="hp-show" id="hp-show" hidden>
+      <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
+      <h2 class="hp-show-h" id="hp-show-title"></h2>
+      <div class="hp-intro-video hp-show-video" id="hp-show-video"></div>
+      <!-- Follow links stay right under the player (Adam, 2026-12-27). YouTube is for the lessons; the show plays here. -->
+      <div class="hp-follow-row hp-show-follow" data-no-listen>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          Subscribe to our YouTube channel
+        </a>
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <a class="hfy-ft-fb" href="https://www.facebook.com/profile.php?id=61591642476224" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          Facebook
+        </a>
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X
+        </a>
+      </div>
+      <p class="hp-show-note" id="hp-show-note" data-no-listen></p>
+      <p class="hp-show-links"><a href="show.html">Past episodes</a><a href="what-changed.html">See this month's changes</a></p>
     </div>
     <div class="hp-pick">
       <!-- Shown only to returning readers: filled from the last module opened
@@ -666,38 +814,6 @@
         <a class="hp-tile" href="deadline-finder.html"><b>I got a scary letter</b><span>Find the day to act by</span></a>
       </div>
       <a class="hp-tile hp-now" href="my-plan.html"><b>More than one of these? &rarr;</b><span>Pick them all and get one page of steps, in order.</span></a>
-    </div>
-    <!-- HUSTLIN' WEEKLY: the newest episode of the Sunday show. In the hero since
-         2026-12-27 (Adam): under the 911/988 line on wide screens, after the help
-         list on phones, so help stays first. Hidden until an episode is public.
-         Nothing here is edited each week: it plays from assets/show/,
-         and module-video.js fills it from its SHOWS list. Never YouTube (2026-12-27). -->
-    <div class="hp-show" id="hp-show" hidden>
-      <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
-      <h2 class="hp-show-h" id="hp-show-title"></h2>
-      <div class="hp-intro-video hp-show-video" id="hp-show-video"></div>
-      <!-- Follow links stay right under the player (Adam, 2026-12-27). YouTube is for the lessons; the show plays here. -->
-      <div class="hp-follow-row hp-show-follow" data-no-listen>
-        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          Subscribe on YouTube
-        </a>
-        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          Instagram
-        </a>
-        <a class="hfy-ft-fb" href="https://www.facebook.com/profile.php?id=61591642476224" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
-          Facebook
-        </a>
-        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          X
-        </a>
-      </div>
-      <p class="hp-show-note" id="hp-show-note" data-no-listen></p>
-      <div class="hp-show-past" id="hp-show-past" data-no-listen hidden></div>
-      <p class="hp-show-links"><a href="what-changed.html">See this month's changes</a></p>
     </div>
   </div>
 </section>
@@ -735,20 +851,6 @@
       <p class="hp-lede">What's on the site, who it's for, and how it stays free. Captions are built in, so you can watch with the sound off.</p>
     </div>
     <div class="hp-intro-video" id="hp-intro-video"></div>
-  </div>
-</section>
-
-<!-- ─ WHAT BEING BROKE COSTS ─ Each number is worked out on the page it links
-     to: overdraft-fee (the $18/$72 example) and Stage 1, The Traps ($345-400). -->
-<section class="hp-sec hp-cream" id="not-your-fault">
-  <div class="hp-wrap">
-    <h2 class="hp-h2" style="max-width:760px">Being broke is expensive. It isn't a character flaw.</h2>
-    <p class="hp-lede">The less money you have, the more things cost you. You can work hard, do your best and still get hit by a system that charges the most to the people with the least.</p>
-    <div class="hp-costs">
-      <a class="hp-cost" href="learn-the-lingo/overdraft-fee.html"><b>$18 can cost <em>$72</em></b><span>That's two small purchases and two $27 overdraft fees. You can tell your bank to turn those fees off for your debit card.</span><u>How to turn them off</u></a>
-      <a class="hp-cost" href="need-help-today.html#payday"><b>$300 can cost <em>$345 or more</em></b><span>That's a payday loan, due in two weeks. Before you sign, there are other people to call.</span><u>Who to call first</u></a>
-      <a class="hp-cost" href="blog/second-chance-bank-accounts.html"><b>One old mistake, <em>no bank account</em></b><span>An overdraft from years ago can get you turned down today. Some banks and credit unions will still say yes.</span><u>Where to open one</u></a>
-    </div>
   </div>
 </section>
 
@@ -842,24 +944,9 @@
   </div>
 </section>
 
-<!-- ─ GLOSSARY + BLOG ─ -->
+<!-- ─ BLOG ─ -->
 <section class="hp-sec hp-dark">
-  <div class="hp-wrap hp-two">
-    <div id="lingo">
-      <p class="hp-eyebrow">Learn the lingo</p>
-      <h2 class="hp-h2 hp-h2-sm">61 money words, in plain English</h2>
-      <div class="hp-chips">
-        <a class="hp-chip" href="learn-the-lingo.html#g-credit-debt">Credit &amp; Debt &middot; 13</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-saving-interest">Saving &amp; Interest &middot; 8</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-taxes">Taxes &amp; Inheritance &middot; 7</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-retirement">Retirement &middot; 3</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-investing">Investing &middot; 6</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-markets">Markets &amp; Trading &middot; 13</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-economy">The Economy &middot; 5</a>
-        <a class="hp-chip" href="learn-the-lingo.html#g-rights">Benefits &amp; Rights &middot; 6</a>
-      </div>
-      <a class="hp-more" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
-    </div>
+  <div class="hp-wrap">
     <div id="blog">
       <p class="hp-eyebrow">From the blog</p>
       <h2 class="hp-h2 hp-h2-sm">Real questions, answered</h2>
@@ -919,6 +1006,27 @@
   </div>
 </section>
 
+<!-- ─ GLOSSARY ─ right above About (Adam, 2026-12-27) -->
+<section class="hp-sec hp-dark">
+  <div class="hp-wrap">
+    <div id="lingo">
+      <p class="hp-eyebrow">Learn the lingo</p>
+      <h2 class="hp-h2 hp-h2-sm">61 money words, in plain English</h2>
+      <div class="hp-chips">
+        <a class="hp-chip" href="learn-the-lingo.html#g-credit-debt">Credit &amp; Debt &middot; 13</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-saving-interest">Saving &amp; Interest &middot; 8</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-taxes">Taxes &amp; Inheritance &middot; 7</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-retirement">Retirement &middot; 3</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-investing">Investing &middot; 6</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-markets">Markets &amp; Trading &middot; 13</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-economy">The Economy &middot; 5</a>
+        <a class="hp-chip" href="learn-the-lingo.html#g-rights">Benefits &amp; Rights &middot; 6</a>
+      </div>
+      <a class="hp-more" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+    </div>
+  </div>
+</section>
+
 <!-- ─ ABOUT / WHY FREE / OAUTH BRANDING ─
      Single place that names the app and states its purpose in plain visible
      text, plus the exact Google scopes. Google's OAuth branding review reads
@@ -933,6 +1041,22 @@
     <div class="hp-btns">
       <a class="hp-btn hp-btn-ghost" href="about.html#support">How this is funded</a>
       <a class="hp-btn hp-btn-ghost" href="about.html#author">Who's behind this</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─ KEEP MORE OF WHAT YOU MAKE ─ Last on the page, and reworded, at Adam's
+     request (2026-12-27): talk about the fee and the way around it, never about
+     being broke. Each number is worked out on the page it links
+     to: overdraft-fee (the $18/$72 example) and Stage 1, The Traps ($345-400). -->
+<section class="hp-sec hp-cream" id="keep-more">
+  <div class="hp-wrap">
+    <h2 class="hp-h2" style="max-width:760px">Keep more of what you make</h2>
+    <p class="hp-lede">Some of the biggest costs are the ones nobody explains up front. Here are three, and a way around each one.</p>
+    <div class="hp-costs">
+      <a class="hp-cost" href="learn-the-lingo/overdraft-fee.html"><b>$18 can cost <em>$72</em></b><span>That's two small purchases and two $27 overdraft fees. You can tell your bank to turn those fees off for your debit card.</span><u>How to turn them off</u></a>
+      <a class="hp-cost" href="need-help-today.html#payday"><b>$300 can cost <em>$345 or more</em></b><span>That's a payday loan, due in two weeks. Before you sign, there are other people to call.</span><u>Who to call first</u></a>
+      <a class="hp-cost" href="blog/second-chance-bank-accounts.html"><b>One old mistake, <em>no bank account</em></b><span>An overdraft from years ago can get you turned down today. Some banks and credit unions will still say yes.</span><u>Where to open one</u></a>
     </div>
   </div>
 </section>
@@ -973,6 +1097,7 @@
         <a href="deadline-finder.html">Deadline Finder</a>
         <a href="money-calendar.html">Money Calendar</a>
         <a href="what-changed.html">What Changed This Month</a>
+        <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
         <a href="addiction-help.html">Addiction Help</a>
         <a href="handouts.html">Printable Handouts</a>
@@ -1080,8 +1205,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261227-2027" defer></script>
-<script src="app.js?v=20261227-2027"></script>
+<script src="module-video.js?v=20261227-2127" defer></script>
+<script src="app.js?v=20261227-2127"></script>
 
 </body>
 </html>
