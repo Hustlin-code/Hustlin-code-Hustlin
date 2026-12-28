@@ -84,7 +84,7 @@
     '.mv-frame{position:relative;width:100%;aspect-ratio:16/9;background:#060606;border-radius:12px;overflow:hidden}' +
     '.mv-frame iframe,.mv-frame video{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
     '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-family:inherit;font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer}' +
-    '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
+    '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note,.hv .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
     '.sw-play{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:clamp(64px,13%,88px);aspect-ratio:1;padding:0;border:3px solid #060606;border-radius:50%;background:#F5C520;color:#060606;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.6)}.sw-play svg{display:block;width:46%;margin:0 auto;transform:translateX(9%);fill:currentColor}.sw-play:hover{background:#FFE668}.sw-play:focus-visible{outline:3px solid #fff;outline-offset:3px}' +
     '.sw-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.sw-lbl{font-size:.92rem;font-weight:700;margin-right:2px}' +
     '.sw-share button,.sw-share a{min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:1 1 auto;padding:8px 14px;border:1px solid #F0C030;border-radius:100px;background:#F0C030;color:#0A0A0A;font-family:inherit;font-size:.92rem;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer}' +
@@ -129,6 +129,20 @@
 
   /* ---------------------------------------------------------------- Get Help pages */
   var HELP_PAGES = { 'need-help-today': '', 'addiction-help': 'addiction', 'unwanted-house-guest': 'guest' };
+  function videoButton(v, label) {   /* nothing loads from YouTube until it is tapped */
+    var box = document.createElement('div'), b = document.createElement('button'), n = document.createElement('p');
+    box.className = 'hv nh-noprint';
+    box.setAttribute('data-no-listen', '');
+    b.type = 'button'; b.className = 'hv-btn'; b.textContent = label;
+    b.setAttribute('aria-label', 'Watch the video: ' + v.t);
+    n.className = 'hv-note'; n.textContent = 'Video uses data. Everything in it is also written on this page.';
+    box.appendChild(b); box.appendChild(n);
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.hv .mv-frame').forEach(function (f) { f.parentNode.querySelector('.hv-btn').hidden = false; f.remove(); });
+      b.hidden = true; addPlayer(box, v);
+    });
+    return box;
+  }
   function helpVideos() {
     var name = location.pathname.split('/').pop().replace(/\.html$/, ''), one = HELP_PAGES[name];
     if (one === undefined) return false;
@@ -139,19 +153,20 @@
       else { var card = document.getElementById(id); after = card && card.querySelector('.nh-calls'); }
       if (!after) return;
       css();
-      var box = document.createElement('div'), b = document.createElement('button'), n = document.createElement('p');
-      box.className = 'hv nh-noprint';
-      box.setAttribute('data-no-listen', '');
-      b.type = 'button'; b.className = 'hv-btn'; b.textContent = '\u25B6 Watch a short video about this';
-      b.setAttribute('aria-label', 'Watch a short video: ' + VIDEOS[k].t);
-      n.className = 'hv-note'; n.textContent = 'Video uses data. Everything in it is also written on this page.';
-      box.appendChild(b); box.appendChild(n);
-      b.addEventListener('click', function () {
-        document.querySelectorAll('.hv .mv-frame').forEach(function (f) { f.parentNode.querySelector('.hv-btn').hidden = false; f.remove(); });
-        b.hidden = true; addPlayer(box, VIDEOS[k]);
-      });
-      after.insertAdjacentElement('afterend', box);
+      after.insertAdjacentElement('afterend', videoButton(VIDEOS[k], '\u25B6 Watch a short video about this'));
     });
+    return true;
+  }
+
+  /* ---------------------------------------------------------------- guides */
+  /* One video per guide (Adam, 2026-12-27), as a button above "If you only do a few things". Same ids as GUIDES in track.py. */
+  var GUIDE_PAGES = { 'starting-over-after-prison': 'prison', 'recovering-from-divorce': 'divorce', 'after-financial-collapse': 'collapse', 'starting-late': 'late', 'disability-wealth-guide': 'disability', 'death-of-a-spouse': 'spouse', 'retirement-withdrawal': 'retirement' };
+  function guideVideo() {
+    var id = GUIDE_PAGES[location.pathname.split('/').pop().replace(/\.html$/, '')], v = VIDEOS['guide-1-' + id], before = document.querySelector('.sf-first');
+    if (!id) return false;
+    if (!v || !before) return true;
+    css();
+    before.parentNode.insertBefore(videoButton(v, '\u25B6 Watch the video for this guide'), before);
     return true;
   }
 
@@ -259,7 +274,7 @@
   }
   function start() {
     showVideo(); showList();
-    if (introVideo() || helpVideos()) return;
+    if (introVideo() || helpVideos() || guideVideo()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);
     sync();
