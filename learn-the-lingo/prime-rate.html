@@ -105,8 +105,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261228-1427">
-<link rel="stylesheet" href="lingo.css?v=20261228-1427">
+<link rel="stylesheet" href="../styles.css?v=20261228-1627">
+<link rel="stylesheet" href="lingo.css?v=20261228-1627">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 </head>
@@ -225,7 +225,7 @@
     </li>
 
     <li class="nav-item nav-item-learn">
-      <a class="nav-top" href="../financial-literacy.html">Hustlin'</a>
+      <a class="nav-top" data-phone="Lessons" href="../financial-literacy.html">Hustlin'</a>
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
@@ -249,7 +249,7 @@
       </div>
     </li>
 
-    <li class="nav-item">
+    <li class="nav-item nav-item-guides">
       <!-- Points at the guides section of financial-literacy.html, NOT at
            learn.html. It used to point at learn.html: the noindex, gated
            course shell, which serves no guide content at all. That put a
@@ -305,7 +305,7 @@
       </div>
     </li>
 
-    <li class="nav-item nav-item-end">
+    <li class="nav-item nav-item-lingo nav-item-end">
       <a class="nav-top" href="../learn-the-lingo.html">Lingo</a>
       <!-- THE TERM LIST IS GENERATED, NOT TYPED.
            The rows below are filled by tools/nav-template.mjs from TERMS in
@@ -381,6 +381,11 @@
          drawer use. On desktop the word is visually hidden to save width. Phones
          have Search in the bottom bar, so their menu leaves it out. -->
     <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="../search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <!-- PHONES ONLY, inside the bottom bar's menus (see BOTTOM BAR in the script
+         below). On desktop My Plan is in the Get Help panel. -->
+    <li class="nav-item nav-item-flat nav-sheet-only nav-only-learn"><a class="nav-top" href="../show.html">Hustlin&rsquo; Weekly, the Sunday show</a></li>
+    <li class="nav-item nav-item-flat nav-sheet-only nav-only-tools"><a class="nav-top" href="../my-plan.html">My Plan</a></li>
   </ul>
 
   <!-- The brand button, not a flat pill. The generic yellow rectangle was the
@@ -475,12 +480,79 @@
   nav.classList.add('nav-acc');
 
   function setOpen(open){
-    if (open === false) openSection(null);
+    if (open === false){ openSection(null); endSheet(); }
     nav.classList.toggle('is-open', open);
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     // Stop the page scrolling behind an open full-height drawer.
     document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  /* BOTTOM BAR (Adam, 2026-12-28). On phones the bar at the bottom of the screen
+     (.hfy-tabs in footer.template.html) IS the menu, and the three-line button is
+     hidden. A tab with data-sheet slides up part of this same menu; styles.css
+     decides which sections each one shows. If this script stops early the button
+     stays and the tabs are plain links. While a menu is open the page has one
+     extra history step, so the phone's Back button closes it. Links picked from
+     the menu REPLACE that step, so Back from the next page lands here as usual. */
+  var phone = window.matchMedia ? window.matchMedia('(max-width:720px)') : null;
+  var menu = nav.querySelector('.nav-menu'), sheet = '', opener = null, stepped = false;
+  function tabs(){ return [].slice.call(document.querySelectorAll('.hfy-tabs a[data-sheet]')); }
+  function markTabs(){
+    tabs().forEach(function(t){ t.setAttribute('aria-expanded', String(sheet !== '' && t.getAttribute('data-sheet') === sheet)); });
+  }
+  function endSheet(){
+    if (sheet === '') return;
+    sheet = ''; nav.removeAttribute('data-sheet'); markTabs();
+    if (menu.contains(document.activeElement) && opener) opener.focus({preventScroll:true});
+    if (stepped){ stepped = false; history.back(); }
+  }
+  function openSheet(t){
+    sheet = t.getAttribute('data-sheet'); opener = t;
+    nav.setAttribute('data-sheet', sheet);
+    items.forEach(function(li){
+      var top = li.querySelector('.nav-top');
+      li.querySelector('.nav-tog').textContent = top.getAttribute('data-phone') || top.textContent;
+    });
+    openSection(nav.querySelector({help:'.nav-item-help', tools:'.nav-item-calc', deals:'.nav-item-deals'}[sheet] || '.nav-none'));
+    setOpen(true);
+    btn.setAttribute('aria-expanded', 'false');
+    menu.scrollTop = 0; markTabs();
+    if (stepped === false){ history.pushState({hfySheet:1}, ''); stepped = true; }
+    menu.focus({preventScroll:true});
+  }
+  if (phone && window.history && history.pushState){
+    nav.classList.add('has-bar'); menu.tabIndex = -1;
+    var ready = function(){
+      if (tabs().length === 0){ nav.classList.remove('has-bar'); return; }
+      tabs().forEach(function(t){ t.setAttribute('role', 'button'); t.setAttribute('aria-controls', 'nav-menu'); });
+      markTabs();
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+    window.addEventListener('popstate', function(){
+      if (sheet !== ''){ stepped = false; setOpen(false); }
+    });
+    document.addEventListener('click', function(e){
+      if (phone.matches === false || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var t = e.target.closest('.hfy-tabs a[data-sheet]');
+      if (t){
+        e.preventDefault();
+        if (sheet === t.getAttribute('data-sheet')) setOpen(false); else openSheet(t);
+        return;
+      }
+      if (sheet === '') return;
+      var a = e.target.closest('a[href]');
+      if (a && a.target !== '_blank'){
+        e.preventDefault(); e.stopPropagation();
+        stepped = false; setOpen(false); location.replace(a.href);
+      } else if (menu.contains(e.target) === false) setOpen(false);
+    }, true);
+    document.addEventListener('keydown', function(e){
+      if (e.key === ' ' && phone.matches && e.target.matches && e.target.matches('.hfy-tabs a[data-sheet]')){ e.preventDefault(); e.target.click(); }
+    });
+    phone.addEventListener('change', function(){ if (sheet !== '') setOpen(false); });
+    // Coming back with the phone's Back button can restore the page as it was left.
+    window.addEventListener('pageshow', function(e){ if (e.persisted && sheet !== ''){ stepped = false; setOpen(false); } });
   }
 
   btn.addEventListener('click', function(){
@@ -489,7 +561,8 @@
 
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && nav.classList.contains('is-open')){
-      setOpen(false); btn.focus();
+      var was = sheet === '' ? btn : opener;
+      setOpen(false); was.focus();
     } else if (e.key === 'Escape'){
       items.forEach(function(li){
         if (li.matches(':hover') || li.contains(document.activeElement)){
@@ -858,10 +931,10 @@ Dec 2026   prime 7.25%   APR 20.25%   about $1,620 a year</div><p>The balance ne
   </div>
   
   <div class="hfy-tabs" role="navigation" aria-label="Quick links">
-    <a data-tab="help" href="../need-help-today.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Get Help</a>
-    <a data-tab="learn" href="../index.html#courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Lessons</a>
-    <a data-tab="calc" href="../calculate-your-hustle.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg>Calculators</a>
-    <a data-tab="plan" href="../my-plan.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H6a1 1 0 0 0-1 1v15h14V6a1 1 0 0 0-1-1h-3M9 3h6v4H9zM9 14l2 2 4-4"/></svg>My Plan</a>
+    <a data-tab="help" data-sheet="help" href="../need-help-today.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Get Help</a>
+    <a data-tab="learn" data-sheet="learn" href="../index.html#courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Learn</a>
+    <a data-tab="tools" data-sheet="tools" href="../calculate-your-hustle.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg>Tools</a>
+    <a data-tab="deals" data-sheet="deals" href="../free-stuff-and-deals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg>Deals</a>
     <a data-tab="search" href="../search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
   </div>
 <script>

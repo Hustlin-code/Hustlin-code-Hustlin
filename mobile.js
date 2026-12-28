@@ -1,6 +1,6 @@
 /* mobile.js - phone experience, on every page with the shared footer (2026-12-26).
    The footer loads it. The bottom bar itself is plain HTML in footer.template.html,
-   so it works without this file. This file:
+   and its slide-up menus are in nav.template.html, so both work without this file. This file:
      1. lights up the tab for the page you are on
      2. shows a number pad on number boxes
      3. lets people put Hustlin' on their home screen
@@ -13,10 +13,11 @@
   var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
   if (/^(need-help-today|letters-and-scripts|addiction-help|unwanted-house-guest|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy)$/.test(page)) on('help');
-  else if (/calculator$|^calculate-your-hustle$/.test(page)) on('calc');
-  else if (page === 'my-plan') on('plan');
+  else if (page === 'free-stuff-and-deals') on('deals');
+  else if (/calculator$|^calculate-your-hustle$/.test(page)) on('tools');
+  else if (page === 'my-plan') on('tools');
   else if (page === 'search') on('search');
-  else if (/^stage-\d|^learn$|^(financial-literacy|economics|fundamental-analysis|technical-analysis|trading-psychology)$/.test(page)) on('learn');
+  else if (/^stage-\d|^learn$|^(financial-literacy|economics|fundamental-analysis|technical-analysis|trading-psychology|blog|learn-the-lingo|show|library)$/.test(page) || /\/(blog|learn-the-lingo|economics|fundamental-analysis|technical-analysis|trading-psychology)\//.test(location.pathname)) on('learn');
 
   /* A number pad with a decimal point. Boxes that can go below zero keep the full keyboard, because the pad has no minus sign. */
   document.addEventListener('focusin', function (e) {

@@ -3659,6 +3659,43 @@ div.buy-sub{color:#A3A3A3 !important}
   .nav-item-help{order:7}
 }
 
+/* ── THE BOTTOM BAR IS THE PHONE MENU (Adam, 2026-12-28) ──
+   Get Help, Learn, Tools and Deals in .hfy-tabs each slide up part of .nav-menu.
+   The script in nav.template.html sets data-sheet on .nav; these rules pick the
+   sections. The three-line button goes away only when that script is running
+   (.has-bar), so there is always a way in. Tablets keep the button. */
+.nav-sheet-only{display:none}
+@media(max-width:720px){
+  .nav.has-bar .nav-burger{display:none}
+  .nav.has-bar .nav-right{margin-left:auto}
+  .nav[data-sheet]::before{content:"";position:fixed;left:0;right:0;top:0;bottom:calc(57px + env(safe-area-inset-bottom));background:rgba(0,0,0,.62)}
+  .nav.has-bar .nav-menu{top:auto;max-height:calc(100vh - 57px - 72px);max-height:calc(100dvh - 57px - 72px - env(safe-area-inset-bottom));
+    padding:10px 16px 16px;border-top:2px solid #F0C030;border-radius:18px 18px 0 0;overscroll-behavior:contain;
+    transform:translateY(28px);opacity:0;transition:transform .2s ease,opacity .2s ease,visibility .2s}
+  .nav.has-bar.is-open .nav-menu{transform:none;opacity:1}
+  .nav-menu:focus{outline:0}
+  .nav[data-sheet] .nav-item{display:none}
+  .nav[data-sheet="help"] .nav-item-help,.nav[data-sheet="deals"] .nav-item-deals,.nav[data-sheet="tools"] .nav-item-calc,
+  .nav[data-sheet="tools"] .nav-only-tools,.nav[data-sheet="learn"] .nav-only-learn,
+  .nav[data-sheet="learn"] :is(.nav-item-learn,.nav-item-guides,.nav-item-lingo,.nav-item-blog){display:block}
+  .nav[data-sheet="learn"] .nav-item-learn{order:1}
+  .nav[data-sheet="learn"] .nav-item-lingo{order:3}
+  .nav[data-sheet="learn"] .nav-item-blog{order:4}
+  .nav-only-learn{order:5}
+  .nav-only-tools{order:1}
+  .nav[data-sheet] .nav-sheet-only .nav-top{min-height:52px;display:flex;align-items:center;padding:12px 6px}
+  /* One section: no button to open it, it is already open. */
+  .nav[data-sheet]:not([data-sheet="learn"]) .nav-tog{display:none}
+  .nav[data-sheet]:not([data-sheet="learn"]) .nav-item{border-bottom:0}
+  .nav[data-sheet="tools"] .nav-only-tools{border-bottom:1px solid #1c1c1c}
+  /* The whole page comes first in every section. */
+  .nav[data-sheet] .nav-item.is-sec .nav-panel{display:flex;flex-direction:column}
+  .nav[data-sheet] .nav-panel > .nav-panel-all{order:-1;border-top:0;margin-top:0}
+  .nav[data-sheet="help"] .nav-cols,.nav[data-sheet="tools"] .nav-cols{grid-template-columns:1fr 1fr;gap:0 8px}
+}
+@media(max-width:720px) and (prefers-reduced-motion:reduce){.nav.has-bar .nav-menu{transition:none}}
+@supports selector(:has(*)){@media(max-width:720px){body:has(.nav[data-sheet]) .ls-bar.on{visibility:hidden}}}
+
 /* ─── WAS THIS HELPFUL (feedback.js, 2026-12-24) ─── */
 .hfy-fb{background:#FFF6D8;border-top:1px solid rgba(122,78,0,.25);padding:22px 20px;text-align:center;font-family:var(--f-body);color:#141414}
 .hfy-fb-q{font-weight:800;font-size:1.02rem;margin:0 0 12px;color:#141414}
@@ -3702,6 +3739,8 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
   .hfy-tabs a{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
     min-height:56px;font-size:12px;font-weight:600;line-height:1.1;color:#D6D3CB;text-decoration:none;white-space:nowrap}
   .hfy-tabs a.is-on,.hfy-tabs a:active{color:#F0C030}
+  .hfy-tabs:has([aria-expanded="true"]) a{color:#D6D3CB}
+  .hfy-tabs a[aria-expanded="true"]{color:#0A0A0A!important;background:#F0C030}
   .hfy-tabs a:focus-visible{outline:2px solid #F0C030;outline-offset:-3px}
   .hfy-tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .hfy-footer{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))!important}
