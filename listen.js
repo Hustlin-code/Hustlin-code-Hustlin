@@ -190,6 +190,8 @@
   function play(x) {
     if (L && L !== x) reset(L);
     L = x;
+    var own = document.querySelector('.mv-frame video');
+    if (own) own.pause();
     var video = document.querySelector('.mv-frame iframe');
     if (video && video.contentWindow) video.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":[]}', '*');
     synth.cancel();

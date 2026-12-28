@@ -13,8 +13,9 @@
    - The course shell shows one module at a time. The player is added when a
      module opens and removed when it closes, so only one ever loads.
    - The Listen button is separate: listen.js, on every page since 2026-12-26.
-   - "show" and "show-next" are Hustlin' Weekly (2026-12-26), homepage only, in the
-     section with id="hp-show".
+   - Hustlin' Weekly plays from our own site, never YouTube (Adam, 2026-12-27). It is the
+     SHOWS list below, homepage only, in the section with id="hp-show". Any "show" or
+     "show-next" that track.py still writes in VIDEOS is ignored.
    - "intro" is the "What is Hustlin.org?" video (2026-12-26). Only the homepage
      uses it: the section with id="hp-intro" stays hidden until it is public.
    ========================================================================== */
@@ -51,6 +52,23 @@
   };
   /* VIDEOS:END */
 
+  /* Hustlin' Weekly, newest first, at most 4. Files are in assets/show/: a, b, c and d take
+     turns (episode 1 = a, 2 = b, 3 = c, 4 = d, 5 = a again), each with .mp4, .webp and .vtt,
+     written over, never deleted. "from" is when an episode may show; the page switches by
+     itself. "v" changes with every new file, so nobody gets the old one. Between the markers: JSON. */
+  /* SHOWS:START */
+  var SHOWS = [
+    {
+      "ep": 1,
+      "file": "a",
+      "v": "e001",
+      "mb": 22,
+      "from": "2026-12-27T17:00:00Z",
+      "t": "Student Loan Auto Pay Deadline, One SSI Check for 32 Days"
+    }
+  ];
+  /* SHOWS:END */
+
   var DIRS = { 'technical-analysis': 'ta', 'economics': 'econ', 'fundamental-analysis': 'fund', 'trading-psychology': 'psych' };
   function stageKey() {
     var p = location.pathname, q = new URLSearchParams(location.search);
@@ -63,7 +81,7 @@
   var CSS_TEXT =
     '.mv{margin:22px 0 24px}' +
     '.mv-frame{position:relative;width:100%;aspect-ratio:16/9;background:#060606;border-radius:12px;overflow:hidden}' +
-    '.mv-frame iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
+    '.mv-frame iframe,.mv-frame video{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
     '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-family:inherit;font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer}' +
     '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
     '@media(max-width:600px){.mv-frame{width:auto;margin:0 -20px;border-radius:8px}}';
@@ -133,20 +151,40 @@
   }
 
   /* ---------------------------------------------------------------- homepage */
-  /* Hustlin' Weekly. "show" is the newest public episode. "show-next" is already on
-     YouTube with a release time, so the page switches to it by itself at "from". */
+  /* Hustlin' Weekly, from our own files. Nothing downloads but the picture until play is pressed. */
   function showVideo() {
     var sec = document.getElementById('hp-show'), slot = document.getElementById('hp-show-video');
     if (!sec || !slot) return;
-    var n = VIDEOS['show-next'], v = n && Date.now() >= Date.parse(n.from) ? n : VIDEOS.show;
-    if (!v) return;
+    var on = SHOWS.filter(function (s) { return Date.now() >= Date.parse(s.from); }).slice(0, 4);
+    if (!on.length) return;
     css();
-    document.getElementById('hp-show-title').textContent = v.t;
+    var title = document.getElementById('hp-show-title'), note = document.getElementById('hp-show-note');
+    var past = document.getElementById('hp-show-past');
+    function put(s, play) {
+      var base = '/assets/show/' + s.file, q = '?v=' + s.v;
+      var f = document.createElement('div'), v = document.createElement('video'), t = document.createElement('track');
+      f.className = 'mv-frame';
+      v.controls = true; v.preload = 'none'; v.setAttribute('playsinline', '');
+      v.poster = base + '.webp' + q; v.setAttribute('aria-label', "Hustlin' Weekly: " + s.t);
+      t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = base + '.vtt' + q;
+      v.src = base + '.mp4' + q; v.appendChild(t); f.appendChild(v);
+      slot.textContent = ''; slot.appendChild(f);
+      title.textContent = s.t;
+      if (note) note.textContent = 'About ' + s.mb + ' MB of data if you watch it all. Adam, Nina and Alfonso are AI characters. Education, not financial advice.';
+      if (past) Array.prototype.forEach.call(past.children, function (b) { b.hidden = b.getAttribute('data-ep') === String(s.ep); });
+      if (play) { var p = v.play(); if (p) p.catch(function () {}); }
+    }
+    if (past && on.length > 1) {
+      on.forEach(function (s) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.setAttribute('data-ep', s.ep); b.textContent = '\u25B6 ' + s.t;
+        b.addEventListener('click', function () { put(s, true); title.scrollIntoView({ block: 'nearest' }); });
+        past.appendChild(b);
+      });
+      past.hidden = false;
+    }
+    put(on[0]);
     sec.hidden = false;
-    var go = function () { addPlayer(slot, v); };
-    if (!('IntersectionObserver' in window)) { go(); return; }
-    var o = new IntersectionObserver(function (e) { if (e.some(function (x) { return x.isIntersecting; })) { o.disconnect(); go(); } }, { rootMargin: '150px' });
-    o.observe(slot);
   }
   function introVideo() {
     var sec = document.getElementById('hp-intro'), slot = document.getElementById('hp-intro-video'), v = VIDEOS.intro;
@@ -185,6 +223,6 @@
     window.addEventListener('pagehide', close);
     sync();
   }
-  window.HFY_VIDEO = { sync: sync, videos: VIDEOS };
+  window.HFY_VIDEO = { sync: sync, videos: VIDEOS, shows: SHOWS };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
