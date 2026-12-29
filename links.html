@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229-1527">
-<link rel="stylesheet" href="help.css?v=20261229-1527">
+<link rel="stylesheet" href="styles.css?v=20261229-1627">
+<link rel="stylesheet" href="help.css?v=20261229-1627">
 <style>
 /* LINKS PAGE ONLY. One column of big buttons for people coming from a post. */
 .lk-hero{padding-bottom:22px}
@@ -623,6 +623,7 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
   <li><a class="nh-tile lk-t" href="financial-literacy.html"><span><b>The free lessons</b><span class="lk-s">Start at day one. No account needed</span></span></a></li>
   <li><a class="nh-tile lk-t" href="need-help-today.html"><span><b>Get Help</b><span class="lk-s">Rent, power, food or a scary letter</span></span></a></li>
 </ul>
+<div class="hz-mail" data-hz-mail="links"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
 <p class="lk-note">Education, not financial advice.</p>
 </div>
 </main>
@@ -758,7 +759,7 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
     var s = document.createElement('script');
     s.src = '' + f + (m ? '?v=' + m[1] : '');
     s.async = true;
@@ -769,8 +770,8 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261229-1527"></script>
-<script src="app.js?v=20261229-1527"></script>
+<script src="help.js?v=20261229-1627"></script>
+<script src="app.js?v=20261229-1627"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

@@ -59,7 +59,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229-1527">
+<link rel="stylesheet" href="styles.css?v=20261229-1627">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -926,14 +926,7 @@
 
 <section class="sec" style="background:var(--dark)">
   <div class="sec-inner" style="text-align:center">
-    <p class="sec-eye" style="color:var(--amber)">Stay Updated</p>
-    <h2 class="sec-h2" style="color:#fff;margin-bottom:8px">New Stages. <span style="color:var(--amber)">First to Know.</span></h2>
-    <p style="color:#A3A3A3;font-size:.93rem;margin-bottom:26px">Get notified when new modules go live. That's it — no noise.</p>
-    <div class="email-row">
-      <input type="email" id="ta-email" placeholder="your@email.com" autocomplete="email">
-      <button class="nav-cta" onclick="taSubscribe()">GET UPDATES</button>
-    </div>
-    <div class="email-ok" id="ta-ok">✓ You're in. Welcome to Hustlin'.</div>
+    <div class="hz-mail" data-hz-mail="technical-analysis"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
   </div>
 </section>
 
@@ -1069,7 +1062,7 @@
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
     var s = document.createElement('script');
     s.src = '' + f + (m ? '?v=' + m[1] : '');
     s.async = true;
@@ -1081,10 +1074,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js"></script>
-<script src="supabase-config.js?v=20261229-1527"></script>
-<script src="app.js?v=20261229-1527"></script>
-<script src="rewards.js?v=20261229-1527"></script>
-<script src="auth.js?v=20261229-1527"></script>
+<script src="supabase-config.js?v=20261229-1627"></script>
+<script src="app.js?v=20261229-1627"></script>
+<script src="rewards.js?v=20261229-1627"></script>
+<script src="auth.js?v=20261229-1627"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
@@ -1129,43 +1122,6 @@ if (nextStageIdx > 0) {
   if (heroCta) { heroCta.href = HFY.stageHref('ta5'); const img = document.getElementById('hero-cta-img'); if (img) img.alt = 'Course Complete! Review'; }
 }
 
-async function taSubscribe() {
-  const input = document.getElementById('ta-email');
-  const email = input.value.trim();
-  if (!email || !email.includes('@')) { input.focus(); return; }
-  const btn = input.nextElementSibling;
-  const original = btn.textContent;
-  btn.textContent = 'JOINING...'; btn.disabled = true;
-
-  // Formspree, the same endpoint work-with-us.html posts to. This used to hit
-  // https://api.convertkit.com/v3/forms/YOUR_CONVERTKIT_FORM_ID/subscribe - a
-  // placeholder that was never filled in, so every request 404'd. The error was
-  // swallowed by an empty catch and the success panel shown regardless, which
-  // meant every address typed into this box was silently thrown away.
-  const NEWSLETTER_ENDPOINT = 'https://formspree.io/f/xvzeknrv';
-  try {
-    const body = new FormData();
-    body.append('email', email);
-    body.append('_subject', 'Newsletter signup - Technical Analysis');
-    body.append('source', 'technical-analysis');
-    const res = await fetch(NEWSLETTER_ENDPOINT, {
-      method: 'POST', headers: { 'Accept': 'application/json' }, body
-    });
-    if (!res.ok) throw new Error('Subscribe failed (' + res.status + ')');
-  } catch (e) {
-    // Tell the truth instead of showing a success panel for a failed signup.
-    console.error('newsletter signup failed', e);
-    btn.textContent = original; btn.disabled = false;
-    input.style.borderColor = '#EF4444';
-    alert("Sorry - that didn't go through. Please try again in a moment.");
-    return;
-  }
-  document.querySelector('.email-row').style.display = 'none';
-  document.getElementById('ta-ok').style.display = 'block';
-}
-document.getElementById('ta-email').addEventListener('keydown', e => {
-  if (e.key === 'Enter') taSubscribe();
-});
 
 </script>
 

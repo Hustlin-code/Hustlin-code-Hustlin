@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229-1527">
-<link rel="stylesheet" href="help.css?v=20261229-1527">
+<link rel="stylesheet" href="styles.css?v=20261229-1627">
+<link rel="stylesheet" href="help.css?v=20261229-1627">
 <style>
 /* SHOW PAGE ONLY. The episodes come from the SHOWS list in module-video.js. */
 .sw-when{margin:0 0 6px;font-size:.88rem;font-weight:700;color:#7A4E00}
@@ -585,6 +585,7 @@
 <main class="nh-body">
 <div class="nh-in-wrap">
 <div id="show-list" data-no-listen><noscript><p>The episodes need JavaScript turned on to play. Everything the show covers is also on <a href="what-changed.html">What Changed This Month</a>.</p></noscript></div>
+<div class="hz-mail" data-hz-mail="show"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
 <section class="nh-card">
   <h2>Do something about it</h2>
   <ul>
@@ -728,7 +729,7 @@
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
     var s = document.createElement('script');
     s.src = '' + f + (m ? '?v=' + m[1] : '');
     s.async = true;
@@ -739,9 +740,9 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261229-1527"></script>
-<script src="app.js?v=20261229-1527"></script>
+<script src="help.js?v=20261229-1627"></script>
+<script src="app.js?v=20261229-1627"></script>
 <script>HFY.initNavOnly();</script>
-<script src="module-video.js?v=20261229-1527" defer></script>
+<script src="module-video.js?v=20261229-1627" defer></script>
 </body>
 </html>

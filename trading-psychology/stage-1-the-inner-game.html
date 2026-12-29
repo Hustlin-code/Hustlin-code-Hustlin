@@ -74,7 +74,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261229-1527">
+<link rel="stylesheet" href="../styles.css?v=20261229-1627">
 <style>
 /* ─── PSYCH COURSE — VIOLET THEME OVERRIDE (chrome only, not lesson content) ─── */
 :root{
@@ -1284,7 +1284,7 @@
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
     var s = document.createElement('script');
     s.src = '../' + f + (m ? '?v=' + m[1] : '');
     s.async = true;
@@ -1295,7 +1295,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261229-1527"></script>
+<script src="../app.js?v=20261229-1627"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1306,7 +1306,7 @@
       }
   };
 </script>
-<script src="../course-shell.js?v=20261229-1527"></script>
-<script src="../rewards.js?v=20261229-1527"></script>
+<script src="../course-shell.js?v=20261229-1627"></script>
+<script src="../rewards.js?v=20261229-1627"></script>
 </body>
 </html>

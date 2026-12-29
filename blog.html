@@ -311,7 +311,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229-1527">
+<link rel="stylesheet" href="styles.css?v=20261229-1627">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <style>
@@ -1819,14 +1819,7 @@
 <!-- EMAIL -->
 <section class="sec" style="background:var(--dark)">
   <div class="sec-inner" style="text-align:center">
-    <p class="sec-eye" style="color:var(--amber)">Stay Updated</p>
-    <h2 class="sec-h2" style="color:#fff;margin-bottom:8px">New Posts. <span style="color:var(--amber)">First to Know.</span></h2>
-    <p style="color:#A3A3A3;font-size:.93rem;margin-bottom:26px">Get notified when we publish. That's it — no noise.</p>
-    <div class="email-row">
-      <input type="email" id="bl-email" placeholder="your@email.com" autocomplete="email">
-      <button class="nav-cta" onclick="blSubscribe()">NOTIFY ME</button>
-    </div>
-    <div class="email-ok" id="bl-ok">✓ You're in. We'll let you know.</div>
+    <div class="hz-mail" data-hz-mail="blog"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
   </div>
 </section>
 
@@ -1962,7 +1955,7 @@
 (function(){
   var css = document.querySelector('link[href*="styles.css"]');
   var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
-  ['feedback.js', 'listen.js', 'mobile.js'].forEach(function (f) {
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
     var s = document.createElement('script');
     s.src = '' + f + (m ? '?v=' + m[1] : '');
     s.async = true;
@@ -1973,7 +1966,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261229-1527"></script>
+<script src="app.js?v=20261229-1627"></script>
 <script>
 HFY.initNavOnly();
 
@@ -1995,43 +1988,6 @@ document.querySelectorAll('[data-more]').forEach(btn => {
   });
 });
 
-async function blSubscribe() {
-  const input = document.getElementById('bl-email');
-  const email = input.value.trim();
-  if (!email || !email.includes('@')) { input.focus(); return; }
-  const btn = input.nextElementSibling;
-  const original = btn.textContent;
-  btn.textContent = 'JOINING...'; btn.disabled = true;
-
-  // Formspree, the same endpoint work-with-us.html posts to. This used to hit
-  // https://api.convertkit.com/v3/forms/YOUR_CONVERTKIT_FORM_ID/subscribe - a
-  // placeholder that was never filled in, so every request 404'd. The error was
-  // swallowed by an empty catch and the success panel shown regardless, which
-  // meant every address typed into this box was silently thrown away.
-  const NEWSLETTER_ENDPOINT = 'https://formspree.io/f/xvzeknrv';
-  try {
-    const body = new FormData();
-    body.append('email', email);
-    body.append('_subject', 'Newsletter signup - Blog');
-    body.append('source', 'blog');
-    const res = await fetch(NEWSLETTER_ENDPOINT, {
-      method: 'POST', headers: { 'Accept': 'application/json' }, body
-    });
-    if (!res.ok) throw new Error('Subscribe failed (' + res.status + ')');
-  } catch (e) {
-    // Tell the truth instead of showing a success panel for a failed signup.
-    console.error('newsletter signup failed', e);
-    btn.textContent = original; btn.disabled = false;
-    input.style.borderColor = '#EF4444';
-    alert("Sorry - that didn't go through. Please try again in a moment.");
-    return;
-  }
-  document.querySelector('.email-row').style.display = 'none';
-  document.getElementById('bl-ok').style.display = 'block';
-}
-document.getElementById('bl-email').addEventListener('keydown', e => {
-  if (e.key === 'Enter') blSubscribe();
-});
 </script>
 </body>
 </html>
