@@ -120,7 +120,7 @@ const SEO = {
     description:
       'Free: second-chance banking, ChexSystems, credit scores, zero-based budgeting, the paperwork that unlocks everything, and getting to work with no car.',
     datePublished: '2026-01-01',
-    dateModified: '2026-12-24',
+    dateModified: '2026-12-29',
     faq: [
       ['Can I open a bank account if I have been denied before?',
        'Yes. Being reported to ChexSystems does not lock you out of banking permanently. ' +
