@@ -20,7 +20,7 @@
 (function () {
   'use strict';
   var ON = true, COUNT = true;
-  var NO_LISTEN = /\/(index|404|library|links|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
+  var NO_LISTEN = /\/(index|404|library|links|email|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
   var synth = window.speechSynthesis;
   var path = location.pathname.replace(/\/$/, '/index.html');
   if (!ON || window.HFY_LISTEN || !synth || !window.SpeechSynthesisUtterance || NO_LISTEN.test(path)) return;
