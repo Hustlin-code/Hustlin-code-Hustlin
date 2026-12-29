@@ -127,7 +127,7 @@ const SKIP_FILES = new Set([
      glossary link inside a letter would be copied out with it. */
   'need-help-today.html', 'letters-and-scripts.html', 'handouts.html', 'search.html',
   'my-plan.html', 'deadline-finder.html', 'program-kit.html',
-  'money-calendar.html', 'what-changed.html', 'unwanted-house-guest.html', 'addiction-help.html', 'free-stuff-and-deals.html', 'ayuda-hoy.html', 'hojas-para-imprimir.html',
+  'money-calendar.html', 'what-changed.html', 'unwanted-house-guest.html', 'addiction-help.html', 'car-repair-help.html', 'free-stuff-and-deals.html', 'ayuda-hoy.html', 'hojas-para-imprimir.html',
 ]);
 const SKIP_FILE_RE = [
   /^stage-\d-[a-z]+\.html$/,      // build-public-stages.mjs owns these
@@ -147,7 +147,7 @@ const SKIP_REASON = [
   [/^learn-the-lingo\.html$/, 'the hub - build-lingo.mjs owns its index'],
   [/^blog\.html$/, 'index page - excerpts should link their own post'],
   [/^(sinking-fund-calculator|chexsystems-explained)\.html$/, 'redirect stub'],
-  [/^(need-help-today|letters-and-scripts|handouts|search|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|free-stuff-and-deals|ayuda-hoy|hojas-para-imprimir)\.html$/, 'action page - no glossary links'],
+  [/^(need-help-today|letters-and-scripts|handouts|search|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|car-repair-help|free-stuff-and-deals|ayuda-hoy|hojas-para-imprimir)\.html$/, 'action page - no glossary links'],
   [/\.template\.html$/, 'template, stamped into pages elsewhere'],
 ];
 

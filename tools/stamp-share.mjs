@@ -92,6 +92,12 @@ const PAGES = [
     text: 'A house guest who will not leave? What to do today, what can get you sued, and a notice you can print. Free.',
   },
   {
+    file: 'car-repair-help.html',
+    lead: 'Somebody you know has a light on in the dash.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Car broke down and money is tight? What can wait, how not to get overcharged, and who may help pay. Free.',
+  },
+  {
     file: 'addiction-help.html',
     lead: 'Somebody you know might need this.',
     sub: 'Free and private. Send it to one person.',
