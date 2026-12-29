@@ -45,9 +45,17 @@
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
     },
+    "fl-1-m4": {
+      "id": "4kSOWhfBM-w",
+      "t": "The Traps Designed to Keep You Broke"
+    },
     "fl-1-m5": {
       "id": "HCKstn7LiuM",
       "t": "Every Dollar Gets a Destination — Zero-Based Budgeting"
+    },
+    "fl-1-m6": {
+      "id": "y1IfOV5nULk",
+      "t": "Budgeting When Your Income Isn't Predictable"
     },
     "fl-1-m7": {
       "id": "zKKMiICLNX0",

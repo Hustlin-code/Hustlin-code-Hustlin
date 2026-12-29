@@ -205,6 +205,18 @@ export const POSTS = [
     priority: 0.8,
   },
   {
+    slug: 'credit-card-minimum-payment-warning',
+    h1: 'The Minimum Gets Smaller.<br><em>Don\'t Follow It Down.</em>',
+    heroSub: 'There is a box on your January card statement that is easy to miss. Read it once, and one small change can save you years.',
+    crumb: 'The Minimum Payment Box',
+    title: 'The Credit Card Minimum Payment Shrinks. Don\'t Follow It Down.',
+    cardTitle: 'The Minimum Gets Smaller. Don\'t Follow It Down.',
+    dek: 'The same $55 a month can take 8 years or under 5. The difference is one setting, and a box on your January statement gives it away.',
+    category: 'debt',
+    date: '2026-12-29',
+    read: 5,
+  },
+  {
     slug: 'medicaid-snap-80-hour-rule',
     h1: 'The 80-Hour Rules.<br><em>Keep Medicaid and SNAP.</em>',
     heroSub: 'Some adults now have to show 80 hours a month to keep health coverage or food benefits. Many people are excused, and most states will not cut anyone off before July.',
@@ -335,7 +347,6 @@ export const POSTS = [
     category: 'reentry',
     date: '2026-08-17',
     read: 11,
-    featured: true,
   },
   {
     slug: 'no-tax-on-overtime-what-you-actually-get',

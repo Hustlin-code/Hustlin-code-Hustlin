@@ -12535,5 +12535,191 @@ export const TERMS = [
    "label": "Budget calculator"
   },
   "reviewed": "24 December 2026"
+ },
+ {
+  "slug": "substantial-gainful-activity",
+  "group": "rights",
+  "term": "Substantial Gainful Activity",
+  "shortName": "SGA",
+  "indexBlurb": "the monthly pay line Social Security uses to decide if you are working too much for disability",
+  "letter": "S",
+  "title": "Substantial Gainful Activity 2027: The Limit in Hours a Week",
+  "metaDesc": "The 2027 SGA limit is $1,770 a month, or $2,950 if you are blind. See it as hours a week at your pay, and what to do in a month with five paydays.",
+  "ogTitle": "Substantial Gainful Activity (SGA) in 2027: Learn the Lingo",
+  "ogDesc": "$1,770 a month before taxes. Here is what that means in hours a week, and what Social Security has to leave out of the count.",
+  "eyebrow": "Benefits &amp; Disability",
+  "h1": "Substantial Gainful Activity",
+  "h1span": "(SGA)",
+  "heroSub": "The amount of work, measured mostly in dollars a month, that Social Security treats as too much for disability benefits. In 2027 the line is $1,770 before taxes, or $2,950 if you are blind.",
+  "aka": "SGA &middot; SGA limit &middot; SSDI earnings limit &middot; SSDI work limit",
+  "sourcedFrom": "the Social Security Administration, its rules and its staff manual",
+  "termDescription": "Substantial gainful activity (SGA) is the level of work and earnings Social Security uses to decide whether a person is working too much to be considered disabled. In 2027, countable earnings averaging more than $1,770 a month usually count as SGA, or more than $2,950 a month for people who are blind. The amounts usually change each January.",
+  "alternateName": [
+   "SGA",
+   "SGA Limit",
+   "SSDI Earnings Limit"
+  ],
+  "articleHeadline": "Substantial Gainful Activity in 2027: The Monthly Limit, in Hours a Week",
+  "articleDescription": "What Social Security counts as substantial gainful activity in 2027, shown as hours a week at common wages, with what gets left out of the count, how months with five paydays are handled, and how the rule differs for SSDI and SSI.",
+  "shortVersion": [
+   "<strong>In 2027, pay that averages more than $1,770 a month before taxes usually counts as substantial gainful activity. If Social Security considers you blind, the line is $2,950.</strong>",
+   "At $15 an hour, $1,770 is about 27 hours a week. But the number on your pay stub isn&rsquo;t always the number that counts, and people on SSDI get months to test a job before this line matters."
+  ],
+  "keyTakeaways": [
+   "<b>The line moved.</b> It was $1,690 in 2026. From January 2027 it is $1,770.",
+   "<b>It is pay before taxes,</b> not what lands in your bank account.",
+   "<b>Some pay comes off first:</b> sick and vacation pay, and costs you cover yourself because of your disability so you can work.",
+   "<b>Five paydays in a month can make you look over</b> when you aren&rsquo;t. Your hours are the proof.",
+   "<b>A lower line, $1,270,</b> uses up a trial work month on SSDI.",
+   "<b>Already on SSI?</b> This line does not end your payment. SSI has its own math."
+  ],
+  "sections": [
+   {
+    "id": "definition",
+    "h2": "What it means",
+    "html": "<p>&ldquo;Substantial&rdquo; is Social Security&rsquo;s word for work that takes real physical or mental effort. &ldquo;Gainful&rdquo; means work done for pay or profit, and <a href=\"https://www.ssa.gov/redbook/eng/definedisability.htm\" target=\"_blank\" rel=\"noopener\">part-time work can count</a>. In practice, for most people with an employer, it comes down to one dollar amount a month.</p><p>Go over it while you are applying and the answer is usually no, before anyone reads your medical records. Staying under it doesn&rsquo;t get you approved. It only keeps the application alive.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Substantial gainful activity amounts in 2026 and 2027\"><table class=\"gls-tab\"><thead><tr><th style=\"width:44%\">Monthly pay</th><th>2027</th><th>2026</th></tr></thead><tbody><tr><td>SGA, not blind</td><td><b>$1,770</b></td><td>$1,690</td></tr><tr><td>SGA, blind</td><td><b>$2,950</b></td><td>$2,830</td></tr><tr><td>Trial work month (SSDI)</td><td><b>$1,270</b></td><td>$1,210</td></tr></tbody></table></div><p>All three come from <a href=\"https://www.ssa.gov/redbook/eng/whatsnew.htm\" target=\"_blank\" rel=\"noopener\">Social Security&rsquo;s 2027 list</a>. If your work crosses New Year&rsquo;s, each year is <a href=\"https://www.ssa.gov/OP_Home/cfr20/404/404-1574a.htm\" target=\"_blank\" rel=\"noopener\">averaged against its own number</a>.</p>"
+   },
+   {
+    "id": "hours",
+    "h2": "The limit in hours a week",
+    "html": "<p>A boss doesn&rsquo;t schedule you in dollars a month. So here is the 2027 line as hours a week. When someone offers you &ldquo;a couple more shifts,&rdquo; this is the table to look at.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Hours a week that stay under each 2027 line\"><table class=\"gls-tab\"><thead><tr><th>Hourly pay</th><th>Under SGA</th><th>Under a trial work month</th><th>Under SGA, blind</th></tr></thead><tbody><tr><td>$10</td><td><b>40.5</b></td><td>29</td><td>68</td></tr><tr><td>$12</td><td><b>34</b></td><td>24</td><td>56.5</td></tr><tr><td>$15</td><td><b>27</b></td><td>19.5</td><td>45</td></tr><tr><td>$18</td><td><b>22.5</b></td><td>16</td><td>37.5</td></tr><tr><td>$20</td><td><b>20</b></td><td>14.5</td><td>34</td></tr><tr><td>$25</td><td><b>16</b></td><td>11.5</td><td>27</td></tr></tbody></table></div><p>We worked these out the way Social Security&rsquo;s staff do: hourly pay &times; hours a week &times; <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0410505005\" target=\"_blank\" rel=\"noopener\">4.333</a>, rounded down to the half hour. They assume steady hours and nothing to subtract. Leave some room, because one covered shift can put you over.</p>"
+   },
+   {
+    "id": "countable",
+    "h2": "What gets left out of the count",
+    "html": "<p>Taxes, insurance premiums and union dues do not come off. These do, under <a href=\"https://secure.ssa.gov/apps10/reference.nsf/links/07292026080421PM\" target=\"_blank\" rel=\"noopener\">the staff rules on countable earnings</a>:</p><ul><li><b>Pay for time you didn&rsquo;t work.</b> Sick days, vacation and holiday pay.</li><li><b>Costs of working with your condition.</b> Copays, medicine or a special ride to work, if you need it because of your disability to be able to work, you paid it yourself, and <a href=\"https://www.ssa.gov/pubs/EN-64-030.pdf\" target=\"_blank\" rel=\"noopener\">nobody paid you back</a>. Social Security calls these impairment-related work expenses.</li><li><b>Pay above what your work is worth.</b> If a job coach does part of the job, or the boss pays you full rate for lighter duties, the extra is called a subsidy and is taken out.</li></ul><p>Don&rsquo;t expect anybody to go looking for these. Keep the receipts, and bring them up yourself.</p>"
+   },
+   {
+    "id": "example",
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Example</span><p>Say you earn <b>$16 an hour</b> and work <b>27 hours a week</b>. Every month you pay <b>$130</b> out of pocket for medicine and rides that you need because of your disability to be able to work.</p></div><div class=\"gls-result\"><span class=\"gls-lbl\">The math</span><p>$16 &times; 27 &times; 4.333 = <b>$1,872</b>. That is $102 over the line.<br>$1,872 &minus; $130 = <b>$1,742</b>. That is $28 under it.</p></div><p>The job and the hours are the same in both lines. What changed is a stack of receipts. Social Security still has to agree that each cost qualifies.</p>"
+   },
+   {
+    "id": "five-paydays",
+    "h2": "The month with five paydays",
+    "html": "<p>Say you make $20 an hour, four hours a day, Monday to Friday, and get paid $400 every Friday. April 2027 has five Fridays. Your deposits add up to <b>$2,000</b>, which looks $230 over.</p><p>Now count the work. April has 22 weekdays. That is 88 hours, or <b>$1,760</b>, which is under.</p><p>For SSDI, the month you <em>earned</em> the money is what matters. But when there is nothing showing the dates, staff are told to <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0410505005\" target=\"_blank\" rel=\"noopener\">assume you earned it in the month you were paid</a>. A pay stub that shows the pay period, or a note of the days you worked, is how you show otherwise.</p><p>Averaging can help too, when your hours stay about the same and some months land over and some under. It has limits. Once Social Security has decided your disability ended because of work, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0410505015\" target=\"_blank\" rel=\"noopener\">later months are judged one at a time</a>. That is when a five-payday month can cost you a check.</p>"
+   },
+   {
+    "id": "stages",
+    "h2": "When the line matters, and when it doesn&rsquo;t",
+    "html": "<ul><li><b>Applying for SSDI, or for SSI and not blind:</b> work over it usually means a denial.</li><li><b>On SSDI, trial work period:</b> nothing. You keep the full check for nine trial months, however much you make, as long as you are still disabled and report the work.</li><li><b>On SSDI, the 36 months after that:</b> you are paid for months at or under it. The first month over is still paid, and so are the two after. Later months over are not.</li><li><b>On SSDI, after those 36 months:</b> work over it ends the benefit. If you stop working within five years, you can ask for a fast restart.</li><li><b>Already getting SSI for a disability:</b> it does not end your SSI. Your payment shrinks as pay goes up, under SSI&rsquo;s own rules.</li></ul><p>The SSDI rules here are from <a href=\"https://www.ssa.gov/redbook/eng/ssdi-only-employment-supports.htm\" target=\"_blank\" rel=\"noopener\">the Red Book</a>, Social Security&rsquo;s guide to working on benefits. The nine trial months don&rsquo;t have to be in a row, only within a rolling 60 months. If work does stop your SSDI check, Medicare can keep going for at least 93 months after the trial period. For SSI, Social Security <a href=\"https://www.ssa.gov/ssi/text-work-ussi.htm\" target=\"_blank\" rel=\"noopener\">looks at this line only when you first apply</a>, and our <a href=\"../ssi-income-limit-calculator.html\">SSI calculator</a> shows what a paycheck does to the payment.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Get both SSDI and SSI?</span><p>Both sets of rules apply to you at once. Ask before you take more hours. The free Ticket to Work Help Line, <a href=\"tel:18669687842\">1-866-968-7842</a>, can connect you with a benefits counselor.</p></div>"
+   },
+   {
+    "id": "tried",
+    "h2": "If you tried to work and couldn&rsquo;t keep it up",
+    "html": "<p>A job that lasted <b>six months or less</b> may not count against you, even if you earned over the line. Your condition has to be the reason you stopped or cut back, or the special help that made the job possible went away. Social Security calls it an <a href=\"https://www.ssa.gov/OP_Home/cfr20/404/404-1574.htm\" target=\"_blank\" rel=\"noopener\">unsuccessful work attempt</a>. Past six months at that level, it can&rsquo;t be one, whatever the reason.</p><p>Write down the date you stopped and why, while you remember. A note from the boss helps.</p>"
+   },
+   {
+    "id": "report",
+    "h2": "What to tell Social Security",
+    "html": "<p>Report it when you <a href=\"https://www.ssa.gov/disability/reporting/wages\" target=\"_blank\" rel=\"noopener\">start or stop a job, or your hours or pay change</a>. Call <a href=\"tel:18007721213\">1-800-772-1213</a> and say you want to make a work report.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Say this</span><p>&ldquo;I get SSDI and I need to report work. I started on ____ at $____ an hour, about ____ hours a week. I also pay for ____ because of my disability so I can work. How do I send you those receipts, and can I get proof that I reported this?&rdquo;</p></div><p>Write down the date and the name of the person you spoke to. Reviews can come long after the work, and checks you weren&rsquo;t owed turn into a bill. If that letter has already come, start with the <a href=\"ssa-overpayment-waiver.html\">overpayment waiver</a>.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the SGA limit for 2027?",
+    "a": "It is $1,770 a month before taxes, or $2,950 a month if Social Security considers you blind. In 2026 it was $1,690 and $2,830."
+   },
+   {
+    "q": "How many hours can I work on SSDI?",
+    "a": "There is no hour limit if you work for an employer. The test is mostly dollars. At $15 an hour, about 27 hours a week stays under the 2027 line. If you work for yourself, hours can matter: more than 80 hours in a month uses a trial work month."
+   },
+   {
+    "q": "Is SGA based on gross or net pay?",
+    "a": "Gross pay, before taxes. Then Social Security can subtract sick and vacation pay, and certain costs you pay because of your disability so you can work."
+   },
+   {
+    "q": "Will I lose SSDI the first month I go over?",
+    "a": "Not if you still have trial work months left. After those are used up, the first month over the line is still paid, and so are the next two. You don&rsquo;t get those extra months again each time you go over."
+   },
+   {
+    "q": "Does the rule work the same if I am self-employed?",
+    "a": "No. Social Security also looks at how much you do for the business and what that work is worth, so a small profit doesn&rsquo;t always settle it. Call the Ticket to Work Help Line before you count on being under."
+   }
+  ],
+  "related": [
+   {
+    "label": "SSI",
+    "blurb": "The other disability program, with its own way of counting a paycheck.",
+    "slug": "ssi"
+   },
+   {
+    "label": "Overpayment Waiver",
+    "blurb": "What to do when Social Security says it paid you too much while you worked.",
+    "slug": "ssa-overpayment-waiver"
+   },
+   {
+    "label": "ABLE Account",
+    "blurb": "A place to save some of that pay without losing SSI.",
+    "slug": "able-account"
+   },
+   {
+    "label": "Net Pay",
+    "blurb": "Why your deposit is smaller than the number Social Security uses.",
+    "slug": "net-pay"
+   }
+  ],
+  "next": [
+   "<li><a href=\"../ssi-income-limit-calculator.html\">SSI income calculator</a>: see what a paycheck does to an SSI payment.</li>",
+   "<li><a href=\"../disability-wealth-guide.html\">Disability Wealth Guide</a> covers working and saving on SSDI or SSI.</li>",
+   "<li><a href=\"../blog/save-money-on-ssi.html\">How to save money on SSI</a> without going over the limit.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a> lists who to call if a check stopped and rent is due.</li>"
+  ],
+  "sources": [
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/sga.html\" target=\"_blank\" rel=\"noopener\">Substantial Gainful Activity</a>: the 2027 amounts and every year before.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/twp.html\" target=\"_blank\" rel=\"noopener\">Trial Work Period</a>: the $1,270 monthly amount for 2027.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/redbook/eng/whatsnew.htm\" target=\"_blank\" rel=\"noopener\">What&rsquo;s New in 2027, Red Book</a>: all three 2027 amounts in one place.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/redbook/eng/ssdi-only-employment-supports.htm\" target=\"_blank\" rel=\"noopener\">SSDI Only Employment Supports, Red Book</a>: the nine trial months, the 36 months after, the three paid months and Medicare.</li>",
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/apps10/reference.nsf/links/07292026080421PM\" target=\"_blank\" rel=\"noopener\">Staff manual DI 10505.010</a>: what is subtracted from pay before it is compared with the line.</li>",
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0410505005\" target=\"_blank\" rel=\"noopener\">Staff manual DI 10505.005</a>: the 4.333 multiplier, and pay earned in one month but paid in another.</li>",
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0410505015\" target=\"_blank\" rel=\"noopener\">Staff manual DI 10505.015</a>: when months are averaged and when they are not.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/OP_Home/cfr20/404/404-1574.htm\" target=\"_blank\" rel=\"noopener\">20 CFR 404.1574</a>: employees, subsidies and unsuccessful work attempts.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/ssi/text-work-ussi.htm\" target=\"_blank\" rel=\"noopener\">Understanding SSI: Work Incentives</a>: why the line applies to SSI only when you apply.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/disability/reporting/wages\" target=\"_blank\" rel=\"noopener\">Report changes to work and income</a>: what SSDI recipients have to report.</li>"
+  ],
+  "toc": [
+   {
+    "href": "#definition",
+    "label": "What it means"
+   },
+   {
+    "href": "#hours",
+    "label": "In hours a week"
+   },
+   {
+    "href": "#countable",
+    "label": "What is left out"
+   },
+   {
+    "href": "#example",
+    "label": "Worked example"
+   },
+   {
+    "href": "#five-paydays",
+    "label": "Five paydays"
+   },
+   {
+    "href": "#stages",
+    "label": "When it matters"
+   },
+   {
+    "href": "#tried",
+    "label": "If a job didn&rsquo;t last"
+   },
+   {
+    "href": "#report",
+    "label": "What to report"
+   },
+   {
+    "href": "#faq",
+    "label": "FAQ"
+   }
+  ],
+  "tool": {
+   "blurb": "On SSI too? Put in your pay and see what is left of the check. Free, no account.",
+   "href": "../ssi-income-limit-calculator.html",
+   "label": "SSI income calculator"
+  },
+  "reviewed": "28 December 2026"
  }
 ];
