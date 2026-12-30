@@ -186,6 +186,27 @@
       "mb": 11,
       "t": "Building Side Income That Doesn't Burn You Out",
       "old": []
+    },
+    "fl-3-m10": {
+      "file": "FL-S3-M13",
+      "v": "v2-10572",
+      "mb": 11,
+      "t": "The Smart Way to Buy a Car: 2-Year-Old CPO, Long Loan, Pay Extra",
+      "old": []
+    },
+    "fl-2-m40": {
+      "file": "FL-S2-M07",
+      "v": "v2-10708",
+      "mb": 11,
+      "t": "The Resume, and the Job You're \"Not Qualified\" For",
+      "old": []
+    },
+    "fl-5-m13": {
+      "file": "FL-S5-M04",
+      "v": "v2-10656",
+      "mb": 11,
+      "t": "From Side Hustle to Actual Business",
+      "old": []
     }
   };
   /* LOCAL:END */
