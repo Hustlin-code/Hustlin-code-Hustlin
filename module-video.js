@@ -221,6 +221,20 @@
       "mb": 11,
       "t": "The Debt Avalanche: Attacking Debt in the Right Order",
       "old": []
+    },
+    "fl-4-m14": {
+      "file": "FL-S4-M17",
+      "v": "v2-9789",
+      "mb": 10,
+      "t": "What the Masters Show Us Is Possible",
+      "old": []
+    },
+    "fl-1-m24": {
+      "file": "FL-S1-M17",
+      "v": "v2-10511",
+      "mb": 11,
+      "t": "A Phone, Internet, and a Computer for Almost Nothing",
+      "old": []
     }
   };
   /* LOCAL:END */
