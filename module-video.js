@@ -37,10 +37,6 @@
       "id": "9-cEkQHqQkw",
       "t": "Building Your Budget Step by Step"
     },
-    "fl-1-m30": {
-      "id": "sHMJacM9hbQ",
-      "t": "Why We Hustle"
-    },
     "fl-1-m31": {
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
@@ -60,6 +56,10 @@
     "fl-1-m7": {
       "id": "zKKMiICLNX0",
       "t": "Your Three-Tier Safety Net"
+    },
+    "fl-4-m8": {
+      "id": "sq467gHh2oM",
+      "t": "Avoiding Scams and Meme-Stock Traps"
     }
   };
   /* VIDEOS:END */

@@ -227,6 +227,7 @@ export const POSTS = [
     dek: 'Medicaid work rules start January 1, 2027. Most states will not cut anyone off before July, and many people are excused. Here is who, what counts, and how to prove it.',
     category: 'benefits',
     date: '2026-12-24',
+    lastmod: '2026-12-29',
     read: 7,
   },
   {
@@ -239,6 +240,7 @@ export const POSTS = [
     dek: 'You may be owed a refund, not a bill. Which year to do first, how to replace lost W-2s, and what changes if you were locked up.',
     category: 'taxes',
     date: '2026-12-24',
+    lastmod: '2026-12-28',
     read: 7,
   },
   {
@@ -335,6 +337,7 @@ export const POSTS = [
     dek: 'File for unemployment first. Then health insurance, food and bills, in the order that protects you most, plus what people get wrong.',
     category: 'work',
     date: '2026-12-24',
+    lastmod: '2026-12-29',
     read: 5,
   },
   {
@@ -347,6 +350,7 @@ export const POSTS = [
     dek: 'We checked 31 employers the "felon-friendly" lists keep naming. Seven had a position published by the company itself. Here is the ten-minute check that works on any employer, listed or not.',
     category: 'reentry',
     date: '2026-08-17',
+    lastmod: '2026-12-29',
     read: 11,
   },
   {
@@ -370,6 +374,7 @@ export const POSTS = [
     dek: 'The average account pays 0.38% while prices rise 3.4% — so the balance goes up and the buying power goes down. What the gap costs on $8,000, after tax, and the fifteen minutes that closes it.',
     category: 'saving',
     date: '2026-08-13',
+    lastmod: '2026-12-26',
     read: 7,
   },
   {
@@ -442,14 +447,15 @@ export const POSTS = [
   },
   {
     slug: 'jobs-that-hire-felons',
-    h1: 'Jobs That Hire Felons.<br><em>And Who Pays Employers to.</em>',
-    heroSub: 'Which industries actually hire, the federal programs that pay employers to take the risk, and how to answer the question when it comes.',
+    h1: 'Jobs That Hire Felons.<br><em>And What to Say.</em>',
+    heroSub: 'Where to look, what to check before you pay for training, the free bond that covers the employer, and what to say when they ask.',
     crumb: 'Jobs That Hire Felons',
     title: 'Jobs That Hire Felons: Industries, Programs, and How to Apply',
     cardTitle: 'Jobs That Hire Felons',
-    dek: 'Which industries actually hire, and the two federal programs that lower an employer’s risk of taking you on — free bonding, which is live, and the $2,400 tax credit, which lapsed in January. Most applicants never mention either.',
+    dek: 'Where to look, what to check before you pay for training, the free federal bond that covers an employer who hires you, and what to say when they ask.',
     category: 'reentry',
     date: '2026-08-01',
+    lastmod: '2026-12-29',
     read: 9,
   },
   {
@@ -488,7 +494,7 @@ export const POSTS = [
     dek: 'The $2,000 limit is real. So is the federal law written specifically to get around it. ABLE accounts, the 2026 rules, and what to do this week.',
     category: 'disability',
     date: '2026-07-27',
-    lastmod: '2026-07-31',
+    lastmod: '2026-12-24',
     read: 7,
   },
   {

@@ -43,6 +43,8 @@
   /* Common questions whose best answer uses different words than the question.
      First match wins and goes on top. Hrefs may carry a #section. */
   var BEST = [
+    [/child ?care|day ?care|babysit|head ?start|preschool|(watch|care for) my (kid|child|son|daughter|baby)/i, 'need-help-today.html#child-care', 'I have no child care', 'Help paying for it, free Head Start, and what to say.'],
+    [/elder|caregiv|respite|nursing home|(aging|elderly|older|sick) (parent|mom|mother|dad|father|relative)|(care|caring) (for|of) (a|my) (parent|mom|mother|dad|father|grand)/i, 'need-help-today.html#parent-care', 'Caring for a parent or older family member', 'One free call for help at home, a break, and asking about getting paid.'],
     [/domestic (violence|abuse)|abusive|abuser|being abused|financial abuse|(restraining|protective|protection) order|women.?s shelter|(scared|afraid) of (my|him|her)|(husband|wife|partner|boyfriend|girlfriend) .{0,20}(control|takes|hit|hurt|threat)|(hits?|hurts?|beats?) me|not safe/i, 'need-help-today.html#on-my-own', 'Partner controls the money, or not safe', 'Who to call any hour, and how to think about the money side.'],
     [/addict|rehab|detox|sober|alcohol|drinking|opioid|fentanyl|heroin|meth\b|narcan|naloxone|suboxone|drug (problem|help|treatment)|gambling/i, 'addiction-help.html', 'Addiction Help', 'Who to call today, how to get treatment with no insurance, and help for family.'],
     [/(house ?)?guest|(won.?t|will not|refuses? to) leave|squatter|(evict|kick|get|remov)\w* .{0,25}(boyfriend|girlfriend|\bson\b|daughter|brother|sister|roommate|relative|family|\bex\b|friend)/i, 'unwanted-house-guest.html', 'Unwanted House Guest', 'The legal steps, a notice you can print, and what not to do.'],

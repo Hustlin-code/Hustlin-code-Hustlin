@@ -147,7 +147,7 @@ const SEO = {
     description:
       'Free: the $1,000 emergency fund, the debt avalanche, your rights with collectors, a resume from nothing, the GED, and side income without a car.',
     datePublished: '2026-03-01',
-    dateModified: '2026-12-24',
+    dateModified: '2026-12-29',
     faq: [
       ['What is the debt avalanche method?',
        'The avalanche method means paying minimums on every debt, then putting every spare dollar ' +
