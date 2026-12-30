@@ -165,6 +165,27 @@
       "mb": 11,
       "t": "Negotiating Your Bills Down",
       "old": []
+    },
+    "fl-3-m1": {
+      "file": "FL-S3-M01",
+      "v": "v2-10892",
+      "mb": 11,
+      "t": "Disputing Errors and Actually Repairing Your Credit",
+      "old": []
+    },
+    "fl-1-m22": {
+      "file": "FL-S1-M14",
+      "v": "v2-10140",
+      "mb": 10,
+      "t": "Housing When You Have Nowhere to Go",
+      "old": []
+    },
+    "fl-2-m3": {
+      "file": "FL-S2-M10",
+      "v": "v2-10769",
+      "mb": 11,
+      "t": "Building Side Income That Doesn't Burn You Out",
+      "old": []
     }
   };
   /* LOCAL:END */
