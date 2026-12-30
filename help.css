@@ -224,6 +224,7 @@
    screen, picking one opens that part alone, with the list kept beside it. CSS only, like the phone rules
    above; help.js only marks which one is open. Browsers without :has() show everything. */
 .nh-gh{font-size:.95rem !important;font-weight:800;color:#7A4E00 !important;margin:0 0 8px !important}
+.nh-body p.nh-gp{font-size:.93rem;line-height:1.5;margin:0 0 10px}
 .nh-ic{flex:0 0 auto;width:22px;height:22px;fill:none;stroke:#7A4E00;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .nh-split .nh-tile{gap:12px;height:100%;box-sizing:border-box}
 .nh-split .nh-tile span{min-width:0}
@@ -261,6 +262,7 @@
   .nh-groups:not(:has(> :nth-child(3))) .nh-tiles{grid-template-columns:1fr 1fr}
 }
 @supports selector(:has(*)){@media screen and (min-width:721px){
+  .nh-split .nh-only-wide{display:none}
   .nh-split :is([data-pick],.hs):not(:target):not(:has(:target)),
   .nh-split .hs:not(:target):not(:has(:target)) + .hs-act{display:none}
 }
@@ -291,3 +293,9 @@
 .dc-out .dc-big{font-size:1.2rem;font-weight:800}
 @media(max-width:560px){.dc{gap:10px}.dc-item{padding:10px 12px 12px;gap:8px 10px}}
 @media(max-width:560px){.dc{grid-template-columns:1fr}}
+
+/* LEAVE THIS PAGE FAST (2026-12-29): stays in view while its card is on screen. help.js does the swap. */
+.nh-body p.nh-exit{position:sticky;top:122px;z-index:5;display:flex;justify-content:flex-end;margin:0 0 12px;pointer-events:none}
+.nh-exit .nh-btn{pointer-events:auto;box-shadow:0 2px 10px rgba(20,20,20,.3)}
+@media(max-width:900px){.nh-body p.nh-exit{top:86px}}
+@media(max-width:720px){.nh-body p.nh-exit{top:74px}}

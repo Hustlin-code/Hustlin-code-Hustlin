@@ -87,13 +87,13 @@ const C = {
   rule:  'rgba(255,255,255,.09)',
   mute:  'rgba(255,255,255,.42)',
   soft:  'rgba(255,255,255,.62)',
-  gold:  '#F5C520',
+  gold:  '#F0C030',
   deep:  '#B8930F',
   warn:  '#E4574C'
 }
 
 const C_WARN = '#E4574C'
-const C_GOLD = '#F5C520'
+const C_GOLD = '#F0C030'
 
 /* ------------------------------------------------------------- the charts --
    `events` are the moments the copy talks about. They are annotated on the

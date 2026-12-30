@@ -370,7 +370,9 @@ function topicBlocks() {
       })
       .join('\n');
     const n = termsInGroup(g.key).length;
-    return `  <section class="gls-top-group" id="g-${g.key}">\n    <h3 class="gls-top-h">${g.label}<span>${n} terms</span></h3>\n    <div class="gls-idx-rows">\n${rows}\n    </div>\n  </section>`;
+    /* Closed until tapped (2026-12-29): open, every term showed twice on the page.
+       The #g- address still opens its topic, see the script in the page. */
+    return `  <details class="gls-top-group" id="g-${g.key}">\n    <summary class="gls-top-h">${g.label}<span>${n} terms</span></summary>\n    <div class="gls-idx-rows">\n${rows}\n    </div>\n  </details>`;
   }).join('\n\n');
 }
 

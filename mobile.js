@@ -44,6 +44,17 @@
   });
   if (/iPhone|iPod/.test(navigator.userAgent)) add('Tap the Share button in your browser, then \u201CAdd to Home Screen.\u201D', function (p) { p.hidden = !p.hidden; });
 
+  /* Footer on phones (2026-12-29): "Courses and Tools" and "Get Help" are closed until tapped, because the bottom bar
+     has the same links. Company stays open: it holds the Privacy Policy and Terms. Without this script all show. */
+  document.querySelectorAll('.hfy-ft-top > div').forEach(function (d) {
+    var t = d.querySelector('.hfy-ft-col-title'), l = d.querySelector('.hfy-ft-links');
+    if (!t || !l || !/^(Courses and Tools|Get Help)$/.test(t.textContent.trim())) return;
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'hfy-ft-tog'; b.textContent = t.textContent.trim();
+    b.setAttribute('aria-expanded', 'false');
+    b.addEventListener('click', function () { b.setAttribute('aria-expanded', String(d.classList.toggle('is-open'))); });
+    d.classList.add('hfy-ft-fold'); d.insertBefore(b, l);
+  });
+
   /* Holiday look: holiday.js decides by date and page. Most days it does nothing. */
   var hol = document.createElement('script'); hol.async = true; hol.src = base + 'holiday.js' + (me && me.src.indexOf('?') > 0 ? me.src.slice(me.src.indexOf('?')) : '');
   document.body.appendChild(hol);

@@ -481,47 +481,35 @@ p.gls-rev b{color:var(--text-dark);font-weight:700}
    #g-<key> anchors in these sections, and both the tiles and the sections are
    generated from one GROUPS array in tools/nav-template.mjs, so they cannot
    disagree. Variables here are the ones already in use above in this file. */
-.gls-topics{margin:0 0 52px}
+.gls-topics{margin:0 0 44px}
 .gls-topics-h{
-  font-family:var(--f-display);font-size:1.9rem;color:var(--amber-ink);
-  letter-spacing:.02em;margin:0 0 20px;padding-bottom:8px;
-  border-bottom:2px solid var(--border);scroll-margin-top:132px;
+  font-family:var(--f-body);font-size:1.5rem;font-weight:800;color:var(--amber-ink);
+  letter-spacing:-.01em;margin:0 0 16px;scroll-margin-top:132px;
 }
-.gls-top-group{margin-bottom:26px;scroll-margin-top:132px}
+.gls-top-group{border-bottom:1px solid var(--border);scroll-margin-top:132px}
 .gls-top-h{
-  font-family:var(--f-body);font-size:1.02rem;font-weight:700;
-  color:var(--text-dark);margin:0 0 8px;
+  display:flex;align-items:center;gap:10px;min-height:52px;cursor:pointer;list-style:none;
+  font-family:var(--f-body);font-size:1.05rem;font-weight:700;color:var(--text-dark);
 }
-.gls-top-h span{
-  font-family:var(--f-body);font-size:.8rem;font-weight:400;
-  color:var(--text-muted);margin-left:9px;
+.gls-top-h::-webkit-details-marker{display:none}
+.gls-top-h::after{content:"";flex:0 0 auto;width:9px;height:9px;margin:0 8px 4px auto;border:solid #7A4E00;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.gls-top-group[open] .gls-top-h::after{transform:rotate(225deg);margin-bottom:-4px}
+.gls-top-h:focus-visible,.gls-find input:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
+.gls-top-h span{font-size:.88rem;font-weight:400;color:var(--text-muted)}
+.gls-top-group .gls-idx-rows{padding-bottom:14px}
+/* Find a word (2026-12-29) */
+.gls-find{margin:0 0 34px;max-width:560px}
+.gls-find label{display:block;font-size:1.1rem;font-weight:800;color:var(--text-dark);margin:0 0 8px}
+.gls-find input{width:100%;box-sizing:border-box;min-height:52px;padding:10px 16px;font-size:1.05rem;color:#141414;background:#fff;border:2px solid #7A4E00;border-radius:12px}
+.gls-find p{margin:8px 0 0;font-size:.95rem;color:var(--text-body)}
+.gls-find p:empty{display:none}
+.is-finding :is(.gls-idx-jump,.gls-topics,.gls-topics-h,.gls-how),.gls-idx-group[hidden],.gls-idx-rows a[hidden]{display:none}
+.gls-how{margin:20px 0 0;padding-top:30px;border-top:1px solid var(--border)}
+@media(max-width:600px){
+  .gls-idx{padding-top:24px}
+  .gls-idx-jump a{min-width:44px;min-height:44px;box-sizing:border-box;padding:10px 4px}
+  .gls-idx-jump a.is-empty{display:none}
+  .gls-idx-group{margin-bottom:22px}
+  .gls-idx-letter{margin-bottom:4px}
+  .gls-idx-rows a{padding:10px 0}
 }
-
-
-/* ─── TRY IT WITH YOUR NUMBERS (2026-12-16) ─────────────────────────────
-   Right under the short version on the terms that rank. Markup from
-   tools/build-lingo.mjs, arithmetic in lingo-try.js. Explicit hex. */
-.gls-try{border:1px solid #E6DCC2;background:#FBF7EC;border-radius:16px;padding:22px 24px 18px;margin:0 0 30px}
-.gls-try .gls-lbl{font-size:.68rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#7A4E00;display:block;margin-bottom:6px}
-.gls-try h2{font-size:1.2rem;margin:0 0 16px;color:#251F13}
-.gls-try-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 14px;margin-bottom:16px}
-.gls-try-in label{display:flex;flex-direction:column;gap:5px;font-size:.8rem;font-weight:700;color:#493F2B}
-.gls-try-f{display:flex;align-items:center;border:1px solid #D6C9A6;border-radius:8px;background:#fff;padding:0 10px}
-.gls-try-f:focus-within{border-color:#B3810F;box-shadow:0 0 0 3px rgba(179,129,15,.18)}
-.gls-try-f i{font-style:normal;color:#6B6047;font-weight:600}
-.gls-try-f input{border:0;outline:0;background:transparent;width:100%;min-width:0;padding:9px 4px;font:600 .95rem 'Plus Jakarta Sans',system-ui,sans-serif;color:#251F13}
-.gls-try-in select{border:1px solid #D6C9A6;border-radius:8px;background:#fff;padding:9px 10px;font:600 .95rem 'Plus Jakarta Sans',system-ui,sans-serif;color:#251F13}
-.gls-try-out{background:#0A0A0A;border-radius:12px;padding:16px 18px;color:#fff}
-.gls-try-out dl{margin:0 0 10px;display:grid;gap:6px}
-.gls-try-out dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:6px}
-.gls-try-out dt{color:rgba(255,255,255,.72);font-size:.88rem}
-.gls-try-out dd{margin:0;font-weight:800;color:#F0C030;text-align:right;font-variant-numeric:tabular-nums}
-.gls-body .gls-try-say{margin:0;font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.86)}
-.gls-body .gls-try-note{margin:10px 0 0;font-size:.78rem;line-height:1.5;color:#6B6047}
-@media(max-width:560px){.gls-try{padding:18px 16px 14px}.gls-try-out dl div{flex-direction:column;gap:2px}.gls-try-out dd{text-align:left}}
-
-/* Readable on the dark formula box (2026-12-23). */
-p.gls-formula{color:#EDE7D8 !important}
-.gls-formula .gls-where{color:#B8B8B8}
-.gls-formula .gls-where a{color:#F0C030 !important}
-.gls-formula:focus-visible{outline:2px solid #F0C030;outline-offset:2px}

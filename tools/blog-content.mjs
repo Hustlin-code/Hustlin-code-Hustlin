@@ -55,8 +55,9 @@
  *    series    optional  label for a recurring column, e.g. "Week in Review".
  *                        Rendered as a pill so a weekly series reads as one
  *                        thing rather than fifty unrelated posts.
- *    featured  optional  true on exactly one post - the big panel at the top.
- *                        If none is set, the newest post is used.
+ *    featured  optional  only breaks a tie. The big panel is always the newest
+ *                        post; when several share that date, the one marked
+ *                        true gets it.
  *    archived  optional  true keeps the post OFF blog.html entirely - no card,
  *                        no Latest row, not counted in its category, not in the
  *                        blogPost JSON-LD - while keeping it in sitemap.xml and
@@ -506,61 +507,12 @@ export const POSTS = [
   },
 ];
 
-/* How the category sections are ordered on the index.
- *
- *   'count'   biggest section first, ties broken by CATEGORIES order
- *   'manual'  exactly the CATEGORIES order, counts ignored
- *
- * 'count' is the default and it is the one that survives weekly publishing.
- * A fixed order means whichever topic happens to be listed first keeps the
- * top of the page for a year regardless of whether anything has been written
- * about it - today Banking leads on two posts while Markets, also on two,
- * sits at the bottom behind five one-post sections that are mostly empty
- * space. Sorting by count puts the sections that actually have something in
- * them where the scrolling starts, and it re-sorts itself as the archive
- * fills out, so it needs no maintenance.
- *
- * The chip bar follows the same order, so the chips and the sections below
- * them always read top-to-bottom in the same sequence. */
-export const CATEGORY_ORDER = 'count';
+/* blog.html is one list, newest first, with the categories as filters
+   (Adam, 2026-12-28; built 2026-12-29). The filter buttons run biggest
+   category first, ties broken by CATEGORIES order.
 
-/* The "Latest" strip is a time window, not a fixed row count.
- *
- * It was four rows, which is wrong in both directions: in a burst week it
- * hides posts that are days old, and in a quiet month it pads the strip with
- * things from six weeks ago and calls them latest. A window says what it
- * means - "this is roughly the last month" - and at a weekly cadence it
- * naturally lands at four or five.
- *
- * Measured from the newest post in the manifest, never from today, so the
- * built output is deterministic and --check does not start failing a week
- * after a deploy with nothing having changed.
- *
- * LATEST_MIN / LATEST_MAX are the guard rails: after a gap the window would
- * be empty, and after a burst it would swallow the whole archive and make
- * the category sections pure duplication. */
-export const LATEST_WINDOW_DAYS = 31;
-export const LATEST_MIN = 3;
-export const LATEST_MAX = 8;
-
-/* How many rows a category shows before the "Show all" toggle appears.
-   Every row is in the HTML either way - the overflow is hidden with CSS, not
-   withheld from the document - so a crawler sees the complete list and the
-   internal link graph stays intact no matter how long the archive gets. */
-export const CATEGORY_VISIBLE = 6;
-
-/* A post is badged "New" for this many days after its date. Set to 0 to turn
-   the badge off.
- *
- * Was 9, cut to 2 on 2026-08-15. The 9-day reasoning assumed a strict one-a-week
- * cadence, where it badges this week's post and drops last week's a couple of
- * days late. Publishing does not actually run that way: three posts landed on
- * 08-13 and 08-14, which under a 9-day window pulled in everything back to
- * 08-08 and badged six of thirteen rows. A badge on half the index is not a
- * badge, it is a background color.
- *
- * Two days badges the current drop and nothing else, and it degrades correctly
- * in both directions - a burst still badges only the burst, and a quiet
- * fortnight badges only the post that ends it. Measured from the newest post
- * in the manifest, never from today, so --check stays deterministic. */
-export const NEW_FOR_DAYS = 2;
+   A post says "New" while it is under this many days old, counted in the
+   reader's own browser from the post's date. The built file never depends on
+   the clock, so --check stays steady, and the badge can't go stale. At one
+   post a week, 5 means one badge at most. 0 turns it off. */
+export const NEW_FOR_DAYS = 5;

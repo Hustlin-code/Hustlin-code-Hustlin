@@ -746,149 +746,149 @@ window.HFY = (function(){
 })();
 
 /* ─────────────────────────────────────────────────────────────────────
-   MOBILE MODULE RAIL — discoverability for the horizontal module strip
+   MODULE PICKER, 900px and under (2026-12-29, replaces the sideways strip)
    ─────────────────────────────────────────────────────────────────────
-   Below 900px the course sidebar collapses into a horizontal .cs-list.
-   On a phone that read as a static box with ~2 cards: nothing told the
-   user modules 3..N existed. This progressively enhances every .cs-list
-   on the page with:
-     - a "Module 3 of 8" counter + a swipe hint that retires on first scroll
-     - gradient edge fades that appear only when there IS more that way
-     - tappable position dots that mirror active/completed state
-   It runs on every stage page automatically because all of them load
-   app.js — no per-stage HTML edits, so new stages inherit it for free.
-   Above 900px the injected nodes are display:none and this is a no-op. */
+   The strip showed two and a half cards of 21, so people read module 1 and
+   never knew there were more (Adam, 2026-12-28). Now:
+     - a full-width button above the lesson: which module this is, its name,
+       and "See all 21 modules"
+     - the same thing as a slim bar above the phone's bottom bar once that
+       button has scrolled away
+     - both open one numbered list, top to bottom, in a panel that slides up
+   The list IS the page's own .cs-list, so nothing is copied and computers
+   keep it beside the lesson. Without this script the list just shows.
+   Runs on every stage and guide, because they all load app.js.
+   Styles: styles.css, MODULE PICKER. */
 (function(){
   'use strict';
+  var small = window.matchMedia ? window.matchMedia('(max-width:900px)') : { matches:false };
 
-  var HINT_KEY = 'hfy_rail_hint_seen';
-
-  function seenHint(){
-    try { return localStorage.getItem(HINT_KEY) === '1'; } catch(e){ return false; }
+  function mk(tag, cls, html){
+    var n = document.createElement(tag); n.className = cls;
+    if(tag === 'button') n.type = 'button';
+    if(html) n.innerHTML = html;
+    return n;
   }
-  function markHintSeen(){
-    try { localStorage.setItem(HINT_KEY, '1'); } catch(e){}
-  }
 
-  function buildRail(list){
-    if(list.dataset.hfyRail) return;
+  function buildPicker(list){
+    if(list.dataset.hfyPick) return;
     var items = Array.prototype.slice.call(list.querySelectorAll('.cs-item'));
-    if(items.length < 2) return;               // nothing to scroll, no cue needed
-    list.dataset.hfyRail = '1';
+    var side  = list.closest('.course-sidebar'), layout = list.closest('.course-layout');
+    if(items.length < 2 || !side || !layout) return;
+    list.dataset.hfyPick = '1';
+    var total = items.length;
 
-    var parent = list.parentNode;
-
-    // wrap the scroller so the fades have something to anchor to
-    var rail = document.createElement('div');
-    rail.className = 'cs-rail';
-    parent.insertBefore(rail, list);
-    rail.appendChild(list);
-
-    var head = document.createElement('div');
-    head.className = 'cs-railhead';
-    head.innerHTML =
-      '<span class="csh-label">Module <span class="csh-count">1 of ' + items.length + '</span></span>' +
-      '<span class="csh-hint">Swipe <i>→</i></span>';
-    parent.insertBefore(head, rail);
-    if(seenHint()) head.classList.add('cs-touched');
-
-    var dots = document.createElement('div');
-    dots.className = 'cs-dots';
-    dots.setAttribute('role', 'group');
-    dots.setAttribute('aria-label', 'Module navigation');
     items.forEach(function(item, i){
-      var dot = document.createElement('button');
-      dot.type = 'button';
-      dot.className = 'cs-dot';
-      dot.setAttribute('aria-label', 'Go to module ' + (i + 1) + ' of ' + items.length);
-      dot.addEventListener('click', function(){ item.click(); });
-      dots.appendChild(dot);
+      var n = mk('span', 'csp-n'); n.textContent = i + 1; n.setAttribute('aria-hidden', 'true');
+      item.insertBefore(n, item.firstChild);
     });
-    parent.insertBefore(dots, rail.nextSibling);
 
-    var countEl = head.querySelector('.csh-count');
-    var dotEls  = Array.prototype.slice.call(dots.children);
+    var inner = '<span class="csp-where"></span><b class="csp-name"></b><span class="csp-all">See all ' + total + ' modules</span>';
+    var open = mk('button', 'csp-open', inner);
+    var bar  = mk('button', 'csp-bar',  '<span class="csp-where"></span><span class="csp-all">All modules</span>');
+    [open, bar].forEach(function(b){ b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-expanded', 'false'); });
+    bar.hidden = true;
+    var shade = mk('div', 'csp-shade');
+    var head  = mk('div', 'csp-head', '<b id="csp-title">All ' + total + ' modules</b><span class="csp-tip">Tap one to open it.</span>');
+    var shut  = mk('button', 'csp-close', 'Close');
+    head.appendChild(shut);
+    layout.parentNode.insertBefore(open, layout);
+    side.insertBefore(head, side.firstChild);
+    side.parentNode.insertBefore(shade, side);
+    document.body.appendChild(bar);
+    side.classList.add('csp-side');
 
-    // ── edge fades: only shown when there is actually more in that direction
-    function syncEdges(){
-      var max = list.scrollWidth - list.clientWidth;
-      var x   = list.scrollLeft;
-      rail.classList.toggle('cs-more-left',  x > 4);
-      rail.classList.toggle('cs-more-right', max > 4 && x < max - 4);
-    }
+    var isOpen = false, from = null;
 
-    // ── mirror sidebar state onto the dots + counter
-    function syncState(){
-      var activeIdx = -1;
-      items.forEach(function(item, i){
-        if(item.classList.contains('cs-active')) activeIdx = i;
-        dotEls[i].classList.toggle('cs-dot-done', item.classList.contains('cs-done'));
-      });
-      dotEls.forEach(function(d, i){
-        d.classList.toggle('on', i === activeIdx);
-        if(i === activeIdx) d.setAttribute('aria-current', 'true');
-        else d.removeAttribute('aria-current');
-      });
-      if(activeIdx > -1){
-        countEl.textContent = (activeIdx + 1) + ' of ' + items.length;
-        centreOn(items[activeIdx]);
+    function setOpen(yes, focusBack){
+      if(yes === isOpen) return;
+      isOpen = yes;
+      document.documentElement.classList.toggle('csp-on', yes);
+      open.setAttribute('aria-expanded', String(yes));
+      bar.setAttribute('aria-expanded', String(yes));
+      if(yes){
+        side.setAttribute('role', 'dialog'); side.setAttribute('aria-modal', 'true'); side.setAttribute('aria-labelledby', 'csp-title');
+        var cur = list.querySelector('.cs-active') || items[0];
+        list.scrollTop = Math.max(0, cur.offsetTop - list.offsetTop - 90);
+        cur.focus({ preventScroll:true });
+      } else {
+        ['role', 'aria-modal', 'aria-labelledby'].forEach(function(a){ side.removeAttribute(a); });
+        if(focusBack && from) from.focus({ preventScroll:true });
       }
     }
-
-    // Keep the active chip on screen without touching page scroll —
-    // scrollIntoView would drag the whole document on iOS.
-    //
-    // Only nudges when the chip is actually out of view. Centering
-    // unconditionally left module 1 hanging half off the left edge on load:
-    // centering a chip that already sits flush at the start can only push it
-    // backwards, and a clipped FIRST card reads as "you missed something"
-    // rather than "there is more ahead".
-    function centreOn(chip){
-      if(!window.matchMedia || !window.matchMedia('(max-width:900px)').matches) return;
-      var pad     = 30;                       // width of the edge fade
-      var chipL   = chip.offsetLeft;
-      var chipR   = chipL + chip.offsetWidth;
-      var viewL   = list.scrollLeft;
-      var viewR   = viewL + list.clientWidth;
-      if(chipL >= viewL && chipR <= viewR) return;   // already fully visible
-
-      var left;
-      if(chipL < viewL) left = chipL - pad;                        // off to the left
-      else              left = chipR - list.clientWidth + pad;     // off to the right
-      left = Math.max(0, Math.min(left, list.scrollWidth - list.clientWidth));
-      if(Math.abs(left - list.scrollLeft) < 4) return;
-      if(list.scrollTo) list.scrollTo({ left: left, behavior: 'smooth' });
-      else list.scrollLeft = left;
+    /* The phone's Back button closes the panel: opening adds one step to the
+       history, closing takes it away, and picking a module reuses it. */
+    function show(btn){
+      from = btn;
+      try { history.pushState({ hfyPick:1 }, '', location.href); } catch(e){}
+      setOpen(true);
     }
-
-    var raf = null;
-    list.addEventListener('scroll', function(){
-      if(raf) return;
-      raf = requestAnimationFrame(function(){ raf = null; syncEdges(); });
-    }, { passive: true });
-
-    // first real swipe means they've got it — retire the hint for good
-    list.addEventListener('scroll', function once(){
-      list.removeEventListener('scroll', once);
-      head.classList.add('cs-touched');
-      markHintSeen();
-    }, { passive: true });
-
-    window.addEventListener('resize', syncEdges);
-
-    // the stage pages toggle cs-active / cs-done directly on the chips
-    new MutationObserver(syncState).observe(list, {
-      subtree: true, attributes: true, attributeFilter: ['class']
+    function hide(){
+      if(!isOpen) return;
+      if(history.state && history.state.hfyPick) history.back();   // popstate below closes it
+      else setOpen(false, true);
+    }
+    window.addEventListener('popstate', function(){ setOpen(false, true); });
+    open.addEventListener('click', function(){ show(open); });
+    bar.addEventListener('click', function(){ show(bar); });
+    shut.addEventListener('click', hide);
+    shade.addEventListener('click', hide);
+    document.addEventListener('keydown', function(e){
+      if(!isOpen) return;
+      if(e.key === 'Escape'){ e.preventDefault(); hide(); }
+      if(e.key === 'Tab'){
+        var stops = [shut].concat(items), i = stops.indexOf(document.activeElement);
+        if(e.shiftKey ? i < 1 : i === stops.length - 1){ e.preventDefault(); stops[e.shiftKey ? stops.length - 1 : 0].focus(); }
+      }
     });
+    list.addEventListener('click', function(e){
+      var item = e.target.closest ? e.target.closest('.cs-item') : null;
+      if(!item || !isOpen) return;
+      e.preventDefault(); e.stopPropagation();
+      if(item.classList.contains('cs-active')){ hide(); return; }
+      var id = item.getAttribute('data-cs');
+      setOpen(false);
+      try { history.replaceState(null, '', '#' + id); } catch(err){}
+      if(typeof window.selectModule === 'function') window.selectModule(id, true);
+    }, true);
+    if(small.addEventListener) small.addEventListener('change', function(){ if(!small.matches && isOpen) hide(); });
+    /* Used by the "See all modules" button at the end of each module. */
+    window.HFY = window.HFY || {};
+    window.HFY.openModules = function(btn){ show(btn || open); };
 
-    syncState();
-    syncEdges();
-    // fonts/images landing late change scrollWidth
-    window.addEventListener('load', function(){ syncEdges(); syncState(); });
+    function sync(){
+      var at = 0;
+      items.forEach(function(item, i){
+        if(item.classList.contains('cs-active')) at = i;
+      });
+      items.forEach(function(item, i){
+        if(i === at) item.setAttribute('aria-current', 'true'); else item.removeAttribute('aria-current');
+      });
+      var t = items[at].querySelector('.cs-txt'), where = 'Module ' + (at + 1) + ' of ' + total;
+      [open, bar].forEach(function(b){
+        var w = b.querySelector('.csp-where'); if(w.textContent !== where) w.textContent = where;
+      });
+      var name = open.querySelector('.csp-name'), text = t ? t.textContent.trim() : '';
+      if(name.textContent !== text) name.textContent = text;
+    }
+    new MutationObserver(sync).observe(list, { subtree:true, attributes:true, attributeFilter:['class'] });
+    sync();
+
+    /* The slim bar: only while the lesson is on screen and the button is not. */
+    var raf = null;
+    function place(){
+      raf = null;
+      var r = layout.getBoundingClientRect();
+      bar.hidden = !(small.matches && open.getBoundingClientRect().bottom < 60 && r.bottom > window.innerHeight * .6);
+    }
+    function later(){ if(!raf) raf = requestAnimationFrame(place); }
+    window.addEventListener('scroll', later, { passive:true });
+    window.addEventListener('resize', later);
+    place();
   }
 
   function init(){
-    Array.prototype.forEach.call(document.querySelectorAll('.cs-list'), buildRail);
+    Array.prototype.forEach.call(document.querySelectorAll('.cs-list'), buildPicker);
   }
 
   if(document.readyState === 'loading'){
@@ -900,7 +900,7 @@ window.HFY = (function(){
   // learn.html renders lessons by fetching the stage HTML from Supabase and
   // dropping it into #hfy-lesson with innerHTML — long after DOMContentLoaded.
   // Watch for a .cs-list that shows up late so the viewer gets the same
-  // treatment as a directly-served stage page. buildRail() is idempotent.
+  // treatment as a directly-served stage page. buildPicker() is idempotent.
   var queued = false;
   new MutationObserver(function(){
     if(queued) return;

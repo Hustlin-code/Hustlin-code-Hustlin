@@ -238,7 +238,21 @@ main#calc{scroll-margin-top:126px}
   .cyh-add{min-height:44px;font-size:15px}
   .cyh-side a{padding:12px 13px;font-size:15px}
   .cyh-side summary,.cyh-note summary{min-height:44px;box-sizing:border-box}
+  .cyh-badges{display:none}
 }
-@supports selector(:has(*)){@media screen and (max-width:720px){
+/* THE HUB (2026-12-29): the list of calculators IS the page, at every width. It used to stack all of
+   them, 31 screens on a computer. Each name opens its own page; a #address (from older links) opens that
+   one here, with the list beside it. CSS only. Browsers without :has() show everything. */
+@supports selector(:has(*)){@media screen{
   .cyh-hub .cyh-tool:not(:target):not(:has(:target)){display:none}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a[href="calculate-your-hustle.html"]{display:none}
+}
+@media screen and (min-width:941px){
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)){display:block}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side{position:static;max-height:none;overflow:visible;border:0;padding:40px 0 0}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side-inner{columns:4 230px;column-gap:36px}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side-desktop-title{display:none}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side-group{break-after:avoid;font-size:.95rem;text-transform:none;letter-spacing:0;color:#7A4E00;border-top:2px solid #E4DFD3}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a{font-size:1rem;padding:10px 12px;background:#fff;border-color:#E4DFD3;margin-bottom:6px;break-inside:avoid}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a:hover{border-color:#7A4E00;background:#FFF6D8}
 }}

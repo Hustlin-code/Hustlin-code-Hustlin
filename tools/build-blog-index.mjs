@@ -34,31 +34,28 @@
  *
  *  WHY THE OUTPUT IS DETERMINISTIC
  *  -------------------------------
- *  Nothing here reads the clock. The "New" badge is relative to the newest
- *  post in the manifest, not to today, and sitemap lastmod comes from the
- *  manifest rather than from the build date. If it depended on the current
+ *  Nothing here reads the clock. The "New" badge is worked out in the
+ *  reader's browser from each row's data-date, and sitemap lastmod comes from
+ *  the manifest rather than from the build date. If it depended on the current
  *  date, --check would pass on the day of the build and start failing the
  *  deploy a week later with nothing having changed - which trains you to
  *  ignore the one gate that is supposed to mean something.
  *
- *  WHY EVERY ROW IS IN THE HTML EVEN WHEN COLLAPSED
- *  ------------------------------------------------
- *  Categories show CATEGORY_VISIBLE rows and hide the rest behind a button.
- *  The hidden rows are in the document with a CSS class on them, not withheld
- *  and injected on click. The blog exists to be crawled - it is the only
- *  unrestricted long-form content on the site, since the course lessons sit
- *  behind an authenticated Edge Function - so an internal link that only
- *  exists after a click is a link that does not exist.
+ *  ONE LIST, NEWEST FIRST (2026-12-29)
+ *  -----------------------------------
+ *  The page used to show the same post up to three times: the panel, a
+ *  "Latest" strip and its category section. Nobody could tell what was new.
+ *  Now the newest post is the panel, and below it every post is listed once,
+ *  by month. Categories are filters on that list. #cat-<key> addresses, which
+ *  the menus use, still work: they set the filter. With scripts off the whole
+ *  list shows. Every link is always in the HTML.
  * =============================================================================
  */
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import {
-  CATEGORIES, POSTS, CATEGORY_VISIBLE, NEW_FOR_DAYS,
-  CATEGORY_ORDER, LATEST_WINDOW_DAYS, LATEST_MIN, LATEST_MAX,
-} from './blog-content.mjs';
+import { CATEGORIES, POSTS, NEW_FOR_DAYS } from './blog-content.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BLOG_HTML = join(ROOT, 'blog.html');
@@ -161,7 +158,9 @@ if (problems.length) {
 /* ─── order ────────────────────────────────────────────────────────────── */
 
 const byDateDesc = (a, b) =>
-  parseDate(b.date) - parseDate(a.date) || a.slug.localeCompare(b.slug);
+  parseDate(b.date) - parseDate(a.date)
+  || (b.featured ? 1 : 0) - (a.featured ? 1 : 0)
+  || a.slug.localeCompare(b.slug);
 
 const sorted = [...POSTS].sort(byDateDesc);
 
@@ -169,8 +168,7 @@ const sorted = [...POSTS].sort(byDateDesc);
    post is still a live, indexable page and must stay in it.
 
    `listed` is what the INDEX is built from. A post with `archived: true` is
-   dropped from the featured panel, the Latest strip, the category sections,
-   the category counts and the blogPost JSON-LD graph.
+   dropped from the panel, the list, the category counts and the blogPost JSON-LD graph.
 
    Added 2026-08-16 for the Week in Review column. The hub at
    blog/week-in-review.html is the permanent card; each dated edition is
@@ -187,162 +185,78 @@ if (!listed.length) {
   process.exit(1);
 }
 
-const featured = listed.find(p => p.featured) || listed[0];
+/* The panel is always the newest post. Hand-picking it is how an August post
+   sat on top of eight newer ones until 2026-12-29. */
+const newestPost = listed[0];
+for (let i = 1; i < listed.length; i++) {
+  if (parseDate(listed[i].date) > parseDate(listed[i - 1].date)) {
+    console.error(`blog index: "${listed[i].slug}" is newer than the post above it. Refusing to write.`);
+    process.exit(1);
+  }
+}
 
-/* "Latest" is a time window rather than a fixed row count - a burst week
-   otherwise hides posts that are three days old, and a quiet month pads the
-   strip out with six-week-old work and labels it latest. Measured from the
-   newest post, not from today, so the output stays deterministic. The
-   min/max clamp keeps it non-empty after a gap and stops it swallowing the
-   archive after a burst. */
-/* The featured post is IN this strip, not excluded from it - changed
-   2026-08-15 on Adam's call. It used to run over `rest`, on the reasoning
-   that the post is already in the panel above and a second appearance is
-   duplication. In practice that reads as a bug: the newest post is the one
-   thing a returning reader is looking for, and "Latest" not containing it
-   is the sort of thing you notice immediately and then distrust. The panel
-   is a promotion, the strip is a chronology, and the same post can be both.
-   Yes, it appears twice on the page. That is intended. */
-const newest = parseDate(listed[0].date);
-const windowed = listed.filter(p =>
-  (newest - parseDate(p.date)) / 86400000 <= LATEST_WINDOW_DAYS);
-const latest = listed.slice(0, Math.min(LATEST_MAX, Math.max(LATEST_MIN, windowed.length)));
-
-/* Sections biggest-first. Ties fall back to the CATEGORIES order, which is
-   the reader journey Adam set - so the manual order still decides anything
-   the counts leave undecided, and the page re-sorts itself as the archive
-   fills out instead of needing a hand every few months. */
 const countOf = c => listed.filter(p => p.category === c.key).length;
-const ordered = CATEGORY_ORDER === 'count'
-  ? [...CATEGORIES].sort((a, b) =>
-      countOf(b) - countOf(a) || CATEGORIES.indexOf(a) - CATEGORIES.indexOf(b))
-  : [...CATEGORIES];
-
-/* Relative to the newest post, never to today - see the header note on
-   determinism. */
-const isNew = p => NEW_FOR_DAYS > 0
-  && (newest - parseDate(p.date)) / 86400000 < NEW_FOR_DAYS;
+const cats = CATEGORIES.filter(countOf)
+  .sort((a, b) => countOf(b) - countOf(a) || CATEGORIES.indexOf(a) - CATEGORIES.indexOf(b));
 
 /* ─── markup ───────────────────────────────────────────────────────────── */
 
 const href = p => `blog/${p.slug}.html`;
 const display = p => p.cardTitle || p.title;
-const newBadge = p => isNew(p) ? '<span class="bl-new">New</span>' : '';
+const monthOf = p => {
+  const [y, m] = p.date.split('-').map(Number);
+  return `${MONTHS[m - 1]} ${y}`;
+};
 
-/* `showCat` is really "is this the Latest strip", and it governs the New badge
-   too. Badging in the category sections as well looked like a bug: the first
-   ten posts shipped in a nine-day burst, so eleven of twenty rows came back
-   badged and the badge stopped meaning anything. Recency belongs to the
-   featured panel and the Latest strip; the category sections are for someone
-   who arrived with a problem, and to them a 2026 post and a 2027 post are
-   equally relevant. */
-function row(p, { showCat }) {
-  const lead = showCat
-    ? `<span class="bl-row-cat">${esc(catByKey.get(p.category).name)}</span>`
-    : `<span class="bl-row-cat">${p.series ? esc(p.series) : ''}</span>`;
-  const badge = showCat ? newBadge(p) : '';
-
-  return `        <a class="bl-row" href="${href(p)}">
-          ${lead}
-          <span class="bl-row-body">
-            <span class="bl-row-title">${esc(display(p))}${badge}</span>
+const row = p => `          <a class="bl-row" href="${href(p)}" data-cat="${p.category}" data-date="${p.date}">
+            <span class="bl-row-cat">${esc(catByKey.get(p.category).name)}</span>
+            <span class="bl-row-title">${esc(display(p))}</span>
             <span class="bl-row-dek">${esc(p.dek)}</span>
-          </span>
-          <span class="bl-row-meta">
-            <span class="bl-row-date">${esc(shortDate(p.date))}</span>
-            <span class="bl-row-read">${p.read} min</span>
-          </span>
-          <span class="bl-row-go" aria-hidden="true">&rarr;</span>
-        </a>`;
-}
+            <span class="bl-row-meta">${esc(shortDate(p.date))} &middot; ${p.read} min read</span>
+          </a>`;
 
-/* Featured panel. Dark on a cream page: the strongest contrast available in
-   the palette, spent on the one post we most want opened. */
-const heroSeries = featured.series
-  ? `<span class="bl-hero-series">${esc(featured.series)}</span>` : '';
-const heroNew = isNew(featured)
-  ? '<span class="bl-new bl-new-on-dark">New</span>' : '';
-
-const heroBlock = `      <a class="bl-hero" href="${href(featured)}">
+const heroBlock = `      <a class="bl-hero" href="${href(newestPost)}">
         <span class="bl-hero-kick">
-          <span class="bl-hero-cat">${esc(catByKey.get(featured.category).name)}</span>
-          ${heroSeries}
-          ${heroNew}
+          <span class="bl-hero-tag">Newest post</span>
+          <span class="bl-hero-meta">${esc(longDate(newestPost.date))} &middot; ${newestPost.read} min read</span>
         </span>
-        <span class="bl-hero-title">${esc(display(featured))}</span>
-        <span class="bl-hero-dek">${esc(featured.dek)}</span>
-        <span class="bl-hero-foot">
-          <span class="bl-hero-meta">${esc(longDate(featured.date))} &middot; ${featured.read} min read</span>
-          <span class="bl-hero-go">Read it &rarr;</span>
-        </span>
+        <span class="bl-hero-title">${esc(display(newestPost))}</span>
+        <span class="bl-hero-dek">${esc(newestPost.dek)}</span>
+        <span class="bl-hero-go">Read it &rarr;</span>
       </a>`;
 
 const chips = [
-  `        <a class="bl-chip" href="#latest">Latest</a>`,
-  ...ordered
-    .filter(c => listed.some(p => p.category === c.key))
-    .map(c => {
-      const n = listed.filter(p => p.category === c.key).length;
-      return `        <a class="bl-chip" href="#cat-${c.key}">${esc(c.name)} <span class="bl-chip-n">${n}</span></a>`;
-    }),
+  `        <a class="bl-chip" href="#latest" data-cat="" aria-current="true">All posts <span class="bl-chip-n">${listed.length}</span></a>`,
+  ...cats.map(c => `        <a class="bl-chip" href="#cat-${c.key}" data-cat="${c.key}" data-blurb="${esc(c.blurb)}">${esc(c.name)} <span class="bl-chip-n">${countOf(c)}</span></a>`),
 ].join('\n');
 
-const latestBlock = `      <div class="bl-block" id="latest">
-        <div class="bl-block-head">
-          <h3 class="bl-block-name">Latest</h3>
-          <p class="bl-block-blurb">Everything else from the last month.</p>
-          <span class="bl-block-n">${latest.length} post${latest.length === 1 ? '' : 's'}</span>
-        </div>
+const months = [];
+for (const p of listed) {
+  const m = monthOf(p);
+  if (!months.length || months[months.length - 1].name !== m) months.push({ name: m, posts: [] });
+  months[months.length - 1].posts.push(p);
+}
+const monthBlocks = months.map(m => `      <section class="bl-month">
+        <h3 class="bl-month-name">${m.name}</h3>
         <div class="bl-rows">
-${latest.map(p => row(p, { showCat: true })).join('\n')}
+${m.posts.map(row).join('\n')}
         </div>
-      </div>`;
-
-const catBlocks = ordered.map(c => {
-  const posts = listed.filter(p => p.category === c.key);
-  if (!posts.length) return null;
-
-  const overflow = posts.length > CATEGORY_VISIBLE;
-  const rows = posts.map((p, i) => {
-    const html = row(p, { showCat: false });
-    return overflow && i >= CATEGORY_VISIBLE
-      ? html.replace('class="bl-row"', 'class="bl-row bl-row-over"')
-      : html;
-  }).join('\n');
-
-  const more = overflow
-    ? `\n        <button class="bl-more" type="button" data-more>Show all ${posts.length} <span aria-hidden="true">&darr;</span></button>`
-    : '';
-
-  return `      <div class="bl-block" id="cat-${c.key}">
-        <div class="bl-block-head">
-          <h3 class="bl-block-name">${esc(c.name)}</h3>
-          <p class="bl-block-blurb">${esc(c.blurb)}</p>
-          <span class="bl-block-n">${posts.length} post${posts.length === 1 ? '' : 's'}</span>
-        </div>
-        <div class="bl-rows"${overflow ? ' data-collapsed' : ''}>
-${rows}
-        </div>${more}
-      </div>`;
-}).filter(Boolean).join('\n\n');
+      </section>`).join('\n');
 
 const indexBlock = [
   '<!-- BLOG-INDEX:START — generated by tools/build-blog-index.mjs from',
   '     tools/blog-content.mjs. DO NOT EDIT BY HAND: the next build overwrites',
   '     it, and deploy-site.ps1 fails stage 1 if this block is stale. -->',
-  '    <div class="bl-featured-wrap">',
-  '      <div class="bl-featured-lbl">Read this first</div>',
   heroBlock,
-  '    </div>',
   '',
-  '    <nav class="bl-chips" aria-label="Jump to a topic">',
+  `    <div class="bl-list" id="latest" data-new-days="${NEW_FOR_DAYS}">`,
+  '      ' + cats.map(c => `<span class="bl-anchor" id="cat-${c.key}"></span>`).join(''),
+  '      <h2 class="bl-list-h">Every post, newest first</h2>',
+  '      <nav class="bl-chips" aria-label="Show one topic">',
   chips,
-  '    </nav>',
-  '',
-  '    <div class="bl-blocks">',
-  latestBlock,
-  '',
-  catBlocks,
+  '      </nav>',
+  '      <p class="bl-say" aria-live="polite"></p>',
+  monthBlocks,
   '    </div>',
   '<!-- BLOG-INDEX:END -->',
 ].join('\n');
@@ -454,6 +368,6 @@ if (staleXml) writeFileSync(SITEMAP, xml, 'utf8');
 console.log(`blog index: ${POSTS.length} post(s), ${listed.length} shown on the index`
   + `${POSTS.length - listed.length ? ` (${POSTS.length - listed.length} archived, still in the sitemap)` : ''}`
   + `, across ${new Set(listed.map(p => p.category)).size} categories`);
-console.log(`  featured: ${featured.slug}`);
+console.log(`  newest:   ${newestPost.slug}`);
 console.log(`  blog.html   ${staleHtml ? 'rewritten' : 'unchanged'}`);
 console.log(`  sitemap.xml ${staleXml ? 'rewritten' : 'unchanged'}`);

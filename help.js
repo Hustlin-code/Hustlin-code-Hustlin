@@ -42,6 +42,19 @@
       window.print();
     }
   });
+  /* Leave this page fast: blank the screen, then swap in a weather site so Back does not reopen the part.
+     Escape twice does the same, only while the part is on screen. History is not erased, and the page says so. */
+  var exit = document.querySelector('[data-exit]'), esc = 0;
+  function leave() { document.documentElement.style.display = 'none'; location.replace(exit.href); }
+  if (exit) {
+    exit.addEventListener('click', function (e) { e.preventDefault(); leave(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') { esc = 0; return; }
+      var r = exit.closest('.nh-card').getBoundingClientRect(), t = Date.now();
+      if (!r.height || r.bottom < 0 || r.top > window.innerHeight) return;
+      if (t - esc < 1000) leave(); else esc = t;
+    });
+  }
   window.addEventListener('afterprint', function () {
     document.body.classList.remove('print-one');
     document.querySelectorAll('.is-printing').forEach(function (n) { n.classList.remove('is-printing'); });

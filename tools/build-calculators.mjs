@@ -611,7 +611,7 @@ function sidebar(currentSlug) {
     <div class="cyh-side-inner">
       <p class="cyh-side-title cyh-side-desktop-title">All ${CALCS.length} calculators</p>
 ${out}        <div class="cyh-side-group">More</div>
-        <a href="calculate-your-hustle.html">All calculators on one page</a>
+        <a href="calculate-your-hustle.html">The whole list</a>
         <a href="financial-literacy.html">Financial Literacy resource</a>
     </div>
   </details>

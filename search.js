@@ -41,6 +41,7 @@
   /* Common questions whose best answer uses different words than the question.
      First match wins and goes on top. Hrefs may carry a #section. */
   var BEST = [
+    [/domestic (violence|abuse)|abusive|abuser|being abused|financial abuse|(restraining|protective|protection) order|women.?s shelter|(scared|afraid) of (my|him|her)|(husband|wife|partner|boyfriend|girlfriend) .{0,20}(control|takes|hit|hurt|threat)|(hits?|hurts?|beats?) me|not safe/i, 'need-help-today.html#on-my-own', 'Partner controls the money, or not safe', 'Who to call any hour, and how to think about the money side.'],
     [/addict|rehab|detox|sober|alcohol|drinking|opioid|fentanyl|heroin|meth\b|narcan|naloxone|suboxone|drug (problem|help|treatment)|gambling/i, 'addiction-help.html', 'Addiction Help', 'Who to call today, how to get treatment with no insurance, and help for family.'],
     [/(house ?)?guest|(won.?t|will not|refuses? to) leave|squatter|(evict|kick|get|remov)\w* .{0,25}(boyfriend|girlfriend|\bson\b|daughter|brother|sister|roommate|relative|family|\bex\b|friend)/i, 'unwanted-house-guest.html', 'Unwanted House Guest', 'The legal steps, a notice you can print, and what not to do.'],
     [/(car|auto|vehicle|truck) .{0,12}(repair|broke|trouble|won.?t start|fix)|(fix|repair|afford) .{0,12}(car|truck|vehicle)|check engine|mechanic|warning light|\btow(ed|ing)?\b|transmission|(ride|get|way) to work/i, 'car-repair-help.html', 'Car Repair and Rides', 'What can wait, how to not get overcharged, who may help pay, and how to get to work.'],

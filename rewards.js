@@ -898,7 +898,10 @@
   // Not every module has action steps — "Your Three-Tier Safety Net" in
   // Stage 1 is pure reading. Those can never satisfy the tick-every-step rule,
   // so without this the reader finishes one and gets silence, which reads as
-  // "that didn't count". They're credited once the reader moves past them.
+  // "that didn't count". One is credited when the reader has had it open and
+  // moves on to a later module. Until 2026-12-29 every reading module BEFORE
+  // the one on screen was credited, so a direct link to module 9 announced
+  // lessons nobody had opened.
   //
   // Reader order comes from the sidebar, not the DOM: Stage 3 lists m9 and m10
   // before m8 in markup, and the sidebar is what the reader actually follows.
@@ -909,14 +912,13 @@
       .map(function (m) { return m.id; });
   }
 
-  function awardModulesPassed(visibleId) {
+  function awardModulesPassed(leftId, nowId) {
     var order = readingOrder();
-    var upto = order.indexOf(visibleId);
-    if (upto < 1) return;
+    if (order.indexOf(leftId) < 0 || order.indexOf(nowId) <= order.indexOf(leftId)) return;
     var stageKey = window.HFY.currentStageKey && window.HFY.currentStageKey();
     if (!stageKey) return;
 
-    order.slice(0, upto).forEach(function (id) {
+    [leftId].forEach(function (id) {
       var mod = document.getElementById(id);
       if (!mod) return;
       // Only modules that CAN'T be completed by ticking. Anything with action
@@ -951,11 +953,17 @@
   // how we hook it without touching lesson files.
   function watchModuleChanges() {
     if (!window.MutationObserver) return;
+    var was = null;   // the module on screen before this one
+    window.addEventListener('load', function () {
+      var el = document.querySelector('.module.cs-visible');
+      if (!was && el) was = el.id;
+    });
     var obs = new MutationObserver(function (muts) {
       muts.forEach(function (m) {
         var el = m.target;
         if (el.classList && el.classList.contains('module') && el.classList.contains('cs-visible')) {
-          awardModulesPassed(el.id);
+          if (was && was !== el.id) awardModulesPassed(was, el.id);
+          was = el.id;
         }
       });
     });

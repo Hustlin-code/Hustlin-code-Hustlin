@@ -282,6 +282,35 @@
         btn.onclick = function () { goToNextModule(id); };
         wrap.appendChild(btn);
       }
+
+      /* Previous, how many are left, and the whole list (2026-12-29). The list
+         button is phones and tablets only: computers have it beside the lesson. */
+      var row = document.createElement('div');
+      row.className = 'mod-ways';
+      var left = ids.length - 1 - idx;
+      if (idx > 0) {
+        var prev = document.createElement('button');
+        prev.type = 'button';
+        prev.className = 'mod-way';
+        prev.textContent = '← Previous module';
+        prev.onclick = function () { selectModule(ids[idx - 1]); };
+        row.appendChild(prev);
+      }
+      if (document.querySelector('.course-sidebar')) {
+        var all = document.createElement('button');
+        all.type = 'button';
+        all.className = 'mod-way mod-way-all';
+        all.textContent = 'See all ' + ids.length + ' modules';
+        all.onclick = function () { if (window.HFY && HFY.openModules) HFY.openModules(all); };
+        row.appendChild(all);
+      }
+      if (left) {
+        var more = document.createElement('span');
+        more.className = 'mod-left';
+        more.textContent = left === 1 ? '1 module left' : left + ' modules left';
+        row.appendChild(more);
+      }
+      wrap.appendChild(row);
       body.appendChild(wrap);
     });
   }

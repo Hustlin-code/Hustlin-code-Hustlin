@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261229-1757">
+<link rel="stylesheet" href="styles.css?v=20261229-2057">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -74,7 +74,7 @@
 .hp-eyebrow{font-family:'Space Mono',monospace;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0}
 
 /* ─ HERO ─ */
-.hp-hero{background:radial-gradient(ellipse at 15% 0%,#2A2210 0%,#0A0A0A 62%);color:#fff;padding:calc(108px + 64px) 24px 72px}
+.hp-hero{background:radial-gradient(ellipse at 15% 0%,#2A2210 0%,#0A0A0A 62%);color:#fff;padding:calc(108px + 64px) 24px 60px}
 @media(max-width:900px){.hp-hero{padding:calc(76px + 40px) 20px 56px}}
 @media(max-width:480px){.hp-hero{padding:calc(64px + 32px) 18px 48px}}
 .hp-hero-grid{display:flex;flex-wrap:wrap;gap:48px 56px;align-items:flex-start}
@@ -123,9 +123,10 @@
 .hp-show-h{margin:0 0 14px;font-size:clamp(1.25rem,2.2vw,1.55rem);line-height:1.3;font-weight:700;color:#fff}
 .hp-show-note{margin:8px 0 0;color:#C9C3B4;font-size:.82rem;line-height:1.5}
 .hp-show .hp-show-follow{margin:14px 0 0;gap:8px}
-.hp-show-follow .hfy-ft-yt{background:#CC0000;border-color:#CC0000;color:#fff}
+.hp-show .sw-share{gap:8px}
+.hp-show .sw-share :is(button,a){background:none;border-color:rgba(255,255,255,.35);color:#fff}
+.hp-show .sw-share :is(button,a):hover{background:rgba(255,255,255,.1);border-color:#F0C030;color:#fff}
 .hp-show .hp-show-follow a{flex:1 1 auto;justify-content:center;gap:6px;padding:10px 9px;font-size:.88rem}
-.hp-show .hp-show-follow .hfy-ft-yt{flex-basis:100%}
 .hp-show-links{display:flex;flex-wrap:wrap;gap:0 24px;margin:6px 0 0}
 .hp-show-links a{display:inline-flex;align-items:center;min-height:44px;color:#F0C030;font-weight:700;font-size:.95rem}
 @media(min-width:1004px){
@@ -151,7 +152,10 @@
 @media(max-width:600px){.hp-intro-copy,.hp-intro-video{flex:1 1 100%}}
 
 /* ─ SECTIONS ─ */
-.hp-sec{padding:80px 24px}
+.hp-sec{padding:68px 24px}
+/* Two dark sections in a row share one gap and a thin line, not two gaps (2026-12-29). */
+.hp-dark + .hp-dark{padding-top:0}
+.hp-dark + .hp-dark > .hp-wrap{border-top:1px solid rgba(255,255,255,.14);padding-top:52px}
 .hp-dark{background:#0A0A0A;color:#fff}
 .hp-cream{background:#FBF7EC;color:#251F13}
 .hp-dark .hp-eyebrow{color:#F0C030}
@@ -219,9 +223,6 @@
 .hp-chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
 .hp-chip{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:8px 14px;background:#fff;border:1px solid #E6DCC2;border-radius:999px;color:#251F13;font-size:.9rem;font-weight:600;text-decoration:none}
 .hp-chip:hover,.hp-chip:focus-visible{border-color:#251F13;color:#251F13}
-.hp-follow{padding-top:0}
-.hp-follow .hp-wrap{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.14);padding-top:44px}
-.hp-follow-txt{flex:1 1 320px;max-width:520px}
 /* Calculators and the market courses are both cream and now touch: a thin line keeps them apart. */
 #calculators + #market-track{padding-top:0}
 #calculators + #market-track .hp-wrap{border-top:1px solid rgba(37,31,19,.18);padding-top:56px}
@@ -249,16 +250,37 @@
 .hp-about .hp-btns{justify-content:center}
 .hp-about .hp-small{font-size:.88rem;color:rgba(255,255,255,.6)}
 
+/* Phones (2026-12-29): cards two across, so the page is a set of choices to scan, not a long scroll. */
 @media(max-width:600px){
-  .hp-sec{padding:56px 18px}
-  .hp-card,.hp-cost{padding:16px 18px}
-  .hp-grid,.hp-costs{gap:10px;margin-top:26px}
+  .hp-hero{padding-bottom:40px}
+  .hp-sec{padding:44px 18px}
+  .hp-dark + .hp-dark > .hp-wrap,#calculators + #market-track .hp-wrap{padding-top:36px}
+  .hp-lede{font-size:1rem;margin-top:10px}
+  .hp-grid,.hp-calcs,.hp-stages{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+  .hp-card,.hp-calc,.hp-stage{padding:14px}
+  .hp-card b,.hp-calc b{font-size:1rem;line-height:1.3}
+  .hp-card span,.hp-calc span{margin-top:4px;font-size:.86rem;line-height:1.4}
+  .hp-card small{margin-top:8px}
+  .hp-stage-t{margin-top:4px;font-size:1.15rem}
+  .hp-stage-d{margin-top:2px}
+  .hp-stages li:last-child{grid-column:1/-1}
+  .hp-costs{gap:10px;margin-top:22px}
+  .hp-cost{padding:14px 16px}
+  .hp-cost b{font-size:1.35rem}
+  .hp-cost span{margin-top:6px}
+  .hp-cost u{margin-top:8px}
+  .hp-help{margin-top:16px;padding:16px}
+  .hp-posts{margin:10px 0 14px}
+  .hp-post{padding:12px 0}
+  .hp-chips{margin:18px 0}
   .hp-pick{padding:20px 16px}
-  .hp-tile{padding:13px 12px}
+  .hp-tile{padding:12px}
   .hp-btn{width:100%;justify-content:center}
   .hp-btns a.btn-a{width:100%}
-  .hp-about .hp-btns a.btn-a{width:auto}
-  .hp-about .hp-btn{width:auto}
+  .hp-about{text-align:left}
+  .hp-about p{line-height:1.65}
+  .hp-about .hp-btns{justify-content:flex-start}
+  .hp-about .hp-btns a.btn-a,.hp-about .hp-btn{width:auto}
 }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
@@ -379,7 +401,7 @@
     </li>
 
     <li class="nav-item nav-item-learn">
-      <a class="nav-top" data-phone="Lessons" href="financial-literacy.html">Hustlin'</a>
+      <a class="nav-top" data-phone="Lessons" href="financial-literacy.html">Courses</a>
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
@@ -845,7 +867,7 @@
       <div class="hp-follow-row hp-show-follow" data-no-listen>
         <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A?sub_confirmation=1" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          Subscribe to our YouTube channel
+          YouTube
         </a>
         <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
@@ -1109,39 +1131,8 @@
   </div>
 </section>
 
-<!-- WEEKLY EMAIL: newsletter.js fills this in. Below the help on purpose, like Follow. -->
+<!-- WEEKLY EMAIL: newsletter.js fills this in. Below the help on purpose. Last on the page. -->
 <div class="hz-mail" id="weekly-email" data-hz-mail="home"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
-
-<!-- ─ FOLLOW ─ Last on the page, right under About (Adam, 2026-12-28).
-     Below the help on purpose: nobody in a bind should meet a
-     follow button before a phone number. Same links, same order as the footer,
-     the blog's follow bar and the share bar in stage-outro.js. -->
-<section class="hp-sec hp-dark hp-follow" id="follow">
-  <div class="hp-wrap">
-    <div class="hp-follow-txt">
-      <h2 class="hp-h2 hp-h2-sm">A little money help, every day</h2>
-      <p class="hp-lede">A fee you can turn off. A deadline coming up. What to say when you call. Short, free, and nothing to buy.</p>
-    </div>
-    <div class="hp-follow-row">
-        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          Instagram
-        </a>
-        <a class="hfy-ft-fb" href="https://www.facebook.com/profile.php?id=61591642476224" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
-          Facebook
-        </a>
-        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          YouTube
-        </a>
-        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          X
-        </a>
-    </div>
-  </div>
-</section>
 
 <!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
 <footer class="hfy-footer">
@@ -1292,8 +1283,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261229-1757" defer></script>
-<script src="app.js?v=20261229-1757"></script>
+<script src="module-video.js?v=20261229-2057" defer></script>
+<script src="app.js?v=20261229-2057"></script>
 
 </body>
 </html>
