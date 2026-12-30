@@ -3760,3 +3760,38 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
   .sfw{inset:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;border:0;border-radius:0}
   .sfw-in{height:100%}
 }
+
+/* ── DID YOU KNOW (2026-12-30) ── one government statistic in a lesson or guide. Text, numbers and sources: tools/did-you-know.json. */
+.dyk{background:#141414;border-radius:var(--r-md);border-top:4px solid #F0C030;padding:20px 24px 18px;margin:24px 0;color:#FBF7EC}
+.dyk-lbl{font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#F0C030;margin-bottom:8px}
+.dyk-big{font-size:clamp(2.5rem,7vw,3.6rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;color:#FFE668}
+.dyk-line{font-size:1.08rem;font-weight:600;line-height:1.5;color:#FBF7EC;margin-top:6px;max-width:58ch}
+.dyk-bar{height:12px;border-radius:4px;background:#3A3A3A;margin-top:16px;overflow:hidden}
+.dyk-bar i{display:block;height:100%;min-width:3px;border-radius:0 4px 4px 0;background:#F0C030;transform-origin:left}
+.dyk-rows{margin-top:16px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:9px 12px;font-size:.88rem;line-height:1.3;color:#D8D2C2}
+.dyk-row{display:contents}
+.dyk-row span,.dyk-row b{white-space:nowrap}
+.dyk-row b{font-weight:800;color:#FBF7EC}
+.dyk-cmp{margin:0;background:none}
+.dyk-ppl{display:flex;gap:8px;margin-top:16px}
+.dyk-ppl svg{flex:0 1 22px;min-width:0;height:36px;fill:#4A4A4A}
+.dyk-ppl .on{fill:#F0C030}
+.dyk-push{margin-top:16px;padding-top:14px;border-top:1px solid #3A3A3A;font-size:1rem;font-weight:700;line-height:1.5;color:#F0C030}
+.dyk-src{font-size:.76rem;line-height:1.6;color:#B9B3A4;margin-top:8px}
+.mod-body .dyk-src a:not(.res-link),.mod-body .dyk-src a:not(.res-link):visited{color:#D8D2C2;font-weight:500}
+.mod-body .dyk-src a:not(.res-link):hover{color:#FFE668}
+/* After Losing a Spouse: same facts, no spotlight. */
+.dyk-quiet{background:#FBF7EC;border:1px solid var(--border);border-left:4px solid #D9B54A;color:#251F13}
+.dyk-quiet .dyk-lbl,.dyk-quiet .dyk-push{color:#5C3A00}
+.dyk-quiet .dyk-big{font-size:1.9rem;color:#251F13}
+.dyk-quiet .dyk-line{color:#251F13}
+.dyk-quiet .dyk-push{border-color:var(--border)}
+.dyk-quiet .dyk-src{color:#5B5548}
+.mod-body .dyk-quiet .dyk-src a:not(.res-link),.mod-body .dyk-quiet .dyk-src a:not(.res-link):visited{color:#5C3A00}
+@media(max-width:720px){.dyk{padding:18px 18px 16px}.dyk-src{line-height:1.9}.dyk-rows{gap:9px;font-size:.82rem}.dyk-ppl{gap:6px}}
+/* The bars grow as the box scrolls into view, where the browser can do that by itself. */
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .dyk-bar i{animation:dyk-grow linear both;animation-timeline:view();animation-range:entry 20% cover 38%}
+  @keyframes dyk-grow{from{transform:scaleX(0)}to{transform:none}}
+}}
+@media print{.dyk{background:#fff;color:#000;border:1px solid #000}.dyk *{color:#000!important}}
