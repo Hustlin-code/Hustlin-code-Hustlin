@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261230-1157">
-<link rel="stylesheet" href="help.css?v=20261230-1157">
+<link rel="stylesheet" href="styles.css?v=20261230-1357">
+<link rel="stylesheet" href="help.css?v=20261230-1357">
 <style>
 /* LINKS PAGE ONLY. One column of big buttons for people coming from a post. */
 .lk-hero{padding-bottom:22px}
@@ -551,6 +551,7 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
   }
   function load(src, done){
     var s = document.createElement('script');
+    if (src.indexOf('supabase-js@2.106.1/') > 0){ s.integrity = 'sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT'; s.crossOrigin = 'anonymous'; }
     s.src = src; s.onload = done;
     s.onerror = function(){ console.error('nav: could not load ' + src); };
     document.body.appendChild(s);
@@ -590,16 +591,17 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
 <ul class="nh-tiles lk-list">
   <li><a class="nh-tile lk-t" href="blog/medicaid-snap-80-hour-rule.html"><span><b>Medicaid and SNAP: the 80-hour rule</b><span class="lk-s">Who has to show hours, who is excused, and what to send</span></span></a></li>
   <li><a class="nh-tile lk-t" href="budget-calculator.html"><span><b>Budget calculator</b><span class="lk-s">See what is short this month and what to pay first</span></span></a></li>
-  <li><a class="nh-tile lk-t" href="what-changed.html"><span><b>What changed this month</b><span class="lk-s">Student loans, minimum wage, benefit checks and dates</span></span></a></li>
+  <li><a class="nh-tile lk-t" href="what-changed.html"><span><b>What changed this month</b><span class="lk-s">Minimum wage, Medicaid, benefit checks and dates</span></span></a></li>
   <li><a class="nh-tile lk-t" href="after-financial-collapse.html"><span><b>Starting over after losing everything</b><span class="lk-s">What to do first, one step at a time</span></span></a></li>
   <li><a class="nh-tile lk-t" href="learn-the-lingo/recession.html"><span><b>What a recession is</b><span class="lk-s">Why hours get cut before jobs do, and how to get ready</span></span></a></li>
   <li><a class="nh-tile lk-t" href="learn-the-lingo/401k.html"><span><b>401(k) and the match</b><span class="lk-s">What to ask HR at a new job</span></span></a></li>
+  <li><a class="nh-tile lk-t" href="life-just-happened-fund-calculator.html"><span><b>Life Just Happened calculator</b><span class="lk-s">Plan for the yearly bills you forget to budget</span></span></a></li>
   <li><a class="nh-tile lk-t" href="stage-2-stabilize.html#m4"><span><b>Get a bill lowered</b><span class="lk-s">What to say when you call</span></span></a></li>
-  <li><a class="nh-tile lk-t" href="blog/havent-filed-taxes-in-years.html"><span><b>Behind on filing taxes</b><span class="lk-s">Why to file even if you can&rsquo;t pay</span></span></a></li>
+  <li><a class="nh-tile lk-t" href="need-help-today.html#doctor"><span><b>Old medical bills</b><span class="lk-s">How to ask Medicaid and the hospital for help</span></span></a></li>
   <li><a class="nh-tile lk-t" href="blog/eitc-money-people-dont-claim.html"><span><b>Tax money people don&rsquo;t claim</b><span class="lk-s">Four years of the Earned Income Tax Credit you can still get</span></span></a></li>
   <li><a class="nh-tile lk-t" href="blog/starting-over-in-january.html"><span><b>Starting over in January</b><span class="lk-s">Four weeks, one job in each</span></span></a></li>
+  <li><a class="nh-tile lk-t" href="blog/credit-card-minimum-payment-warning.html"><span><b>The credit card minimum payment</b><span class="lk-s">Why it shrinks, and what to say if you can&rsquo;t pay</span></span></a></li>
   <li><a class="nh-tile lk-t" href="blog/car-repossession-what-to-do.html"><span><b>Car repossession</b><span class="lk-s">What they can and can&rsquo;t do, and what to say on the phone</span></span></a></li>
-  <li><a class="nh-tile lk-t" href="ssi-income-limit-calculator.html"><span><b>SSI and work calculator</b><span class="lk-s">See what a paycheck does to your check</span></span></a></li>
   <li><a class="nh-tile lk-t" href="blog/behind-on-rent.html"><span><b>Behind on rent</b><span class="lk-s">What the paper on your door means, and what to do next</span></span></a></li>
   <li><a class="nh-tile lk-t" href="paycheck-calculator.html"><span><b>Paycheck calculator</b><span class="lk-s">What you take home after taxes</span></span></a></li>
   <li><a class="nh-tile lk-t" href="mortgage-calculator.html"><span><b>Mortgage calculator</b><span class="lk-s">The full monthly payment, with taxes and insurance</span></span></a></li>
@@ -775,8 +777,8 @@ p.lk-note.lk-note{max-width:640px;margin:0 auto}
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261230-1157"></script>
-<script src="app.js?v=20261230-1157"></script>
+<script src="help.js?v=20261230-1357"></script>
+<script src="app.js?v=20261230-1357"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

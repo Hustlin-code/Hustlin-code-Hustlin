@@ -263,7 +263,7 @@
     },
     "fl-1-m20": {
       "file": "FL-S1-M11",
-      "v": "v2-10207",
+      "v": "v3-10080",
       "mb": 10,
       "t": "Cutting Your Food Bill Without Eating Worse",
       "old": []
@@ -322,6 +322,76 @@
       "v": "v2-9728",
       "mb": 10,
       "t": "Your Stabilize Hustlers Breakdown",
+      "old": []
+    },
+    "fl-2-m11": {
+      "file": "FL-S2-M09",
+      "v": "v2-10081",
+      "mb": 10,
+      "t": "Education Without the Debt Trap",
+      "old": []
+    },
+    "help-1-rent": {
+      "file": "HELP-S1-M01",
+      "v": "v1-3948",
+      "mb": 4,
+      "t": "I am behind on rent",
+      "old": []
+    },
+    "help-1-power": {
+      "file": "HELP-S1-M02",
+      "v": "v1-3715",
+      "mb": 4,
+      "t": "My power, gas or water is about to be shut off",
+      "old": []
+    },
+    "help-1-food": {
+      "file": "HELP-S1-M03",
+      "v": "v1-3840",
+      "mb": 4,
+      "t": "I need food",
+      "old": []
+    },
+    "help-1-sleep": {
+      "file": "HELP-S1-M04",
+      "v": "v1-3767",
+      "mb": 4,
+      "t": "I have nowhere to sleep",
+      "old": []
+    },
+    "help-1-job": {
+      "file": "HELP-S1-M05",
+      "v": "v1-3447",
+      "mb": 3,
+      "t": "I just lost my job or my hours",
+      "old": []
+    },
+    "help-1-doctor": {
+      "file": "HELP-S1-M06",
+      "v": "v1-3515",
+      "mb": 4,
+      "t": "I need a doctor or medicine and have no insurance",
+      "old": []
+    },
+    "help-1-frozen": {
+      "file": "HELP-S1-M07",
+      "v": "v1-3288",
+      "mb": 3,
+      "t": "My bank account is frozen or money was taken",
+      "old": []
+    },
+    "help-1-collector": {
+      "file": "HELP-S1-M08",
+      "v": "v1-3315",
+      "mb": 3,
+      "t": "A debt collector is calling, or I got court papers",
+      "old": []
+    },
+    "help-1-legal": {
+      "file": "HELP-S1-M09",
+      "v": "v1-4512",
+      "mb": 5,
+      "t": "I need a lawyer and can’t pay for one",
       "old": []
     }
   };

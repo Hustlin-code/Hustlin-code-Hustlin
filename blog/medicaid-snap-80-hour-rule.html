@@ -27,7 +27,7 @@
       "url": "https://hustlin.org/blog/medicaid-snap-80-hour-rule.html",
       "image": "https://hustlin.org/assets/social/blog.png",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "inLanguage": "en-US",
       "isAccessibleForFree": true,
       "author": { "@id": "https://hustlin.org/about.html#author" },
@@ -127,8 +127,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css?v=20261230-1157">
-<link rel="stylesheet" href="post.css?v=20261230-1157">
+<link rel="stylesheet" href="../styles.css?v=20261230-1357">
+<link rel="stylesheet" href="post.css?v=20261230-1357">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <!-- POST-HEAD:END -->
@@ -656,6 +656,7 @@
   }
   function load(src, done){
     var s = document.createElement('script');
+    if (src.indexOf('supabase-js@2.106.1/') > 0){ s.integrity = 'sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT'; s.crossOrigin = 'anonymous'; }
     s.src = src; s.onload = done;
     s.onerror = function(){ console.error('nav: could not load ' + src); };
     document.body.appendChild(s);
@@ -746,7 +747,7 @@
 <ul>
 <li>Pregnant, or still covered after a birth</li>
 <li>Caring for a child 13 or under, or for a person with a disability</li>
-<li>&ldquo;Medically frail,&rdquo; which can include a serious physical, mental health or substance use condition</li>
+<li>&ldquo;Medically frail.&rdquo; The law counts people who are blind or disabled, and people with a substance use disorder, a disabling mental disorder, a disability that makes daily living hard, or a serious or complex medical condition</li>
 <li>In a drug or alcohol treatment program that qualifies (<a href="../addiction-help.html">how to find one</a>)</li>
 <li>A veteran rated totally disabled</li>
 <li>A former foster youth under 26</li>
@@ -756,6 +757,7 @@
 <li>Already covered by the SNAP or TANF work rules</li>
 </ul>
 <p>States can also excuse a month when you were in the hospital, had to travel for serious medical care, or live in a county with a disaster or very high unemployment. Ask, because not every state offers all of these.</p>
+<p><strong>Told your condition is not bad enough?</strong> A federal rule said you also had to show it keeps you from meeting the 80 hours. Two federal courts have thrown that part out, <a href="https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_26-cv-12962/pdf/USCOURTS-mad-1_26-cv-12962-1.pdf" target="_blank" rel="noopener">one in October</a> and <a href="https://democracyforward.org/wp-content/uploads/2026/12/Taylor-v-Kennedy-89-memorandum-opinion-Dec-28-2026.pdf" target="_blank" rel="noopener">one on December 28, 2026</a>. The December ruling also says people in recovery from a substance use disorder count. This may still be fought in court, and your state&rsquo;s forms may not have caught up. So tell the state about your condition in writing, use the words &ldquo;medically frail,&rdquo; and ask for a hearing if it says no.</p>
 <h3>From the SNAP time limit</h3>
 <ul>
 <li>Under 18, or 65 and older</li>
@@ -833,7 +835,7 @@
 </div>
 
 <p class="pdisc">
-  Educational content, not legal, tax or financial advice. Rules differ by state and are still changing, so confirm yours with your Medicaid or SNAP office. Checked December 24, 2026; renewals checked December 29, 2026. See our
+  Educational content, not legal, tax or financial advice. Rules differ by state and are still changing, so confirm yours with your Medicaid or SNAP office. Checked December 24, 2026; renewals checked December 29, 2026; who is medically frail checked December 30, 2026. See our
   <a href="../about.html">editorial standards</a>.
 </p>
 
@@ -862,7 +864,7 @@
       b.dataset.shareSub  = "Free to read, no account. Send it to one person.";
     })();
   </script>
-  <script src="../stage-outro.js?v=20261230-1157" defer></script>
+  <script src="../stage-outro.js?v=20261230-1357" defer></script>
   <!-- SHARE:END -->
   <div id="hfyShareMount"></div>
 
@@ -1012,6 +1014,6 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="../app.js?v=20261230-1157"></script>
+<script src="../app.js?v=20261230-1357"></script>
 </body>
 </html>
