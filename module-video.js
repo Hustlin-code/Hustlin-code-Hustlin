@@ -57,6 +57,10 @@
       "id": "zKKMiICLNX0",
       "t": "Your Three-Tier Safety Net"
     },
+    "fl-2-m5": {
+      "id": "SDz0qmW0X44",
+      "t": "Know Your Rights With Debt Collectors"
+    },
     "fl-4-m8": {
       "id": "sq467gHh2oM",
       "t": "Avoiding Scams and Meme-Stock Traps"
@@ -283,6 +287,41 @@
       "v": "v2-10758",
       "mb": 11,
       "t": "Glasses and Teeth: The Two Things Insurance Forgets",
+      "old": []
+    },
+    "fl-2-m1": {
+      "file": "FL-S2-M01",
+      "v": "v2-10025",
+      "mb": 10,
+      "t": "Building the Real $1,000 Emergency Fund",
+      "old": []
+    },
+    "fl-2-m6": {
+      "file": "FL-S2-M02",
+      "v": "v2-10162",
+      "mb": 10,
+      "t": "Automating Your Safety Net",
+      "old": []
+    },
+    "fl-2-m7": {
+      "file": "FL-S2-M05",
+      "v": "v2-9361",
+      "mb": 9,
+      "t": "Should You Consolidate or Transfer Your Debt?",
+      "old": []
+    },
+    "fl-2-m10": {
+      "file": "FL-S2-M08",
+      "v": "v2-9873",
+      "mb": 10,
+      "t": "Building Marketable Skills to Increase Your Income",
+      "old": []
+    },
+    "fl-2-m8": {
+      "file": "FL-S2-M12",
+      "v": "v2-9728",
+      "mb": 10,
+      "t": "Your Stabilize Hustlers Breakdown",
       "old": []
     }
   };
