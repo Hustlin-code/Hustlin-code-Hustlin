@@ -1,6 +1,7 @@
 /* did-you-know.mjs - the "Did you know?" boxes in the lessons and guides (Adam, 2026-12-30).
      node tools/did-you-know.mjs            write the boxes
      node tools/did-you-know.mjs --check    write nothing, exit 1 if a box is missing or stale
+     node tools/did-you-know.mjs --due      list the boxes whose agency should have a newer number by now
    Edit tools/did-you-know.json, never a box. Then build-public-stages.mjs, and ship with --courses.
    Rules: government sources only (.gov), read on the agency's own page that day, one box a lesson,
    and no box where no statistic fits. It stops if a source is not .gov or a lesson has two. */
@@ -10,6 +11,12 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), CHECK = process.argv.includes('--check');
 const DATA = JSON.parse(readFileSync(join(ROOT, 'tools/did-you-know.json'), 'utf8'));
 const BOX = /<!-- DID-YOU-KNOW:START -->[\s\S]*?<!-- DID-YOU-KNOW:END -->\r?\n/g;
+if (process.argv.includes('--due')) {
+  const m = new Date().toISOString().slice(0, 7), due = DATA.boxes.filter((b) => b.next <= m);
+  console.log(`${due.length} of ${DATA.boxes.length} due (${m})`);
+  for (const b of due) console.log(`- ${b.file} ${b.id} | ${b.big} ${b.line}\n  ${b.source} | ${b.url} | next ${b.next}`);
+  process.exit(0);
+}
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 const bad = [], stale = [], files = {}, seen = new Set();
 const nth = (s, what, n) => { let i = -1; while (n-- > 0) { i = s.indexOf(what, i + 1); if (i < 0) return -1; } return i; };
