@@ -235,6 +235,27 @@
       "mb": 11,
       "t": "A Phone, Internet, and a Computer for Almost Nothing",
       "old": []
+    },
+    "fl-1-m25": {
+      "file": "FL-S1-M18",
+      "v": "v2-11001",
+      "mb": 11,
+      "t": "Childcare, Kids' Healthcare, and the Dog",
+      "old": []
+    },
+    "fl-3-m3": {
+      "file": "FL-S3-M05",
+      "v": "v2-12254",
+      "mb": 12,
+      "t": "What Compound Interest Actually Does",
+      "old": []
+    },
+    "fl-1-m8": {
+      "file": "FL-S1-M19",
+      "v": "v2-10055",
+      "mb": 10,
+      "t": "The Hustlers Breakdown — Your Monthly Money Meeting",
+      "old": []
     }
   };
   /* LOCAL:END */
