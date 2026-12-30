@@ -64,6 +64,114 @@
   };
   /* VIDEOS:END */
 
+  /* Lessons that play from our own site until YouTube has them (Adam, 2026-12-30). Files are in assets/lessons/:
+     CODE.mp4 (1080p), CODE.webp, CODE.vtt. "old" lists the YouTube ids of older versions, so the page moves to
+     YouTube by itself once VIDEOS holds a newer id. Written by Scripts/Video Pipeline/engine/site_video.py. */
+  /* LOCAL:START */
+  var LOCAL = {
+    "fl-1-m30": {
+      "file": "FL-S1-M01",
+      "v": "v4-12705",
+      "mb": 13,
+      "t": "Why We Hustle",
+      "old": [
+        "XUnVwwKsjsg",
+        "sHMJacM9hbQ"
+      ]
+    },
+    "fl-1-m31": {
+      "file": "FL-S1-M02",
+      "v": "v4-10398",
+      "mb": 10,
+      "t": "The Paperwork Is the Hustle",
+      "old": [
+        "_C229IE1LFg",
+        "CCjpS1J3l4w"
+      ]
+    },
+    "fl-1-m1": {
+      "file": "FL-S1-M03",
+      "v": "v4-9890",
+      "mb": 10,
+      "t": "Opening a Bank Account When You've Been Locked Out",
+      "old": [
+        "cyP4E-k3RQ4"
+      ]
+    },
+    "fl-1-m2": {
+      "file": "FL-S1-M04",
+      "v": "v4-9152",
+      "mb": 9,
+      "t": "Understanding Your Credit Score — and What It Really Means",
+      "old": [
+        "0MYiJvXm_Vc"
+      ]
+    },
+    "fl-1-m3": {
+      "file": "FL-S1-M05",
+      "v": "v4-10662",
+      "mb": 11,
+      "t": "Building Your Budget Step by Step",
+      "old": [
+        "9-cEkQHqQkw"
+      ]
+    },
+    "fl-1-m5": {
+      "file": "FL-S1-M06",
+      "v": "v2-10862",
+      "mb": 11,
+      "t": "Every Dollar Gets a Destination — Zero-Based Budgeting",
+      "old": [
+        "HCKstn7LiuM"
+      ]
+    },
+    "fl-1-m6": {
+      "file": "FL-S1-M07",
+      "v": "v2-10615",
+      "mb": 11,
+      "t": "Budgeting When Your Income Isn't Predictable",
+      "old": [
+        "y1IfOV5nULk"
+      ]
+    },
+    "fl-1-m7": {
+      "file": "FL-S1-M08",
+      "v": "v3-11197",
+      "mb": 11,
+      "t": "Your Three-Tier Safety Net",
+      "old": [
+        "zKKMiICLNX0"
+      ]
+    },
+    "fl-1-m32": {
+      "file": "FL-S1-M10",
+      "v": "v2-10776",
+      "mb": 11,
+      "t": "The Cost of a Habit",
+      "old": [
+        "ZU3JpVocxcY"
+      ]
+    },
+    "fl-4-m10": {
+      "file": "FL-S4-M10",
+      "v": "v2-13046",
+      "mb": 13,
+      "t": "The Magic Penny: Why Compound Growth Feels Impossible Until It Isn't",
+      "old": []
+    },
+    "fl-2-m4": {
+      "file": "FL-S2-M06",
+      "v": "v2-10907",
+      "mb": 11,
+      "t": "Negotiating Your Bills Down",
+      "old": []
+    }
+  };
+  /* LOCAL:END */
+  Object.keys(LOCAL).forEach(function (k) {
+    if (!VIDEOS[k] || LOCAL[k].old.indexOf(VIDEOS[k].id) > -1) VIDEOS[k] = LOCAL[k];
+  });
+
   /* Hustlin' Weekly, newest first, at most 8. Files are in assets/show/: a to h take turns
      (episode 1 = a, 2 = b ... 8 = h, 9 = a again), each with .mp4, .webp and .vtt, written
      over, never deleted, so the folder can never grow past 8 episodes. "from" is when an episode may show; the page switches by
@@ -125,6 +233,7 @@
     setTimeout(function () { go(quiet); }, 1500);
   }
   function addPlayer(box, v) {
+    if (v.file) return localPlayer(box, v);
     var f = document.createElement('div'); f.className = 'mv-frame'; box.insertBefore(f, box.firstChild);
     playerHost(function (host) {
       if (!f.isConnected) return;
@@ -137,6 +246,24 @@
       i.src = host + '/embed/' + encodeURIComponent(v.id) + '?rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
       f.appendChild(i);
     });
+  }
+
+  /* A lesson from assets/lessons/. Nothing downloads but the picture until play is pressed. */
+  function localPlayer(box, l) {
+    var base = '/assets/lessons/' + l.file, q = '?v=' + l.v;
+    var f = document.createElement('div'), v = document.createElement('video'), t = document.createElement('track'), b = document.createElement('button');
+    f.className = 'mv-frame'; f.setAttribute('data-no-listen', '');
+    v.preload = 'none'; v.setAttribute('playsinline', '');
+    v.poster = base + '.webp' + q; v.setAttribute('aria-label', 'Video: ' + l.t);
+    t.kind = 'captions'; t.srclang = 'en'; t.label = 'English'; t.src = base + '.vtt' + q;
+    v.src = base + '.mp4' + q; v.appendChild(t);
+    b.type = 'button'; b.className = 'sw-play'; b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19L21 12z"/></svg>';
+    b.setAttribute('aria-label', 'Watch the video: ' + l.t + ', about ' + l.mb + ' MB');
+    b.addEventListener('click', function () {
+      b.remove(); v.controls = true; v.focus();
+      var p = v.play(); if (p) p.catch(function () {});
+    });
+    f.appendChild(v); f.appendChild(b); box.insertBefore(f, box.firstChild);
   }
 
   /* ---------------------------------------------------------------- Get Help pages */
