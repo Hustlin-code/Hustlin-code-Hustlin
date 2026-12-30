@@ -7,6 +7,8 @@
      SITUATION-BACK - the "part of" card at the end of each listed blog post
    tools/build-lingo.mjs reads it too and adds a "Part of a guide" rail card
    to every glossary term listed here.
+   `tools` (2026-12-29) are our help pages: [page, label, why]. They sit in the
+   "Go deeper" column. At most three.
    Every slug is checked on each run: a missing page fails the stamp.
    Post labels come from each post's own <title>; term labels from its H1;
    calculator labels from calc-content.mjs. Keep each list short. */
@@ -15,6 +17,8 @@ export const SITUATIONS = [
   {
     guide: 'starting-over-after-prison', short: 'starting over after prison', name: 'Starting Over After Prison',
     stage: ['stage-1-survive', 'Stage 1: Survive', 'IDs, a bank account and the first paycheck, in order.'],
+    tools: [['handouts.html#coming-home', 'Coming home: the first 30 days', 'One page to print.'],
+            ['letters-and-scripts.html', 'Letters and Phone Scripts', 'What to say to a collector, a landlord or a card company.']],
     calcs: [
       ['paycheck-calculator', 'What the first check will really be after tax.'],
       ['budget-calculator', 'Built for tight months and uneven pay.'],
@@ -23,12 +27,15 @@ export const SITUATIONS = [
     ],
     posts: ['banking-after-incarceration', 'second-chance-bank-accounts',
             'jobs-that-hire-felons', 'does-this-company-hire-felons',
-            'release-money-by-state', 'havent-filed-taxes-in-years', 'medicaid-snap-80-hour-rule'],
-    terms: ['wage-garnishment', 'secured-credit-card', 'credit-score', 'overdraft-fee'],
+            'release-money-by-state', 'havent-filed-taxes-in-years', 'medicaid-snap-80-hour-rule', 'eitc-money-people-dont-claim'],
+    terms: ['wage-garnishment', 'secured-credit-card', 'credit-score', 'overdraft-fee', 'dda-closure', 'earned-income-tax-credit'],
   },
   {
     guide: 'after-financial-collapse', short: 'rebuilding after a financial collapse', name: 'Rebuilding After Financial Collapse',
     stage: ['stage-3-rebuild', 'Stage 3: Rebuild', 'Credit, debt and the order to fix them in.'],
+    tools: [['my-plan.html', 'My Plan', 'Pick every problem you have. Get one page of steps.'],
+            ['letters-and-scripts.html', 'Letters and Phone Scripts', 'Make a collector prove the debt, in writing.'],
+            ['deadline-finder.html', 'Deadline Finder', 'Got a letter? Find the day to act by.']],
     calcs: [
       ['debt-overview-calculator', 'See every debt and which one to attack first.'],
       ['debt-payoff-calculator', 'How long one debt takes, and what $25 extra saves.'],
@@ -36,12 +43,14 @@ export const SITUATIONS = [
       ['credit-utilization-calculator', 'The fastest-moving part of a credit score.'],
     ],
     posts: ['behind-on-rent', 'lost-your-job', 'car-repossession-what-to-do', 'student-loan-default-what-to-do',
-            'refund-when-youre-behind-on-everything', 'debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts'],
-    terms: ['charge-off', 'wage-garnishment', 'debt-to-income-ratio', 'secured-credit-card', 'credit-score'],
+            'refund-when-youre-behind-on-everything', 'debt-avalanche-vs-snowball', 'credit-utilization-explained', 'second-chance-bank-accounts', 'credit-card-minimum-payment-warning', 'buy-now-pay-later-payment-calendar'],
+    terms: ['charge-off', 'wage-garnishment', 'debt-to-income-ratio', 'secured-credit-card', 'credit-score', 'statute-of-limitations-on-debt'],
   },
   {
     guide: 'recovering-from-divorce', short: 'rebuilding after a divorce', name: 'Recovering From Divorce Financially',
     stage: ['stage-2-stabilize', 'Stage 2: Stabilize', 'One income, one budget, one emergency fund.'],
+    tools: [['need-help-today.html#legal', 'Free legal help', 'Who qualifies, and what to say when you call.'],
+            ['my-plan.html', 'My Plan', 'One page of steps for right now.']],
     calcs: [
       ['budget-calculator', 'Rebuild the budget around one income.'],
       ['net-worth-calculator', 'Where you stand after the split.'],
@@ -54,6 +63,8 @@ export const SITUATIONS = [
   {
     guide: 'death-of-a-spouse', short: 'the months after a spouse dies', name: 'Financial Steps After a Spouse Dies',
     stage: ['stage-5-wealth', 'Stage 5: Build Wealth', 'Estates, inherited accounts and protecting what is left.'],
+    tools: [['need-help-today.html#legal', 'Free legal help', 'Who qualifies, and what to say when you call.'],
+            ['money-calendar.html', 'Money Calendar', 'When Social Security pays.']],
     calcs: [
       ['step-up-in-basis-calculator', 'The tax on inherited stock, before you sell.'],
       ['budget-calculator', 'The household budget on what is coming in now.'],
@@ -66,6 +77,7 @@ export const SITUATIONS = [
   {
     guide: 'starting-late', short: 'starting retirement savings late', name: 'Starting Retirement Savings Late',
     stage: ['stage-4-invest', 'Stage 4: Invest', 'Accounts, index funds and the order to open them.'],
+    tools: [['what-changed.html', 'What Changed This Month', 'This year’s saving limits.']],
     calcs: [
       ['compound-interest-calculator', 'What steady saving becomes, even from $25.'],
       ['financial-freedom-calculator', 'The number you are actually aiming at.'],
@@ -78,18 +90,23 @@ export const SITUATIONS = [
   {
     guide: 'disability-wealth-guide', short: 'building wealth with a disability', name: 'Building Wealth With a Disability',
     stage: ['stage-2-stabilize', 'Stage 2: Stabilize', 'Budgeting and saving without losing benefits.'],
+    tools: [['money-calendar.html', 'Money Calendar', 'When SSI and Social Security pay.'],
+            ['deadline-finder.html', 'Deadline Finder', 'Got a letter from Social Security? Find the day to act by.'],
+            ['letters-and-scripts.html#ssa-waiver', 'Overpayment letter', 'Ask Social Security to forgive it.']],
     calcs: [
       ['ssi-income-limit-calculator', 'What a job would do to your SSI check.'],
       ['budget-calculator', 'A budget built for a fixed income.'],
       ['emergency-fund-calculator', 'A cushion sized to what you can hold.'],
       ['compound-interest-calculator', 'What small, steady saving becomes.'],
     ],
-    posts: ['save-money-on-ssi'],
-    terms: ['ssi', 'ssa-overpayment-waiver', 'able-account', 'roth-ira', 'index-fund'],
+    posts: ['save-money-on-ssi', 'medicaid-snap-80-hour-rule'],
+    terms: ['ssi', 'ssa-overpayment-waiver', 'able-account', 'roth-ira', 'index-fund', 'substantial-gainful-activity'],
   },
   {
     guide: 'retirement-withdrawal', short: 'making retirement money last', name: 'Making Retirement Money Last',
     stage: ['stage-5-wealth', 'Stage 5: Build Wealth', 'Withdrawals, taxes and what you leave behind.'],
+    tools: [['money-calendar.html', 'Money Calendar', 'When Social Security pays, and tax dates.'],
+            ['what-changed.html', 'What Changed This Month', 'New amounts for this year.']],
     calcs: [
       ['retirement-withdrawal-calculator', '401(k) and IRA withdrawals, year by year.'],
       ['roth-conversion-calculator', 'The tax cost of a conversion and its break-even.'],

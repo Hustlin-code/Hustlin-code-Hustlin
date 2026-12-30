@@ -669,7 +669,7 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
    beside the lesson, now numbered. It replaced a sideways strip that hid all
    but two modules. */
 .csp-n{flex:0 0 20px;font-size:.78rem;font-weight:700;color:var(--text-muted);text-align:right;font-variant-numeric:tabular-nums}
-.csp-open,.csp-bar,.csp-head,.csp-shade,.mod-way-all{display:none}
+.csp-open,.csp-bar,.csp-head,.csp-shade,.csp-strip,.mod-way-all{display:none}
 .mod-ways{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:14px}
 .mod-way{min-height:44px;padding:10px 16px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-size:.95rem;font-weight:700}
 .mod-way:hover{background:#FFF6D8}
@@ -681,6 +681,14 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
   .csp-open .csp-where{font-size:.88rem;font-weight:600;color:#5B5548}
   .csp-open .csp-name{grid-column:1;font-size:1.05rem;font-weight:800;overflow-wrap:anywhere}
   .csp-open .csp-all{grid-column:2;grid-row:1/3;max-width:112px;padding:10px 12px;border-radius:10px;background:#F0C030;font-size:.92rem;font-weight:800;text-align:center}
+  /* Swipe strip under the button. The next card is always cut off by the edge, which is what says "swipe". */
+  .csp-strip{display:flex;gap:8px;scroll-margin-top:78px;position:relative;margin:0 0 14px;padding:0 0 4px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-left:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .csp-strip::-webkit-scrollbar{display:none}
+  .csp-card{flex:0 0 132px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;min-height:84px;box-sizing:border-box;padding:10px 12px;text-align:left;background:#fff;border:1px solid #E6DCC2;border-radius:12px;color:#141414}
+  .csp-cn{font-size:.85rem;font-weight:800;color:#7A4E00}
+  .csp-ct{font-size:.88rem;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .csp-card.is-on{background:#FFF1C2;border-color:#F0C030;box-shadow:inset 0 0 0 1px #F0C030}
+  .csp-card.is-done .csp-cn::after{content:" \2713"}
   .csp-side{display:none}
   .mod-way-all{display:inline-block}
   .csp-bar:not([hidden]){display:flex;position:fixed;left:0;right:0;bottom:0;z-index:94;justify-content:space-between;align-items:center;gap:12px;
@@ -704,7 +712,7 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
   .csp-side .cs-check{background:#7A4E00;color:#FFF3D0;box-shadow:none}
 }
 @media screen and (max-width:720px){.csp-bar:not([hidden]){bottom:calc(56px + env(safe-area-inset-bottom,0px))}}
-@media print{.csp-open,.csp-bar,.csp-head,.csp-shade,.mod-ways{display:none!important}}
+@media print{.csp-strip,.csp-open,.csp-bar,.csp-head,.csp-shade,.mod-ways{display:none!important}}
 
 /* Scoped to the new sidebar+panel layout (Stage 5) only — one module
    visible at a time, swapped instantly via JS, zero reflow/scroll.
@@ -900,6 +908,10 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
   transition:all .2s;display:inline-flex;align-items:center;gap:5px;
 }
 .res-link:hover{border-color:var(--amber);color:var(--text-dark)}
+/* Our own pages, from tools/lesson-links.json. Set apart from the outside links and sources above it. */
+.res-ours{margin-top:18px;padding-top:14px;border-top:1px solid var(--border)}
+.res-ours .res-link{background:#FFF6D8;border-color:rgba(122,78,0,.35);color:#5C3A00;font-weight:700}
+.res-ours .res-link:hover{background:#FFE9A3;border-color:#7A4E00}
 /* Labels a .res-links row as citations rather than further reading. The two were
    visually identical, so a row of primary .gov sources read as "related links"
    and did none of the trust work it was doing. Added 2026-08-10. */
@@ -3717,3 +3729,34 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
   /* Out of the way while someone is typing. */
   body:has(input:not([type=checkbox]):not([type=radio]):not([type=range]):focus,textarea:focus) .hfy-tabs{display:none}
 }}
+
+/* ── SEARCH WINDOW (2026-12-29) ── mobile.js opens it over any page. Under the search icon on computers, whole screen on phones. */
+.sfw{position:fixed;inset:84px 24px auto auto;width:480px;max-width:calc(100vw - 32px);max-height:calc(100vh - 110px);margin:0;padding:0;border:1px solid #D9B54A;border-radius:16px;background:#FCF8EE;color:#141414;box-shadow:0 18px 50px rgba(20,20,20,.35);overflow:hidden}
+.sfw::backdrop{background:rgba(20,20,20,.45)}
+.sfw-in{display:flex;flex-direction:column;max-height:inherit}
+.sfw-form{display:flex;gap:10px;padding:14px;border-bottom:1px solid #E6DCC2;flex:none}
+.sfw-form input{flex:1;min-width:0;min-height:48px;box-sizing:border-box;padding:10px 12px;border:1px solid rgba(20,20,20,.45);border-radius:10px;background:#fff;color:#141414;font:inherit;font-size:16px}
+.sfw-form input:focus{outline:3px solid #F0C030;outline-offset:1px}
+.sfw-x{min-height:48px;padding:0 14px;border:0;border-radius:10px;background:#141414;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.sfw-body{overflow-y:auto;overscroll-behavior:contain;padding:12px 14px 16px}
+.sfw-body p{margin:0}
+.sfw-body [hidden]{display:none}
+.sfw-try{display:flex;flex-wrap:wrap;gap:8px}
+.sfw-try button{min-height:44px;padding:8px 14px;border:1px solid #D9C48A;border-radius:22px;background:#FFF6D8;color:#5C3A00;font:inherit;font-weight:700;cursor:pointer}
+.sfw-body #sr-status{font-size:.88rem;color:#5B5548;margin-bottom:8px}
+.sfw-body #sr-status:empty{display:none}
+.sfw-list{list-style:none;margin:0;padding:0}
+.sfw-list li{position:relative;padding:11px 10px;border-bottom:1px solid #E6DCC2}
+.sfw-list li:hover{background:#FFF6D8}
+.sfw-list a{font-weight:800;color:#141414;text-decoration:underline;text-decoration-color:#D9B54A;text-underline-offset:3px}
+.sfw-list a::after{content:"";position:absolute;inset:0}
+.sfw-list .sr-kind{display:block;font-size:.78rem;font-weight:600;color:#6B5A2E;margin-bottom:2px}
+.sfw-list li p{font-size:.88rem;line-height:1.45;color:#4A463C;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sfw-list .sr-help{background:#FFF1C2;border-radius:10px;border-bottom:0;margin-bottom:4px}
+.sfw-list .sr-help p{display:block}
+.sfw-all{padding-top:14px}
+.sfw-all a{font-weight:700;color:#7A4E00}
+@media(max-width:720px){
+  .sfw{inset:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;border:0;border-radius:0}
+  .sfw-in{height:100%}
+}

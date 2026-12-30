@@ -23,7 +23,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { CALCS, STAGES } from './calc-content.mjs';
+import { CALCS, STAGES, NEAR } from './calc-content.mjs';
 import { BUSINESS } from './calc-widgets-business.mjs';
 import { navFor } from './nav-template.mjs';
 
@@ -626,6 +626,12 @@ function page(c) {
     return `      <a href="${href}">${label}</a>`;
   }).join('\n');
 
+  const near = (NEAR[c.slug] || []).map(([to, label]) => {
+    const [file, part] = to.split('#');
+    if (!existsSync(join(ROOT, file)) || (part && !R(file).includes(`id="${part}"`))) throw new Error(`NEAR: ${c.slug} points at ${to}, which is gone`);
+    return `    <a href="${to}">${esc(label)}</a>`;
+  }).join('\n');
+
   const faqVisible = c.faq.map(f =>
     `      <details>
         <summary>${esc(f.q)}</summary>
@@ -770,6 +776,10 @@ ${c.quickTable.body}
   <div class="cyh-link">
     <span>Learn it</span>
 ${links}
+  </div>
+  <div class="cyh-link">
+    <span>Goes with it</span>
+${near}
   </div>
 
   <!-- The follow ask. Added 2026-08-10. This is a free surface, so the small ask

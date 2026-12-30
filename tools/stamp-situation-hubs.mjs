@@ -78,6 +78,10 @@ ${cols.map(col).join('\n')}
 function hubBlock(s) {
   s.calcs.forEach(([slug]) => { must(`${slug}.html`); if (!CALC[slug]) throw new Error(`no calculator "${slug}" in calc-content.mjs`); });
   must(`${s.stage[0]}.html`);
+  (s.tools || []).forEach(([to]) => {
+    const [page, part] = to.split('#'); must(page);
+    if (part && !rd(page).includes(`id="${part}"`)) throw new Error(`situations.mjs: no #${part} on ${page}`);
+  });
   const col = (h, items) => items.length ? `      <div class="sh-col">
         <h3>${h}</h3>
         <ul>
@@ -96,7 +100,7 @@ ${[
   col('Run the numbers', s.calcs.map(([slug, why]) => li(`${slug}.html`, CALC[slug], why))),
   col('Read next', s.posts.map((slug) => li(`blog/${slug}.html`, postTitle(slug)))),
   col('Words to know', s.terms.map((slug) => li(`learn-the-lingo/${slug}.html`, termName(slug)))),
-  col('Go deeper', [li(`${s.stage[0]}.html`, s.stage[1], s.stage[2])]),
+  col('Go deeper', [li(`${s.stage[0]}.html`, s.stage[1], s.stage[2]), ...(s.tools || []).map(([to, label, why]) => li(to, label, why))]),
 ].filter(Boolean).join('\n')}
     </div>
   </div>

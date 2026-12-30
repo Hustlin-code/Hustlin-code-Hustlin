@@ -6,6 +6,7 @@
      3. lets people put Hustlin' on their home screen
      4. loads holiday.js, the 48-hour holiday look (its own comment has the rules)
      5. keeps a copy of the Get Help page on the phone, for when there is no signal (sw.js)
+     6. opens search over the page you are on, instead of going to search.html
    Nothing about the reader is stored or sent. */
 (function () {
   'use strict';
@@ -53,6 +54,50 @@
     b.setAttribute('aria-expanded', 'false');
     b.addEventListener('click', function () { b.setAttribute('aria-expanded', String(d.classList.toggle('is-open'))); });
     d.classList.add('hfy-ft-fold'); d.insertBefore(b, l);
+  });
+
+  /* Search opens over the page (Adam, 2026-12-29). Every link to search.html does this; with no script, an old browser, or
+     ctrl-click, the link still goes to the page. The word list is big, so it loads on the first open, not with the page.
+     Back, Escape, Close and a tap outside all shut it. */
+  var ver = me && me.src.indexOf('?') > 0 ? me.src.slice(me.src.indexOf('?')) : '', win = null;
+  function js(src, then) { var s = document.createElement('script'); s.src = base + src + ver; s.onload = then || null; s.onerror = function () { location.href = base + 'search.html'; }; document.body.appendChild(s); }
+  function build() {
+    win = document.createElement('dialog'); win.className = 'sfw'; win.setAttribute('aria-label', 'Search the site');
+    win.innerHTML = '<div class="sfw-in"><form class="sfw-form" id="sr-form" role="search">' +
+      '<input id="sr-q" type="search" aria-label="Search the site" placeholder="Try: behind on rent" autocomplete="off" enterkeyhint="search">' +
+      '<button type="button" class="sfw-x">Close</button></form>' +
+      '<div class="sfw-body"><p class="sfw-try"><button type="button">behind on rent</button><button type="button">open a bank account</button><button type="button">fix my credit</button><button type="button">need a lawyer</button></p>' +
+      '<p id="sr-status" role="status" aria-live="polite"></p><ul class="sfw-list" id="sr-list"></ul>' +
+      '<p class="sfw-all" hidden><a href="' + base + 'search.html">See every result</a></p></div></div>';
+    win.querySelector('form').setAttribute('data-base', base);
+    document.body.appendChild(win);
+    var q = win.querySelector('#sr-q'), all = win.querySelector('.sfw-all');
+    function sync() { win.querySelector('.sfw-try').hidden = !!q.value.trim(); all.hidden = !q.value.trim(); all.firstChild.href = base + 'search.html#q=' + encodeURIComponent(q.value.trim()); }
+    q.addEventListener('input', sync);
+    win.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); });
+    win.addEventListener('click', function (e) {
+      var t = e.target, a = t.closest('a');
+      if (t === win || t.closest('.sfw-x')) return shut();
+      if (t.closest('.sfw-try button')) { q.value = t.textContent; q.dispatchEvent(new Event('input')); q.focus(); return; }
+      if (!a || a.protocol === 'tel:' || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      /* The open window is one step in the browser's history. Trade that step for the page picked, so Back returns here. */
+      e.preventDefault(); win.close();
+      if (a.pathname === location.pathname && a.hash) { location.replace(a.hash); } else location.replace(a.href);
+    });
+    /* A search box eats the first Escape to clear itself. Here Escape always closes. */
+    win.addEventListener('keydown', function (e) { if (e.key === 'Escape') { e.preventDefault(); shut(); } });
+    win.addEventListener('cancel', function (e) { e.preventDefault(); shut(); });
+    js('search-index.js', function () { js('search.js'); });
+  }
+  function shut() { if (history.state && history.state.sfw) history.back(); else win.close(); }
+  window.addEventListener('popstate', function () { if (win && win.open) win.close(); });
+  if (page !== 'search' && window.HTMLDialogElement && HTMLDialogElement.prototype.showModal) document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || a.hash || a.href.replace(/\?.*$/, '') !== base + 'search.html') return;
+    e.preventDefault();
+    if (!win) build();
+    win.showModal(); var q = win.querySelector('#sr-q'); q.focus(); q.select();
+    try { history.pushState({ sfw: 1 }, ''); } catch (err) {}
   });
 
   /* Holiday look: holiday.js decides by date and page. Most days it does nothing. */

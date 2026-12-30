@@ -36,6 +36,38 @@ export const STAGES = {
   cx: ['blog/second-chance-bank-accounts.html', 'Second-Chance Accounts and ChexSystems']
 };
 
+/* NEAR - the "Goes with it" row on each calculator page (2026-12-29): what someone who just used THIS one
+   would want next. At most three. The builder stops if a page is gone. */
+export const NEAR = {
+  'budget-calculator': [['money-calendar.html', 'When your check comes'], ['my-plan.html', 'Behind on more than one bill? My Plan']],
+  'paycheck-calculator': [['blog/no-tax-on-overtime-what-you-actually-get.html', 'No tax on overtime: what you get'], ['blog/eitc-money-people-dont-claim.html', 'The tax credit people miss'], ['learn-the-lingo/net-pay.html', 'Net pay, explained']],
+  'paycheck-split-calculator': [['blog/buy-now-pay-later-payment-calendar.html', 'Pay-later payments on a calendar'], ['money-calendar.html', 'When your check comes']],
+  'emergency-fund-calculator': [['blog/how-to-save-your-first-1000.html', 'How to save your first $1,000'], ['learn-the-lingo/emergency-fund.html', 'Emergency fund, explained']],
+  'life-just-happened-fund-calculator': [['learn-the-lingo/sinking-fund.html', 'Sinking fund, explained'], ['car-repair-help.html', 'Car repair and rides']],
+  'ssi-income-limit-calculator': [['money-calendar.html', 'SSI payment dates'], ['learn-the-lingo/ssi.html', 'SSI, explained'], ['blog/save-money-on-ssi.html', 'Saving money on SSI']],
+  'debt-overview-calculator': [['letters-and-scripts.html', 'Letters to collectors and lenders'], ['after-financial-collapse.html', 'Guide: after financial collapse']],
+  'debt-payoff-calculator': [['blog/credit-card-minimum-payment-warning.html', 'Why the card minimum shrinks'], ['learn-the-lingo/apr.html', 'APR, explained']],
+  'credit-utilization-calculator': [['blog/credit-utilization-explained.html', 'Credit utilization, explained'], ['letters-and-scripts.html#credit-dispute', 'Letter: dispute a report error']],
+  'compound-interest-calculator': [['blog/savings-account-losing-to-inflation.html', 'Is your savings losing to inflation?'], ['starting-late.html', 'Guide: starting late']],
+  'investment-growth-calculator': [['learn-the-lingo/index-fund.html', 'Index fund, explained'], ['starting-late.html', 'Guide: starting late']],
+  'net-worth-calculator': [['learn-the-lingo/net-worth.html', 'Net worth, explained'], ['recovering-from-divorce.html', 'Guide: recovering from divorce']],
+  'financial-freedom-calculator': [['retirement-withdrawal.html', 'Guide: making it last'], ['retirement-withdrawal-calculator.html', 'Retirement Withdrawal']],
+  'roth-conversion-calculator': [['learn-the-lingo/roth-ira.html', 'Roth IRA, explained'], ['retirement-withdrawal.html', 'Guide: making it last']],
+  'retirement-withdrawal-calculator': [['retirement-withdrawal.html', 'Guide: making it last'], ['learn-the-lingo/required-minimum-distribution.html', 'RMDs, explained']],
+  'step-up-in-basis-calculator': [['death-of-a-spouse.html', 'Guide: after losing a spouse'], ['learn-the-lingo/cost-basis.html', 'Cost basis, explained']],
+  'mortgage-calculator': [['learn-the-lingo/pmi.html', 'PMI, explained'], ['learn-the-lingo/discount-points.html', 'Discount points, explained'], ['rental-property-calculator.html', 'Rental Property']],
+  'auto-loan-calculator': [['car-repair-help.html', 'Fix the car you have? Repair help'], ['blog/car-repossession-what-to-do.html', 'Behind on the car?']],
+  'pricing-breakeven-calculator': [['business-cash-flow-calculator.html', 'Business Cash Flow'], ['business-ratios-calculator.html', 'Business Ratios']],
+  'line-of-credit-payoff-calculator': [['business-loan-calculator.html', 'Business Loan'], ['business-cash-flow-calculator.html', 'Business Cash Flow']],
+  'business-loan-calculator': [['line-of-credit-payoff-calculator.html', 'Line of Credit Payoff'], ['equipment-lease-vs-buy-calculator.html', 'Equipment Lease vs. Buy'], ['business-ratios-calculator.html', 'Business Ratios']],
+  'business-cash-flow-calculator': [['pricing-breakeven-calculator.html', 'Pricing and Breakeven'], ['line-of-credit-payoff-calculator.html', 'Line of Credit Payoff']],
+  'business-ratios-calculator': [['business-cash-flow-calculator.html', 'Business Cash Flow'], ['fundamental-analysis.html', 'Course: reading a business']],
+  'equipment-lease-vs-buy-calculator': [['business-loan-calculator.html', 'Business Loan'], ['business-cash-flow-calculator.html', 'Business Cash Flow']],
+  'rental-property-calculator': [['brrrr-calculator.html', 'BRRRR'], ['fix-and-flip-calculator.html', 'Fix and Flip'], ['mortgage-calculator.html', 'Mortgage']],
+  'fix-and-flip-calculator': [['rental-property-calculator.html', 'Rental Property'], ['brrrr-calculator.html', 'BRRRR'], ['learn-the-lingo/capital-gains-tax.html', 'Capital gains tax, explained']],
+  'brrrr-calculator': [['rental-property-calculator.html', 'Rental Property'], ['fix-and-flip-calculator.html', 'Fix and Flip'], ['learn-the-lingo/debt-to-income-ratio.html', 'Debt-to-income ratio, explained']],
+};
+
 export const CALCS = [
 {
   id:'budget', slug:'budget-calculator', num:'01', group:'Start here',

@@ -755,6 +755,9 @@ window.HFY = (function(){
      - the same thing as a slim bar above the phone's bottom bar once that
        button has scrolled away
      - both open one numbered list, top to bottom, in a panel that slides up
+     - a swipe strip of the modules under the button (Adam asked for it back,
+       2026-12-29: "can we do both?"). It is a second way in for thumbs, so
+       screen readers skip it and use the button.
    The list IS the page's own .cs-list, so nothing is copied and computers
    keep it beside the lesson. Without this script the list just shows.
    Runs on every stage and guide, because they all load app.js.
@@ -797,6 +800,24 @@ window.HFY = (function(){
     side.parentNode.insertBefore(shade, side);
     document.body.appendChild(bar);
     side.classList.add('csp-side');
+
+    var strip = mk('div', 'csp-strip'); strip.setAttribute('aria-hidden', 'true');
+    var cards = items.map(function(item, i){
+      var c = mk('button', 'csp-card'), t = item.querySelector('.cs-txt');
+      c.tabIndex = -1;
+      var n = mk('span', 'csp-cn'); n.textContent = i + 1; c.appendChild(n);
+      var b = mk('span', 'csp-ct'); b.textContent = t ? t.textContent.trim() : ''; c.appendChild(b);
+      c.addEventListener('click', function(){
+        if(!window.selectModule) return;
+        window.selectModule(item.getAttribute('data-cs'));
+        /* Land on the strip, not past it, so the next swipe is right there. selectModule scrolls two frames on. */
+        requestAnimationFrame(function(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){
+          strip.scrollIntoView({behavior:'auto', block:'start'});
+        }); }); });
+      });
+      strip.appendChild(c); return c;
+    });
+    layout.parentNode.insertBefore(strip, layout);
 
     var isOpen = false, from = null;
 
@@ -870,6 +891,15 @@ window.HFY = (function(){
       });
       var name = open.querySelector('.csp-name'), text = t ? t.textContent.trim() : '';
       if(name.textContent !== text) name.textContent = text;
+      cards.forEach(function(c, i){
+        c.classList.toggle('is-on', i === at);
+        c.classList.toggle('is-done', items[i].classList.contains('cs-done'));
+      });
+      /* Bring the current card into the strip without moving the page. */
+      if(strip.dataset.at !== String(at)){
+        strip.dataset.at = String(at);
+        strip.scrollLeft = Math.max(0, cards[at].offsetLeft - 24);
+      }
     }
     new MutationObserver(sync).observe(list, { subtree:true, attributes:true, attributeFilter:['class'] });
     sync();
