@@ -256,6 +256,20 @@
       "mb": 10,
       "t": "The Hustlers Breakdown — Your Monthly Money Meeting",
       "old": []
+    },
+    "fl-1-m20": {
+      "file": "FL-S1-M11",
+      "v": "v2-10207",
+      "mb": 10,
+      "t": "Cutting Your Food Bill Without Eating Worse",
+      "old": []
+    },
+    "fl-1-m21": {
+      "file": "FL-S1-M12",
+      "v": "v2-10164",
+      "mb": 10,
+      "t": "Cutting Your Energy and Utility Bill",
+      "old": []
     }
   };
   /* LOCAL:END */
