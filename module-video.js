@@ -207,6 +207,20 @@
       "mb": 11,
       "t": "From Side Hustle to Actual Business",
       "old": []
+    },
+    "fl-1-m33": {
+      "file": "FL-S1-M13",
+      "v": "v2-10432",
+      "mb": 10,
+      "t": "Getting There: When You Have No Car",
+      "old": []
+    },
+    "fl-2-m2": {
+      "file": "FL-S2-M03",
+      "v": "v2-11489",
+      "mb": 11,
+      "t": "The Debt Avalanche: Attacking Debt in the Right Order",
+      "old": []
     }
   };
   /* LOCAL:END */
