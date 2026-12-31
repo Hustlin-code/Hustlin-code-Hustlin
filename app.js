@@ -636,12 +636,21 @@ window.HFY = (function(){
     // Conversion and account flows. Near-zero ad revenue, and ads next to a
     // sign-in form undermine trust exactly where it matters most.
     'login.html', 'signup.html',
-    'forgot-password.html', 'reset-password.html', 'change-password.html'
+    'forgot-password.html', 'reset-password.html', 'change-password.html',
+
+    // A crypto ad could land beside a scam warning (Adam's yes, 2026-12-31).
+    'bitcoin-and-crypto.html', 'how-bitcoin-works.html'
   ];
+
+  // Help pages never show ads (Adam's yes, 2026-12-31): a payday loan or rehab
+  // ad could land beside the warning. "-help" covers addiction, car repair and
+  // every state page, new ones included.
+  const NO_ADS_HELP = /^(need-help-today|ayuda-hoy|money-and-mental-health|veterans|unwanted-house-guest|my-plan|letters-and-scripts|handouts|hojas-para-imprimir|[a-z-]+-help)$/;
 
   function adsAllowed(){
     const page = window.location.pathname.split('/').pop() || '';
-    return !NO_ADS_PAGES.includes(page);
+    const name = page.replace(/\.html$/, '');
+    return !NO_ADS_PAGES.includes(page) && !NO_ADS_PAGES.includes(name + '.html') && !NO_ADS_HELP.test(name);
   }
 
   function loadAdSense(){

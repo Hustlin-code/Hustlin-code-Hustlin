@@ -14,7 +14,7 @@
   var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
   if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy)$/.test(page)) on('help');
-  else if (page === 'free-stuff-and-deals') on('deals');
+  else if (page === 'free-stuff-and-deals' || page === 'deals-calendar') on('deals');
   else if (/calculator$|^calculate-your-hustle$/.test(page)) on('tools');
   else if (page === 'my-plan') on('tools');
   else if (page === 'search') on('search');

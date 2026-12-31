@@ -107,6 +107,18 @@ const PAGES = [
     text: 'Car broke down and money is tight? What can wait, how not to get overcharged, and who may help pay. Free.',
   },
   {
+    file: 'how-bitcoin-works.html',
+    lead: 'Know somebody who keeps hearing about Bitcoin?',
+    sub: 'Free. Send it to one person.',
+    text: 'How Bitcoin works, in plain English, and why crypto is not all the same. Free, about 8 minutes.',
+  },
+  {
+    file: 'bitcoin-and-crypto.html',
+    lead: 'Somebody you know might get this call.',
+    sub: 'Free. Send it to one person.',
+    text: 'Bitcoin and crypto in plain English: what it is, how to spot the scams, and what to do if you already sent money. Free.',
+  },
+  {
     file: 'money-and-mental-health.html',
     lead: 'Somebody you know might need this.',
     sub: 'Free. Send it to one person.',
@@ -123,6 +135,12 @@ const PAGES = [
     lead: 'Somebody you know might need this.',
     sub: 'Free and private. Send it to one person.',
     text: 'Free help for drugs, alcohol or gambling. Who to call today, and how to get treatment with no insurance.',
+  },
+  {
+    file: 'deals-calendar.html',
+    lead: 'Somebody you know is about to buy a fridge.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'When to buy it: the cheap months for food, school clothes, appliances and cars, from government price data. Free.',
   },
   {
     file: 'free-stuff-and-deals.html',

@@ -310,3 +310,27 @@
 .st-facts li{margin-bottom:9px}
 .st-local{margin:0 0 12px}
 .st-maybe{background:#FBF5E6;border-left:4px solid #B8860B;border-radius:6px;padding:10px 12px;margin:0 0 12px}
+
+/* Tap-to-see answers on how-bitcoin-works.html */
+.nh-card details { border-top: 1px solid #e5e0d2; }
+.nh-card summary { cursor: pointer; padding: 13px 0; }
+
+/* DEALS CALENDAR (deals-calendar.html, 2026-12-31). The 12-box strip: gold = usually cheaper, dark = usually higher. */
+.dl-key{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 14px;font-size:.92rem;color:#141414}
+.dl-key span{display:inline-flex;align-items:center;gap:7px}
+.dl-strip{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;align-self:center}
+.dl-strip i,.dl-key i{font:700 .78rem/1 var(--f-body);display:grid;place-items:center;min-width:19px;height:28px;border-radius:5px;background:#EFEBE0;color:#5B574D}
+.dl-strip i.lo,.dl-key i.lo{background:#F0C030;color:#141414}
+.dl-strip i.hi,.dl-key i.hi{background:#141414;color:#fff}
+.nh-card .dl-group summary,.nh-card .dl-month summary{font-weight:800;font-size:1.08rem;color:#141414}
+.dl-group summary span{font-weight:400;font-size:.9rem;color:#5B574D}
+.nh-card ul.dl-items{list-style:none;padding:0;margin:0 0 10px}
+.nh-card .dl-items li{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:8px 24px;margin:0;padding:14px 0;border-top:1px solid rgba(20,20,20,.12)}
+.dl-items h4{font:800 1.02rem/1.35 var(--f-body);color:#141414;margin:0 0 4px}
+.dl-items p{margin:0 0 4px}
+.dl-items .dl-fact{font-size:.92rem;color:#5B574D;margin:0}
+.dl-tag{display:inline-block;font-weight:700;font-size:.8rem;line-height:1.3;padding:2px 9px;border-radius:99px;background:#FFF6D8;border:1px solid #C99A12;color:#5A3A00;margin-left:4px}
+.dl-tag.dl-flat{background:#F4F2EA;border-color:#A8A294;color:#4A463D}
+.dl-two{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
+.nh-card .dl-two h3{margin:6px 0 8px}
+@media(max-width:760px){.nh-card .dl-items li,.dl-two{grid-template-columns:1fr}.dl-strip{max-width:340px;width:100%}}
