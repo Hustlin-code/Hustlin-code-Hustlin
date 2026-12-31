@@ -446,6 +446,20 @@
       "mb": 12,
       "t": "Starting Late",
       "old": []
+    },
+    "guide-1-disability": {
+      "file": "GUIDE-S1-M05",
+      "v": "v1-10145",
+      "mb": 10,
+      "t": "Living With a Disability",
+      "old": []
+    },
+    "guide-1-spouse": {
+      "file": "GUIDE-S1-M06",
+      "v": "v1-9615",
+      "mb": 10,
+      "t": "After Losing a Spouse",
+      "old": []
     }
   };
   /* LOCAL:END */
