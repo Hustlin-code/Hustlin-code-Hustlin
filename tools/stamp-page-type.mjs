@@ -52,7 +52,10 @@ const GUIDE_LABEL = {
   'disability-wealth-guide': 'Living with a disability',
   'death-of-a-spouse': 'Losing a spouse',
   'retirement-withdrawal': 'Spending it down',
+  'how-to-use-ai': 'New to AI?',
 };
+/* Guides that are not a life event stay out of the "Going through something specific?" line. */
+const NOT_AN_EVENT = new Set(['how-to-use-ai']);
 for (const s of SITUATIONS) if (!GUIDE_LABEL[s.guide]) throw new Error(`no GUIDE_LABEL for ${s.guide}`);
 
 /* Replace an existing block, or insert right after the anchor (once). */
@@ -94,7 +97,7 @@ const fl = stageFiles(FL_DIR);
 let flTotal = 0;
 const guideLine = (up) => `${G_S}
     <p class="stage-guides"><strong>Need help today?</strong> <a href="${up}need-help-today.html">Who to call for rent, food, bills or a lost job</a>.<span class="sg-more"> <strong>Going through something specific?</strong> There&rsquo;s a guide for it: ${
-  Object.entries(GUIDE_LABEL).map(([slug, label]) => `<a href="${up}${slug}.html">${label}</a>`).join(SEP)}.</span></p>
+  Object.entries(GUIDE_LABEL).filter(([slug]) => !NOT_AN_EVENT.has(slug)).map(([slug, label]) => `<a href="${up}${slug}.html">${label}</a>`).join(SEP)}.</span></p>
     ${G_E}`;
 fl.forEach((f, i) => {
   let html = rd(f);

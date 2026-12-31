@@ -115,6 +115,23 @@ export const SITUATIONS = [
     posts: ['savings-account-losing-to-inflation'],
     terms: ['required-minimum-distribution', 'roth-ira', 'capital-gains-tax', 'inflation'],
   },
+  /* Not a life event, so stamp-page-type.mjs leaves it out of "Going through something specific?"
+     posts and terms stay empty: listing one here stamps a "part of this guide" card on that page. */
+  {
+    guide: 'how-to-use-ai', short: 'using AI with your money', name: 'How to Use AI',
+    stage: ['stage-1-survive', 'Stage 1: Survive', 'Banking, bills and the next 30 days.'],
+    tools: [['letters-and-scripts.html', 'Letters and Phone Scripts', 'Ready to send, no AI needed.'],
+            ['deadline-finder.html', 'Deadline Finder', 'Got a letter? Find the day to act by.'],
+            ['my-plan.html', 'My Plan', 'More than one problem? Get one page of steps.']],
+    calcs: [
+      ['budget-calculator', 'Check the budget AI made for you.'],
+      ['which-bill-first-calculator', 'What to pay when it won\u2019t all fit.'],
+      ['auto-loan-calculator', 'Check the payment and the total interest.'],
+      ['pricing-breakeven-calculator', 'Price a side job so it pays.'],
+    ],
+    posts: [],
+    terms: [],
+  },
 ];
 
 /* term or post slug -> [{guide, name}] */
@@ -264,6 +281,22 @@ export const FIRST = {
       ['Take each RMD on time.', 'm5'],
       ['Name a beneficiary on every account, and check it.', 'm7'],
       ['Review the plan on a date you set.', 'm7'],
+    ]],
+  ],
+  'how-to-use-ai': [
+    ['Today', [
+      ['Open one free AI tool and bring it one real problem.', 'm1'],
+      ['Learn what never to type.', 'm3'],
+    ]],
+    ['This week', [
+      ['Have it explain a letter in plain words.', 'm4'],
+      ['Practice a call you are dreading.', 'm4'],
+      ['Fit your resume to one job.', 'm5'],
+    ]],
+    ['This month', [
+      ['Turn a messy list into a budget, then check the math.', 'm6'],
+      ['Test a side business idea before you spend on it.', 'm7'],
+      ['Save one prompt for a job you repeat.', 'm7'],
     ]],
   ],
 };

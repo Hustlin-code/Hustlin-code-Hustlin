@@ -40,6 +40,7 @@ function kind(f) {
   if (f.startsWith('fundamental-analysis')) return 'Fundamental Analysis';
   if (f.startsWith('trading-psychology')) return 'Trading Psychology';
   if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|car-repair-help)/.test(f)) return 'Get help';
+  if (/-help\.html$/.test(f)) return 'Get help';
   if (f === 'free-stuff-and-deals.html') return 'Deals';
   return 'Page';
 }

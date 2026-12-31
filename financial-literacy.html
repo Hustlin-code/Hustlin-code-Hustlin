@@ -91,7 +91,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0227">
+<link rel="stylesheet" href="styles.css?v=20261231-0427">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -498,6 +498,7 @@ ROME BADGE BUTTON (matches logo branding) ─ */
         <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
         <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
         <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+        <a href="how-to-use-ai.html"><b>New to AI?</b><span>What to type, what to leave out</span></a>
         <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
       </div>
     </li>
@@ -1065,6 +1066,7 @@ ROME BADGE BUTTON (matches logo branding) ─ */
     #guides .fw-checks{margin-top:0}
     #guides .chk-txt{font-size:.97rem;color:#D8D8D8}
     @media(max-width:900px){#guides .fw-panel{grid-template-columns:1fr;gap:24px}}
+    .fg-wide{grid-column:1/-1}
     @media(max-width:760px){.fg-grid{grid-template-columns:1fr;gap:10px;margin-top:22px}.fg-card{padding:14px;gap:13px}.fg-ic{flex-basis:42px;height:42px}}
   </style>
   <div class="sec-inner">
@@ -1112,6 +1114,11 @@ ROME BADGE BUTTON (matches logo branding) ─ */
       <a class="fg-card" href="need-help-today.html#legal">
         <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></span>
         <span class="fg-tx"><b>Need a Lawyer?</b><span>Got court papers? Free legal help, who qualifies, and what to say when you call.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card fg-wide" href="how-to-use-ai.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4zM8.500 9h7M8.500 12.200h4.500"/></svg></span>
+        <span class="fg-tx"><b>New to AI?</b><span>Use a free AI tool to explain a letter, build a budget or practice an interview. What to type, what to leave out, and how to check it.</span></span>
         <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
       </a>
     </div>
@@ -1460,8 +1467,8 @@ ROME BADGE BUTTON (matches logo branding) ─ */
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-0227"></script>
-<script src="rewards.js?v=20261231-0227"></script>
+<script src="app.js?v=20261231-0427"></script>
+<script src="rewards.js?v=20261231-0427"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();

@@ -132,6 +132,7 @@ const SKIP_FILES = new Set([
 const SKIP_FILE_RE = [
   /^stage-\d-[a-z]+\.html$/,      // build-public-stages.mjs owns these
   /-calculator\.html$/,           // build-calculators.mjs owns these
+  /^(?!car-repair-|addiction-)[a-z-]+-help\.html$/, // state help pages, build-states.mjs owns these
   /\.template\.html$/,
 ];
 
@@ -147,6 +148,7 @@ const SKIP_REASON = [
   [/^learn-the-lingo\.html$/, 'the hub - build-lingo.mjs owns its index'],
   [/^blog\.html$/, 'index page - excerpts should link their own post'],
   [/^(sinking-fund-calculator|chexsystems-explained)\.html$/, 'redirect stub'],
+  [/^(?!car-repair-|addiction-)[a-z-]+-help\.html$/, 'state help page - no glossary links'],
   [/^(need-help-today|letters-and-scripts|handouts|search|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|car-repair-help|free-stuff-and-deals|ayuda-hoy|hojas-para-imprimir)\.html$/, 'action page - no glossary links'],
   [/\.template\.html$/, 'template, stamped into pages elsewhere'],
 ];

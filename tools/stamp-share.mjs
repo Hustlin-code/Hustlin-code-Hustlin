@@ -36,7 +36,7 @@
    "After Losing a Spouse" is something you send to a friend at 1am.
    ========================================================================== */
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { POSTS } from './blog-content.mjs';
 import { fileURLToPath } from 'node:url';
@@ -78,7 +78,16 @@ function postShare(post) {
   };
 }
 
+/* State help pages (2026-12-31): one entry per file in tools/states/. */
+const STATES = !existsSync(join(ROOT, 'tools', 'states')) ? [] : readdirSync(join(ROOT, 'tools', 'states'))
+  .filter((f) => f.endsWith('.json') && !f.startsWith('_') && existsSync(join(ROOT, f.replace('.json', '-help.html')))).map((f) => {
+    const n = JSON.parse(readFileSync(join(ROOT, 'tools', 'states', f), 'utf8')).name;
+    return { file: f.replace('.json', '-help.html'), lead: `Somebody you know in ${n} needs this.`, sub: 'Free, no account. Send it to one person.',
+      text: `Behind on rent, out of food, or lost a job in ${n}? Who to call today, and the state rules to know first. Free.` };
+  });
+
 const PAGES = [
+  ...STATES,
   {
     file: 'need-help-today.html',
     lead: 'Somebody you know needs this tonight.',
@@ -164,6 +173,13 @@ const PAGES = [
     text: 'Free guide to spending retirement savings down — how much you can take, what to pull first, and what the IRS forces at 73 or 75.',
   },
 ];
+
+PAGES.push({
+  file: 'how-to-use-ai.html',
+  lead: 'Somebody you know keeps saying they should try AI.',
+  sub: 'This guide is free. Send it to one person who doesn\u2019t know where to begin.',
+  text: 'Free guide to using AI when you don\u2019t know where to begin: explain a letter, build a budget, practice a hard call. Prompts to copy.',
+});
 
 for (const post of POSTS) PAGES.push(postShare(post));
 

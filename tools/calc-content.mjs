@@ -60,7 +60,7 @@ export const NEAR = {
   'retirement-withdrawal-calculator': [['retirement-withdrawal.html', 'Guide: making it last'], ['learn-the-lingo/required-minimum-distribution.html', 'RMDs, explained']],
   'step-up-in-basis-calculator': [['death-of-a-spouse.html', 'Guide: after losing a spouse'], ['learn-the-lingo/cost-basis.html', 'Cost basis, explained']],
   'mortgage-calculator': [['learn-the-lingo/pmi.html', 'PMI, explained'], ['learn-the-lingo/discount-points.html', 'Discount points, explained'], ['rental-property-calculator.html', 'Rental Property']],
-  'auto-loan-calculator': [['car-repair-help.html', 'Fix the car you have? Repair help'], ['blog/car-repossession-what-to-do.html', 'Behind on the car?']],
+  'auto-loan-calculator': [['car-repair-help.html', 'Fix the car you have? Repair help'], ['blog/car-repossession-what-to-do.html', 'Behind on the car?'], ['how-to-use-ai.html#m6', 'Compare two offers with AI']],
   'pricing-breakeven-calculator': [['business-cash-flow-calculator.html', 'Business Cash Flow'], ['business-ratios-calculator.html', 'Business Ratios']],
   'line-of-credit-payoff-calculator': [['business-loan-calculator.html', 'Business Loan'], ['business-cash-flow-calculator.html', 'Business Cash Flow']],
   'business-loan-calculator': [['line-of-credit-payoff-calculator.html', 'Line of Credit Payoff'], ['equipment-lease-vs-buy-calculator.html', 'Equipment Lease vs. Buy'], ['business-ratios-calculator.html', 'Business Ratios']],
