@@ -72,6 +72,13 @@ function walk(dir, out = []) {
    attribute rather than the tag keeps this readable and catches both. */
 const REF = /(?:src|href)="([^"]+\.(?:js|css))(\?[^"]*)?"/g;
 
+/* Printed handouts must match their page (2026-12-31). Piggybacks here so it runs on every ship. */
+const stalePdfs = (await import('./check-handout-pdfs.mjs')).check();
+if (stalePdfs.length) {
+  console.error('\n  Handout PDFs: ' + stalePdfs.join('\n  ') + '\n  Remake them, then: node tools/check-handout-pdfs.mjs --save\n');
+  process.exit(1);
+}
+
 const findings = [];
 let checked = 0;
 let refs = 0;
