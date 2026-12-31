@@ -211,7 +211,7 @@
     ['YouTube',   'https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A'],
     ['X',         'https://x.com/hustlin_org']
   ];
-  var NO_FOLLOW = /\/(need-help-today|addiction-help|unwanted-house-guest|car-repair-help)(\.html)?$/i;
+  var NO_FOLLOW = /\/(need-help-today|addiction-help|veterans|money-and-mental-health|unwanted-house-guest|car-repair-help)(\.html)?$/i;
 
   function followLine() {
     if (NO_FOLLOW.test(location.pathname)) return '';

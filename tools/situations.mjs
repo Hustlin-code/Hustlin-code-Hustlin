@@ -92,7 +92,8 @@ export const SITUATIONS = [
     stage: ['stage-2-stabilize', 'Stage 2: Stabilize', 'Budgeting and saving without losing benefits.'],
     tools: [['money-calendar.html', 'Money Calendar', 'When SSI and Social Security pay.'],
             ['deadline-finder.html', 'Deadline Finder', 'Got a letter from Social Security? Find the day to act by.'],
-            ['letters-and-scripts.html#ssa-waiver', 'Overpayment letter', 'Ask Social Security to forgive it.']],
+            ['letters-and-scripts.html#ssa-waiver', 'Overpayment letter', 'Ask Social Security to forgive it.'],
+            ['money-and-mental-health.html', 'When money is wearing you down', 'Low-cost counseling, and what can wait.']],
     calcs: [
       ['ssi-income-limit-calculator', 'What a job would do to your SSI check.'],
       ['budget-calculator', 'A budget built for a fixed income.'],

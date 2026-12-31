@@ -3,7 +3,7 @@
    Only the chosen state's file (state-<state>.js) is loaded. */
 (function () {
   'use strict';
-  var I = {"Georgia":["georgia","December 31, 2026","7ee68bb8"],"Kentucky":["kentucky","December 31, 2026","4748bd08"],"North Carolina":["north-carolina","December 31, 2026","35c0fa21"],"Tennessee":["tennessee","December 31, 2026","f928422e"],"Virginia":["virginia","December 31, 2026","cf52f0f4"],"West Virginia":["west-virginia","December 31, 2026","24beb0f6"]};
+  var I = {"Florida":["florida","December 31, 2026","52f93a46"],"Georgia":["georgia","December 31, 2026","7ee68bb8"],"Kentucky":["kentucky","December 31, 2026","4748bd08"],"North Carolina":["north-carolina","December 31, 2026","35c0fa21"],"Tennessee":["tennessee","December 31, 2026","f928422e"],"Texas":["texas","December 31, 2026","5cdeb6ab"],"Virginia":["virginia","December 31, 2026","cf52f0f4"],"West Virginia":["west-virginia","December 31, 2026","24beb0f6"]};
   var sel = [].slice.call(document.querySelectorAll('.nh-state select')), now = new Date(), want = '';
   var today = now.getFullYear() + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + ('0' + now.getDate()).slice(-2);
   function fill(name) {

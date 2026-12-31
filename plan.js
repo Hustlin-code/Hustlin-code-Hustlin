@@ -5,6 +5,11 @@
   'use strict';
   var C211 = ['211', 'rent, food, power, shelter'];
   var T = [
+    { id: 'worn', rank: 0.5, label: 'Stressed, down or worn out',
+      now: ['Thinking about ending your life, or not sure you can stay safe? Call or text 988 now, any hour. You can also call just to talk.', 'Find the mail with a date on it and put it on top. The rest can wait for a better day.'],
+      week: ['Call a community health center and ask about counseling. They charge by income. Find one at findahealthcenter.hrsa.gov.', 'Ask one person to sit with you while you open the mail.'],
+      call: [['988', 'someone to talk to, call or text, any hour'], ['1-800-662-4357', 'finds mental health care near you, any hour']],
+      link: [['When money is wearing you down', 'money-and-mental-health.html']] },
     { id: 'sleep', rank: 1, label: 'Nowhere to sleep',
       now: ['Call 211 and ask for “coordinated entry.” That is the way in to shelter and housing programs.', 'Answer every question fully. The answers decide who gets help first.'],
       week: ['Kids in school? Ask the school for the “McKinney-Vento liaison” so they can stay in the same school.'],

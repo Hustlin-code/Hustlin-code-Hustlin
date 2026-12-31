@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Hustlin' exists to make financial literacy free for anyone starting from the ground up. Our mission, who writes it, how it's funded, and our sources.">
-<title>About Hustlin': Free Financial Literacy for Everyone</title>
+<meta name="description" content="Hustlin' is a free money site for people having a hard month or starting over. What's on it, who runs it, how it's paid for, and where the facts come from.">
+<title>About Hustlin': Free Money Help, Nothing for Sale</title>
 
 <!-- Social Preview -->
-<meta property="og:title" content="About Hustlin': Free Financial Literacy for Everyone">
-<meta property="og:description" content="Free, plain-language financial literacy for anyone building from the ground up. No paywall, no account, nothing for sale.">
+<meta property="og:title" content="About Hustlin': Free Money Help, Nothing for Sale">
+<meta property="og:description" content="Free money help for people having a hard month or starting over. No account needed, nothing for sale.">
 <meta property="og:image" content="https://hustlin.org/assets/social/home.png">
 <meta property="og:url" content="https://hustlin.org/about.html">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="About Hustlin': Free Financial Literacy for Everyone">
-<meta name="twitter:description" content="Free, plain-language financial literacy for anyone building from the ground up. No paywall, no account, nothing for sale.">
+<meta name="twitter:title" content="About Hustlin': Free Money Help, Nothing for Sale">
+<meta name="twitter:description" content="Free money help for people having a hard month or starting over. No account needed, nothing for sale.">
 <meta name="twitter:image" content="https://hustlin.org/assets/social/home.png">
 <link rel="canonical" href="https://hustlin.org/about.html">
 
@@ -30,8 +30,8 @@
       "@type": "AboutPage",
       "@id": "https://hustlin.org/about.html#aboutpage",
       "url": "https://hustlin.org/about.html",
-      "name": "About Hustlin': Free Financial Literacy for Everyone",
-      "description": "The mission of Hustlin': free, plain-language financial literacy for anyone building from the ground up. Who writes it, how it is funded, how content is sourced, and what Hustlin' is not.",
+      "name": "About Hustlin': Free Money Help, Nothing for Sale",
+      "description": "Hustlin' is a free money site for people having a hard month or starting over. What's on it, who runs it, how it's paid for, and where the facts come from.",
       "inLanguage": "en-US",
       "mainEntity": { "@id": "https://hustlin.org/#organization" },
       "about": { "@id": "https://hustlin.org/about.html#author" }
@@ -81,7 +81,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0457">
+<link rel="stylesheet" href="styles.css?v=20261231-0627">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 <style>
@@ -157,7 +157,14 @@
     padding-top:18px;margin-top:8px;
   }
 
+  .ab-facts{margin:0;border-top:1px solid var(--border)}
+  .ab-facts div{display:grid;grid-template-columns:170px 1fr;gap:4px 20px;
+    padding:13px 0;border-bottom:1px solid var(--border)}
+  .ab-facts dt{font-family:var(--f-body);font-size:.95rem;font-weight:700;color:var(--text-dark)}
+  .ab-facts dd{font-family:var(--f-body);font-size:1rem;line-height:1.6;color:var(--text-body);margin:0}
+
   @media(max-width:640px){
+    .ab-facts div{grid-template-columns:1fr}
     .ab-block h2{font-size:1.28rem}
   }
 </style>
@@ -264,6 +271,7 @@
           <a href="need-help-today.html#collector">Debt collector or court papers</a>
           <a href="need-help-today.html#payday">About to take a payday loan</a>
           <a href="need-help-today.html#ride">No way to get there</a>
+          <a href="veterans.html">I am a veteran</a>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
         <div class="nav-cols">
@@ -720,14 +728,13 @@
         <span class="breadcrumb-sep">/</span>
         <span>About</span>
       </div>
-      <div class="eyebrow"><span>●</span> Our Mission</div>
+      <div class="eyebrow"><span>●</span> About Hustlin'</div>
       <h1 class="hero-h1">
-        Financial Literacy<br><em>Shouldn't Cost a Thing.</em>
+        Free Money Help.<br><em>Nothing for Sale.</em>
       </h1>
       <p class="hero-sub">
-        Hustlin' teaches money the way nobody taught most of us: plainly, from the very
-        first step, and for free. Every course, guide, calculator and article on this site
-        is open to anyone, with no account, no paywall and nothing for sale.
+        Hustlin' is a free website for people having a hard month or starting over.
+        Here's what's on it, who runs it, how it's paid for, and where the facts come from.
       </p>
     </div>
   </div>
@@ -736,239 +743,162 @@
 <section class="sec" style="padding-top:56px">
 <div class="ab-wrap">
 
-  <!-- ================= MISSION =================
-    Rewritten 2026-12-16 (rebrand): the page now leads with the mission and
-    the free model, then the person, then standards and limits. The anchors
-    #mission, #who, #author, #funding, #how-this-is-funded, #support,
-    #standards and #limits are all kept because other pages link to them.
-    ─────────────────────────────────────────── -->
+  <!-- Rewritten 2026-12-31 (Adam: less personal, more nuts and bolts). The anchors
+    #mission, #who, #author, #funding, #how-this-is-funded, #support, #standards
+    and #limits are all kept because other pages link to them. -->
+
+  <div class="ab-block" id="the-name">
+    <h2>What's Hustlin'?</h2>
+    <p>
+      <strong>Hustlin' is what you already do: work hard and make it stretch.</strong>
+      We teach the part nobody taught you: how to keep some of it, and own something.
+    </p>
+    <p>
+      It's everyday stuff, starting with money. What to do about a bill you can't pay,
+      how to find work, how to buy your first stock.
+    </p>
+  </div>
+
+  <div class="ab-block" id="basics">
+    <h2>The basics</h2>
+    <dl class="ab-facts">
+      <div><dt>What it costs</dt><dd>Nothing. Every page, lesson and tool is free.</dd></div>
+      <div><dt>Account</dt><dd>Not needed. If you make one, it saves your place in the lessons.</dd></div>
+      <div><dt>Who it's for</dt><dd>Anyone short on money, starting over, or never taught this stuff.</dd></div>
+      <div><dt>Who runs it</dt><dd>Adam, in Tennessee, with help from AI tools. <a href="#who">More on that</a></dd></div>
+      <div><dt>How it's paid for</dt><dd>It's meant to run on ads. <a href="#funding">More on that</a></dd></div>
+      <div><dt>Is it advice?</dt><dd>No. It's education. <a href="#limits">What that means</a></dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:info@hustlin.org">info@hustlin.org</a></dd></div>
+    </dl>
+  </div>
+
   <div class="ab-block" id="mission">
-    <h2>The mission</h2>
+    <h2>Why it's here</h2>
     <p>
-      <strong>Free, plain-language financial literacy for anyone building from the
-      ground up.</strong> That's the whole job. Not a funnel into a paid program, not a
-      sample of something better behind a checkout. The complete material, open to
-      everyone. If this month is the problem, <a href="need-help-today.html">start with Get Help</a>. The lessons
-      can wait.
+      Most people were never taught how money works. They find out when the bill comes:
+      an <a class="lingo-x" href="learn-the-lingo/overdraft-fee.html">overdraft fee</a>, a payday loan that rolls over, a letter from a collector.
     </p>
     <p>
-      Most people were never taught how money works. Not in school, and often not at home.
-      They learn it the expensive way instead: through overdraft fees, a payday loan that
-      rolls over, a collection account nobody explained, a retirement plan left untouched
-      because the paperwork made no sense. Not knowing costs money every single month, and
-      it costs the most to the people who have the least to spare.
-    </p>
-    <p>
-      Most financial advice also quietly assumes you already have something: a bank account
-      that will accept you, a <a class="lingo-x" href="learn-the-lingo/credit-score.html">credit score</a> above 600, a cushion to fall back on, someone
-      in your life who explained any of this. Hustlin' assumes none of that. The Financial
-      Literacy course starts at opening a bank account when ChexSystems has locked you out
-      and ends at investing and building wealth you can pass on.
-    </p>
-    <p>
-      We write for people coming home from incarceration, rebuilding after divorce,
-      bankruptcy or medical debt, living on a fixed income, or simply starting at 40
-      because nobody ever sat them down. There is no judgment anywhere in this material
-      about how you got here. Where you start is just where you start.
+      A lot of money advice also assumes you already have a bank account, decent credit
+      and some savings. <strong>We don't assume any of that.</strong> We write for people
+      who are behind on bills, out of work, home from prison or jail, getting divorced, living on a
+      disability check, or starting late. How you got here is your business.
     </p>
   </div>
 
-  <!-- ================= BELIEFS ================= -->
-  <div class="ab-block" id="beliefs">
-    <h2>What we believe</h2>
+  <div class="ab-block" id="whats-here">
+    <h2>What's on the site</h2>
     <ul class="ab-list">
-      <li><strong>Knowing how money works is a basic skill, not a luxury.</strong> It
-          belongs next to reading and arithmetic, and it should be as easy to get.</li>
-      <li><strong>Nobody should have to buy their way out of being broke.</strong> Charging
-          people for the information they need to stop overpaying is the problem, not
-          the solution.</li>
-      <li><strong>Plain language beats jargon.</strong> If a term matters, we define it.
-          The <a href="learn-the-lingo.html">Learn the Lingo</a> glossary exists for exactly
-          that reason.</li>
-      <li><strong>You should run your own money.</strong> The goal is to make you able to
-          understand and decide for yourself, not to make you depend on us or anyone else.</li>
-      <li><strong>Show the source.</strong> A number you can't check is a number you
-          shouldn't have to trust.</li>
+      <li><strong><a href="need-help-today.html">Get Help</a>.</strong> Rent, power, food, a place
+          to sleep, a lost job, debt collectors. Who to call and what to say.</li>
+      <li><strong><a href="letters-and-scripts.html">Letters and phone scripts</a>.</strong>
+          The words are already written. Copy them or read them out loud.</li>
+      <li><strong><a href="my-plan.html">My Plan</a>.</strong> Pick every problem you have and
+          get one page of steps, in order.</li>
+      <li><strong><a href="financial-literacy.html">The free course</a>.</strong> Five stages,
+          from getting through the next 30 days to investing and owning something.</li>
+      <li><strong><a href="financial-literacy.html#guides">Guides</a>.</strong> For the big ones, like prison,
+          divorce, bankruptcy, disability and losing a spouse.</li>
+      <li><strong><a href="calculate-your-hustle.html">Calculators</a>.</strong> We don't save the numbers you type.</li>
+      <li><strong><a href="learn-the-lingo.html">Learn the Lingo</a>.</strong> Money words in
+          plain English.</li>
+      <li><strong><a href="what-changed.html">What Changed</a>.</strong> New rules, amounts and
+          deadlines, every month.</li>
+      <li><strong><a href="program-kit.html">Class kit</a>.</strong> For shelters, churches,
+          libraries and reentry programs. Print it and teach from it, free.</li>
     </ul>
   </div>
 
-  <!-- ================= WHO ================= -->
-  <!--
-    The "The person behind it" block is the site's author signature. The Person
-    node in the JSON-LD above carries the same identity at @id .../about.html#author.
-    That @id is referenced by every blog post and every public FL stage page —
-    changing it here means changing tools/stamp-post-author.mjs and
-    tools/build-public-stages.mjs to match, or the reference dangles.
-  -->
+  <!-- id="who" and id="author": the Person node in the JSON-LD above is the author of every
+    blog post and course page. Changing that @id means changing tools/stamp-post-author.mjs
+    and tools/build-public-stages.mjs to match. -->
   <div class="ab-block" id="who">
-    <h2>Who writes Hustlin'</h2>
-
-    <!-- id="author" is the anchor every byline on the site links to — do not rename it. -->
-    <h3 id="author">The person behind it</h3>
+    <h2>Who runs it</h2>
+    <!-- id="author" is the anchor every byline on the site links to. Do not rename it. -->
+    <h3 id="author">Adam, founder</h3>
     <p>
-      <strong>Adam</strong>, founder and writer, in Tennessee. Adam decides what gets
-      covered and sets the standards. AI tools help with research and drafting, and
-      figures are checked against the sources we link.
+      Adam runs Hustlin' from Tennessee. He decides what gets covered and sets the
+      standards. <strong>He doesn't have a finance degree or a license.</strong> That's why
+      we link our sources, so you can check them yourself.
     </p>
+    <h3>How we use AI</h3>
     <p>
-      The idea goes back to a piece of advice from my stepfather: <em>never let anyone
-      manage your money; learn to do it yourself.</em> I started watching the market in
-      1997 and bought my first stock in 2006. I don't have a finance degree or a license.
-      I learned this the way most people have to, on my own and by making mistakes,
-      while working as a cashier, a machinist, in logistics and in IT support.
-    </p>
-    <p>
-      Hustlin' is the resource I wish had existed at the start: everything in one place,
-      in order, written for someone with no head start, and free.
-    </p>
-    <p>
-      Questions, corrections, or partnership inquiries:
-      <a href="mailto:info@hustlin.org">info@hustlin.org</a>
+      AI tools help research, write and build the site. Figures are checked against the
+      sources we link. The narrator in most lesson videos and the hosts of the weekly show
+      are computer-made, not real people.
     </p>
   </div>
 
-  <!-- ================= FUNDING =================
-    Rewritten 2026-12-16 when every course went free and Stripe was removed.
-    The old separate #support section is folded in here; its id is kept on
-    the second half so old links still land.
-    ─────────────────────────────────────────── -->
   <div class="ab-block" id="funding">
-    <h2 id="how-this-is-funded">How this is funded</h2>
-    <p>
-      Being straight about the money matters, because it tells you what our incentives are.
-      The short version: <strong>nothing on this site is for sale.</strong>
-    </p>
+    <h2 id="how-this-is-funded">How it's paid for</h2>
     <ul class="ab-list">
-      <li><strong>Every course is free.</strong> Financial Literacy, the Disability Wealth
-          Guide, Technical Analysis, Fundamental Analysis, Trading Psychology and Economics
-          for Traders. Every stage of every one opens with no account and no payment.</li>
-      <li><strong>Every guide, calculator, glossary term and article is free</strong>, with
-          no email wall and no chapter that stops halfway and asks for a card.</li>
-      <li><strong>An account is optional.</strong> It only saves your progress across
-          devices. It never unlocks anything that isn't already open.</li>
-      <li><strong>Display advertising</strong> through Google AdSense helps cover the cost
-          of running the site. See our <a href="privacy-policy.html">Privacy Policy</a> for
-          how that works and how to opt out of personalized ads.</li>
-      <li><strong>No affiliate commissions.</strong> When we name a bank, card or brokerage,
-          it is because it fits the situation, not because it pays us.</li>
+      <li><strong>Ads.</strong> The site is meant to be paid for by ads through Google AdSense,
+          never by selling courses. The <a href="privacy-policy.html">Privacy Policy</a> covers how
+          ads work and how to turn off personalized ones.</li>
+      <li><strong>No affiliate commissions.</strong> If we name a bank, card or store, nobody
+          paid us to.</li>
     </ul>
-
-    <h3 id="support">Why it's all free</h3>
+    <h3 id="support">Want to help?</h3>
     <p>
-      Some of these courses used to cost money. We stopped charging because a site that
-      teaches you to stop overpaying has no business putting part of the lesson behind a
-      checkout. The person who most needs to understand a budget, a credit report or a
-      balance sheet is often the one counting change.
-    </p>
-    <p>
-      So the free material is not a trial or a teaser. It is the product. There are no
-      countdowns, no fake discounts and no "last chance" offers here; the same pressure
-      tactics the courses warn you about don't get used on you.
-    </p>
-    <p>
-      If you want to help, it costs nothing: read something, use a calculator, and send a
-      page to the one person you know who needs it. That is how a small operation grows.
-      Organizations that want to use the material with the people they serve can reach us
-      through the <a href="work-with-us.html">partner page</a>.
+      It costs nothing. Send a page to somebody who needs it. If you work with people who
+      could use this, see the <a href="work-with-us.html">partner page</a>.
     </p>
   </div>
 
-  <!-- ================= STANDARDS ================= -->
   <div class="ab-block" id="standards">
-    <h2>Editorial standards</h2>
-    <p>
-      Financial education is only worth as much as its sourcing. Here's how ours works.
-    </p>
-
-    <h3>Where the numbers come from</h3>
-    <p>
-      Benefit figures, contribution limits, income thresholds and tax numbers come from the
-      agency that sets them, not from another blog. Specifically:
-    </p>
+    <h2>Where the facts come from</h2>
     <ul class="ab-list">
-      <li>Benefit and disability figures come from the Social Security Administration's
-          annual Red Book and COLA notices</li>
-      <li>Retirement and account contribution limits come from IRS publications</li>
-      <li>Credit reporting rights and dispute procedures come from the CFPB and the
-          FTC-authorized AnnualCreditReport.com</li>
-      <li><a class="lingo-x" href="learn-the-lingo/able-account.html">ABLE account</a> rules come from the ABLE National Resource Center</li>
+      <li><strong>Benefits, taxes and limits</strong> come from the agency that sets them, such
+          as Social Security, the IRS or the CFPB.</li>
+      <li><strong>Market and fund numbers</strong> come from whoever published them, and we name
+          them.</li>
+      <li><strong>Rules of thumb</strong> are labeled as rules of thumb. If we did the math
+          ourselves, we say so.</li>
+      <li><strong>Numbers that change every year</strong> show the year they're for and when they
+          were last checked.</li>
+      <li><strong>Income claims and picks:</strong> we don't publish them. No "I made $10k this
+          week," no stock tips, no testimonials we can't verify.</li>
     </ul>
+    <h3>Found a mistake?</h3>
     <p>
-      Not everything worth knowing has a government source. Long-run market returns, index
-      history and fund data do not, so those are attributed to whoever actually published
-      them (an academic dataset, an index provider, the fund's own filings) and named on
-      the page rather than dressed up as official. Where we are passing on a rule of thumb
-      rather than a measured figure, we say that too. You can always see where a number
-      came from and judge it for yourself.
+      A wrong number, a dead link, a phone line that doesn't answer: email
+      <a href="mailto:info@hustlin.org">info@hustlin.org</a> or use the
+      <a href="contact.html">contact page</a>. We'll check it, fix it and update the date.
     </p>
-
-    <h3>Dated figures</h3>
-    <p>
-      Benefit limits, contribution caps and tax thresholds change every year. Pages
-      carrying year-specific numbers state which year they reflect and when they were last
-      verified.
-    </p>
-
-    <h3>Corrections</h3>
-    <p>
-      If you find an error, such as a stale figure, a rule that changed or a link that broke,
-      <a href="contact.html">email us</a> at
-      <a href="mailto:info@hustlin.org">info@hustlin.org</a> and we'll fix it and update
-      the verification date. We would rather be corrected than be confidently wrong about
-      something that affects someone's benefits or savings.
-    </p>
-
-    <h3>What we don't do</h3>
-    <ul class="ab-list">
-      <li>We don't sell courses, signals, alerts, picks, or a Discord</li>
-      <li>We don't publish income screenshots, testimonials we can't verify, or
-          "I made $10k this week" claims</li>
-      <li>We don't invent statistics. Where a figure comes from a source, we name it;
-          where it's a convention or our own calculation, we say so</li>
-    </ul>
   </div>
 
-  <!-- ================= LIMITS ================= -->
   <div class="ab-block" id="limits">
-    <h2>What Hustlin' is not</h2>
-
+    <h2>What we can't do</h2>
     <div class="ab-callout">
-      <span class="ab-ct">Read this part carefully</span>
+      <span class="ab-ct">Education, not advice</span>
       <p>
-        Hustlin' publishes financial education. It does not provide financial advice, and
-        the difference is not a technicality.
+        We explain how things work. We don't know your income, your debts, your state or your
+        benefits, so nothing here is a recommendation made for you.
       </p>
     </div>
-
     <p>
       We are <strong>not</strong> registered investment advisers, financial planners,
-      broker-dealers, attorneys, tax professionals, or Social Security representatives.
-      Nothing on this site is a personalized recommendation, because we don't know your
-      situation, your income, your debts, your state, or your benefits status.
-    </p>
-    <p>
-      Some decisions genuinely require a professional, and we say so where it matters:
+      broker-dealers, attorneys, tax professionals or Social Security representatives.
+      Some things need one of those people:
     </p>
     <ul class="ab-list">
-      <li>A Special Needs Trust must be drafted by an attorney who specializes in
-          special needs planning. Getting it wrong can cost someone their coverage.</li>
-      <li>Before any change that could affect SSDI, <a class="lingo-x" href="learn-the-lingo/ssi.html">SSI</a>, Medicaid, or Medicare, talk to a
-          free WIPA benefits counselor.</li>
-      <li>Self-employment tax planning needs a CPA who knows your actual numbers.</li>
+      <li><strong>Working or saving while on <a class="lingo-x" href="learn-the-lingo/ssi.html">SSI</a>, SSDI, Medicaid or Medicare:</strong> talk to a
+          free WIPA benefits counselor before you change anything.</li>
+      <li><strong>A Special Needs Trust:</strong> use an attorney who does special needs
+          planning. A mistake can cost someone their coverage.</li>
+      <li><strong>Self-employment taxes:</strong> ask a CPA who can see your real numbers.</li>
+      <li><strong>Court papers or an eviction:</strong> look for
+          <a href="need-help-today.html#legal">free legal help</a> right away.</li>
     </ul>
-    <p>
-      Pointing you to someone better qualified is part of the job, not an admission of
-      failure.
-    </p>
 
     <div class="ab-meta">
-      Last updated: December 2026 · hustlin.org
+      Last updated: December 31, 2026 · hustlin.org
     </div>
   </div>
 
   <div class="cta-row" style="justify-content:flex-start">
-    <a class="btn-a" href="financial-literacy.html">Start the free course →</a>
-    <a class="btn-b" href="work-with-us.html" style="color:#7A4E00">Partner with us</a>
+    <a class="btn-a" href="need-help-today.html">Get help today →</a>
+    <a class="btn-b" href="financial-literacy.html" style="color:#7A4E00">See the free lessons</a>
   </div>
 
 </div>
@@ -1014,7 +944,9 @@
         <a href="what-changed.html">What Changed This Month</a>
         <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
+        <a href="veterans.html">Help for Veterans</a>
         <a href="addiction-help.html">Addiction Help</a>
+        <a href="money-and-mental-health.html">Money and Mental Health</a>
         <a href="car-repair-help.html">Car Repair and Rides</a>
         <a href="handouts.html">Printable Handouts</a>
       </div>
@@ -1090,6 +1022,29 @@
     <a data-tab="search" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
   </div>
 <script>
+/* Leave ourselves out of the visit count. Cloudflare adds its counter to the page
+   by itself and it runs after this. In our own browsers only, its report is
+   dropped. ?us=1 marks a browser as ours, ?us=0 undoes it. Readers: nothing
+   is saved and nothing changes. */
+(function(){
+  try {
+    var q = /[?&]us=([01])(?:&|$)/.exec(location.search), ua = navigator.userAgent, msg;
+    if (q) {
+      if (q[1] === '1') localStorage.setItem('hz_us', '1'); else localStorage.removeItem('hz_us');
+      msg = document.createElement('div');
+      msg.setAttribute('role', 'status');
+      msg.textContent = q[1] === '1' ? 'Done. Visits from this browser are not counted.' : 'Visits from this browser are counted again.';
+      msg.style.cssText = 'position:fixed;top:120px;left:16px;right:16px;margin:auto;max-width:420px;padding:16px;background:#0A0A0A;color:#F0C030;border:2px solid #F0C030;border-radius:8px;font:700 16px/1.4 sans-serif;text-align:center;z-index:99999';
+      document.body.appendChild(msg);
+      setTimeout(function(){ msg.remove(); }, 8000);
+    }
+    if (!navigator.webdriver && !/ Claude\/|HeadlessChrome/.test(ua) && localStorage.getItem('hz_us') !== '1') return;
+    var rum = /\/cdn-cgi\/rum/, X = XMLHttpRequest.prototype, open = X.open, send = X.send, beacon = navigator.sendBeacon;
+    X.open = function(m, u){ this._hzRum = rum.test(String(u)); return open.apply(this, arguments); };
+    X.send = function(){ if (!this._hzRum) return send.apply(this, arguments); };
+    if (beacon) navigator.sendBeacon = function(u){ return rum.test(String(u)) || beacon.apply(navigator, arguments); };
+  } catch (e) {}
+})();
 /* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
    messaging in AdSense) when it is on the page. The href stays a real link so
    the control still works with JavaScript off and never dead-ends: without the
@@ -1122,6 +1077,6 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-0457"></script>
+<script src="app.js?v=20261231-0627"></script>
 </body>
 </html>

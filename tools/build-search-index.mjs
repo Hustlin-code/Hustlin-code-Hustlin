@@ -39,13 +39,13 @@ function kind(f) {
   if (f.startsWith('economics')) return 'Economics';
   if (f.startsWith('fundamental-analysis')) return 'Fundamental Analysis';
   if (f.startsWith('trading-psychology')) return 'Trading Psychology';
-  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|addiction-help|car-repair-help)/.test(f)) return 'Get help';
+  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|car-repair-help)/.test(f)) return 'Get help';
   if (/-help\.html$/.test(f)) return 'Get help';
   if (f === 'free-stuff-and-deals.html') return 'Deals';
   return 'Page';
 }
 /* Small nudge so a direct tool outranks a passing mention. */
-const boost = (f, mod) => (/^(need-help-today|letters-and-scripts|deadline-finder|money-calendar|unwanted-house-guest|addiction-help|car-repair-help)/.test(f) ? 4 : f.startsWith('blog/') ? 3 : /-calculator/.test(f) ? 2 : /^stage-|starting-|after-|recovering|death|disability|retirement-withdrawal\.html/.test(f) ? 2 : f.startsWith('learn-the-lingo/') ? 1 : mod ? 0 : 1);
+const boost = (f, mod) => (/^(need-help-today|letters-and-scripts|deadline-finder|money-calendar|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|car-repair-help)/.test(f) ? 4 : f.startsWith('blog/') ? 3 : /-calculator/.test(f) ? 2 : /^stage-|starting-|after-|recovering|death|disability|retirement-withdrawal\.html/.test(f) ? 2 : f.startsWith('learn-the-lingo/') ? 1 : mod ? 0 : 1);
 
 const files = [...readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/hustlin\.org\/([^<]*)<\/loc>/g)]
   .map((m) => m[1]).filter((f) => f && f.endsWith('.html') && !SKIP.has(f));

@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0457">
+<link rel="stylesheet" href="styles.css?v=20261231-0627">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -242,6 +242,9 @@
 /* ─ ABOUT ─ Names the app and states its purpose in visible text, plus the
    exact Google scopes. Google's OAuth branding review reads this section;
    keep "Hustlin'" spelled as the consent screen has it. */
+.hp-what .hp-wrap{max-width:820px}
+.hp-what p{margin:14px 0 0;font-size:1.1rem;line-height:1.65;color:#4A4232}
+.hp-what .hp-what-lead{font-size:clamp(1.2rem,2.2vw,1.45rem);line-height:1.4;font-weight:700;color:#251F13}
 .hp-about{text-align:center}
 .hp-about .hp-wrap{max-width:820px}
 .hp-about p{margin:16px auto 0;font-size:1rem;line-height:1.75;color:rgba(255,255,255,.74)}
@@ -388,6 +391,7 @@
           <a href="need-help-today.html#collector">Debt collector or court papers</a>
           <a href="need-help-today.html#payday">About to take a payday loan</a>
           <a href="need-help-today.html#ride">No way to get there</a>
+          <a href="veterans.html">I am a veteran</a>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
         <div class="nav-cols">
@@ -854,7 +858,7 @@
         <a class="btn-a" href="need-help-today.html">Get help today &rarr;</a>
         <a class="hp-btn hp-btn-ghost" href="#courses">I'm okay. Show me the lessons</a>
       </div>
-      <p class="hp-safe">In danger right now? Call <a href="tel:911">911</a>. Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour.</p>
+      <p class="hp-safe">In danger right now? Call <a href="tel:911">911</a>. Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour. Stressed, down or worn out? <a href="money-and-mental-health.html">Start here</a>.</p>
     </div>
     <!-- HUSTLIN' WEEKLY: the newest episode only. Big, at the top (Adam, 2026-12-27): beside the
          headline on wide screens, right after the Get Help button and 911/988 line on phones, and
@@ -913,6 +917,7 @@
         <a class="hp-tile" href="money-calendar.html"><b>When does my check come?</b><span>SSI, Social Security, VA</span></a>
         <a class="hp-tile" href="deadline-finder.html"><b>I got a scary letter</b><span>Find the day to act by</span></a>
       </div>
+      <a class="hp-tile hp-now" href="veterans.html"><b>Did you serve? &rarr;</b><span>Housing, money, health care and free claim help for veterans.</span></a>
       <a class="hp-tile hp-now" href="my-plan.html"><b>More than one of these? &rarr;</b><span>Pick them all and get one page of steps, in order.</span></a>
     </div>
   </div>
@@ -951,6 +956,17 @@
       <p class="hp-lede">What's on the site, who it's for, and how it stays free. Captions are built in, so you can watch with the sound off.</p>
     </div>
     <div class="hp-intro-video" id="hp-intro-video"></div>
+  </div>
+</section>
+
+<!-- ─ WHAT'S HUSTLIN'? ─ The site speaking for itself (Adam, 2026-12-31). The only
+     place it says "I". Wording: claude/WHO-WE-ARE.md in the Project. -->
+<section class="hp-sec hp-cream hp-what" id="whats-hustlin">
+  <div class="hp-wrap">
+    <h2 class="hp-h2">What's Hustlin'?</h2>
+    <p class="hp-what-lead">You already hustle. You work, you stretch it, you figure it out.</p>
+    <p>I'm here for the part nobody taught you: what to do when a bill won't wait, how money really works, and how to own something of your own.</p>
+    <p>Start wherever you are. I'm free, and I'm not selling you anything.</p>
   </div>
 </section>
 
@@ -1124,7 +1140,7 @@
   <div class="hp-wrap">
     <h2 class="hp-h2 hp-h2-sm">About Hustlin' &mdash; and why it's free</h2>
     <p class="hp-lead">A person who can't cover rent shouldn't have to buy the book that explains why.</p>
-    <p>I'm Adam. My stepfather told me never to let anyone manage my money, and to learn to do it myself. I bought my first stock in 2006 and learned by making mistakes, while working as a cashier, a machinist and in IT support. I don't have a finance degree or a license. Hustlin' is the resource I wish I'd had at the start.</p>
+    <p>Adam runs Hustlin' from Tennessee. He doesn't have a finance degree or a license. That's why we link our sources, so you can check them yourself.</p>
     <p><strong style="color:#F0C030">Hustlin'</strong> (hustlin.org) is a free financial education platform for people building from the ground up: self-paced courses on banking, credit, budgeting, debt, investing and the market, in plain language with no judgment. It's meant to be paid for by ads, never by selling courses.</p>
     <p class="hp-small">An account is optional and only saves your progress across devices. You can sign up with an email and password, or with Google; with Google we request only your name, email address and profile picture, never post on your behalf and never access any other Google data. See the <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms-of-service.html">Terms of Service</a>.</p>
     <div class="hp-btns">
@@ -1175,7 +1191,9 @@
         <a href="what-changed.html">What Changed This Month</a>
         <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
+        <a href="veterans.html">Help for Veterans</a>
         <a href="addiction-help.html">Addiction Help</a>
+        <a href="money-and-mental-health.html">Money and Mental Health</a>
         <a href="car-repair-help.html">Car Repair and Rides</a>
         <a href="handouts.html">Printable Handouts</a>
       </div>
@@ -1251,6 +1269,29 @@
     <a data-tab="search" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
   </div>
 <script>
+/* Leave ourselves out of the visit count. Cloudflare adds its counter to the page
+   by itself and it runs after this. In our own browsers only, its report is
+   dropped. ?us=1 marks a browser as ours, ?us=0 undoes it. Readers: nothing
+   is saved and nothing changes. */
+(function(){
+  try {
+    var q = /[?&]us=([01])(?:&|$)/.exec(location.search), ua = navigator.userAgent, msg;
+    if (q) {
+      if (q[1] === '1') localStorage.setItem('hz_us', '1'); else localStorage.removeItem('hz_us');
+      msg = document.createElement('div');
+      msg.setAttribute('role', 'status');
+      msg.textContent = q[1] === '1' ? 'Done. Visits from this browser are not counted.' : 'Visits from this browser are counted again.';
+      msg.style.cssText = 'position:fixed;top:120px;left:16px;right:16px;margin:auto;max-width:420px;padding:16px;background:#0A0A0A;color:#F0C030;border:2px solid #F0C030;border-radius:8px;font:700 16px/1.4 sans-serif;text-align:center;z-index:99999';
+      document.body.appendChild(msg);
+      setTimeout(function(){ msg.remove(); }, 8000);
+    }
+    if (!navigator.webdriver && !/ Claude\/|HeadlessChrome/.test(ua) && localStorage.getItem('hz_us') !== '1') return;
+    var rum = /\/cdn-cgi\/rum/, X = XMLHttpRequest.prototype, open = X.open, send = X.send, beacon = navigator.sendBeacon;
+    X.open = function(m, u){ this._hzRum = rum.test(String(u)); return open.apply(this, arguments); };
+    X.send = function(){ if (!this._hzRum) return send.apply(this, arguments); };
+    if (beacon) navigator.sendBeacon = function(u){ return rum.test(String(u)) || beacon.apply(navigator, arguments); };
+  } catch (e) {}
+})();
 /* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
    messaging in AdSense) when it is on the page. The href stays a real link so
    the control still works with JavaScript off and never dead-ends: without the
@@ -1286,8 +1327,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261231-0457" defer></script>
-<script src="app.js?v=20261231-0457"></script>
+<script src="module-video.js?v=20261231-0627" defer></script>
+<script src="app.js?v=20261231-0627"></script>
 
 </body>
 </html>

@@ -107,6 +107,18 @@ const PAGES = [
     text: 'Car broke down and money is tight? What can wait, how not to get overcharged, and who may help pay. Free.',
   },
   {
+    file: 'money-and-mental-health.html',
+    lead: 'Somebody you know might need this.',
+    sub: 'Free. Send it to one person.',
+    text: 'When money is wearing you down: who to call or text, low-cost counseling, and what to do about the bills today. Free.',
+  },
+  {
+    file: 'veterans.html',
+    lead: 'Somebody you know served.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Did you serve? Who to call for rent, a VA claim, health care or a debt, and how to get claim help for free.',
+  },
+  {
     file: 'addiction-help.html',
     lead: 'Somebody you know might need this.',
     sub: 'Free and private. Send it to one person.',

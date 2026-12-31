@@ -128,7 +128,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0457">
+<link rel="stylesheet" href="styles.css?v=20261231-0627">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -245,6 +245,7 @@
           <a href="need-help-today.html#collector">Debt collector or court papers</a>
           <a href="need-help-today.html#payday">About to take a payday loan</a>
           <a href="need-help-today.html#ride">No way to get there</a>
+          <a href="veterans.html">I am a veteran</a>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
         <div class="nav-cols">
@@ -788,6 +789,8 @@
     </section>
     <!-- SITUATION-FIRST:END -->
 
+    <p style="margin:-12px 0 32px"><strong>If this feels like too much right now, you don’t have to carry it alone.</strong> <a style="color:#7A4E00" href="money-and-mental-health.html">Free and low-cost help, and what can wait</a>. Thinking about ending your life? Call or text <a style="color:#7A4E00" href="tel:988">988</a>, any hour.</p>
+
 <div class="course-layout">
       <aside class="course-sidebar">
         <div class="cs-list">
@@ -848,7 +851,7 @@
           </div>
 
           <h3 style="margin-top:26px">Your DD-214, if you served</h3>
-          <p>If you are a veteran, your discharge paperwork unlocks an entire parallel system — VA healthcare, education benefits, and in many areas veteran-specific reentry housing that has nothing to do with the general shelter system. Request a replacement DD-214 free from the National Archives. Veterans Justice Outreach specialists work specifically with justice-involved veterans and are free to talk to.</p>
+          <p>If you are a veteran, your discharge paperwork unlocks an entire parallel system — VA healthcare, education benefits, and in many areas veteran-specific reentry housing that has nothing to do with the general shelter system. Request a replacement DD-214 free from the National Archives. Veterans Justice Outreach specialists work specifically with justice-involved veterans and are free to talk to. <a href="veterans.html#court">What happens to your VA check, and who to call</a>.</p>
 
           <h3 style="margin-top:26px">Where to get help doing all of this</h3>
           <p>You do not have to work this out alone, and the people who do it professionally cost nothing. <strong>Reentry programs</strong> exist in most counties and typically handle documents, bus passes, work clothes and job referrals in one place. <strong>Legal aid</strong> and <strong>public defender reentry clinics</strong> handle record clearing and court debt. <a href="tel:211"><strong>211</strong></a> — dial it, anywhere in the US — is a free referral line that will tell you what exists near you. Use it on day one rather than month three.</p>
@@ -1303,7 +1306,9 @@
         <a href="what-changed.html">What Changed This Month</a>
         <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
+        <a href="veterans.html">Help for Veterans</a>
         <a href="addiction-help.html">Addiction Help</a>
+        <a href="money-and-mental-health.html">Money and Mental Health</a>
         <a href="car-repair-help.html">Car Repair and Rides</a>
         <a href="handouts.html">Printable Handouts</a>
       </div>
@@ -1379,6 +1384,29 @@
     <a data-tab="search" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
   </div>
 <script>
+/* Leave ourselves out of the visit count. Cloudflare adds its counter to the page
+   by itself and it runs after this. In our own browsers only, its report is
+   dropped. ?us=1 marks a browser as ours, ?us=0 undoes it. Readers: nothing
+   is saved and nothing changes. */
+(function(){
+  try {
+    var q = /[?&]us=([01])(?:&|$)/.exec(location.search), ua = navigator.userAgent, msg;
+    if (q) {
+      if (q[1] === '1') localStorage.setItem('hz_us', '1'); else localStorage.removeItem('hz_us');
+      msg = document.createElement('div');
+      msg.setAttribute('role', 'status');
+      msg.textContent = q[1] === '1' ? 'Done. Visits from this browser are not counted.' : 'Visits from this browser are counted again.';
+      msg.style.cssText = 'position:fixed;top:120px;left:16px;right:16px;margin:auto;max-width:420px;padding:16px;background:#0A0A0A;color:#F0C030;border:2px solid #F0C030;border-radius:8px;font:700 16px/1.4 sans-serif;text-align:center;z-index:99999';
+      document.body.appendChild(msg);
+      setTimeout(function(){ msg.remove(); }, 8000);
+    }
+    if (!navigator.webdriver && !/ Claude\/|HeadlessChrome/.test(ua) && localStorage.getItem('hz_us') !== '1') return;
+    var rum = /\/cdn-cgi\/rum/, X = XMLHttpRequest.prototype, open = X.open, send = X.send, beacon = navigator.sendBeacon;
+    X.open = function(m, u){ this._hzRum = rum.test(String(u)); return open.apply(this, arguments); };
+    X.send = function(){ if (!this._hzRum) return send.apply(this, arguments); };
+    if (beacon) navigator.sendBeacon = function(u){ return rum.test(String(u)) || beacon.apply(navigator, arguments); };
+  } catch (e) {}
+})();
 /* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
    messaging in AdSense) when it is on the page. The href stays a real link so
    the control still works with JavaScript off and never dead-ends: without the
@@ -1411,7 +1439,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-0457"></script>
+<script src="app.js?v=20261231-0627"></script>
 <script>
   /* Page config for course-shell.js — module nav lives there, not here. */
   window.HFY_COURSE = {
@@ -1424,7 +1452,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261231-0457"></script>
+<script src="course-shell.js?v=20261231-0627"></script>
 
   <!-- SHARE:START -->
   <!-- Config for the share bar built by stage-outro.js. Attributes, not a
@@ -1441,7 +1469,7 @@
       b.dataset.shareSub  = "This guide is free. Send it to one person who is getting out.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261231-0457" defer></script>
+  <script src="stage-outro.js?v=20261231-0627" defer></script>
   <!-- SHARE:END -->
 
 </body>
