@@ -187,6 +187,264 @@ ${STATES.map(s => `          <option value="${s}"${s === 'Tennessee' ? ' selecte
    416.1124. The yearly numbers live in SSI_2027 in calculators.js and in the
    copy in calc-content.mjs. Every January: check ssa.gov/oact/cola/SSI.html
    and studentEIE.html, then change both. */
+billfirst: `<section class="cyh-tool" id="billfirst">
+  <span class="cyh-num">Calculator 00</span>
+  <h2>Which Bill First</h2>
+  <p class="cyh-sub">Not enough to pay everything? Put in what you have and what is due before your next check.</p>
+  <div class="cyh-grid">
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-bfCash">Money you have right now ($)</label>
+        <input type="number" id="cyh-bfCash" value="1500" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-bfFood">Food and medicine ($)</label>
+        <input type="number" id="cyh-bfFood" value="300" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-bfHome">Rent or mortgage ($)</label>
+        <input type="number" id="cyh-bfHome" value="950" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-bfPower">Power, heat and water ($)</label>
+        <input type="number" id="cyh-bfPower" value="180" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+      </div>
+    </div>
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-bfCar">Car payment, insurance, gas or bus pass ($)</label>
+        <input type="number" id="cyh-bfCar" value="240" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+        <div class="cyh-hint">What gets you to work.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-bfCourt">Child support and court payments ($)</label>
+        <input type="number" id="cyh-bfCourt" value="0" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-bfRest">Cards, medical bills, old debts ($)</label>
+        <input type="number" id="cyh-bfRest" value="220" min="0" inputmode="decimal" oninput="cyhBillFirst()">
+        <div class="cyh-hint">What they want from you now, not the whole balance.</div>
+      </div>
+    </div>
+  </div>
+  <div class="cyh-out">
+    <div class="cyh-stat"><b id="cyh-bfOwed">$1,890</b><span>Due Now</span></div>
+    <div class="cyh-stat neg"><b id="cyh-bfShort">$390</b><span>Short</span></div>
+    <div class="cyh-stat pos"><b id="cyh-bfLeft">$0</b><span>Left Over</span></div>
+  </div>
+  <table class="cyh-tbl">
+    <thead><tr><th>Pay in this order</th><th>Put toward it</th><th>Still short</th></tr></thead>
+    <tbody id="cyh-bfRows"></tbody>
+  </table>
+  <div class="cyh-msg" id="cyh-bfMsg"></div>
+  <button type="button" class="cyh-add" style="margin-top:14px" onclick="cyhSend(this,'Not enough to pay every bill? This free tool shows which one to pay first. No account: hustlin.org/which-bill-first-calculator')">Copy a message to send someone (none of your numbers)</button>
+</section>`,
+refund: `<section class="cyh-tool" id="refund">
+  <span class="cyh-num">Calculator 00</span>
+  <h2>Tax Refund Planner</h2>
+  <p class="cyh-sub">Put in the refund you expect and what each problem would take to fix. It fills the list from the top, worst problem first.</p>
+  <div class="cyh-grid">
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-rfAmt">The refund you expect ($)</label>
+        <input type="number" id="cyh-rfAmt" value="2900" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfHold">Are you claiming the Earned Income Tax Credit or the Additional Child Tax Credit?</label>
+        <select id="cyh-rfHold" onchange="cyhRefund()">
+          <option value="no" selected>No, or not sure</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfHome">Back rent or mortgage ($)</label>
+        <input type="number" id="cyh-rfHome" value="1200" min="0" inputmode="decimal" oninput="cyhRefund()">
+        <div class="cyh-hint">What it takes to stop the eviction or foreclosure. Ask, it may not be the full amount.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfPower">Power, heat or water shutoff ($)</label>
+        <input type="number" id="cyh-rfPower" value="260" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfCar">Car, insurance or license you need for work ($)</label>
+        <input type="number" id="cyh-rfCar" value="340" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+    </div>
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-rfCourt">Child support and court payments ($)</label>
+        <input type="number" id="cyh-rfCourt" value="0" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfKeep">Money to keep in savings ($)</label>
+        <input type="number" id="cyh-rfKeep" value="500" min="0" inputmode="decimal" oninput="cyhRefund()">
+        <div class="cyh-hint">Even $300 can stop the next flat tire from starting this over.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfPayday">Payday or title loan ($)</label>
+        <input type="number" id="cyh-rfPayday" value="400" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfYou">Something you need or enjoy ($)</label>
+        <input type="number" id="cyh-rfYou" value="100" min="0" inputmode="decimal" oninput="cyhRefund()">
+        <div class="cyh-hint">Yes, on purpose. A plan with nothing in it for you tends not to last.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-rfSmall">One small debt you can finish ($)</label>
+        <input type="number" id="cyh-rfSmall" value="100" min="0" inputmode="decimal" oninput="cyhRefund()">
+      </div>
+    </div>
+  </div>
+  <div class="cyh-out">
+    <div class="cyh-stat pos"><b id="cyh-rfFixed">3 of 3</b><span>Emergencies Closed</span></div>
+    <div class="cyh-stat gold"><b id="cyh-rfKept">$500</b><span>Kept In Savings</span></div>
+    <div class="cyh-stat neg"><b id="cyh-rfShort">$0</b><span>Still Short</span></div>
+  </div>
+  <table class="cyh-tbl">
+    <thead><tr><th>Where it goes</th><th>Amount</th><th>Still short</th></tr></thead>
+    <tbody id="cyh-rfRows"></tbody>
+  </table>
+  <div class="cyh-msg" id="cyh-rfMsg"></div>
+  <button type="button" class="cyh-add" style="margin-top:14px" onclick="cyhSend(this,'Getting a tax refund and behind on bills? This free tool shows what to pay first. No account: hustlin.org/refund-planner-calculator')">Copy a message to send someone (none of your numbers)</button>
+</section>`,
+raise: `<section class="cyh-tool" id="raise">
+  <span class="cyh-num">Calculator 00</span>
+  <h2>Raise and Benefits</h2>
+  <p class="cyh-sub">For Tennessee. See about what a raise or more hours does to SNAP, child care help and TennCare. Uses the amounts for October 2026 to September 2027.</p>
+  <div class="cyh-grid">
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-tnPay">Hourly pay now ($)</label>
+        <input type="number" id="cyh-tnPay" value="15" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnHrs">Hours a week now</label>
+        <input type="number" id="cyh-tnHrs" value="32" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnPay2">Hourly pay after ($)</label>
+        <input type="number" id="cyh-tnPay2" value="17" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnHrs2">Hours a week after</label>
+        <input type="number" id="cyh-tnHrs2" value="32" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnSize">People in your household</label>
+        <select id="cyh-tnSize" onchange="cyhRaise()">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3" selected>3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+          <option value="7">7</option>
+          <option value="8">8</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnOther">Other income a month ($)</label>
+        <input type="number" id="cyh-tnOther" value="0" min="0" inputmode="decimal" oninput="cyhRaise()">
+        <div class="cyh-hint">Child support, SSI, SSDI, unemployment. Leave out SNAP.</div>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnOlder">Is anyone 60 or older, or getting disability?</label>
+        <select id="cyh-tnOlder" onchange="cyhRaise()">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+    </div>
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-tnSnap">Do you get SNAP (food stamps)?</label>
+        <select id="cyh-tnSnap" onchange="cyhRaise()">
+          <option value="no">No</option>
+          <option value="yes" selected>Yes</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnHome">Rent plus utilities a month ($)</label>
+        <input type="number" id="cyh-tnHome" value="1100" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnSS">Does Smart Steps help pay for child care?</label>
+        <select id="cyh-tnSS" onchange="cyhRaise()">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnCare">Other child care you pay for a month ($)</label>
+        <input type="number" id="cyh-tnCare" value="0" min="0" inputmode="decimal" oninput="cyhRaise()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnAdult">Do you, the parent, have TennCare?</label>
+        <select id="cyh-tnAdult" onchange="cyhRaise()">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-tnKids">Do your kids have TennCare?</label>
+        <select id="cyh-tnKids" onchange="cyhRaise()">
+          <option value="no" selected>No</option>
+          <option value="yes">Yes</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div class="cyh-out">
+    <div class="cyh-stat"><b id="cyh-tnMore">$275</b><span>Extra Pay, Before Tax</span></div>
+    <div class="cyh-stat"><b id="cyh-tnSnapOut">$492 to $393</b><span>SNAP, Now To After</span></div>
+    <div class="cyh-stat"><b id="cyh-tnCareOut">&mdash;</b><span>Smart Steps Co-Pay</span></div>
+    <div class="cyh-stat pos"><b id="cyh-tnKeep">$155</b><span>You Keep, A Month</span></div>
+  </div>
+  <div class="cyh-msg" id="cyh-tnMsg"></div>
+  <button type="button" class="cyh-add" style="margin-top:14px" onclick="cyhSend(this,'Will a raise cost you SNAP, TennCare or child care help? Check first with this free Tennessee tool: hustlin.org/raise-and-benefits-calculator')">Copy a message to send someone (none of your numbers)</button>
+</section>`,
+payday: `<section class="cyh-tool" id="payday">
+  <span class="cyh-num">Calculator 00</span>
+  <h2>Payday Loan</h2>
+  <p class="cyh-sub">What the loan really costs, and what happens each time you cannot pay it all back.</p>
+  <div class="cyh-grid">
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-pdAmt">How much you would borrow ($)</label>
+        <input type="number" id="cyh-pdAmt" value="300" min="0" inputmode="decimal" oninput="cyhPayday()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-pdFee">Fee for each $100 ($)</label>
+        <input type="number" id="cyh-pdFee" value="15" min="0" inputmode="decimal" oninput="cyhPayday()">
+        <div class="cyh-hint">$15 is common. The range is about $10 to $30.</div>
+      </div>
+    </div>
+    <div>
+      <div class="cyh-field">
+        <label for="cyh-pdDays">Days until it is due</label>
+        <input type="number" id="cyh-pdDays" value="14" min="0" inputmode="decimal" oninput="cyhPayday()">
+      </div>
+      <div class="cyh-field">
+        <label for="cyh-pdAgain">Times you might have to renew it</label>
+        <input type="number" id="cyh-pdAgain" value="3" min="0" inputmode="decimal" oninput="cyhPayday()">
+        <div class="cyh-hint">Or pay it off and borrow again.</div>
+      </div>
+    </div>
+  </div>
+  <div class="cyh-out">
+    <div class="cyh-stat neg"><b id="cyh-pdFees">$180</b><span>Fees You Pay</span></div>
+    <div class="cyh-stat"><b id="cyh-pdTotal">$480</b><span>Total Out Of Pocket</span></div>
+    <div class="cyh-stat neg"><b id="cyh-pdApr">391%</b><span>Yearly Rate (APR)</span></div>
+    <div class="cyh-stat pos"><b id="cyh-pdCu">$24.97</b><span>Credit Union, 6 Months</span></div>
+  </div>
+  <table class="cyh-tbl">
+    <thead><tr><th>If you renew it</th><th>Fees so far</th><th>You still owe</th></tr></thead>
+    <tbody id="cyh-pdRows"></tbody>
+  </table>
+  <div class="cyh-msg" id="cyh-pdMsg"></div>
+  <button type="button" class="cyh-add" style="margin-top:14px" onclick="cyhSend(this,'Thinking about a payday loan? See what it really costs first, free: hustlin.org/payday-loan-calculator')">Copy a message to send someone (none of your numbers)</button>
+</section>`,
+
 ssi: `<section class="cyh-tool" id="ssi">
   <span class="cyh-num">Calculator 06</span>
   <h2>SSI Income Limit Calculator</h2>
@@ -731,7 +989,7 @@ ${NAV_BLOCK}
 <section class="cyh-hero cyh-hero-sm">
   <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculate Your Hustle</a> / ${esc(c.h1)}</p>
   <p class="cyh-eye">Free &middot; No Account &middot; Nothing Saved to a Server</p>
-  <h1 class="cyh-h1">${esc(c.h1.replace(/ Calculator$/, ''))} <em>Calculator.</em></h1>
+  <h1 class="cyh-h1">${esc(c.h1.replace(/ (Calculator|Planner)$/, ''))} <em>${/ Planner$/.test(c.h1) ? 'Planner' : 'Calculator'}.</em></h1>
   <p class="cyh-lede">${c.lede}</p>
   <div class="cyh-badges">
     <span class="cyh-badge">Free</span>

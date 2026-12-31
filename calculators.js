@@ -1311,6 +1311,184 @@
     show($('cyh-ssMsg'), m);
   };
 
+  /* ---------- which bill first, refund planner, payday loan, raise (2026-12-30) ----------
+     fillDown pays a list from the top until the money runs out. The order is the one on
+     need-help-today.html and in blog/refund-when-youre-behind-on-everything.html:
+     change those pages and these lists together. */
+  var posv = function (id) { return Math.max(0, num($(id))); };
+  function fillDown(cash, items) {
+    var left = cash;
+    return items.map(function (it) {
+      var paid = Math.min(left, it.need);
+      left = Math.round((left - paid) * 100) / 100;
+      return { it: it, need: it.need, paid: paid, gap: Math.round((it.need - paid) * 100) / 100, left: left };
+    });
+  }
+  function planRows(host, rows) {
+    $(host).innerHTML = rows.map(function (r) {
+      return '<tr' + (r.gap > 0 ? '' : ' class="cyh-hi"') + '><td>' + r.it.label + '</td><td>' + cents(r.paid) +
+        '</td><td>' + (r.gap > 0 ? cents(r.gap) : 'Covered') + '</td></tr>';
+    }).join('');
+  }
+  var sumOf = function (rows, k) { return rows.reduce(function (t, r) { return t + r[k]; }, 0); };
+
+  window.cyhBillFirst = function () {
+    var cash = posv('cyh-bfCash');
+    var rows = fillDown(cash, [
+      { label: 'Food and medicine', need: posv('cyh-bfFood'), go: '<a href="need-help-today.html#food">Free food near you</a>' },
+      { label: 'Rent or mortgage', need: posv('cyh-bfHome'), go: '<a href="need-help-today.html#rent">Behind on rent: who to call</a>' },
+      { label: 'Power, heat and water', need: posv('cyh-bfPower'), go: '<a href="need-help-today.html#power">Shutoff notice: who to call</a>' },
+      { label: 'The car or bus to work', need: posv('cyh-bfCar'), go: '<a href="blog/car-repossession-what-to-do.html">Behind on the car</a>' },
+      { label: 'Child support and court payments', need: posv('cyh-bfCourt'), go: '<a href="need-help-today.html#legal">Find a free lawyer</a>' },
+      { label: 'Cards, medical bills, old debts', need: posv('cyh-bfRest'), go: '<a href="letters-and-scripts.html">Letters and phone scripts</a>' }
+    ]).filter(function (r) { return r.need > 0; });
+    var owed = sumOf(rows, 'need'), gap = sumOf(rows, 'gap'), left = Math.max(0, cash - owed);
+    planRows('cyh-bfRows', rows);
+    $('cyh-bfOwed').textContent = cents(owed);
+    $('cyh-bfShort').textContent = cents(gap);
+    $('cyh-bfLeft').textContent = cents(left);
+    var first = rows.filter(function (r) { return r.gap > 0; })[0], m;
+    if (!rows.length) m = 'Type in what is due before your next check.';
+    else if (!first) m = '<b>Everything on the list is covered, with ' + cents(left) + ' left.</b> Keep what you can for the next surprise.';
+    else if (first.it.label.indexOf('Cards') === 0) m = '<b>The things you need most are covered.</b> You are ' + cents(gap) +
+      ' short on the bills that can wait longest. Call before the due date and ask for a hardship plan. ' + first.it.go + '.';
+    else m = '<b>Call about this one today: ' + first.it.label.toLowerCase() + '.</b> You are ' + cents(first.gap) +
+      ' short on it. Ask, &ldquo;What amount stops this today?&rdquo; ' + first.it.go + '. You can also call <a href="tel:211"><b>211</b></a>, free, any time.';
+    show($('cyh-bfMsg'), m + '<span class="cyh-cav">Already have a shutoff, eviction or repossession notice? The one with the closest date may need to jump ahead. ' +
+      'If you cannot make a court payment, tell the court before it is due.</span>');
+  };
+
+  window.cyhRefund = function () {
+    var cash = posv('cyh-rfAmt');
+    var rows = fillDown(cash, [
+      { label: 'Rent or mortgage you are behind on', need: posv('cyh-rfHome'), hot: 1 },
+      { label: 'Power, heat or water shutoff', need: posv('cyh-rfPower'), hot: 1 },
+      { label: 'The car, insurance or license for work', need: posv('cyh-rfCar'), hot: 1 },
+      { label: 'Child support and court payments', need: posv('cyh-rfCourt'), hot: 1 },
+      { label: 'Kept in savings', need: posv('cyh-rfKeep') },
+      { label: 'Payday or title loan', need: posv('cyh-rfPayday') },
+      { label: 'Something you need or enjoy', need: posv('cyh-rfYou') },
+      { label: 'One small debt you can finish', need: posv('cyh-rfSmall') }
+    ]).filter(function (r) { return r.need > 0; });
+    var left = Math.max(0, cash - sumOf(rows, 'need'));
+    if (left > 0) rows.push({ it: { label: 'Left over: credit cards, or more savings' }, need: left, paid: left, gap: 0 });
+    planRows('cyh-rfRows', rows);
+    var hot = rows.filter(function (r) { return r.it.hot; }), open = hot.filter(function (r) { return r.gap > 0; });
+    var kept = rows.filter(function (r) { return r.it.label === 'Kept in savings'; });
+    $('cyh-rfFixed').textContent = hot.length ? (hot.length - open.length) + ' of ' + hot.length : EMDASH;
+    $('cyh-rfKept').textContent = cents(kept.length ? kept[0].paid : 0);
+    $('cyh-rfShort').textContent = cents(sumOf(rows, 'gap'));
+    var m;
+    if (!cash) m = 'Type in the refund you expect. Use the number on your tax return, not a guess, before you promise it to anybody.';
+    else if (open.length) {
+      var f = open[0], alt = open.slice(1).filter(function (r) { return r.need <= f.paid; })[0];
+      m = '<b>It does not close everything, so call first: ' + f.it.label.toLowerCase() + '.</b> You are ' + cents(f.gap) +
+        ' short on it. Ask, &ldquo;What amount stops this today?&rdquo; and get the answer in writing.';
+      if (alt) m += ' If they will not take part of it, ' + cents(alt.need) + ' would close this one instead: ' + alt.it.label.toLowerCase() + '.';
+    }
+    else if (hot.length) m = '<b>Every emergency on your list gets closed.</b> Call each one now, tell them the money is coming, and ask them to hold off. Get it in writing.';
+    else m = '<b>Nothing here is an emergency, and that is a good place to be.</b> Savings first, then the loan with the worst fees.';
+    if ($('cyh-rfHold').value === 'yes') m += ' <b>Do not promise it for early February.</b> By law, the IRS cannot send a refund with these credits before mid-February, and it holds all of it.';
+    show($('cyh-rfMsg'), m + '<span class="cyh-cav">Some debts can be taken out before you see the money. Call the Treasury offset line at ' +
+      '<a href="tel:18003043107">800-304-3107</a> to check. Be careful with old collections: in many states a small payment restarts the clock.</span>');
+  };
+
+  window.cyhPayday = function () {
+    var amt = posv('cyh-pdAmt'), per = posv('cyh-pdFee'), days = posv('cyh-pdDays'), again = Math.min(26, Math.floor(posv('cyh-pdAgain')));
+    var fee = amt * per / 100, fees = fee * (again + 1), apr = days > 0 ? per * 365 / days : NaN;
+    $('cyh-pdFees').textContent = cents(Math.round(fees * 100) / 100);
+    $('cyh-pdTotal').textContent = cents(Math.round((amt + fees) * 100) / 100);
+    $('cyh-pdApr').textContent = isFinite(apr) && amt > 0 ? Math.round(apr).toLocaleString('en-US') + '%' : EMDASH;
+    /* 28% a year is the top rate on a federal credit union payday alternative loan. */
+    var r = 0.28 / 12, pay = amt * r / (1 - Math.pow(1 + r, -6)), cu = pay * 6 - amt;
+    $('cyh-pdCu').textContent = cents(Math.round(cu * 100) / 100);
+    var out = '', step;
+    for (step = 0; step <= Math.min(again, 7); step++) {
+      out += '<tr' + (step === again ? ' class="cyh-hi"' : '') + '><td>' + (step ? 'Renewed ' + step + (step === 1 ? ' time' : ' times') : 'First due date') +
+        '</td><td>' + cents(Math.round(fee * (step + 1) * 100) / 100) + '</td><td>' + cents(amt) + '</td></tr>';
+    }
+    $('cyh-pdRows').innerHTML = out;
+    show($('cyh-pdMsg'), !amt ? 'Type in how much you would borrow.' :
+      '<b>You would pay ' + cents(Math.round(fees * 100) / 100) + ' to use ' + cents(amt) + ' for ' + Math.round(days * (again + 1)) + ' days.</b> ' +
+      (again ? 'Each renewal pays the fee again and takes nothing off what you owe. ' : '') +
+      'Paying it back over six months at a credit union, at 28%, would cost about ' + cents(Math.round(cu * 100) / 100) +
+      ' in interest. <a href="need-help-today.html#payday">Make these three calls first</a>.' +
+      '<span class="cyh-cav">Some states do not allow renewals. Paying it off and borrowing again on the same day costs the same. ' +
+      'Credit unions may add an application fee, and you have to join.</span>');
+  };
+
+  /* Tennessee, October 2026 to September 2027. Household sizes 1 to 8.
+     SNAP: USDA (net line, most it pays, deductions). The 200% line is the state's, twice the net line.
+     TennCare: tn.gov eligibility guide. Smart Steps: tn.gov co-pay chart, October 1, 2026.
+     Change every October (SNAP, child care) and spring (TennCare), with the table in calc-content.mjs. */
+  var TN_27 = {
+    net:  [0, 1330, 1804, 2277, 2750, 3224, 3697, 4170, 4644],
+    max:  [0, 306, 562, 808, 1023, 1217, 1463, 1616, 1841],
+    std:  [0, 217, 217, 217, 229, 268, 308, 308, 308],
+    kid:  [0, 1769, 2399, 3028, 3658, 4288, 4917, 5547, 6176],
+    chip: [0, 3325, 4509, 5692, 6875, 8059, 9242, 10425, 11609],
+    ss85: [0, NaN, 5073, 6266, 7460, 8654, 9848, 10071, 10295],
+    ss100:[0, NaN, 5968, 7372, 8777, 10181, 11585, 11849, 12112],
+    cap: 769, min: 25
+  };
+  function tnSnap(n, wage, other, care, home, older) {
+    var gross = wage + other;
+    if (!older && gross > TN_27.net[n] * 2) return 0;
+    var a = Math.max(0, gross - wage * 0.2 - TN_27.std[n] - care);
+    var extra = Math.max(0, home - a / 2);
+    if (!older) extra = Math.min(TN_27.cap, extra);
+    var net = Math.max(0, a - extra);
+    if (net > TN_27.net[n]) return 0;
+    var b = TN_27.max[n] - Math.ceil(net * 0.3 - 1e-9);
+    return n <= 2 ? Math.max(TN_27.min, b) : Math.max(0, b);
+  }
+  var tnCopay = function (gross) { return Math.floor(gross * 0.05 / 4.3) * 4.3; };
+  window.cyhRaise = function () {
+    var n = parseInt($('cyh-tnSize').value, 10) || 1;
+    var was = posv('cyh-tnPay') * posv('cyh-tnHrs') * 4.3, now = posv('cyh-tnPay2') * posv('cyh-tnHrs2') * 4.3;
+    var other = posv('cyh-tnOther'), home = posv('cyh-tnHome'), care = posv('cyh-tnCare');
+    var older = $('cyh-tnOlder').value === 'yes', onSnap = $('cyh-tnSnap').value === 'yes', onSS = $('cyh-tnSS').value === 'yes' && n > 1;
+    var g1 = was + other, g2 = now + other;
+    var c1 = onSS ? tnCopay(g1) : 0, lostSS = onSS && g2 > TN_27.ss100[n], c2 = onSS && !lostSS ? tnCopay(g2) : 0;
+    var s1 = onSnap ? tnSnap(n, was, other, care + c1, home, older) : 0;
+    var s2 = onSnap ? tnSnap(n, now, other, care + c2, home, older) : 0;
+    var more = now - was, dS = s2 - s1, dC = c2 - c1, tax = more * 0.0765;
+    var keep = more - tax + dS - dC;
+    $('cyh-tnMore').textContent = money(more);
+    $('cyh-tnSnapOut').textContent = onSnap ? money(s1) + ' to ' + money(s2) : EMDASH;
+    $('cyh-tnCareOut').textContent = lostSS ? 'Ends' : onSS ? money(c1) + ' to ' + money(c2) : EMDASH;
+    $('cyh-tnKeep').textContent = lostSS ? EMDASH : money(keep);
+    $('cyh-tnKeep').parentElement.className = 'cyh-stat ' + (keep >= 0 ? 'pos' : 'neg');
+
+    var m, w = [];
+    if (more <= 0) m = '<b>The new pay is not higher than the old pay.</b> Check the hourly pay and the hours.';
+    else if (lostSS) m = '<b>Get the real cost of child care before you say yes.</b> At this pay you are over the Smart Steps line, and the full price of care could be more than the raise.';
+    else if (keep < 0) m = '<b>On these numbers you would be about ' + money(-keep) + ' a month behind.</b> Before you turn it down, ask if the hours or the start date can change, and call your caseworker.';
+    else m = '<b>You would keep about ' + money(keep) + ' of the extra ' + money(more) + ' a month.</b>' +
+      (dS < 0 ? ' SNAP goes down by ' + money(-dS) + ', and your pay goes up by more.' : '');
+    if (onSnap && s1 > 0 && s2 === 0) w.push('<b>SNAP:</b> this pay looks too high to keep it. That is ' + money(s1) + ' a month in food money.');
+    else if (onSnap && !older && g2 > TN_27.net[n] * 1.3) w.push('<b>SNAP:</b> you would be over the usual federal income line. Tennessee raised its own line in 2026, so ask TDHS which one covers you: <a href="tel:18337728347">833-772-8347</a>.');
+    if ($('cyh-tnAdult').value === 'yes' && n > 1) {
+      if (g1 <= TN_27.net[n] && g2 > TN_27.net[n]) w.push('<b>Your TennCare:</b> you would cross the line for parents, about ' + money(TN_27.net[n]) + ' a month. Ask about <b>Transitional Medicaid</b>, which can keep you covered for a while after a raise. Do not drop coverage on your own.');
+      else if (g2 > TN_27.net[n] * 0.93 && g2 <= TN_27.net[n]) w.push('<b>Your TennCare:</b> you would be close to the line for parents, about ' + money(TN_27.net[n]) + ' a month. Overtime could push you over it.');
+    }
+    if ($('cyh-tnKids').value === 'yes') {
+      if (g2 > TN_27.chip[n]) w.push('<b>Your kids&rsquo; coverage:</b> you would be over the CoverKids line, about ' + money(TN_27.chip[n]) + ' a month.');
+      else if (g1 <= TN_27.kid[n] && g2 > TN_27.kid[n]) w.push('<b>Your kids&rsquo; coverage:</b> school-age kids would cross the TennCare line, about ' + money(TN_27.kid[n]) + ' a month. <b>CoverKids</b> goes up to about ' + money(TN_27.chip[n]) + ', so ask to have them moved over.');
+    }
+    if (onSS && !lostSS && g2 > TN_27.ss85[n]) w.push('<b>Smart Steps:</b> you would be over the regular line. Families already in it may stay on through <b>Smart Steps Plus</b> at renewal. Ask before you accept.');
+    if (more > 0 && w.length) m += '<br><br>' + w.join('<br><br>');
+    show($('cyh-tnMsg'), m + '<span class="cyh-cav">Takes out payroll tax only. If you get the Earned Income Tax Credit, it can shrink by about 16 to 21 cents for each extra dollar, and you would see that at tax time. ' +
+      'This is an estimate. Only TDHS and TennCare can decide your case. Report a raise on time.</span>');
+  };
+
+  /* A message to send someone. It never holds a number the reader typed. */
+  window.cyhSend = function (btn, text) {
+    var done = function (ok) { btn.textContent = ok ? 'Copied' : text; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  };
+
   /* ---------- recalc everything ---------- */
   function cyhAll() {
     cyhBudget(); cyhSF(); cyhDebt(); cyhNW();
@@ -1384,7 +1562,9 @@
      ['cyh-ffSpend', cyhFreedom], ['cyh-whGross', cyhWithhold],
      ['cyh-mgPrice', cyhMortgage], ['cyh-auPrice', cyhAuto],
      ['cyh-rcAmt', cyhRoth], ['cyh-rwBal', cyhRetDraw],
-     ['cyh-suCost', cyhStepUp], ['cyh-ssWage', cyhSsi]]
+     ['cyh-suCost', cyhStepUp], ['cyh-ssWage', cyhSsi],
+     ['cyh-bfCash', cyhBillFirst], ['cyh-rfAmt', cyhRefund],
+     ['cyh-pdAmt', cyhPayday], ['cyh-tnPay', cyhRaise]]
       .forEach(function (pair) { if (has(pair[0])) { try { pair[1](); } catch (e) {} } });
   });
 })();

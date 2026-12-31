@@ -39,7 +39,11 @@ export const STAGES = {
 /* NEAR - the "Goes with it" row on each calculator page (2026-12-29): what someone who just used THIS one
    would want next. At most three. The builder stops if a page is gone. */
 export const NEAR = {
-  'budget-calculator': [['money-calendar.html', 'When your check comes'], ['my-plan.html', 'Behind on more than one bill? My Plan']],
+  'which-bill-first-calculator': [['my-plan.html', 'More than one problem? My Plan'], ['deadline-finder.html', 'Got a notice? Count the days'], ['budget-calculator.html', 'Budget']],
+  'refund-planner-calculator': [['blog/refund-when-youre-behind-on-everything.html', 'Why this order'], ['blog/eitc-money-people-dont-claim.html', 'The tax credit people miss'], ['which-bill-first-calculator.html', 'Which Bill First']],
+  'raise-and-benefits-calculator': [['blog/medicaid-snap-80-hour-rule.html', 'The 80-hour rules'], ['paycheck-calculator.html', 'Paycheck'], ['ssi-income-limit-calculator.html', 'SSI and work']],
+  'payday-loan-calculator': [['need-help-today.html#payday', 'Three calls to make first'], ['which-bill-first-calculator.html', 'Which Bill First'], ['stage-2-stabilize.html', 'Stage 2: Stabilize']],
+  'budget-calculator': [['which-bill-first-calculator.html', 'Short this month? Which Bill First'], ['money-calendar.html', 'When your check comes'], ['my-plan.html', 'Behind on more than one bill? My Plan']],
   'paycheck-calculator': [['blog/no-tax-on-overtime-what-you-actually-get.html', 'No tax on overtime: what you get'], ['blog/eitc-money-people-dont-claim.html', 'The tax credit people miss'], ['learn-the-lingo/net-pay.html', 'Net pay, explained']],
   'paycheck-split-calculator': [['blog/buy-now-pay-later-payment-calendar.html', 'Pay-later payments on a calendar'], ['money-calendar.html', 'When your check comes']],
   'emergency-fund-calculator': [['blog/how-to-save-your-first-1000.html', 'How to save your first $1,000'], ['learn-the-lingo/emergency-fund.html', 'Emergency fund, explained']],
@@ -193,7 +197,72 @@ Each bucket = take-home pay × that percentage`,
   stages:['s1']
 },
 {
-  id:'emergency', slug:'emergency-fund-calculator', num:'04', group:'Safety net',
+  id:'billfirst', slug:'which-bill-first-calculator', num:'04', group:'Start here',
+  title:"Which Bills Should I Pay First? Free Calculator | Hustlin'",
+  desc:"Not enough to pay every bill? Put in what you have and what is due, and see which bills to pay first and who to call about the rest. Free, no account.",
+  h1:'Which Bill First Calculator',
+  lede:'When there is not enough for everything, the order matters more than the amount.',
+  formula:`Pay from the top until the money runs out:
+  1. Food and medicine
+  2. Rent or mortgage
+  3. Power, heat and water
+  4. What gets you to work
+  5. Child support and court payments
+  6. Cards, medical bills, old debts
+
+Short = everything due − money you have`,
+  how:[
+    'Enter the money you have now. Leave out money that has not landed yet.',
+    'Enter what is due <em>before your next check</em>, not everything you owe.',
+    'Leave a line at 0 if it does not apply to you.',
+    'Look for the first line that says you are short. That is the call to make today.'
+  ],
+  example:`You have <b>$1,500</b>. Food and medicine is $300, rent is $950, power is $180, the car is $240 and a card wants $220. That is <b>$1,890</b>, so you are <b>$390</b> short. Food, rent and power get paid in full. The car gets <b>$70</b> and is <b>$170</b> short, so that is today&rsquo;s call. The card waits.`,
+  faq:[
+    {q:'Which bills should I pay first when I am short on money?',a:'Food and medicine, then rent or mortgage, then power, heat and water, then what gets you to work. Child support and court payments come next, because missing them can lead to a lost license or jail. Credit cards, medical bills and old collections come last. Falling behind on those hurts your credit, but it does not put you out of your home.'},
+    {q:'Should I pay a little on every bill?',a:'Usually not. Splitting the money can leave every bill still late. Paying one in full can take a problem off the list.'},
+    {q:'What if I already have a shutoff or eviction notice?',a:'Look at the dates. The notice with the closest date may need to go first. Call that company or your landlord and ask what amount stops it today. Our <a href="deadline-finder.html">Deadline Finder</a> counts the days for you.'},
+    {q:'A debt collector is calling every day. Should I pay them first?',a:'Being the loudest does not make it the most urgent. Cover your home, food and power first. You can ask the collector to put the debt in writing, and <a href="letters-and-scripts.html">the letter is already written</a>.'}
+  ],
+  notThis:'It is a starting order, not legal or financial advice. It does not know your state, your notices or your court dates. If you have court papers, answer them and <a href="need-help-today.html#legal">talk to a free lawyer</a>. The order comes from <a href="need-help-today.html">Need Help Today</a>. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.',
+  stages:['s1','s2']
+},
+{
+  id:'refund', slug:'refund-planner-calculator', num:'05', group:'Start here',
+  title:"Tax Refund Planner: What to Pay First | Hustlin'",
+  desc:"Behind on bills with a tax refund coming? Enter the amount and see what to pay first, what to keep in savings and what can wait. Free, no account.",
+  h1:'Tax Refund Planner',
+  alsoKnownAs:'Tax refund calculator for paying off bills',
+  lede:'A refund is real money, once a year. See where it does the most good before it lands.',
+  formula:`Pay from the top until the refund runs out:
+  1. Back rent or mortgage
+  2. Power, heat or water shutoff
+  3. The car, insurance or license for work
+  4. Child support and court payments
+  5. Money kept in savings
+  6. Payday or title loan
+  7. Something you need or enjoy
+  8. One small debt you can finish
+  9. Whatever is left: credit cards, or more savings`,
+  how:[
+    'Enter the refund on your tax return. If you have not filed yet, treat it as a guess and do not promise it to anyone.',
+    'For each problem, enter <em>what it takes to stop it</em>. A landlord may stop at two months. A power company may take half and a plan.',
+    'Keep something in the savings line, even if it is small.',
+    'Call the top one or two now. Tell them the money is coming and ask them to hold off, in writing.'
+  ],
+  example:`A <b>$2,900</b> refund. Back rent takes $1,200, the power bill $260 and a late car payment $340. That closes three emergencies for <b>$1,800</b>. Then $500 stays in savings, $400 pays off a payday loan, $100 is for you and $100 finishes a medical bill. These are made-up numbers. The credit cards got nothing, and that is on purpose.`,
+  faq:[
+    {q:'What should I pay first with my tax refund?',a:'Whatever could cost you your home, your power, your car or your freedom. Then put a few hundred dollars in savings. Then pay off a payday or title loan, and after that one small debt you can finish.'},
+    {q:'When will my refund come in 2027?',a:'The IRS had not announced its opening day when we checked on December 30, 2026. It says most refunds come in less than 21 days if you file online and use direct deposit. If you claim the Earned Income Tax Credit or the Additional Child Tax Credit, the law holds the whole refund until at least mid-February.'},
+    {q:'Can my refund be taken before I get it?',a:'Yes, for some debts, such as past-due child support, federal debts and state income tax. Call the Treasury offset line at <a href="tel:18003043107">800-304-3107</a> to check.'},
+    {q:'What if my refund is small?',a:'Do not split it. Find the one problem where that amount changes the outcome and put it there. If nothing is urgent, keep it as your cushion.'},
+    {q:'Does this tell me how big my refund will be?',a:'No. It plans the refund you already expect. The IRS and free tax help sites can work out the amount when you file.'}
+  ],
+  notThis:'It is a starting order, not tax, legal or financial advice, and it does not work out your refund. A federal refund does not count as income for SSI, SNAP or Medicaid, but money you still have after 12 months can count as savings. The reasons behind the order are in <a href="blog/refund-when-youre-behind-on-everything.html">Behind on Everything? Make the Refund Count</a>. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.',
+  stages:['s1','s2','s3']
+},
+{
+  id:'emergency', slug:'emergency-fund-calculator', num:'06', group:'Safety net',
   title:"Emergency Fund Calculator — How Long to $1,000 | Hustlin'",
   desc:"Work out how long until you have a real cushion. Shows time to a $500 buffer, a $1,000 goal, and full three- and six-month emergency funds. Free, no account.",
   h1:'Emergency Fund Calculator',
@@ -232,7 +301,7 @@ Each bucket = take-home pay × that percentage`,
      the keyword; the redirect stub, the alternateName and the FAQ already
      claim the term, and the whole reason for the rename was that nobody
      reaches for accounting jargon when the transmission goes. */
-  id:'sinking', slug:'life-just-happened-fund-calculator', num:'05', group:'Safety net',
+  id:'sinking', slug:'life-just-happened-fund-calculator', num:'07', group:'Safety net',
   alsoKnownAs:['Sinking Fund Calculator', 'Sinking Fund', 'Irregular Expenses Fund'],
   title:"Life Just Happened Fund — Sinking Fund Calculator | Hustlin'",
   desc:"A sinking fund calculator in plain English. List the annual bills you know are coming, divide by twelve, and stop letting car registration become a crisis.",
@@ -259,7 +328,7 @@ Each bucket = take-home pay × that percentage`,
   stages:['s1']
 },
 {
-  id:'ssi', slug:'ssi-income-limit-calculator', num:'06', group:'Benefits',
+  id:'ssi', slug:'ssi-income-limit-calculator', num:'08', group:'Benefits',
   title:"SSI Income Limit Calculator 2027: Work and SSI | Hustlin'",
   desc:"See what your SSI check would be if you work. Enter your monthly wages and get your 2027 payment, total cash and the income limit. Free, no account.",
   h1:'SSI Income Limit Calculator',
@@ -330,7 +399,86 @@ SSI check = $1,029 for one person, or $1,544 for a couple, − income that count
   stages:['dw','s1','s2']
 },
 {
-  id:'debtlist', slug:'debt-overview-calculator', num:'07', group:'Debt',
+  id:'raise', slug:'raise-and-benefits-calculator', num:'09', group:'Benefits',
+  title:"Will a Raise Cost Me Benefits? Tennessee Calculator | Hustlin'",
+  desc:"Tennessee: see about how a raise or more hours changes your SNAP, Smart Steps co-pay and TennCare, and what you would keep each month. Free, no account.",
+  h1:'Tennessee Raise and Benefits Calculator',
+  lede:'Got offered more hours or better pay? See about what you would keep before you answer.',
+  formula:`Monthly pay = hourly pay × hours × 4.3
+
+SNAP, about:
+  A = pay and other income − 20% of pay − standard deduction − child care
+  Housing deduction = rent and utilities − half of A   (most it can be: $769)
+  SNAP = the most for your size − 30% of (A − housing deduction)
+
+Smart Steps co-pay = 5% of income
+You keep = extra pay − 7.65% payroll tax − SNAP lost − higher co-pay`,
+  how:[
+    'Enter your pay and hours now, then the new pay and hours.',
+    'Count the people who buy and cook food together. TennCare and child care may count your household another way.',
+    'Say yes only to the help you already get.',
+    'Read the notes under the numbers. They tell you which line you would cross and what to ask for.',
+    'Call before you turn down a raise. Rules have exceptions a calculator cannot see.'
+  ],
+  example:`A household of three pays <b>$1,100</b> for rent and utilities. The parent works 32 hours and goes from <b>$15</b> to <b>$17</b> an hour. That is <b>$275</b> more a month before tax. SNAP goes from about <b>$492</b> to <b>$393</b>. After payroll tax, about <b>$155</b> a month is left. The raise still wins, but it also puts a parent over the TennCare line, and that is the part to ask about first.`,
+  quickTable:{
+    h:'Tennessee income lines by household size',
+    intro:'Monthly income before tax. SNAP and child care amounts run through September 2027. TennCare amounts are the 2026 ones and change in the spring.',
+    body:`    <div style="overflow-x:auto"><table class="cyh-tbl">
+      <thead><tr><th>People</th><th>TennCare, parents</th><th>Most SNAP pays</th><th>TennCare, ages 6 to 18</th><th>CoverKids</th><th>Smart Steps</th></tr></thead>
+      <tbody>
+      <tr><td>1</td><td>$1,330</td><td>$306</td><td>$1,769</td><td>$3,325</td><td>&mdash;</td></tr>
+      <tr><td>2</td><td>$1,804</td><td>$562</td><td>$2,399</td><td>$4,509</td><td>$5,073</td></tr>
+      <tr><td>3</td><td>$2,277</td><td>$808</td><td>$3,028</td><td>$5,692</td><td>$6,266</td></tr>
+      <tr><td>4</td><td>$2,750</td><td>$1,023</td><td>$3,658</td><td>$6,875</td><td>$7,460</td></tr>
+      <tr><td>5</td><td>$3,224</td><td>$1,217</td><td>$4,288</td><td>$8,059</td><td>$8,654</td></tr>
+      <tr><td>6</td><td>$3,697</td><td>$1,463</td><td>$4,917</td><td>$9,242</td><td>$9,848</td></tr>
+      <tr><td>7</td><td>$4,170</td><td>$1,616</td><td>$5,547</td><td>$10,425</td><td>$10,071</td></tr>
+      <tr><td>8</td><td>$4,644</td><td>$1,841</td><td>$6,176</td><td>$11,609</td><td>$10,295</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin-top:16px">Sources: <a href="https://www.fna.usda.gov/snap/recipient/eligibility" target="_blank" rel="noopener">USDA SNAP amounts</a>, <a href="https://www.tn.gov/tenncare/members-applicants/eligibility-reference-guide.html" target="_blank" rel="noopener">TennCare eligibility guide</a> and the <a href="https://www.tn.gov/content/dam/tn/human-services/documents/Income%20Eligibility%20and%20Co-Pay%20Chart.pdf" target="_blank" rel="noopener">state child care co-pay chart</a>. Checked December 30, 2026.</p>
+    <p><b>About the SNAP income limit.</b> The usual federal line is 130% of the poverty level. Tennessee raised its own line to 200% in 2026, and a federal rule that could undo that is under discussion. This tool uses 200% and tells you when you are between the two. Ask TDHS which one covers you: <a href="tel:18337728347"><b>833-772-8347</b></a>.</p>`
+  },
+  faq:[
+    {q:'Will I lose SNAP if I get a raise in Tennessee?',a:'Usually it goes down a little at a time instead of stopping. Each extra dollar of pay lowers SNAP by about 24 to 36 cents for most working families, until you reach the income limit.'},
+    {q:'Will I lose TennCare if I make more money?',a:'A parent can stay covered up to about $2,277 a month in a household of three. The line for kids is higher, and CoverKids goes higher still. If a raise puts you over, ask TennCare about Transitional Medicaid before you give anything up.'},
+    {q:'What happens to Smart Steps if I earn more?',a:'The co-pay is about 5% of your income, so it goes up with your pay. Families already in the program who go over the regular line may be able to stay on through Smart Steps Plus at renewal.'},
+    {q:'Do I have to report a raise?',a:'You have to follow the reporting rules in your approval letter, and they differ by program. Not reporting can leave you owing money back. If you are not sure, call and ask.'},
+    {q:'Does this work outside Tennessee?',a:'No. The limits and child care rules are different in every state. If you get SSI, use the <a href="ssi-income-limit-calculator.html">SSI Income Limit Calculator</a>, which works anywhere.'}
+  ],
+  notThis:'It is an estimate for learning, not a decision and not advice. It leaves out income tax, the Earned Income Tax Credit, health insurance costs, housing help such as Section 8, school meals, and medical costs that can raise SNAP for someone older or disabled. Only TDHS and TennCare can tell you your real amounts. For the work rules, read <a href="blog/medicaid-snap-80-hour-rule.html">the 80-hour rules</a>. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.',
+  stages:['s1','s2']
+},
+{
+  id:'payday', slug:'payday-loan-calculator', num:'10', group:'Debt',
+  title:"Payday Loan Calculator: Fees, APR and Renewals | Hustlin'",
+  desc:"See what a payday loan really costs: the fee, the yearly rate, and what you pay each time you renew it, next to a credit union loan. Free, no account.",
+  h1:'Payday Loan Calculator',
+  lede:'The fee looks small the first time. See what it adds up to if you cannot pay it all back at once.',
+  formula:`Fee          = amount ÷ 100 × fee for each $100
+All fees     = fee × (1 + times renewed)
+Yearly rate  = (fee for each $100 ÷ 100) × 365 ÷ days × 100
+Still owed   = the full amount, every time`,
+  how:[
+    'Enter the amount you need, not the most they will lend.',
+    'Find the fee for each $100 on the lender&rsquo;s sign or paperwork. It has to show the APR too.',
+    'Enter how many times you might have to renew it. Be honest, nobody sees this.',
+    'Compare the fees with the credit union number.'
+  ],
+  example:`Borrow <b>$300</b> for 14 days at <b>$15</b> for each $100. The fee is <b>$45</b>, which works out to about <b>391%</b> a year. Renew it three times and you have paid <b>$180</b> in fees, and you <em>still owe the $300</em>. That is <b>$480</b> in all. The same $300 at 28% over six months costs about <b>$25</b> in interest.`,
+  faq:[
+    {q:'How much does a $300 payday loan cost?',a:'At $15 for each $100, which is common, the fee is $45 and you pay back $345 in about two weeks. If you renew it once, you pay another $45 and still owe the $300.'},
+    {q:'Why is the APR so high?',a:'The fee only buys you about two weeks. Paying $15 for each $100 every two weeks for a year adds up to almost 400%.'},
+    {q:'What are the rules in Tennessee?',a:'State law caps the fee at 15% of the check you write and the loan at 31 days. On a $500 check that is a $75 fee, so you walk out with $425. That works out to about $17.65 for each $100 you get. The Department of Financial Institutions takes complaints at <a href="tel:18007784215">800-778-4215</a>.'},
+    {q:'What can I do instead of a payday loan?',a:'Call the company you owe and ask for a hardship plan. Ask a credit union about a payday alternative loan, capped at 28% a year at federal credit unions. Ask your job for an advance on hours you already worked. <a href="need-help-today.html#payday">What to say on each call is here</a>.'},
+    {q:'I already have one and cannot pay it. What now?',a:'Before it is due, ask the lender for an extended payment plan. Some states make them offer one. It can give you more time without another fee, which a renewal does not.'}
+  ],
+  notThis:'It is a way to see the cost, not financial or legal advice. Rules on fees and renewals differ by state, and some states do not allow these loans. The credit union number leaves out an application fee. Fee ranges come from the <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/" target="_blank" rel="noopener">Consumer Financial Protection Bureau</a>. Our sourcing and correction policy is on the <a href="about.html">editorial standards page</a>.',
+  stages:['s1','s2']
+},
+{
+  id:'debtlist', slug:'debt-overview-calculator', num:'11', group:'Debt',
   title:"Debt Calculator — See Every Debt and What to Attack | Hustlin'",
   desc:"Put every debt in one place: total balance, monthly minimums, yearly interest cost, and which one to attack first using the avalanche method.",
   h1:'Debt Overview Calculator',
@@ -354,7 +502,7 @@ Attack first     = the debt with the HIGHEST APR
   stages:['s2','av']
 },
 {
-  id:'payoff', slug:'debt-payoff-calculator', num:'08', group:'Debt',
+  id:'payoff', slug:'debt-payoff-calculator', num:'12', group:'Debt',
   title:"Debt Payoff Calculator — What $25 Extra a Month Saves | Hustlin'",
   desc:"See how long a card or loan takes to pay off on your current payment, and how much time and interest an extra $25 a month saves. Free, no account.",
   h1:'Debt Payoff Calculator',
@@ -390,7 +538,7 @@ part-payment as a full one.`,
   stages:['s2','av']
 },
 {
-  id:'util', slug:'credit-utilization-calculator', num:'09', group:'Credit',
+  id:'util', slug:'credit-utilization-calculator', num:'13', group:'Credit',
   title:"Credit Utilization Calculator — Get Under 30% and 10% | Hustlin'",
   desc:"Credit utilization is about 30% of a FICO score and resets monthly. See your ratio and how much to pay down to reach 30% and 10%. Free, no account.",
   h1:'Credit Utilization Calculator',
@@ -434,7 +582,7 @@ To reach a target:
   stages:['s1','s3']
 },
 {
-  id:'compound', slug:'compound-interest-calculator', num:'10', group:'Growth',
+  id:'compound', slug:'compound-interest-calculator', num:'14', group:'Growth',
   title:"Compound Interest Calculator — Start With $25 a Month | Hustlin'",
   desc:"See what small, steady investing becomes, even from $25 a month. Enter a starting amount, monthly amount, years and return rate. Free, no account.",
   h1:'Compound Interest Calculator',
@@ -461,7 +609,7 @@ Growth = Future value − total contributed`,
   stages:['s3','s4']
 },
 {
-  id:'invest', slug:'investment-growth-calculator', num:'11', group:'Growth',
+  id:'invest', slug:'investment-growth-calculator', num:'15', group:'Growth',
   title:"Investment Growth Calculator — Three Market Scenarios | Hustlin'",
   desc:"Project investment growth against conservative, moderate and optimistic returns at once, because real markets never deliver the average. Free, no account.",
   h1:'Investment Growth Calculator',
@@ -488,7 +636,7 @@ Treat the optimistic one as upside, never as the plan.`,
   stages:['s4','s5']
 },
 {
-  id:'networth', slug:'net-worth-calculator', num:'12', group:'Growth',
+  id:'networth', slug:'net-worth-calculator', num:'16', group:'Growth',
   title:"Net Worth Calculator — Even When It Starts Negative | Hustlin'",
   desc:"Everything you own minus everything you owe. Negative is normal when you are starting over. Track the direction it moves. Free, no account, nothing saved.",
   h1:'Net Worth Calculator',
@@ -508,7 +656,7 @@ Treat the optimistic one as upside, never as the plan.`,
   stages:['s5','dw']
 },
 {
-  id:'freedom', slug:'financial-freedom-calculator', num:'13', group:'Growth',
+  id:'freedom', slug:'financial-freedom-calculator', num:'17', group:'Growth',
   title:"Financial Freedom Calculator — Your FIRE Number | Hustlin'",
   desc:"The invested amount that could cover your life indefinitely. Driven by what you spend, not what you earn. Free financial independence calculator, no account.",
   h1:'Financial Freedom Number Calculator',
@@ -546,7 +694,7 @@ Two things this holds fixed, so you can adjust for them:
   stages:['s5']
 },
 {
-  id:'roth', slug:'roth-conversion-calculator', num:'14', group:'Retirement',
+  id:'roth', slug:'roth-conversion-calculator', num:'18', group:'Retirement',
   title:"Roth Conversion Calculator — Tax Cost and Break-Even | Hustlin'",
   desc:"Free Roth conversion calculator. See the marginal tax a conversion really costs, how much bracket room you have left, and whether converting beats waiting.",
   h1:'Roth Conversion Calculator',
@@ -578,7 +726,7 @@ Do not convert: conversion × (1 + return)^years × (1 − future rate)
   stages:['s3','s5']
 },
 {
-  id:'retdraw', slug:'retirement-withdrawal-calculator', num:'15', group:'Retirement',
+  id:'retdraw', slug:'retirement-withdrawal-calculator', num:'19', group:'Retirement',
   title:"Retirement Distribution Calculator — 401(k) & IRA | Hustlin'",
   desc:"Free 401(k) and IRA withdrawal calculator, no signup. See the age your savings run out, what a bad first decade does, and the RMDs the IRS requires at 73 or 75.",
   h1:'Retirement Withdrawal Calculator',
@@ -616,7 +764,7 @@ Starting withdrawal rate = year-one withdrawal / balance today`,
   stages:['s4','s5']
 },
 {
-  id:'stepup', slug:'step-up-in-basis-calculator', num:'16', group:'Retirement',
+  id:'stepup', slug:'step-up-in-basis-calculator', num:'20', group:'Retirement',
   alsoKnownAs:'inherited stock cost basis calculator, capital gains on inherited property calculator, stepped up basis calculator, inheritance tax basis calculator',
   title:"Step-Up in Basis Calculator \u2014 Tax on Inherited Stock | Hustlin'",
   desc:"Free step-up in basis calculator. See the capital gains tax an heir avoids when an asset passes at death instead of being gifted during your lifetime.",
@@ -650,7 +798,7 @@ Tax saved by inheriting = tax on the carried-over basis \u2212 tax on the steppe
   stages:['s5']
 },
 {
-  id:'mortgage', slug:'mortgage-calculator', num:'17', group:'Big purchases',
+  id:'mortgage', slug:'mortgage-calculator', num:'21', group:'Big purchases',
   title:"Mortgage Calculator With PMI, Taxes & Insurance | Hustlin'",
   desc:"Free mortgage calculator with PMI: principal, interest, property tax, insurance and HOA in one payment. Starts from a recent 30-year rate. No signup.",
   h1:'Mortgage Calculator',
@@ -684,7 +832,7 @@ automatically at 78% loan-to-value.`,
   stages:['s3','s5']
 },
 {
-  id:'auto', slug:'auto-loan-calculator', num:'18', group:'Big purchases',
+  id:'auto', slug:'auto-loan-calculator', num:'22', group:'Big purchases',
   title:"Auto Loan Calculator — Car Payment & 20/4/10 Rule | Hustlin'",
   desc:"Car payment calculator with sales tax and trade-in. Checks your deal against the 20/4/10 rule and shows what a long loan term really costs. Free, no account.",
   h1:'Auto Loan Calculator',
@@ -729,7 +877,7 @@ The 20/4/10 rule
    calculator that flattens those three into one "tax savings" figure is
    wrong for most readers. Business Loan links to IRS Pub 334 instead. */
 {
-  id:'pricing', slug:'pricing-breakeven-calculator', num:'19', group:'Business',
+  id:'pricing', slug:'pricing-breakeven-calculator', num:'23', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'breakeven calculator, profit margin calculator',
   title:"Breakeven Calculator \u2014 Price, Margin & Units | Hustlin'",
@@ -758,7 +906,7 @@ Margin of safety    = (Your volume \u2212 Breakeven units) \u00f7 Your volume \u
   stages:['s2','s5']
 },
 {
-  id:'locpayoff', slug:'line-of-credit-payoff-calculator', num:'20', group:'Business',
+  id:'locpayoff', slug:'line-of-credit-payoff-calculator', num:'24', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'revolving credit payoff, business line of credit calculator',
   title:"Line of Credit Payoff Calculator \u2014 Free | Hustlin'",
@@ -787,7 +935,7 @@ Never clears when:  Payment \u2264 Interest + New charges`,
 }
 ,
 {
-  id:'bizloan', slug:'business-loan-calculator', num:'21', group:'Business',
+  id:'bizloan', slug:'business-loan-calculator', num:'25', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'business loan payment calculator, DSCR calculator, merchant cash advance APR',
   title:"Business Loan Calculator \u2014 Real APR & DSCR | Hustlin'",
@@ -816,7 +964,7 @@ Advance APR    = the same solve, on the advance's remittance and net proceeds`,
   stages:['s5']
 },
 {
-  id:'bizcash', slug:'business-cash-flow-calculator', num:'22', group:'Business',
+  id:'bizcash', slug:'business-cash-flow-calculator', num:'26', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'cash flow calculator, runway calculator',
   title:"Business Cash Flow Calculator \u2014 Free | Hustlin'",
@@ -847,7 +995,7 @@ Runway     = Ending cash \u00f7 Monthly net loss   (only while you are losing mo
 }
 ,
 {
-  id:'bizratios', slug:'business-ratios-calculator', num:'23', group:'Business',
+  id:'bizratios', slug:'business-ratios-calculator', num:'27', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'financial ratios calculator, working capital calculator, current ratio calculator',
   title:"Business Ratios & Working Capital Calculator | Hustlin'",
@@ -879,7 +1027,7 @@ Extra working capital to grow = Working capital \u00d7 Growth %`,
   stages:['s5']
 },
 {
-  id:'bizlease', slug:'equipment-lease-vs-buy-calculator', num:'24', group:'Business',
+  id:'bizlease', slug:'equipment-lease-vs-buy-calculator', num:'28', group:'Business',
   extraScript:'calculators-business.js',
   alsoKnownAs:'lease vs buy calculator, equipment financing calculator',
   title:"Equipment Lease vs. Buy Calculator \u2014 Free | Hustlin'",
@@ -919,7 +1067,7 @@ Breakeven resale = the resale value at which the two costs are equal`,
    sensitivity grid but is decided by two assumptions nobody has, so it
    waits for a decision rather than shipping as a verdict. */
 {
-  id:'rental', slug:'rental-property-calculator', num:'25', group:'Real estate',
+  id:'rental', slug:'rental-property-calculator', num:'29', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'rental property analyzer, cash flow calculator, cap rate calculator',
   title:"Rental Property Calculator \u2014 Cash Flow & Cap Rate | Hustlin'",
@@ -950,7 +1098,7 @@ Debt coverage  = NOI \u00f7 Mortgage payments`,
   stages:['s5']
 },
 {
-  id:'flip', slug:'fix-and-flip-calculator', num:'26', group:'Real estate',
+  id:'flip', slug:'fix-and-flip-calculator', num:'30', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'70 percent rule calculator, house flipping calculator, ARV calculator',
   title:"Fix and Flip Calculator \u2014 70% Rule & Profit | Hustlin'",
@@ -979,7 +1127,7 @@ Breakeven    = (All costs except selling) \u00f7 (1 \u2212 Selling cost %)`,
   stages:['s5']
 },
 {
-  id:'brrrr', slug:'brrrr-calculator', num:'27', group:'Real estate',
+  id:'brrrr', slug:'brrrr-calculator', num:'31', group:'Real estate',
   extraScript:'calculators-business.js',
   alsoKnownAs:'buy rehab rent refinance repeat calculator, cash out refinance calculator',
   title:"BRRRR Calculator \u2014 Cash Left In & Cash Flow | Hustlin'",
