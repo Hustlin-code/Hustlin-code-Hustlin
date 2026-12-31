@@ -460,6 +460,27 @@
       "mb": 10,
       "t": "After Losing a Spouse",
       "old": []
+    },
+    "guide-1-retirement": {
+      "file": "GUIDE-S1-M07",
+      "v": "v1-11947",
+      "mb": 12,
+      "t": "Spending It Down",
+      "old": []
+    },
+    "help-1-guest": {
+      "file": "HELP-S1-M13",
+      "v": "v1-4036",
+      "mb": 4,
+      "t": "Unwanted House Guest",
+      "old": []
+    },
+    "fl-3-m2": {
+      "file": "FL-S3-M02",
+      "v": "v2-10021",
+      "mb": 10,
+      "t": "Rebuilding After Collections or Bankruptcy",
+      "old": []
     }
   };
   /* LOCAL:END */

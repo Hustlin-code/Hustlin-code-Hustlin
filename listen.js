@@ -117,7 +117,7 @@
   /* L is the bar that is reading, or was last. Only one reads at a time. */
   var L = null, bars = [], rates = [1, 1.25, 1.5], rate = 0, wake = null;
   /* works: a voice has really spoken on this page, so never say the browser can't. */
-  var works = false, hushed = 0;
+  var works = false, hushed = 0, plain = 0;
   /* Phones can drop a line that starts right after a cancel, so speak() leaves a short gap. */
   function hush() { if (synth.speaking || synth.pending) hushed = Date.now(); synth.cancel(); }
   function mark(el, from, len) {
@@ -145,7 +145,7 @@
       if (L && L.on) { wake = k; k.addEventListener('release', function () { if (wake === k) wake = null; }); } else k.release();
     }).catch(function () {});
   }
-  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); hush(); awake(false); label(x); }
+  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); clearInterval(x.w); hush(); awake(false); label(x); }
   function speak(x) {
     if (!x.on) return;
     var el = x.list[x.b];
@@ -158,49 +158,61 @@
       var r = el.getBoundingClientRect();
       if (r.top < 110 || r.bottom > innerHeight - 130) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
-    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice(), t0 = 0;
+    /* A voice that fails is dropped: second try uses the phone's own default voice, third leaves the language out too. */
+    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = plain ? null : voice(), t0 = 0, begun = false, seen = false, idle = 0;
     if (v) u.voice = v;
-    u.lang = v ? v.lang : (es ? 'es-US' : 'en-US'); u.rate = rates[rate];
-    u.onstart = function () { heard(x); };
+    if (plain < 2) u.lang = (v ? v.lang : (es ? 'es-US' : 'en-US')).replace('_', '-');
+    u.rate = rates[rate];
+    function next() { x.run++; clearInterval(x.w); x.tries = 0; x.s++; x.t = setTimeout(function () { speak(x); }, 30); }
+    u.onstart = function () { if (mine === x.run) { begun = true; heard(x); } };
     u.onboundary = function (e) {
-      if (mine === x.run && !x.heard) heard(x);
-      if (mine !== x.run || (e.name && e.name !== 'word')) return;
+      if (mine !== x.run) return;
+      begun = true; if (!x.heard) heard(x);
+      if (e.name && e.name !== 'word') return;
       var w = /^\S+/.exec(s.s.slice(e.charIndex)); if (w) mark(el, s.o + e.charIndex, w[0].length);
     };
     u.onend = function () {
       if (!x.on || mine !== x.run) return;
-      /* Some browsers list voices but have none that work: each sentence "ends" at once and never started. */
-      if (!x.heard) { if (Date.now() - t0 < s.s.length * 20) { fail(x); return; } heard(x); }
-      x.tries = 0; x.s++; speak(x);
+      /* Some voices are listed but don't work: the line "ends" at once and never started. */
+      if (!begun && Date.now() - t0 < s.s.length * 20) { fail(x); return; }
+      if (!x.heard) heard(x);
+      next();
     };
     u.onerror = function (e) {
       if (!x.on || mine !== x.run) return;
       if (e.error === 'not-allowed' && !works) noVoice(x); else fail(x);
     };
-    x.u = u; clearTimeout(x.t);
+    x.u = u; clearTimeout(x.t); clearInterval(x.w);
+    /* Phones don't always say that a line started or finished, so look twice a second and move on by ourselves. */
+    function look() {
+      if (!x.on || mine !== x.run) { if (mine === x.run) clearInterval(x.w); return; }
+      if (document.hidden) return;
+      var gone = Date.now() - t0, most = s.s.length * 130 / rates[rate] + 6000;
+      if (synth.speaking || synth.pending) {
+        idle = 0; seen = true;
+        if (gone > (begun ? most : Math.max(most, 30000))) { if (begun || works) { synth.cancel(); hushed = Date.now(); next(); } else noVoice(x); }
+        return;
+      }
+      idle++;
+      if (begun || seen) { if (idle > 2 && (seen || gone > s.s.length * 95 / rates[rate] + 1500)) { if (begun || gone > s.s.length * 40) { if (!x.heard) heard(x); next(); } else fail(x); } }
+      else if (idle > 5) fail(x);
+    }
     var go = function () {
       if (!x.on || mine !== x.run) return;
-      t0 = Date.now(); synth.speak(u);
-      if (!x.heard) x.t = setTimeout(function () { quiet(x, mine, 1); }, 8000);
+      t0 = Date.now(); synth.speak(u); x.w = setInterval(look, 500);
     }, gap = 200 - (Date.now() - hushed);
     /* No timer when there is nothing to wait for: iPhones want the first line inside the tap. */
-    if (gap > 0) setTimeout(go, gap); else go();
-  }
-  /* No start was reported. Some phones talk without ever saying so, so look before giving up. */
-  function quiet(x, mine, first) {
-    if (!x.on || x.heard || mine !== x.run) return;
-    if (first && synth.speaking && synth.getVoices().length) x.t = setTimeout(function () { quiet(x, mine, 0); }, 22000);
-    else if (works) fail(x); else noVoice(x);
+    if (gap > 0) x.t = setTimeout(go, gap); else go();
   }
   /* The line was dropped: try it twice more, then stop on that line, or say there is no voice. */
   function fail(x) {
-    if (x.tries++ < 2) { synth.cancel(); hushed = Date.now(); speak(x); }
+    if (x.tries++ < 2) { plain = Math.max(plain, x.tries); synth.cancel(); hushed = Date.now(); speak(x); }
     else { x.tries = 0; if (works) stop(x); else noVoice(x); }
   }
   function heard(x) {
     var m = x.bar.querySelector('.ls-msg'); if (m) m.remove();
     if (!x.heard) tally();
-    x.heard = works = true; clearTimeout(x.t);
+    x.heard = works = true;
   }
   /* Adds 1 to this page's count, once a voice has really started. */
   var URL_ = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/count_listen';
