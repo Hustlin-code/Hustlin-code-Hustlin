@@ -52,10 +52,11 @@ const GUIDE_LABEL = {
   'disability-wealth-guide': 'Living with a disability',
   'death-of-a-spouse': 'Losing a spouse',
   'retirement-withdrawal': 'Spending it down',
+  'start-a-business': 'Starting a business',
   'how-to-use-ai': 'New to AI?',
 };
 /* Guides that are not a life event stay out of the "Going through something specific?" line. */
-const NOT_AN_EVENT = new Set(['how-to-use-ai']);
+const NOT_AN_EVENT = new Set(['how-to-use-ai', 'start-a-business']);
 for (const s of SITUATIONS) if (!GUIDE_LABEL[s.guide]) throw new Error(`no GUIDE_LABEL for ${s.guide}`);
 
 /* Replace an existing block, or insert right after the anchor (once). */

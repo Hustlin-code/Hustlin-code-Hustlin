@@ -615,7 +615,7 @@
 
   /* ---------------------------------------------------------------- guides */
   /* One video per guide (Adam, 2026-12-27), as a button above "If you only do a few things". Same ids as GUIDES in track.py. */
-  var GUIDE_PAGES = { 'starting-over-after-prison': 'prison', 'recovering-from-divorce': 'divorce', 'after-financial-collapse': 'collapse', 'starting-late': 'late', 'disability-wealth-guide': 'disability', 'death-of-a-spouse': 'spouse', 'retirement-withdrawal': 'retirement', 'how-to-use-ai': 'ai' };
+  var GUIDE_PAGES = { 'starting-over-after-prison': 'prison', 'recovering-from-divorce': 'divorce', 'after-financial-collapse': 'collapse', 'starting-late': 'late', 'disability-wealth-guide': 'disability', 'death-of-a-spouse': 'spouse', 'retirement-withdrawal': 'retirement', 'how-to-use-ai': 'ai', 'start-a-business': 'business' };
   function guideVideo() {
     var id = GUIDE_PAGES[location.pathname.split('/').pop().replace(/\.html$/, '')], v = VIDEOS['guide-1-' + id], before = document.querySelector('.sf-first');
     if (!id) return false;

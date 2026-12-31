@@ -474,7 +474,7 @@
   (function () {
     var me = document.currentScript;
     /* The seven guides too (2026-12-27): module-video.js adds a button where a guide's video is public. */
-    var GUIDE = /\/(starting-over-after-prison|recovering-from-divorce|after-financial-collapse|starting-late|disability-wealth-guide|death-of-a-spouse|retirement-withdrawal|how-to-use-ai)(\.html)?$/;
+    var GUIDE = /\/(starting-over-after-prison|recovering-from-divorce|after-financial-collapse|starting-late|disability-wealth-guide|death-of-a-spouse|retirement-withdrawal|how-to-use-ai|start-a-business)(\.html)?$/;
     if (!IN_VIEWER && !/\/stage-\d-/.test(window.location.pathname) && !GUIDE.test(window.location.pathname)) return;
     var s = document.createElement('script');
     s.src = '/module-video.js' + ((me && me.src.match(/\?v=[\w-]+/)) || [''])[0];

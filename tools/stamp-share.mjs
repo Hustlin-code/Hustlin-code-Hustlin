@@ -205,6 +205,12 @@ const PAGES = [
 ];
 
 PAGES.push({
+  file: 'start-a-business.html',
+  lead: 'Somebody you know keeps talking about working for themselves.',
+  sub: 'This guide is free. Send it to one person with an idea.',
+  text: 'Free guide to starting a small business: first customer, paperwork, taxes, free help, and which government grants are real.',
+});
+PAGES.push({
   file: 'how-to-use-ai.html',
   lead: 'Somebody you know keeps saying they should try AI.',
   sub: 'This guide is free. Send it to one person who doesn\u2019t know where to begin.',

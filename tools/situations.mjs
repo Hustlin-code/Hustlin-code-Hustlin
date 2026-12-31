@@ -118,6 +118,22 @@ export const SITUATIONS = [
   },
   /* Not a life event, so stamp-page-type.mjs leaves it out of "Going through something specific?"
      posts and terms stay empty: listing one here stamps a "part of this guide" card on that page. */
+  /* Not a life event either: posts and terms stay empty for the same reason. */
+  {
+    guide: 'start-a-business', short: 'starting a business', name: 'Starting a Business',
+    stage: ['stage-5-wealth', 'Stage 5: Build Wealth', 'From side work to something you own.'],
+    tools: [['how-to-use-ai.html', 'How to Use AI', 'Test the idea and draft the follow-ups.'],
+            ['free-stuff-and-deals.html', 'Free Stuff and Deals', 'Keep your own costs down while it grows.'],
+            ['my-plan.html', 'My Plan', 'Bills first? Get one page of steps.']],
+    calcs: [
+      ['pricing-breakeven-calculator', 'What to charge so it pays.'],
+      ['business-cash-flow-calculator', 'See a short month before it comes.'],
+      ['paycheck-split-calculator', 'Set the tax money aside as it lands.'],
+      ['business-loan-calculator', 'The real cost before you borrow.'],
+    ],
+    posts: [],
+    terms: [],
+  },
   {
     guide: 'how-to-use-ai', short: 'using AI with your money', name: 'How to Use AI',
     stage: ['stage-1-survive', 'Stage 1: Survive', 'Banking, bills and the next 30 days.'],
@@ -282,6 +298,23 @@ export const FIRST = {
       ['Take each RMD on time.', 'm5'],
       ['Name a beneficiary on every account, and check it.', 'm7'],
       ['Review the plan on a date you set.', 'm7'],
+    ]],
+  ],
+  'start-a-business': [
+    ['This week', [
+      ['Say what you do, and who for, in one sentence.', 'm1'],
+      ['Check whether your work needs a license first.', 'm3'],
+      ['Tell 20 people, with a price.', 'm1'],
+    ]],
+    ['After the first job', [
+      ['Work out what you made per hour.', 'm2'],
+      ['Put the tax money in its own account.', 'm4'],
+      ['Get a free EIN from the IRS.', 'm3'],
+    ]],
+    ['Before you spend or borrow', [
+      ['Read the truth about grants.', 'm5'],
+      ['Book a free advisor.', 'm6'],
+      ['On benefits? Ask how income changes them.', 'm6'],
     ]],
   ],
   'how-to-use-ai': [

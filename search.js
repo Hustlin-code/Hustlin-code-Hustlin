@@ -43,6 +43,8 @@
   /* Common questions whose best answer uses different words than the question.
      First match wins and goes on top. Hrefs may carry a #section. */
   var BEST = [
+    [/^(?!.*(pell|college|school|student|tuition|hous|home|rent|veteran|\bva\b)).*((business|start.?up|government|federal|free) .{0,12}grants?\b|grants? (for|to) .{0,20}(business|start)|free (government|gov) money|lesko)/i, 'start-a-business.html#m5', 'Grants: What’s Real and What Isn’t', 'There is no federal grant for starting a regular small business. The few real programs, and how to spot a scam.'],
+    [/(start|open|run)\w* .{0,12}business|small business|self.?employ|work for myself|\bllc\b|\bein\b|sole propriet|business (license|plan|idea)/i, 'start-a-business.html', 'How to Start a Business', 'First customer, the math, the paperwork in order, taxes, and free help.'],
     [/block ?chain|halving|bitcoin min(er|ing)|ethereum|stable ?coin|meme ?coin|\bnfts?\b|(how|what) (is|are|does|do) .{0,8}(bit ?coins?|crypto)/i, 'how-bitcoin-works.html', 'How Bitcoin Works', 'What crypto is, one payment step by step, and how the kinds differ.'],
     [/crypto|bit ?coin|\bbtc\b|ethereum|stable ?coin|block ?chain|dogecoin|\bnfts?\b/i, 'bitcoin-and-crypto.html', 'Bitcoin and Crypto', 'What it is, how to spot the scams, and what to do if you already sent money.'],
     [/scam|got conned|\bfraud\b|ripped off|(sent|gave|wired|lost) .{0,20}(gift ?cards?|money|zelle|cash ?app|venmo)|identity (theft|stolen)|stole my (identity|money|info)/i, 'need-help-today.html#sent-money', 'I sent money to a scammer', 'Who to call first, by how you paid, and what to say.'],
