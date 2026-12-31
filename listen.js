@@ -7,9 +7,9 @@
      words that are on the page right now.
    - Pages in REC also have a recording (assets/listen/). It plays only for a block
      whose words are exactly the ones recorded; a changed block, a missing file or no
-     signal gets the device voice. While REC_ALL is false, only a page opened with
-     ?bella=1 plays it. The Privacy Policy describes the device voice, so change
-     that text before setting REC_ALL to true.
+     signal gets the device voice. On for everyone since 2026-12-31 (Adam's yes). The
+     Privacy Policy describes both voices, so change both together. REC_ALL = false
+     turns the recordings off, except on a page opened with ?bella=1.
    - Course stages, guides and learn.html show one module at a time: each module
      gets its own button (under the video, when module-video.js adds one).
    - need-help-today gets one button per problem, because nobody in trouble
@@ -25,7 +25,7 @@
 (function () {
   'use strict';
   var ON = true, COUNT = true;
-  var REC_ALL = false, REC = { 'need-help-today': 'get-help' };
+  var REC_ALL = true, REC = { 'need-help-today': 'get-help' };
   var NO_LISTEN = /\/(index|404|library|links|email|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
   var synth = window.speechSynthesis;
   var path = location.pathname.replace(/\/$/, '/index.html');
