@@ -227,7 +227,7 @@ export const POSTS = [
     dek: 'Medicaid work rules start January 1, 2027. Most states will not cut anyone off before July, and many people are excused. Here is who, what counts, and how to prove it.',
     category: 'benefits',
     date: '2026-12-24',
-    lastmod: '2026-12-30',
+    lastmod: '2026-12-31',
     read: 7,
   },
   {

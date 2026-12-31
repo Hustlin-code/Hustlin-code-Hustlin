@@ -82,11 +82,11 @@ function scan(html, onHit) {
   const holes = [];
   const masked = html.replace(MASKED, (m) => {
     holes.push(m);
-    return '\u0000'.repeat(m.length);
+    return '\u0001' + '\u0000'.repeat(m.length - 1);   // \u0001 starts each hole: two side by side used to merge and shift every one after (2026-12-31)
   });
   let i = 0;
   const out = masked.replace(RE, onHit);
-  return out.replace(/\u0000+/g, () => holes[i++]);
+  return out.replace(/\u0001\u0000*/g, () => holes[i++]);
 }
 
 let bad = 0, fixed = 0;

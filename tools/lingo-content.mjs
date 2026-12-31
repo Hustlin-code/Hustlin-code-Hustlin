@@ -12174,6 +12174,7 @@ export const TERMS = [
   "metaDesc": "DDA means demand deposit account, or checking. &ldquo;DDA closure&rdquo; points to a checking account a bank closed. Here is what to ask, and how to fix it.",
   "ogTitle": "DDA Closure &mdash; Learn the Lingo",
   "ogDesc": "You were turned down for a bank account and the reason says &ldquo;DDA closure.&rdquo; Here is what those words mean and the four things to do next.",
+  "eyebrow": "Credit &amp; Debt",
   "h1": "DDA Closure",
   "h1span": "",
   "heroSub": "A reason you may see after a bank turns you down. DDA stands for demand deposit account, which is banker language for a checking account. One in your name was closed.",

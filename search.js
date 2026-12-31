@@ -68,6 +68,7 @@
     [/(buy|buying|afford|first).{0,10}(house|home)|down ?payment/i, 'mortgage-calculator.html', 'Mortgage Calculator', 'What the house really costs each month, with taxes, insurance and PMI.'],
     [/over ?pa(id|yment)/i, 'learn-the-lingo/ssa-overpayment-waiver.html', 'Social Security Overpayment Waiver', 'Ask within 30 days and they have to leave your check alone while they decide.'],
     [/appeal|deadline|denied (ssi|ssdi|disability|benefits|medicaid|snap|unemployment)/i, 'deadline-finder.html', 'Deadline Finder', 'Enter the date on your letter and see the day to act by.'],
+    [/\braise\b.{0,40}(benefit|snap|food stamp|medicaid|child ?care)|(benefit|snap|food stamp|medicaid|child ?care).{0,40}\braise\b|benefits? cliff/i, 'blog/medicaid-snap-80-hour-rule.html#raise', 'Will a raise cost me my benefits?', 'What usually happens to SNAP, Medicaid and child care help, and what to ask first.'],
     [/80 ?hours?|work requirement/i, 'blog/medicaid-snap-80-hour-rule.html', 'The 80-Hour Rules for Medicaid and SNAP', 'Is your state waiting, who is excused, what counts and how to prove it.'],
     [/repo(ssess\w*)?\b/i, 'blog/car-repossession-what-to-do.html', 'Behind on the Car? Before and After Repossession', 'What stops it, what they cannot do, and how to get the car back.'],
     [/lawyer|attorney|legal ?aid|free legal|public defender/i, 'need-help-today.html#legal', 'I need a lawyer and can\u2019t pay for one', 'Find your free legal aid office, and what to say.'],

@@ -37,6 +37,10 @@
       "id": "9-cEkQHqQkw",
       "t": "Building Your Budget Step by Step"
     },
+    "fl-1-m30": {
+      "id": "nuFt9GykfHk",
+      "t": "Why We Hustle"
+    },
     "fl-1-m31": {
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
@@ -77,16 +81,6 @@
      YouTube by itself once VIDEOS holds a newer id. Written by Scripts/Video Pipeline/engine/site_video.py. */
   /* LOCAL:START */
   var LOCAL = {
-    "fl-1-m30": {
-      "file": "FL-S1-M01",
-      "v": "v4-12705",
-      "mb": 13,
-      "t": "Why We Hustle",
-      "old": [
-        "XUnVwwKsjsg",
-        "sHMJacM9hbQ"
-      ]
-    },
     "fl-1-m31": {
       "file": "FL-S1-M02",
       "v": "v4-10398",

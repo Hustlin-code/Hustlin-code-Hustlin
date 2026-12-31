@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>California Help: Rent, Food, Bills and Job Loss</title>
+<meta name="description" content="Who to call in California for rent, food, power bills, child care, a doctor or unemployment, and the state rules to know first. Free, no account.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://hustlin.org/california-help.html">
+<meta property="og:title" content="California Help: Rent, Food, Bills and Job Loss">
+<meta property="og:description" content="Who to call in California for rent, food, power bills, child care, a doctor or unemployment, and the state rules to know first. Free, no account.">
+<meta property="og:image" content="https://hustlin.org/assets/social/get-help.png">
+<meta property="og:url" content="https://hustlin.org/california-help.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="California Help: Rent, Food, Bills and Job Loss">
+<meta name="twitter:description" content="Who to call in California for rent, food, power bills, child care, a doctor or unemployment, and the state rules to know first. Free, no account.">
+<meta name="twitter:image" content="https://hustlin.org/assets/social/get-help.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261231-1457">
+<link rel="stylesheet" href="help.css?v=20261231-1457">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://hustlin.org/california-help.html",
+  "url": "https://hustlin.org/california-help.html",
+  "name": "California Help",
+  "description": "Who to call in California for rent, food, power bills, child care, a doctor or unemployment, and the state rules to know first. Free, no account.",
+  "dateModified": "2026-12-31",
+  "isPartOf": {
+    "@id": "https://hustlin.org/#website"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://hustlin.org/#org",
+    "name": "Hustlin'"
+  }
+}
+</script>
+<!-- No ads on this page, on purpose, like Get Help. -->
+</head>
+<body>
+
+<!-- NAV:START -->
+<!-- ============================================================================
+     THE SHARED NAV — hustlin.org
+     ============================================================================
+     DO NOT EDIT THIS BLOCK INSIDE A PAGE. Edit nav.template.html and run:
+
+         node tools/stamp-nav.mjs
+
+     Same contract as footer.template.html. stamp-nav.mjs --check byte-compares
+     every page's NAV:START/END block against this file and fails the deploy if
+     one has drifted, so a hand-edited copy cannot survive a ship.
+
+     WHY THIS EXISTS
+
+     Before this there were four navs and no owner:
+
+       index.html                 no <nav> at all
+       the Markets hub            a logo, and nothing else — every route out of
+                                  the Markets section was the footer
+       blog.html / about.html     logo + 2 links
+       stage / FL / guide pages   logo + the 5 stage buttons
+       calculator pages           a logo
+
+     None of them knew the calculators or the situation guides existed. That is
+     why sixteen calculators and six guides were reachable only from the footer:
+     not a design failure, an ownership failure. One template fixes it for every
+     page at once, and makes "add a calculator, it appears site-wide" true by
+     construction rather than by remembering.
+
+     THE PANEL CONTENTS ARE IN THE HTML ON PURPOSE
+
+     Every link below is in the markup and revealed with CSS. Nothing is
+     injected on open. This is the same rule as the blog index's Show-all rows:
+     the crawler never opens a menu, so a link that only exists after a click
+     does not exist. This is the site's main internal linking surface — it has
+     to be readable on first fetch.
+
+     HEIGHT IS LOAD-BEARING. `.nav` is position:fixed at 108px and blog/post.css
+     compensates for it at 108 / 76 / 64. If this markup changes the nav's
+     height, those breakpoints move with it or the breadcrumb clipping on every
+     blog post comes straight back.
+     ========================================================================= -->
+<a class="hfy-skip" href="#hfy-content">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <!-- width/height MUST match the file's real 1423x572 ratio. They are layout
+       hints that reserve space before the image loads, not a resize: give them
+       a ratio the file does not have and the browser draws the logo squashed
+       to fit. 239x96 is 1423x572 scaled to the 96px bar height, and .nav-home
+       img pins height:96px;width:auto so the aspect holds regardless.
+       mix-blend-mode:screen drops the logo's black backing on the dark bar. -->
+  <a class="nav-home" href="index.html">
+    <img src="assets/hustlin-logo.webp" alt="Hustlin' — home" width="239" height="96" decoding="async">
+  </a>
+
+  <!-- The drawer toggle. Hidden above 1100px, where the hover panels work.
+       aria-expanded is the state a screen reader actually reads, so the script
+       below keeps it in sync rather than relying on a class. -->
+  <button class="nav-burger" type="button" aria-expanded="false"
+          aria-controls="nav-menu" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-menu" id="nav-menu">
+    <!-- HUSTLIN' — the whole course library in one panel.
+         ======================================================================
+         Renamed from "Learn" 2026-08-12. "Learn" was a category label that
+         could belong to any site; the brand is the product here, and the first
+         item in the bar is the one people read as "what is this place".
+
+         Courses folded in at the same time. A separate top-level "Courses"
+         item split the library across two hovers and implied the deeper courses were
+         a different site section. It is not: it is the same ladder, further
+         up. Core course on the left, deeper courses on the right, one hover.
+         Since 2026-12-16 every course is free with no account, so the right
+         column carries no price.
+         Nothing was deleted — every link that was under Courses is still here,
+         and index.html#courses is still reachable from the footer
+         and the homepage. -->
+    <!-- GET HELP - first in the bar. Added 2026-12-24. The words are always a
+         plain link to the page: the person who needs it most has the least
+         patience for a menu. The panel (Adam, 2026-12-27) is a shortcut to each
+         problem, and it is where My Plan lives on desktop. The # links are the
+         ids of the cards on the page: rename one there, rename it here. -->
+    <li class="nav-item nav-item-help">
+      <a class="nav-top" href="need-help-today.html">Get Help</a>
+      <div class="nav-panel nav-panel-wide">
+        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+        <p class="nav-panel-h">What is happening?</p>
+        <div class="nav-cols">
+          <a href="need-help-today.html#rent">Behind on rent</a>
+          <a href="need-help-today.html#power">Shutoff notice</a>
+          <a href="need-help-today.html#food">Need food</a>
+          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+          <a href="need-help-today.html#job">Lost my job</a>
+          <a href="need-help-today.html#doctor">Need a doctor</a>
+          <a href="need-help-today.html#legal">Need a lawyer</a>
+          <a href="need-help-today.html#frozen">Bank account frozen</a>
+          <a href="need-help-today.html#collector">Debt collector or court papers</a>
+          <a href="need-help-today.html#payday">About to take a payday loan</a>
+          <a href="need-help-today.html#ride">No way to get there</a>
+          <a href="veterans.html">I am a veteran</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Tools</p>
+        <div class="nav-cols">
+          <a href="letters-and-scripts.html">Letters and scripts</a>
+          <a href="deadline-finder.html">Deadline Finder</a>
+          <a href="money-calendar.html">Money Calendar</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
+        <div class="nav-cols">
+          <a href="program-kit.html">Free class kit</a>
+          <a href="handouts.html">Pages to print</a>
+          <a href="work-with-us.html">For Programs</a>
+        </div>
+        <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-learn">
+      <a class="nav-top" data-phone="Lessons" href="financial-literacy.html">Courses</a>
+      <div class="nav-panel nav-panel-learn">
+        <div class="nav-learn-cols">
+          <div class="nav-learn-free">
+            <p class="nav-panel-h">The free course &mdash; no account</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+          </div>
+          <div class="nav-learn-paid">
+            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
+            <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
+            <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
+            <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
+            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
+            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-guides">
+      <!-- Points at the guides section of financial-literacy.html, NOT at
+           learn.html. It used to point at learn.html: the noindex, gated
+           course shell, which serves no guide content at all. That put a
+           link to a noindex page on all 120 stamped pages and is part of why
+           Search Console and Bing keep reporting learn.html URLs. -->
+      <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Start where you are. All free.</p>
+        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, a bank account, work, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Untangling shared money and debt</span></a>
+        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>After bankruptcy, or losing it all</span></a>
+        <a href="starting-late.html"><b>Starting Late</b><span>What still works at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
+        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
+        <a href="start-a-business.html"><b>Starting a Business</b><span>First customer, paperwork, real grants</span></a>
+        <a href="how-to-use-ai.html"><b>New to AI?</b><span>What to type, what to leave out</span></a>
+        <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
+      </div>
+    </li>
+
+    <!-- The Markets menu was removed 2026-10-09 along with the Markets section
+         (the hub, the four pillar pages and the viewer pages are now redirect
+         stubs to the homepage). The glossary's "Markets & Trading"
+         group is unaffected — it lives under Learn the Lingo. -->
+
+    <li class="nav-item nav-item-calc">
+      <a class="nav-top" href="calculate-your-hustle.html">Calculators</a>
+      <!-- Deep links go to the standalone pages, never the hub's fragments.
+           Google indexes documents, not anchors — an anchor cannot rank on its
+           own. Same rule as the course and blog deep links. -->
+      <div class="nav-panel nav-panel-wide">
+        <p class="nav-panel-h">Thirty calculators, no sign-up</p>
+        <div class="nav-cols">
+          <a href="budget-calculator.html">Budget</a>
+          <a href="debt-payoff-calculator.html">Debt payoff</a>
+          <a href="debt-overview-calculator.html">Debt overview</a>
+          <a href="emergency-fund-calculator.html">Emergency fund</a>
+          <a href="paycheck-calculator.html">Paycheck</a>
+          <a href="paycheck-split-calculator.html">Paycheck split</a>
+          <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          <a href="net-worth-calculator.html">Net worth</a>
+          <a href="credit-utilization-calculator.html">Credit utilization</a>
+          <a href="sinking-fund-calculator.html">Sinking fund</a>
+          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+          <a href="compound-interest-calculator.html">Compound interest</a>
+          <a href="investment-growth-calculator.html">Investment growth</a>
+          <a href="financial-freedom-calculator.html">Financial freedom</a>
+          <a href="mortgage-calculator.html">Mortgage</a>
+          <a href="auto-loan-calculator.html">Auto loan</a>
+          <a href="roth-conversion-calculator.html">Roth conversion</a>
+          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        </div>
+        <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
+      </div>
+    </li>
+
+    <li class="nav-item nav-item-lingo nav-item-end">
+      <a class="nav-top" href="learn-the-lingo.html">Lingo</a>
+      <!-- THE TERM LIST IS GENERATED, NOT TYPED.
+           The rows below are filled by tools/nav-template.mjs from TERMS in
+           tools/lingo-content.mjs, so adding a glossary term puts it in the nav
+           on every page by construction rather than by remembering — the same
+           contract the calculator count already has. Do not hand-type a term
+           row here: stamp-nav.mjs byte-compares this block against every page
+           and the next build-lingo run would disagree with it.
+
+           Every term is listed rather than a curated subset. The glossary is
+           the site's largest crawlable surface and this panel is its only
+           entry point in the nav — a term that is not linked here is reachable
+           only from the hub's A-Z index. Same reasoning as the note above
+           about links that only exist after a click. -->
+      <div class="nav-panel nav-panel-xwide">
+        <p class="nav-panel-h">Sixty-two terms in plain English</p>
+        <div class="nav-cols">
+          <a href="learn-the-lingo.html#g-credit-debt"><b>Credit &amp; Debt</b><span>13 terms &middot; cards, scores, collections, mortgage costs</span></a>
+          <a href="learn-the-lingo.html#g-saving-interest"><b>Saving &amp; Interest</b><span>8 terms &middot; how money grows, and what a rate really is</span></a>
+          <a href="learn-the-lingo.html#g-taxes"><b>Taxes &amp; Inheritance</b><span>7 terms &middot; gains, basis, and what heirs actually owe</span></a>
+          <a href="learn-the-lingo.html#g-retirement"><b>Retirement</b><span>3 terms &middot; accounts, limits, required withdrawals</span></a>
+          <a href="learn-the-lingo.html#g-investing"><b>Investing</b><span>6 terms &middot; funds, valuation, reading a company</span></a>
+          <a href="learn-the-lingo.html#g-markets"><b>Markets &amp; Trading</b><span>13 terms &middot; charts, indicators, risk, your own head</span></a>
+          <a href="learn-the-lingo.html#g-economy"><b>The Economy</b><span>5 terms &middot; inflation, the Fed, recessions, curves</span></a>
+          <a href="learn-the-lingo.html#g-rights"><b>Benefits &amp; Rights</b><span>7 terms &middot; what they can take, and what they cannot</span></a>
+        </div>
+        <a class="nav-panel-all" href="learn-the-lingo.html#atoz">The whole glossary, A to Z &rarr;</a>
+      </div>
+    </li>
+
+    <!-- BLOG - the category rows come from tools/blog-content.mjs through
+         tools/nav-template.mjs. A category shows up here with its first post. -->
+    <li class="nav-item nav-item-blog nav-item-end">
+      <a class="nav-top" href="blog.html">Blog</a>
+      <div class="nav-panel nav-panel-mid">
+        <p class="nav-panel-h">Short reads, by topic</p>
+        <div class="nav-cols">
+          <a href="blog.html#latest">Latest</a>
+          <a href="blog.html#cat-housing">Housing</a>
+          <a href="blog.html#cat-work">Work</a>
+          <a href="blog.html#cat-benefits">Benefits</a>
+          <a href="blog.html#cat-banking">Banking</a>
+          <a href="blog.html#cat-credit">Credit</a>
+          <a href="blog.html#cat-debt">Debt</a>
+          <a href="blog.html#cat-saving">Saving</a>
+          <a href="blog.html#cat-taxes">Taxes</a>
+          <a href="blog.html#cat-reentry">Reentry</a>
+          <a href="blog.html#cat-disability">Disability Finance</a>
+          <a href="blog.html#cat-markets">Markets</a>
+        </div>
+        <a class="nav-panel-all" href="blog.html">All posts &rarr;</a>
+      </div>
+    </li>
+
+    <!-- DEALS - its own item, not part of Get Help (Adam, 2026-12-26). The # links
+         are the ids of the cards on the page. -->
+    <li class="nav-item nav-item-deals nav-item-end">
+      <a class="nav-top" href="free-stuff-and-deals.html">Deals</a>
+      <div class="nav-panel">
+        <p class="nav-panel-h">Spend less this week</p>
+        <a href="free-stuff-and-deals.html#ads">My store&rsquo;s weekly ad</a>
+        <a href="deals-calendar.html">Deals calendar: when to buy</a>
+        <a href="free-stuff-and-deals.html#near">Stores near me</a>
+        <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
+        <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#free">Free stuff</a>
+        <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
+        <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
+        <a class="nav-panel-all" href="free-stuff-and-deals.html">All free stuff and deals &rarr;</a>
+      </div>
+    </li>
+
+    <!-- The icon is decoration; the word is what screen readers and the phone
+         drawer use. On desktop the word is visually hidden to save width. Phones
+         have Search in the bottom bar, so their menu leaves it out. -->
+    <li class="nav-item nav-item-flat nav-item-search"><a class="nav-top" href="search.html"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg><span>Search</span></a></li>
+
+    <!-- PHONES ONLY, inside the bottom bar's menus (see BOTTOM BAR in the script
+         below). On desktop My Plan is in the Get Help panel. -->
+    <li class="nav-item nav-item-flat nav-sheet-only nav-only-learn"><a class="nav-top" href="show.html">Hustlin&rsquo; Weekly, the Sunday show</a></li>
+    <li class="nav-item nav-item-flat nav-sheet-only nav-only-tools"><a class="nav-top" href="my-plan.html">My Plan</a></li>
+  </ul>
+
+  <!-- The brand button, not a flat pill. The generic yellow rectangle was the
+       one element in this nav that could have belonged to any site; the
+       Hustlin' buttons are the identity. Intrinsic size is 560x196, drawn at
+       178 wide so it sits inside the 108px bar without forcing its height. -->
+  <!-- RIGHT RAIL — the CTA plus the login control. 2026-12-16.
+       "Log in" is real markup, not injected, so it is in the upper right on
+       every page with or without JavaScript. When a session exists, auth.js
+       swaps it for the account menu (avatar, change password, reset
+       progress, sign out) in the same spot. An account is optional: it only
+       syncs progress across devices; every course is open without one.
+       The rail keeps the 239px width the centering rule below depends on,
+       which is why the CTA art is drawn at 150 wide here, not 178. -->
+  <div class="nav-right">
+    <a class="nav-cta-btn" href="stage-1-survive.html">
+      <img src="assets/buttons/StartJourney.webp"
+           alt="Start your Hustlin' journey now — free, no account"
+           width="560" height="196" decoding="async">
+    </a>
+    <a class="nav-login" id="hfy-nav-login" href="login.html">Log in</a>
+  </div>
+</nav>
+<!-- Stage progress, moved off the old per-page .nav-stages strip.
+     ==========================================================================
+     Nineteen pages used to carry a five-button progress strip inside their own
+     <nav>. It duplicated the Learn panel's five stages and its only unique
+     content was STATE: which stage you are on, which are finished. Stacking it
+     under a shared nav would have meant two navigation bars and a change to the
+     108px fixed height that blog/post.css compensates for.
+
+     So the state moves into the panel instead. It is read from localStorage,
+     which is where progress already lived — the strip was never server-rendered
+     either, so nothing SEO-visible is lost and the stamped markup stays
+     byte-identical on every page, which is what lets --check gate it.
+
+     Deliberately inline and dependency-free: this runs on calculator and
+     Markets pages that never load app.js. It only ever adds classes. -->
+<script>
+/* ── MOBILE DRAWER ─────────────────────────────────────────────────────────
+   Below 1100px the hover panels are unusable, so the menu was simply hidden —
+   which meant phone visitors, almost certainly the majority, still could not
+   reach the sixteen calculators or the six guides. That was the original
+   problem left unsolved on most of the traffic.
+
+   Until 2026-12-27 the drawer showed every panel spread open: about five
+   phone screens, with Blog at the bottom. Adam asked for it to be fixed. Now each
+   section is a button that opens its own links, one at a time, so the whole
+   menu fits one screen. Every link is still in the HTML. If this script stops
+   early, the sections stay open, as they were before.
+
+   No focus TRAP, deliberately. A trap needs to be perfect or it is worse than
+   nothing — get it wrong and a keyboard user is stuck in a menu with no way
+   out. Escape closes, the toggle keeps focus, and tabbing past the last link
+   continues into the page, which is a defensible order rather than a cage. */
+(function(){
+  var nav = document.querySelector('.nav');
+  var btn = nav && nav.querySelector('.nav-burger');
+  if (!nav || !btn) return;
+
+  var items = [].slice.call(nav.querySelectorAll('.nav-item')).filter(function(li){ return li.querySelector('.nav-panel'); });
+  function openSection(li){
+    items.forEach(function(o){
+      var on = o === li;
+      o.classList.toggle('is-sec', on);
+      o.querySelector('.nav-tog').setAttribute('aria-expanded', String(on));
+    });
+  }
+  items.forEach(function(li, n){
+    var top = li.querySelector('.nav-top'), panel = li.querySelector('.nav-panel'), b = document.createElement('button');
+    b.type = 'button'; b.className = 'nav-tog'; b.textContent = top.textContent;
+    panel.id = 'nav-panel-' + n;
+    b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', panel.id);
+    b.addEventListener('click', function(){
+      var on = li.classList.contains('is-sec') === false;
+      openSection(on ? li : null);
+      if (on) li.parentNode.scrollTop = li.offsetTop;
+    });
+    li.insertBefore(b, panel);
+    // Desktop: a panel put away with Escape, or by picking a link on this
+    // same page, stays away until the pointer or the focus has left it.
+    function back(){ li.classList.remove('is-shut'); }
+    li.addEventListener('mouseleave', function(){ if (li.contains(document.activeElement) === false) back(); });
+    li.addEventListener('focusout', function(e){
+      if (li.contains(e.relatedTarget) === false && li.matches(':hover') === false) back();
+    });
+    panel.addEventListener('click', function(e){
+      var a = e.target.closest('a');
+      if (a && li.matches(':hover')){ li.classList.add('is-shut'); a.blur(); }
+    });
+  });
+  nav.classList.add('nav-acc');
+
+  function setOpen(open){
+    if (open === false){ openSection(null); endSheet(); }
+    nav.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    // Stop the page scrolling behind an open full-height drawer.
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+  }
+
+  /* BOTTOM BAR (Adam, 2026-12-28). On phones the bar at the bottom of the screen
+     (.hfy-tabs in footer.template.html) IS the menu, and the three-line button is
+     hidden. A tab with data-sheet slides up part of this same menu; styles.css
+     decides which sections each one shows. If this script stops early the button
+     stays and the tabs are plain links. While a menu is open the page has one
+     extra history step, so the phone's Back button closes it. Links picked from
+     the menu REPLACE that step, so Back from the next page lands here as usual. */
+  var phone = window.matchMedia ? window.matchMedia('(max-width:720px)') : null;
+  var menu = nav.querySelector('.nav-menu'), sheet = '', opener = null, stepped = false;
+  function tabs(){ return [].slice.call(document.querySelectorAll('.hfy-tabs a[data-sheet]')); }
+  function markTabs(){
+    tabs().forEach(function(t){ t.setAttribute('aria-expanded', String(sheet !== '' && t.getAttribute('data-sheet') === sheet)); });
+  }
+  function endSheet(){
+    if (sheet === '') return;
+    sheet = ''; nav.removeAttribute('data-sheet'); markTabs();
+    if (menu.contains(document.activeElement) && opener) opener.focus({preventScroll:true});
+    if (stepped){ stepped = false; history.back(); }
+  }
+  function openSheet(t){
+    sheet = t.getAttribute('data-sheet'); opener = t;
+    nav.setAttribute('data-sheet', sheet);
+    items.forEach(function(li){
+      var top = li.querySelector('.nav-top');
+      li.querySelector('.nav-tog').textContent = top.getAttribute('data-phone') || top.textContent;
+    });
+    openSection(nav.querySelector({help:'.nav-item-help', tools:'.nav-item-calc', deals:'.nav-item-deals'}[sheet] || '.nav-none'));
+    setOpen(true);
+    btn.setAttribute('aria-expanded', 'false');
+    menu.scrollTop = 0; markTabs();
+    if (stepped === false){ history.pushState({hfySheet:1}, ''); stepped = true; }
+    menu.focus({preventScroll:true});
+  }
+  if (phone && window.history && history.pushState){
+    nav.classList.add('has-bar'); menu.tabIndex = -1;
+    var ready = function(){
+      if (tabs().length === 0){ nav.classList.remove('has-bar'); return; }
+      tabs().forEach(function(t){ t.setAttribute('role', 'button'); t.setAttribute('aria-controls', 'nav-menu'); });
+      markTabs();
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+    window.addEventListener('popstate', function(){
+      if (sheet !== ''){ stepped = false; setOpen(false); }
+    });
+    document.addEventListener('click', function(e){
+      if (phone.matches === false || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var t = e.target.closest('.hfy-tabs a[data-sheet]');
+      if (t){
+        e.preventDefault();
+        if (sheet === t.getAttribute('data-sheet')) setOpen(false); else openSheet(t);
+        return;
+      }
+      if (sheet === '') return;
+      var a = e.target.closest('a[href]');
+      if (a && a.target !== '_blank'){
+        e.preventDefault(); e.stopPropagation();
+        stepped = false; setOpen(false); location.replace(a.href);
+      } else if (menu.contains(e.target) === false) setOpen(false);
+    }, true);
+    document.addEventListener('keydown', function(e){
+      if (e.key === ' ' && phone.matches && e.target.matches && e.target.matches('.hfy-tabs a[data-sheet]')){ e.preventDefault(); e.target.click(); }
+    });
+    phone.addEventListener('change', function(){ if (sheet !== '') setOpen(false); });
+    // Coming back with the phone's Back button can restore the page as it was left.
+    window.addEventListener('pageshow', function(e){ if (e.persisted && sheet !== ''){ stepped = false; setOpen(false); } });
+  }
+
+  btn.addEventListener('click', function(){
+    setOpen(nav.classList.contains('is-open') === false);
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && nav.classList.contains('is-open')){
+      var was = sheet === '' ? btn : opener;
+      setOpen(false); was.focus();
+    } else if (e.key === 'Escape'){
+      items.forEach(function(li){
+        if (li.matches(':hover') || li.contains(document.activeElement)){
+          if (li.querySelector('.nav-panel').contains(document.activeElement)) li.querySelector('.nav-top').focus();
+          li.classList.add('is-shut');
+        }
+      });
+    }
+  });
+
+  // Any navigation closes it. Without this, a same-page anchor leaves the
+  // drawer covering the thing it just jumped to.
+  nav.addEventListener('click', function(e){
+    if (e.target.closest('.nav-menu a')) setOpen(false);
+  });
+
+  // Crossing back above the breakpoint with the drawer open leaves the page
+  // unscrollable and the menu in a state the desktop CSS does not describe.
+  if (window.matchMedia){
+    window.matchMedia('(min-width:1101px)').addEventListener('change', function(m){
+      if (m.matches) setOpen(false);
+    });
+  }
+})();
+(function(){
+  try{
+    var p = JSON.parse(localStorage.getItem('hfy_progress_v2') || '{}');
+    var here = location.pathname.split('/').pop() || 'index.html';
+    var links = document.querySelectorAll('.nav-panel a[data-stage]');
+    for (var i = 0; i < links.length; i++){
+      var a = links[i], s = p[a.getAttribute('data-stage')];
+      // pct is written by app.js; treat anything at 100 as finished.
+      if (s && Number(s.pct) >= 100) a.classList.add('is-done');
+      if (a.getAttribute('href').split('/').pop() === here) a.classList.add('is-here');
+    }
+  }catch(e){}
+})();
+/* ── LOGIN / ACCOUNT ─────────────────────────────────────────────────────────
+   2026-12-16. Two jobs, both dependency-free:
+   1. Point "Log in" back at this page, so signing in returns you here.
+   2. If this browser already holds a Supabase session and the page does not
+      load the auth stack itself (calculators, glossary, guides, the five
+      public Financial Literacy stages), load it — so the account menu shows
+      in the upper right and rewards.js can sync progress. A signed-out
+      visitor pays nothing: no session key in localStorage, nothing loads.
+   Runs at DOMContentLoaded because pages load auth.js at the END of <body>,
+   after this nav, and the "does the page have it already" check must see it. */
+(function(){
+  var login = document.getElementById('hfy-nav-login');
+  if (!login) return;
+  var base = (login.getAttribute('href') || '').replace(/login\.html.*$/, '');
+  try {
+    login.setAttribute('href', base + 'login.html?redirect=' +
+      encodeURIComponent(location.pathname + location.search + location.hash));
+  } catch (e) {}
+
+  function hasSession(){
+    try {
+      // Counts DOWN on purpose: a bare less-than sign in this inline script
+      // reads as a tag opener to tools/crosslink-lingo.mjs, which then treats
+      // the rest of the page as script and strips every glossary link.
+      for (var i = localStorage.length - 1; i >= 0; i--){
+        if (/^sb-.+-auth-token$/.test(localStorage.key(i) || '')) return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+  function load(src, done){
+    var s = document.createElement('script');
+    if (src.indexOf('supabase-js@2.106.1/') > 0){ s.integrity = 'sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT'; s.crossOrigin = 'anonymous'; }
+    s.src = src; s.onload = done;
+    s.onerror = function(){ console.error('nav: could not load ' + src); };
+    document.body.appendChild(s);
+  }
+  function start(){
+    if (document.querySelector('script[src*="auth.js"]')) return;   // page has it
+    if (!hasSession()) return;
+    // Reuse the deploy's cache-bust token from styles.css so a new deploy
+    // reaches returning visitors here too.
+    var css = document.querySelector('link[href*="styles.css"]');
+    var m = css && /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '');
+    var v = m ? '?v=' + m[1] : '';
+    load('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js', function(){
+      load(base + 'supabase-config.js' + v, function(){
+        load(base + 'auth.js' + v, function(){});
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
+</script>
+<span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
+<!-- NAV:END -->
+
+<!-- STATE:START - generated by tools/build-states.mjs from tools/states/california.json. Do not edit. -->
+<section class="nh-hero">
+  <div class="nh-hero-in">
+    <p class="nh-crumb"><a href="index.html">Hustlin'</a> / <a href="need-help-today.html">Get Help</a> / California</p>
+    <h1 class="hero-h1">Help in California.<br><em>Who to call first.</em></h1>
+    <p class="nh-sub hero-sub">The California offices, phone numbers and rules for eight common problems.</p>
+    <div class="nh-row nh-two"><a class="nh-btn" href="tel:211">Call 211 now</a><a class="nh-btn nh-alt" href="need-help-today.html">All problems, any state</a></div>
+  </div>
+</section>
+<main class="nh-body nh-pick nh-split"><div class="nh-in-wrap">
+<div class="nh-danger"><p><strong>In danger right now? Call <a href="tel:911">911</a>.</strong> Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour.</p></div>
+<div class="nh-list nh-noprint"><h2 class="nh-h2" id="pick" style="margin-top:0">What is happening?</h2><ul class="nh-tiles"><li><a class="nh-tile" href="#rent"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></svg><span>Behind on rent</span></a></li><li><a class="nh-tile" href="#power"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg><span>Shutoff notice</span></a></li><li><a class="nh-tile" href="#child-care"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="6" r="3"/><circle cx="17" cy="11" r="2"/><path d="M3 21v-5a5 5 0 0 1 10 0v5M14 21v-3a3 3 0 0 1 6 0v3"/></svg><span>No child care</span></a></li><li><a class="nh-tile" href="#food"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21v-7M17 14c-2 0-3-2-3-5s1-6 3-6z"/></svg><span>Need food</span></a></li><li><a class="nh-tile" href="#doctor"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg><span>Need a doctor</span></a></li><li><a class="nh-tile" href="#job"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg><span>Lost my job</span></a></li><li><a class="nh-tile" href="#collector"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Debt collector or court papers</span></a></li><li><a class="nh-tile" href="#legal"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg><span>Need a lawyer</span></a></li></ul></div>
+<section class="nh-card" data-pick id="rent">
+<h2>Behind on rent in California</h2>
+<p><strong>Got a Summons and Complaint? That is an eviction case. File an Answer with the court within <strong>10 court days</strong>, and call legal aid today.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Find free legal aid near you</a><p>From the Legal Services Corporation. Type your address or city and it shows the legal aid office that covers you. It is for people with low incomes.</p></li><li><a class="nh-btn nh-alt" href="https://selfhelp.courts.ca.gov/eviction-tenant" target="_blank" rel="noopener">See the courts&rsquo; step-by-step guide</a><p>From the California courts, in English and Spanish. The forms are there too.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>For late rent, the landlord has to give you <strong>3 days</strong> in writing first. Weekends and court holidays don&rsquo;t count. Pay all of it in that time and they shouldn&rsquo;t start a case.</li><li>The 10 days to answer also skip weekends and court holidays. They start the day after you get the papers. Miss them and the judge can decide without you.</li><li>Can&rsquo;t pay the court fee? Ask the court for a fee waiver.</li><li>A landlord can&rsquo;t change your locks, take your things or shut off your water, heat or power to make you leave.</li><li>If you lose, the sheriff&rsquo;s notice gives you <strong>5 days</strong> to move. You can ask the court for more time. An appeal does not stop the sheriff.</li><li>Does your landlord have a federally backed mortgage, or get help from certain federal housing programs? Then the notice has to be <strong>30 days</strong>.</li></ul><p class="st-maybe" data-until="2027-07-29"><strong>Double-check this:</strong> your city or county may protect renters more than the state does. If your landlord broke a local rule, that can be a defense. Ask legal aid what covers your address.</p><p class="st-local"><strong>Your county or city:</strong> <a href="https://www.lawhelpca.org/find-legal-help" target="_blank" rel="noopener">Pick your county</a>. LawHelpCA, named by the state courts, lists the legal aid offices and other free or low-cost help in each county.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#rent">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://selfhelp.courts.ca.gov/eviction-tenant/respond" target="_blank" rel="noopener">California courts, answer an eviction case</a>; <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=1167" target="_blank" rel="noopener">Code of Civil Procedure 1167, days to answer</a>; <a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Legal Services Corporation, find legal aid</a>; <a href="https://selfhelp.courts.ca.gov/eviction-tenant" target="_blank" rel="noopener">California courts, eviction guide for tenants</a>; <a href="https://selfhelp.courts.ca.gov/eviction-tenant/notice" target="_blank" rel="noopener">California courts, if you get a notice</a>; <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=1161" target="_blank" rel="noopener">Code of Civil Procedure 1161, notice</a>; <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&amp;sectionNum=789.3" target="_blank" rel="noopener">Civil Code 789.3, lockouts and shutoffs</a>; <a href="https://selfhelp.courts.ca.gov/eviction-tenant/lose-case" target="_blank" rel="noopener">California courts, if you lose the case</a>; <a href="https://selfhelp.courts.ca.gov/eviction-resources" target="_blank" rel="noopener">California courts, legal and housing resources</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="power">
+<h2>Shutoff notice in California</h2>
+<p><strong>Got a shutoff notice? A local agency can help with the bill, and the most urgent cases have their own crisis help. Find yours by city.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.csd.ca.gov/Pages/FindServicesInYourArea.aspx?ct=Energy_Bill" target="_blank" rel="noopener">Find your local energy help</a><p>From the state. Type your city or click your county.</p></li><li><a class="nh-btn nh-alt" href="tel:18006497570">Payment plan help: <span style="white-space:nowrap">1-800-649-7570</span></a><p>The Public Utilities Commission. Call your power company first. If they won&rsquo;t work with you, call here. Monday to Friday, 8:30 a.m. to 4:30 p.m.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>Say it if you have a 24 or 48 hour shutoff notice, or the power is already off. That is what crisis help is for.</li><li>The money is limited and goes to the households that need it most first. You can qualify and still be turned down, so apply early.</li><li>Low income? Ask your power company for <strong>CARE</strong>. It can take 30% to 35% off your electric bill.</li><li>The state commission can&rsquo;t help with a power company owned by a city or public agency, like LADWP in Los Angeles or SMUD in Sacramento. Call them directly.</li></ul><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#power">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.csd.ca.gov/Pages/LIHEAPProgram.aspx" target="_blank" rel="noopener">California CSD, energy assistance</a>; <a href="https://www.csd.ca.gov/Pages/FindServicesInYourArea.aspx?ct=Energy_Bill" target="_blank" rel="noopener">California CSD, find energy bill help</a>; <a href="https://www.cpuc.ca.gov/consumer-support/late-bill-assistance/make-a-payment-plan" target="_blank" rel="noopener">California Public Utilities Commission, payment plans</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="child-care">
+<h2>No child care in California</h2>
+<p><strong>The state helps pay for child care in two ways: vouchers you take to a caregiver you choose, and centers it pays directly.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.cdss.ca.gov/inforesources/calworks-child-care/parent-information-and-resources" target="_blank" rel="noopener">See how to get help paying</a><p>The state&rsquo;s page for parents. Open &ldquo;Finding Child Care&rdquo; and &ldquo;Paying for Child Care.&rdquo;</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>On CalWORKs cash aid? Ask your county for child care now. The state calls the first two stages an <strong>entitlement</strong>, so they don&rsquo;t depend on whether money is left.</li><li>Just left cash aid? You may still get that child care for up to 24 months.</li><li>A voucher can pay a relative, friend or neighbor. They may have to pass a background check first.</li><li>Many of the programs cover children from birth through age 12, and older children with special needs.</li><li>If the agency cuts or changes your help, you have a right to appeal.</li></ul><p class="st-local"><strong>Your county or city:</strong> <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">Find your county office</a>. The state&rsquo;s list, with addresses and phone numbers for most counties.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#child-care">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.cdss.ca.gov/inforesources/calworks-child-care/parent-information-and-resources" target="_blank" rel="noopener">CDSS, child care help for parents</a>; <a href="https://www.cdss.ca.gov/inforesources/calworks-child-care" target="_blank" rel="noopener">CDSS, CalWORKs child care</a>; <a href="https://www.cdss.ca.gov/inforesources/calworks-child-care/subsidized-programs" target="_blank" rel="noopener">CDSS, child care programs</a>; <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">CDSS, county offices</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="food">
+<h2>Need food in California</h2>
+<p><strong>SNAP (food stamps) is called CalFresh here. Your county runs it.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="tel:18778473663">Call: <span style="white-space:nowrap">1-877-847-3663</span></a><p>The CalFresh Benefits line.</p></li><li><a class="nh-btn nh-alt" href="https://www.cdss.ca.gov/inforesources/calfresh" target="_blank" rel="noopener">See CalFresh help online</a><p>The state&rsquo;s page. It links to GetCalFresh, a free service that helps with papers and the interview.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>Tell them what you pay for housing and utilities. It counts when they set your amount.</li><li>You can also text CalFresh at 80260.</li><li>The card works at any grocery store or farmers market that takes EBT.</li></ul><p class="st-local"><strong>Your county or city:</strong> <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">Find your county office</a>. The state&rsquo;s list, with addresses and phone numbers for most counties.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#food">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.cdss.ca.gov/inforesources/calfresh" target="_blank" rel="noopener">CDSS, CalFresh</a>; <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">CDSS, county offices</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="doctor">
+<h2>Need a doctor in California</h2>
+<p><strong>Medicaid is called Medi-Cal here. Adults 19 to 64 can qualify because of a low income.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.dhcs.ca.gov/medi-cal/apply/" target="_blank" rel="noopener">Apply for Medi-Cal</a><p>The state&rsquo;s page. Apply online, by mail, by phone or in person.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>Starting <strong>January 2027</strong>, some adults 19 to 64 have to work, volunteer, train or go to school to keep it. One way is 80 hours a month. Another is income of at least $580 a month before taxes.</li><li>You are excused if you care for a child 13 or younger who lives with you, are pregnant or were in the last year, have a disability or medical condition, are in drug or alcohol treatment, or left jail or prison in the last 90 days. There are others, so ask.</li><li>If the rules cover you and you don&rsquo;t follow them, you could lose Medi-Cal after <strong>June 30, 2027</strong>.</li><li>Open every letter right away and answer it fast. Tell your county if you move.</li></ul><p class="st-maybe" data-until="2027-07-29"><strong>Double-check this:</strong> the rules for immigrants, older adults and adults 19 to 64 are changing in steps through 2028. The state lists each date at <a href="https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/" target="_blank" rel="noopener">Medi-Cal Changes</a>. Your county makes the final decision.</p><p class="st-local"><strong>Your county or city:</strong> <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">Find your county office</a>. The state&rsquo;s list, with addresses and phone numbers for most counties.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#doctor">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.dhcs.ca.gov/medi-cal/updates/work-rules/" target="_blank" rel="noopener">DHCS, Medi-Cal work rules</a>; <a href="https://www.dhcs.ca.gov/medi-cal/apply/" target="_blank" rel="noopener">DHCS, apply for Medi-Cal</a>; <a href="https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/" target="_blank" rel="noopener">DHCS, Medi-Cal changes</a>; <a href="https://www.cdss.ca.gov/county-offices" target="_blank" rel="noopener">CDSS, county offices</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="job">
+<h2>Lost my job in California</h2>
+<p><strong>File with the Employment Development Department (EDD) as soon as you lose the job.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.labor.ca.gov/resources/" target="_blank" rel="noopener">Get to the EDD claim page</a><p>The state Labor Agency&rsquo;s page. Open &ldquo;Unemployment Insurance&rdquo; and follow the link to EDD.</p></li><li><a class="nh-btn nh-alt" href="https://cuiab.ca.gov/appeal-process/" target="_blank" rel="noopener">Turned down? See how to appeal</a><p>The state board that hears unemployment appeals.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>It can last up to <strong>26 weeks</strong> at your full weekly amount. It can be less if you earned little in the months they count.</li><li>Turned down? You have <strong>30 calendar days</strong> from the date EDD mailed the notice to appeal in writing. Send it to the EDD address on the notice.</li><li>Missed the 30 days? Appeal anyway and explain why it is late.</li></ul><p class="st-maybe" data-until="2027-07-29"><strong>Double-check this:</strong> we could not open EDD&rsquo;s own website on December 31, 2026, so its phone number and the most it pays are not here. Get both from EDD.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#job">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.labor.ca.gov/resources/" target="_blank" rel="noopener">California Labor Agency, resources</a>; <a href="https://cuiab.ca.gov/appeal-process/" target="_blank" rel="noopener">California Unemployment Insurance Appeals Board</a>; <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=UIC&amp;sectionNum=1281." target="_blank" rel="noopener">Unemployment Insurance Code 1281, how long</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="collector">
+<h2>Debt collector or court papers in California</h2>
+<p><strong>Sued over a debt? You have <strong>30 calendar days</strong> from the day you were served to respond to the court.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Find free legal aid near you</a><p>From the Legal Services Corporation. Type your address or city and it shows the legal aid office that covers you. It is for people with low incomes.</p></li><li><a class="nh-btn nh-alt" href="https://selfhelp.courts.ca.gov/debt-lawsuits" target="_blank" rel="noopener">See the courts&rsquo; guide to debt lawsuits</a><p>From the California courts. Pick your kind of debt and it shows the steps and forms.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>You can&rsquo;t go to jail for an unpaid consumer debt or for losing to a debt collector.</li><li>For most debts, a collector who won in court can take up to <strong>20%</strong> of your pay after required deductions. If your pay is low, it can be less, or nothing.</li><li>Need that money for rent or food? File a Claim of Exemption, forms WG-006 and WG-007, with the officer named on the papers. It is usually the sheriff.</li><li>Money taken from your bank? You usually have <strong>15 days</strong> after you get the notice to file a claim, or 20 if it came by mail. A collector can&rsquo;t take Social Security.</li><li>Your boss can&rsquo;t fire you over a single wage garnishment.</li></ul><p class="st-maybe" data-until="2027-07-29"><strong>Double-check this:</strong> some pages on the courts&rsquo; own site still say 25% of pay. The law has said 20% since September 1, 2023. If more is coming out of your check, ask legal aid.</p><p class="st-local"><strong>Your county or city:</strong> <a href="https://www.lawhelpca.org/find-legal-help" target="_blank" rel="noopener">Pick your county</a>. LawHelpCA, named by the state courts, lists the legal aid offices and other free or low-cost help in each county.</p><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#collector">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://selfhelp.courts.ca.gov/debt-lawsuits/summons-complaint" target="_blank" rel="noopener">California courts, debt lawsuit papers</a>; <a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Legal Services Corporation, find legal aid</a>; <a href="https://selfhelp.courts.ca.gov/debt-lawsuits" target="_blank" rel="noopener">California courts, debt lawsuits</a>; <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CCP&amp;sectionNum=706.050." target="_blank" rel="noopener">Code of Civil Procedure 706.050, pay</a>; <a href="https://selfhelp.courts.ca.gov/make-claim-exemption-wage-garnishment" target="_blank" rel="noopener">California courts, protect your pay</a>; <a href="https://selfhelp.courts.ca.gov/debt-lawsuits/judgment/claim-exemption-bank-levy" target="_blank" rel="noopener">California courts, protect your bank account</a>; <a href="https://selfhelp.courts.ca.gov/eviction-tenant/lose-case" target="_blank" rel="noopener">California courts, if you lose the case</a>; <a href="https://selfhelp.courts.ca.gov/eviction-resources" target="_blank" rel="noopener">California courts, legal and housing resources</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<section class="nh-card" data-pick id="legal">
+<h2>Need a lawyer in California</h2>
+<p><strong>Start with the legal aid office that covers your county. It is free if you qualify.</strong></p><ul class="nh-calls"><li><a class="nh-btn" href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Find free legal aid near you</a><p>From the Legal Services Corporation. Type your address or city and it shows the legal aid office that covers you. It is for people with low incomes.</p></li><li><a class="nh-btn nh-alt" href="https://www.lawhelpca.org/find-legal-help" target="_blank" rel="noopener">Search LawHelpCA</a><p>Pick your county and your problem. The state courts send people here.</p></li></ul><ul class="st-facts" data-until="2027-07-29"><li>Every court has a <strong>self-help center</strong> with free legal information. Ask your local court what it offers.</li><li>County law libraries can help too. Many run free self-help programs.</li></ul><p class="nh-note">Rules change, and some differ by county or city. Check with the office before you count on them. This is not legal advice.</p>
+<p>What to say, and what to have ready: <a href="need-help-today.html#legal">the full Get Help steps</a>.</p>
+<p class="nh-note"><strong>Checked December 31, 2026.</strong> Sources: <a href="https://www.lsc.gov/about-lsc/what-legal-aid/i-need-legal-help" target="_blank" rel="noopener">Legal Services Corporation, find legal aid</a>; <a href="https://selfhelp.courts.ca.gov/eviction-resources" target="_blank" rel="noopener">California courts, legal and housing resources</a>.</p>
+<p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+<p class="nh-note">We check every number and rule on an official page, but we do not call the phone numbers. Found something wrong? Tell us at <a href="mailto:info@hustlin.org">info@hustlin.org</a> and we will fix it.</p>
+<div id="hfyShareMount"></div>
+</div></main>
+<!-- STATE:END -->
+<!-- SHARE:START -->
+  <!-- Config for the share bar built by stage-outro.js. Attributes, not a
+       second copy of the markup: the buttons, the clipboard fallback and the
+       QR plate stay in one place. This only says which page is being shared
+       and in whose words. -->
+  <script>
+    (function () {
+      var b = document.body;
+      b.dataset.shareOnly = '';
+      b.dataset.shareUrl  = "https://hustlin.org/california-help.html";
+      b.dataset.shareText = "Behind on rent, out of food, or lost a job in California? Who to call today, and the state rules to know first. Free.";
+      b.dataset.shareLead = "Somebody you know in California needs this.";
+      b.dataset.shareSub  = "Free, no account. Send it to one person.";
+    })();
+  </script>
+  <script src="stage-outro.js?v=20261231-1457" defer></script>
+  <!-- SHARE:END -->
+
+<!-- FOOTER:START — generated by tools/stamp-footers.mjs from footer.template.html. DO NOT EDIT BY HAND. -->
+<footer class="hfy-footer">
+  <div class="hfy-ft-top">
+
+    
+    <div class="hfy-ft-brand">
+      <a href="index.html" aria-label="Hustlin' - back to home" style="display:inline-block"><img src="assets/hustlin-logo.webp" onerror="this.style.display='none'" alt="Hustlin'" width="1423" height="572" loading="lazy" decoding="async"></a>
+      <p>Free help getting through a hard month, and free lessons for what comes next. No jargon. No judgment.</p>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Courses and Tools</div>
+      <div class="hfy-ft-links">
+        <a href="financial-literacy.html">Financial Literacy — Free Resource</a>
+        <a href="disability-wealth-guide.html">Disability Wealth Guide</a>
+        <a href="calculate-your-hustle.html">Calculate Your Hustle — Free Tools</a>
+        <a href="free-stuff-and-deals.html"><strong>Free Stuff and Deals</strong></a>
+        <a href="fundamental-analysis.html">Fundamental Analysis</a>
+        <a href="economics.html">Economics for Traders</a>
+        <a href="technical-analysis.html">Technical Analysis</a>
+        <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="index.html#courses"><strong>Every Course — Free</strong></a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Get Help</div>
+      <div class="hfy-ft-links">
+        <a href="need-help-today.html"><strong>Need Help Today?</strong></a>
+        <a href="letters-and-scripts.html">Letters &amp; Scripts</a>
+        <a href="my-plan.html">My Plan</a>
+        <a href="deadline-finder.html">Deadline Finder</a>
+        <a href="money-calendar.html">Money Calendar</a>
+        <a href="what-changed.html">What Changed This Month</a>
+        <a href="show.html">Hustlin' Weekly Show</a>
+        <a href="unwanted-house-guest.html">Unwanted House Guest</a>
+        <a href="veterans.html">Help for Veterans</a>
+        <a href="addiction-help.html">Addiction Help</a>
+        <a href="money-and-mental-health.html">Money and Mental Health</a>
+        <a href="car-repair-help.html">Car Repair and Rides</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">For Programs</div>
+      <div class="hfy-ft-links" style="margin-bottom:26px">
+        <a href="work-with-us.html"><strong>Start Here</strong></a>
+        <a href="program-kit.html">Free Class Kit</a>
+        <a href="handouts.html">Printable Handouts</a>
+      </div>
+      <div class="hfy-ft-col-title">Company</div>
+      <div class="hfy-ft-links">
+        <a href="index.html">Home</a>
+        <a href="search.html">Search</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="about.html#how-this-is-funded">How This Is Funded</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="dmca.html">DMCA &amp; Copyright</a>
+        <a href="privacy-policy.html#your-privacy-choices" id="hfy-privacy-choices">Your Privacy Choices</a>
+      </div>
+    </div>
+
+    
+    <div>
+      <div class="hfy-ft-col-title">Follow Us</div>
+      <div class="hfy-ft-social">
+        <a class="hfy-ft-ig" href="https://www.instagram.com/hustlin_org/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+        <a class="hfy-ft-fb" href="https://www.facebook.com/profile.php?id=61591642476224" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          Facebook
+        </a>
+        <a class="hfy-ft-yt" href="https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          YouTube
+        </a>
+        <a class="hfy-ft-x" href="https://x.com/hustlin_org" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          X
+        </a>
+        <a class="hfy-ft-mail" href="index.html#weekly-email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.8 2L12 12.4 19.2 7H4.8zM20 8.9l-8 6-8-6V17h16V8.9z"/></svg>
+          Weekly email
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="hfy-ft-bottom">
+    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    
+  </div>
+
+  <div class="hfy-ft-tm" style="max-width:1100px;margin:0 auto;padding:16px 20px 0;border-top:1px solid #23231F;font-size:.72rem;line-height:1.7;color:#8D887C">
+    All third-party names, brands, and trademarks on this site belong to their owners and are used for identification and education only. Their use does not imply affiliation, sponsorship, or endorsement. Hustlin&rsquo; is not affiliated with any bank, brokerage, credit bureau, consumer reporting agency, exchange, data provider, or financial institution named here, and none of them have reviewed or approved anything on this site.
+  </div>
+
+  <div class="hfy-ft-disc">
+    <strong>Educational disclaimer</strong>
+    All content on this site is for educational and entertainment purposes only and does not constitute financial, investment, tax, or legal advice. Hustlin' and its creators are not registered investment advisers, financial planners, brokers, or attorneys. Nothing here should be treated as a personalized recommendation. Always consult a qualified financial, tax, or legal professional before making financial decisions. Past performance and hypothetical projections do not guarantee future results.
+  </div>
+  
+  <div class="hfy-tabs" role="navigation" aria-label="Quick links">
+    <a data-tab="help" data-sheet="help" href="need-help-today.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Get Help</a>
+    <a data-tab="learn" data-sheet="learn" href="index.html#courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>Learn</a>
+    <a data-tab="tools" data-sheet="tools" href="calculate-your-hustle.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h4"/></svg>Tools</a>
+    <a data-tab="deals" data-sheet="deals" href="free-stuff-and-deals.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg>Deals</a>
+    <a data-tab="search" href="search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Search</a>
+  </div>
+<script>
+/* Leave ourselves out of the visit count. Cloudflare adds its counter to the page
+   by itself and it runs after this. In our own browsers only, its report is
+   dropped. ?us=1 marks a browser as ours, ?us=0 undoes it. Readers: nothing
+   is saved and nothing changes. */
+(function(){
+  try {
+    var q = /[?&]us=([01])(?:&|$)/.exec(location.search), ua = navigator.userAgent, msg;
+    if (q) {
+      if (q[1] === '1') localStorage.setItem('hz_us', '1'); else localStorage.removeItem('hz_us');
+      msg = document.createElement('div');
+      msg.setAttribute('role', 'status');
+      msg.textContent = q[1] === '1' ? 'Done. Visits from this browser are not counted.' : 'Visits from this browser are counted again.';
+      msg.style.cssText = 'position:fixed;top:120px;left:16px;right:16px;margin:auto;max-width:420px;padding:16px;background:#0A0A0A;color:#F0C030;border:2px solid #F0C030;border-radius:8px;font:700 16px/1.4 sans-serif;text-align:center;z-index:99999';
+      document.body.appendChild(msg);
+      setTimeout(function(){ msg.remove(); }, 8000);
+    }
+    if (!navigator.webdriver && !/ Claude\/|HeadlessChrome/.test(ua) && localStorage.getItem('hz_us') !== '1') return;
+    var rum = /\/cdn-cgi\/rum/, X = XMLHttpRequest.prototype, open = X.open, send = X.send, beacon = navigator.sendBeacon;
+    X.open = function(m, u){ this._hzRum = rum.test(String(u)); return open.apply(this, arguments); };
+    X.send = function(){ if (!this._hzRum) return send.apply(this, arguments); };
+    if (beacon) navigator.sendBeacon = function(u){ return rum.test(String(u)) || beacon.apply(navigator, arguments); };
+  } catch (e) {}
+})();
+/* "Your Privacy Choices" reopens Google's certified consent message (Privacy &
+   messaging in AdSense) when it is on the page. The href stays a real link so
+   the control still works with JavaScript off and never dead-ends: without the
+   CMP it falls through to section 10 of the Privacy Policy. */
+(function(){
+  var a = document.getElementById('hfy-privacy-choices');
+  if (!a) return;
+  a.addEventListener('click', function (e) {
+    var fc = window.googlefc;
+    if (fc && typeof fc.showRevocationMessage === 'function') {
+      e.preventDefault();
+      fc.showRevocationMessage();
+    }
+  });
+})();
+/* "Was this helpful?" (feedback.js) and the Listen button (listen.js). Loaded this way, not with a script tag,
+   so the version token comes from the page's own styles.css link: a ?v= in this
+   template would make every stamped footer look stale after a deploy. */
+(function(){
+  var css = document.querySelector('link[href*="styles.css"]');
+  var m = css ? /[?&]v=([^&"]+)/.exec(css.getAttribute('href') || '') : null;
+  ['feedback.js', 'listen.js', 'mobile.js', 'newsletter.js'].forEach(function (f) {
+    var s = document.createElement('script');
+    s.src = '' + f + (m ? '?v=' + m[1] : '');
+    s.async = true;
+    document.body.appendChild(s);
+  });
+})();
+</script>
+</footer>
+<!-- FOOTER:END -->
+
+<script src="help.js?v=20261231-1457"></script>
+<script src="app.js?v=20261231-1457"></script>
+<script>HFY.initNavOnly();</script>
+</body>
+</html>

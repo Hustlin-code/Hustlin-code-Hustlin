@@ -3,8 +3,13 @@
    Loaded by footer.template.html, so a new lesson, guide, post, glossary term
    or help page gets it by itself. Nothing has to be generated or turned on.
 
-   - It uses the voice built into the reader's own device. There are no audio
-     files, so it always reads the words that are on the page right now.
+   - It uses the voice built into the reader's own device, so it always reads the
+     words that are on the page right now.
+   - Pages in REC also have a recording (assets/listen/). It plays only for a block
+     whose words are exactly the ones recorded; a changed block, a missing file or no
+     signal gets the device voice. While REC_ALL is false, only a page opened with
+     ?bella=1 plays it. The Privacy Policy describes the device voice, so change
+     that text before setting REC_ALL to true.
    - Course stages, guides and learn.html show one module at a time: each module
      gets its own button (under the video, when module-video.js adds one).
    - need-help-today gets one button per problem, because nobody in trouble
@@ -20,6 +25,7 @@
 (function () {
   'use strict';
   var ON = true, COUNT = true;
+  var REC_ALL = false, REC = { 'need-help-today': 'get-help' };
   var NO_LISTEN = /\/(index|404|library|links|email|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
   var synth = window.speechSynthesis;
   var path = location.pathname.replace(/\/$/, '/index.html');
@@ -113,6 +119,48 @@
     return v[0] || null;
   }
 
+  /* ------------------------------------------------------- recorded voice */
+  /* list.json: { v, s: { card id: [[start, end, words], ...] } }, words as key() makes them. */
+  var recDir = '', recList = null;
+  function key(t) {
+    t = t.trim().replace(/\s+/g, ' ');
+    for (var h = 5381, i = 0; i !== t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0;
+    return h.toString(36) + '.' + t.length;
+  }
+  function loadRec() {
+    var d = REC[path.replace(/^.*\//, '').replace(/\.html$/, '')];
+    if (!d || !window.fetch || !(REC_ALL || /[?&]bella=1(&|$)/.test(location.search))) return;
+    recDir = '/assets/listen/' + d + '/';
+    fetch(recDir + 'list.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { recList = j; }).catch(function () {});
+  }
+  /* Plays the recording of one block. False: there is none, so the device voice reads it. */
+  function clip(x, el) {
+    var rows = recList && x.id && recList.s[x.id], k, c = null, i;
+    if (!rows || x.noRec || x.s) return false;
+    for (k = key(el.textContent), i = 0; i !== rows.length; i++) if (rows[i][2] === k) { c = rows[i]; break; }
+    if (!c) { if (x.a) x.a.pause(); return false; }
+    var a = x.a, mine = ++x.run, last = -1, still = Date.now();
+    if (!a) { a = x.a = new Audio(recDir + x.id + '.mp3?v=' + recList.v); a.preload = 'auto'; }
+    clearTimeout(x.t); clearInterval(x.w); hush(); x.mid = true; label(x);
+    /* A plain name on the lock screen, never the name of the problem. */
+    if (navigator.mediaSession && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: "Hustlin'" });
+    function here() { return a.currentTime > c[0] - 0.6 && a.currentTime < c[1] - 0.1; }
+    function seek() { if (!here()) a.currentTime = c[0]; }
+    function off() { a.onerror = null; a.pause(); x.noRec = true; if (x.on && mine === x.run) speak(x); }
+    a.onerror = function () { if (mine === x.run) off(); };
+    a.playbackRate = rates[rate];
+    if (a.readyState) seek(); else a.onloadedmetadata = function () { a.playbackRate = rates[rate]; if (mine === x.run) seek(); };
+    if (a.paused) { var pr = a.play(); if (pr && pr.catch) pr.catch(function (e) { if (mine === x.run && e.name !== 'AbortError') off(); }); }
+    x.w = setInterval(function () {
+      if (!x.on || mine !== x.run) return;
+      var t = a.currentTime;
+      if (t !== last) { last = t; still = Date.now(); if (t > c[0] + 0.1 && !x.heard) heard(x); }
+      if (a.ended || (t >= c[1] - 0.25 && t < c[1] + 3)) { x.run++; clearInterval(x.w); x.b++; x.s = 0; x.ss = null; speak(x); if (!x.on) a.pause(); }
+      else if (!document.hidden && Date.now() - still > 8000) off();
+    }, 100);
+    return true;
+  }
+
   /* --------------------------------------------------------------- reading */
   /* L is the bar that is reading, or was last. Only one reads at a time. */
   var L = null, bars = [], rates = [1, 1.25, 1.5], rate = 0, wake = null;
@@ -132,9 +180,9 @@
     }
   }
   function label(x) {
-    x.btn.textContent = x.on ? W.stop : (x.b || x.s ? W.more : x.text);
+    x.btn.textContent = x.on ? W.stop : (x.b || x.s || x.mid ? W.more : x.text);
     /* Paused partway: the bar stays within reach instead of jumping back up the page. */
-    x.bar.classList.toggle('on', !!(x.on || x.b || x.s));
+    x.bar.classList.toggle('on', !!(x.on || x.b || x.s || x.mid));
   }
   function clearNow(x) { if (x.now) { x.now.classList.remove('ls-now'); x.now = null; } mark(null); }
   /* A phone that goes dark stops talking, so the screen stays on while reading. */
@@ -145,7 +193,7 @@
       if (L && L.on) { wake = k; k.addEventListener('release', function () { if (wake === k) wake = null; }); } else k.release();
     }).catch(function () {});
   }
-  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); clearInterval(x.w); hush(); awake(false); label(x); }
+  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); clearInterval(x.w); if (x.a) x.a.pause(); hush(); awake(false); label(x); }
   function speak(x) {
     if (!x.on) return;
     var el = x.list[x.b];
@@ -158,6 +206,7 @@
       var r = el.getBoundingClientRect();
       if (r.top < 110 || r.bottom > innerHeight - 130) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
+    if (clip(x, el)) return;
     /* A voice that fails is dropped: second try uses the phone's own default voice, third leaves the language out too. */
     var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = plain ? null : voice(), t0 = 0, begun = false, seen = false, idle = 0;
     if (v) u.voice = v;
@@ -245,7 +294,7 @@
     if (!x.b && !x.s) x.list = x.get();
     x.on = true; x.tries = 0; label(x); awake(true); speak(x);
   }
-  function reset(x) { stop(x); clearNow(x); x.b = x.s = 0; x.ss = null; label(x); }
+  function reset(x) { stop(x); clearNow(x); x.b = x.s = 0; x.ss = null; x.mid = x.noRec = false; if (x.a && x.a.readyState) x.a.currentTime = 0; label(x); }
   function add(put, get, text) {
     css();
     var bar = document.createElement('div'); bar.className = 'ls-bar';
@@ -253,7 +302,7 @@
     var sp = document.createElement('button'); sp.type = 'button'; sp.className = 'ls-btn alt'; sp.setAttribute('aria-label', W.rate);
     var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'ls-btn x'; cl.textContent = '\u00d7'; cl.setAttribute('aria-label', W.close);
     bar.appendChild(b); bar.appendChild(sp); bar.appendChild(cl);
-    var x = { bar: bar, btn: b, sp: sp, get: get, text: text, list: [], ss: null, b: 0, s: 0, on: false, run: 0, tries: 0, now: null, heard: false };
+    var x = { bar: bar, btn: b, sp: sp, get: get, text: text, list: [], ss: null, b: 0, s: 0, on: false, run: 0, tries: 0, now: null, heard: false, id: '', a: null, mid: false, noRec: false };
     sp.textContent = rates[rate] + 'x'; label(x); put(bar); bars.push(x);
     b.onclick = function () { if (x.on) stop(x); else play(x); };
     cl.onclick = function () { reset(x); b.focus({ preventScroll: true }); };
@@ -286,9 +335,10 @@
   function page() {
     var q = function (s) { return document.querySelector(s); }, box;
     if (/\/need-help-today(\.html)?$|\/ayuda-hoy(\.html)?$/.test(path)) {
+      loadRec();
       Array.prototype.forEach.call(document.querySelectorAll('.nh-card'), function (c) {
         var h = c.querySelector('h2'); if (!h || !c.querySelector('p')) return;
-        add(function (bar) { h.parentNode.insertBefore(bar, h.nextSibling); }, function () { return blocks(c); }, W.go);
+        add(function (bar) { h.parentNode.insertBefore(bar, h.nextSibling); }, function () { return blocks(c); }, W.go).id = c.id;
       });
     } else if ((box = q('.pw .pmeta'))) {
       add(function (bar) { box.parentNode.insertBefore(bar, box.nextSibling); }, function () { return blocks(box.parentNode); }, W.article);

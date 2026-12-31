@@ -1311,7 +1311,7 @@
     show($('cyh-ssMsg'), m);
   };
 
-  /* ---------- which bill first, refund planner, payday loan, raise (2026-12-30) ----------
+  /* ---------- which bill first, refund planner, payday loan (2026-12-30) ----------
      fillDown pays a list from the top until the money runs out. The order is the one on
      need-help-today.html and in blog/refund-when-youre-behind-on-everything.html:
      change those pages and these lists together. */
@@ -1417,71 +1417,6 @@
       'Credit unions may add an application fee, and you have to join.</span>');
   };
 
-  /* Tennessee, October 2026 to September 2027. Household sizes 1 to 8.
-     SNAP: USDA (net line, most it pays, deductions). The 200% line is the state's, twice the net line.
-     TennCare: tn.gov eligibility guide. Smart Steps: tn.gov co-pay chart, October 1, 2026.
-     Change every October (SNAP, child care) and spring (TennCare), with the table in calc-content.mjs. */
-  var TN_27 = {
-    net:  [0, 1330, 1804, 2277, 2750, 3224, 3697, 4170, 4644],
-    max:  [0, 306, 562, 808, 1023, 1217, 1463, 1616, 1841],
-    std:  [0, 217, 217, 217, 229, 268, 308, 308, 308],
-    kid:  [0, 1769, 2399, 3028, 3658, 4288, 4917, 5547, 6176],
-    chip: [0, 3325, 4509, 5692, 6875, 8059, 9242, 10425, 11609],
-    ss85: [0, NaN, 5073, 6266, 7460, 8654, 9848, 10071, 10295],
-    ss100:[0, NaN, 5968, 7372, 8777, 10181, 11585, 11849, 12112],
-    cap: 769, min: 25
-  };
-  function tnSnap(n, wage, other, care, home, older) {
-    var gross = wage + other;
-    if (!older && gross > TN_27.net[n] * 2) return 0;
-    var a = Math.max(0, gross - wage * 0.2 - TN_27.std[n] - care);
-    var extra = Math.max(0, home - a / 2);
-    if (!older) extra = Math.min(TN_27.cap, extra);
-    var net = Math.max(0, a - extra);
-    if (net > TN_27.net[n]) return 0;
-    var b = TN_27.max[n] - Math.ceil(net * 0.3 - 1e-9);
-    return n <= 2 ? Math.max(TN_27.min, b) : Math.max(0, b);
-  }
-  var tnCopay = function (gross) { return Math.floor(gross * 0.05 / 4.3) * 4.3; };
-  window.cyhRaise = function () {
-    var n = parseInt($('cyh-tnSize').value, 10) || 1;
-    var was = posv('cyh-tnPay') * posv('cyh-tnHrs') * 4.3, now = posv('cyh-tnPay2') * posv('cyh-tnHrs2') * 4.3;
-    var other = posv('cyh-tnOther'), home = posv('cyh-tnHome'), care = posv('cyh-tnCare');
-    var older = $('cyh-tnOlder').value === 'yes', onSnap = $('cyh-tnSnap').value === 'yes', onSS = $('cyh-tnSS').value === 'yes' && n > 1;
-    var g1 = was + other, g2 = now + other;
-    var c1 = onSS ? tnCopay(g1) : 0, lostSS = onSS && g2 > TN_27.ss100[n], c2 = onSS && !lostSS ? tnCopay(g2) : 0;
-    var s1 = onSnap ? tnSnap(n, was, other, care + c1, home, older) : 0;
-    var s2 = onSnap ? tnSnap(n, now, other, care + c2, home, older) : 0;
-    var more = now - was, dS = s2 - s1, dC = c2 - c1, tax = more * 0.0765;
-    var keep = more - tax + dS - dC;
-    $('cyh-tnMore').textContent = money(more);
-    $('cyh-tnSnapOut').textContent = onSnap ? money(s1) + ' to ' + money(s2) : EMDASH;
-    $('cyh-tnCareOut').textContent = lostSS ? 'Ends' : onSS ? money(c1) + ' to ' + money(c2) : EMDASH;
-    $('cyh-tnKeep').textContent = lostSS ? EMDASH : money(keep);
-    $('cyh-tnKeep').parentElement.className = 'cyh-stat ' + (keep >= 0 ? 'pos' : 'neg');
-
-    var m, w = [];
-    if (more <= 0) m = '<b>The new pay is not higher than the old pay.</b> Check the hourly pay and the hours.';
-    else if (lostSS) m = '<b>Get the real cost of child care before you say yes.</b> At this pay you are over the Smart Steps line, and the full price of care could be more than the raise.';
-    else if (keep < 0) m = '<b>On these numbers you would be about ' + money(-keep) + ' a month behind.</b> Before you turn it down, ask if the hours or the start date can change, and call your caseworker.';
-    else m = '<b>You would keep about ' + money(keep) + ' of the extra ' + money(more) + ' a month.</b>' +
-      (dS < 0 ? ' SNAP goes down by ' + money(-dS) + ', and your pay goes up by more.' : '');
-    if (onSnap && s1 > 0 && s2 === 0) w.push('<b>SNAP:</b> this pay looks too high to keep it. That is ' + money(s1) + ' a month in food money.');
-    else if (onSnap && !older && g2 > TN_27.net[n] * 1.3) w.push('<b>SNAP:</b> you would be over the usual federal income line. Tennessee raised its own line in 2026, so ask TDHS which one covers you: <a href="tel:18337728347">833-772-8347</a>.');
-    if ($('cyh-tnAdult').value === 'yes' && n > 1) {
-      if (g1 <= TN_27.net[n] && g2 > TN_27.net[n]) w.push('<b>Your TennCare:</b> you would cross the line for parents, about ' + money(TN_27.net[n]) + ' a month. Ask about <b>Transitional Medicaid</b>, which can keep you covered for a while after a raise. Do not drop coverage on your own.');
-      else if (g2 > TN_27.net[n] * 0.93 && g2 <= TN_27.net[n]) w.push('<b>Your TennCare:</b> you would be close to the line for parents, about ' + money(TN_27.net[n]) + ' a month. Overtime could push you over it.');
-    }
-    if ($('cyh-tnKids').value === 'yes') {
-      if (g2 > TN_27.chip[n]) w.push('<b>Your kids&rsquo; coverage:</b> you would be over the CoverKids line, about ' + money(TN_27.chip[n]) + ' a month.');
-      else if (g1 <= TN_27.kid[n] && g2 > TN_27.kid[n]) w.push('<b>Your kids&rsquo; coverage:</b> school-age kids would cross the TennCare line, about ' + money(TN_27.kid[n]) + ' a month. <b>CoverKids</b> goes up to about ' + money(TN_27.chip[n]) + ', so ask to have them moved over.');
-    }
-    if (onSS && !lostSS && g2 > TN_27.ss85[n]) w.push('<b>Smart Steps:</b> you would be over the regular line. Families already in it may stay on through <b>Smart Steps Plus</b> at renewal. Ask before you accept.');
-    if (more > 0 && w.length) m += '<br><br>' + w.join('<br><br>');
-    show($('cyh-tnMsg'), m + '<span class="cyh-cav">Takes out payroll tax only. If you get the Earned Income Tax Credit, it can shrink by about 16 to 21 cents for each extra dollar, and you would see that at tax time. ' +
-      'This is an estimate. Only TDHS and TennCare can decide your case. Report a raise on time.</span>');
-  };
-
   /* A message to send someone. It never holds a number the reader typed. */
   window.cyhSend = function (btn, text) {
     var done = function (ok) { btn.textContent = ok ? 'Copied' : text; };
@@ -1564,7 +1499,7 @@
      ['cyh-rcAmt', cyhRoth], ['cyh-rwBal', cyhRetDraw],
      ['cyh-suCost', cyhStepUp], ['cyh-ssWage', cyhSsi],
      ['cyh-bfCash', cyhBillFirst], ['cyh-rfAmt', cyhRefund],
-     ['cyh-pdAmt', cyhPayday], ['cyh-tnPay', cyhRaise]]
+     ['cyh-pdAmt', cyhPayday]]
       .forEach(function (pair) { if (has(pair[0])) { try { pair[1](); } catch (e) {} } });
   });
 })();
