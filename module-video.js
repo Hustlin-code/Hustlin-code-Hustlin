@@ -432,6 +432,20 @@
       "mb": 10,
       "t": "Recovering from Divorce",
       "old": []
+    },
+    "guide-1-collapse": {
+      "file": "GUIDE-S1-M03",
+      "v": "v1-11998",
+      "mb": 12,
+      "t": "After Financial Collapse",
+      "old": []
+    },
+    "guide-1-late": {
+      "file": "GUIDE-S1-M04",
+      "v": "v1-11522",
+      "mb": 12,
+      "t": "Starting Late",
+      "old": []
     }
   };
   /* LOCAL:END */
