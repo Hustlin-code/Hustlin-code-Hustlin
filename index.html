@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0857">
+<link rel="stylesheet" href="styles.css?v=20261231-1157">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -245,6 +245,9 @@
 .hp-what .hp-wrap{max-width:820px}
 .hp-what p{margin:14px 0 0;font-size:1.1rem;line-height:1.65;color:#4A4232}
 .hp-what .hp-what-lead{font-size:clamp(1.2rem,2.2vw,1.45rem);line-height:1.4;font-weight:700;color:#251F13}
+.hp-what .hp-wrap{max-width:820px}
+.hp-what p{margin:14px 0 0;font-size:1.1rem;line-height:1.65;color:#4A4232}
+.hp-what .hp-what-lead{font-size:clamp(1.2rem,2.2vw,1.45rem);line-height:1.4;font-weight:700;color:#251F13}
 .hp-about{text-align:center}
 .hp-about .hp-wrap{max-width:820px}
 .hp-about p{margin:16px auto 0;font-size:1rem;line-height:1.75;color:rgba(255,255,255,.74)}
@@ -398,7 +401,12 @@
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
+        <div class="nav-cols">
+          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
+          <a href="work-with-us.html">For Programs</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -971,6 +979,17 @@
   </div>
 </section>
 
+<!-- ─ WHAT'S HUSTLIN'? ─ The site speaking for itself (Adam, 2026-12-31). The only
+     place it says "I". Wording: claude/WHO-WE-ARE.md in the Project. -->
+<section class="hp-sec hp-cream hp-what" id="whats-hustlin">
+  <div class="hp-wrap">
+    <h2 class="hp-h2">What's Hustlin'?</h2>
+    <p class="hp-what-lead">You already hustle. You work, you stretch it, you figure it out.</p>
+    <p>I'm here for the part nobody taught you: what to do when a bill won't wait, how money really works, and how to own something of your own.</p>
+    <p>Start wherever you are. I'm free, and I'm not selling you anything.</p>
+  </div>
+</section>
+
 <!-- ─ USE THESE TONIGHT ─ -->
 <section class="hp-sec hp-dark" id="tonight">
   <div class="hp-wrap">
@@ -1196,21 +1215,24 @@
         <a href="addiction-help.html">Addiction Help</a>
         <a href="money-and-mental-health.html">Money and Mental Health</a>
         <a href="car-repair-help.html">Car Repair and Rides</a>
-        <a href="handouts.html">Printable Handouts</a>
       </div>
     </div>
 
     
     <div>
+      <div class="hfy-ft-col-title">For Programs</div>
+      <div class="hfy-ft-links" style="margin-bottom:26px">
+        <a href="work-with-us.html"><strong>Start Here</strong></a>
+        <a href="program-kit.html">Free Class Kit</a>
+        <a href="handouts.html">Printable Handouts</a>
+      </div>
       <div class="hfy-ft-col-title">Company</div>
       <div class="hfy-ft-links">
         <a href="index.html">Home</a>
-        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
         <a href="about.html#how-this-is-funded">How This Is Funded</a>
-        <a href="work-with-us.html">Work With Us</a>
         <a href="contact.html">Contact</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>
@@ -1328,8 +1350,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20261231-0857" defer></script>
-<script src="app.js?v=20261231-0857"></script>
+<script src="module-video.js?v=20261231-1157" defer></script>
+<script src="app.js?v=20261231-1157"></script>
 
 </body>
 </html>

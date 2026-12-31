@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-0857">
+<link rel="stylesheet" href="styles.css?v=20261231-1157">
 <style>
 /* Cleaner headline — swap the heavy embossed "Impact" poster font (the
    shared .hero-h1 default) for the site's normal clean display font,
@@ -185,7 +185,12 @@
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
+        </div>
+        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
+        <div class="nav-cols">
+          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
+          <a href="work-with-us.html">For Programs</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -628,74 +633,77 @@
 <!-- NAV:END -->
 
 <!-- ─── HERO ─────────────────────────────────────── -->
-<section class="hero wwu-hero" id="top" style="min-height:60vh">
+<section class="hero wwu-hero" id="top" style="min-height:0">
   <div class="hero-wrap" style="grid-template-columns:1fr">
     <div>
-      <div class="eyebrow"><span>●</span> Partner With Hustlin' For You</div>
+      <div class="eyebrow"><span>●</span> For Programs</div>
       <h1 class="hero-h1">
         Bring this to the people<br>
         you're already <em>showing up for.</em>
       </h1>
       <p class="hero-sub" style="max-width:640px">
-        Reentry programs, credit unions, workforce development, case management — if you're already working with people starting over financially, this is built to hand them directly.
+        A free money class, pages to print, and a way to reach us. For reentry programs, shelters, libraries, job centers, churches, and anyone else helping people through a hard month.
       </p>
       <div class="cta-row">
-        <button class="btn-a" onclick="HFY.scrollTo('inquire')">Start a Conversation <span>→</span></button>
-        <a class="btn-b" href="program-kit.html">Get the free program kit →</a>
+        <a class="btn-a" href="program-kit.html">Get the free class kit <span>→</span></a>
+        <a class="btn-b" href="handouts.html">See the one-page handouts →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ─── WHO THIS IS FOR ────────────────────────────── -->
+<!-- ─── THE KIT, BY GROUP. Each card goes to that group's row on program-kit.html ─── -->
 <section class="sec for-who" id="who">
   <div class="sec-inner">
-    <div class="sec-eye">Built For Organizations Like Yours</div>
-    <h2 class="sec-h2">You're already doing the hard part.<br>This is the curriculum behind it.</h2>
-    <p class="sec-sub">If your organization works with people rebuilding their financial lives, Hustlin' For You is meant to be handed off — not built from scratch by your team.</p>
+    <div class="sec-eye">The free class kit</div>
+    <h2 class="sec-h2">Pick your group.</h2>
+    <p class="sec-sub">You don't need to know anything about money to lead it. The leader pages tell you what to say, minute by minute.</p>
     <div class="fw-grid">
       <div class="fw-cards">
-        <div class="persona">
-          <div class="p-icon">🔓</div>
-          <div><div class="p-name">Reentry &amp; Reintegration Programs</div><div class="p-desc">A structured financial on-ramp for people coming home — banking, credit, and budgeting from day one.</div></div>
-        </div>
-        <div class="persona">
-          <div class="p-icon">🏦</div>
-          <div><div class="p-name">Credit Unions &amp; Community Banks</div><div class="p-desc">Give second-chance banking members a real curriculum to grow into, not just an account.</div></div>
-        </div>
-        <div class="persona">
-          <div class="p-icon">💼</div>
-          <div><div class="p-name">Workforce Development Programs</div><div class="p-desc">Pair job placement with the financial foundation that makes a new paycheck actually stick.</div></div>
-        </div>
-        <div class="persona">
-          <div class="p-icon">🤝</div>
-          <div><div class="p-name">Nonprofits &amp; Case Management</div><div class="p-desc">One consistent resource to point clients to across every case load, every counselor.</div></div>
-        </div>
-        <div class="persona">
-          <div class="p-icon">🙏</div>
-          <div><div class="p-name">Schools, Churches &amp; Community Groups</div><div class="p-desc">Financial literacy programming for young adults and congregations, judgment-free by design.</div></div>
-        </div>
+        <a class="persona" href="program-kit.html#reentry">
+          <div class="p-icon" aria-hidden="true">🔓</div>
+          <div><div class="p-name">Reentry programs</div><div class="p-desc">The full four-week class, plus the first 30 days home. Works for people without a phone, too.</div></div>
+        </a>
+        <a class="persona" href="program-kit.html#shelters">
+          <div class="p-icon" aria-hidden="true">🤝</div>
+          <div><div class="p-name">Shelters and case workers</div><div class="p-desc">Four 15-minute talks for one person at a time.</div></div>
+        </a>
+        <a class="persona" href="program-kit.html#libraries">
+          <div class="p-icon" aria-hidden="true">📚</div>
+          <div><div class="p-name">Libraries</div><div class="p-desc">A one-hour drop-in with four tables, signs and a poster.</div></div>
+        </a>
+        <a class="persona" href="program-kit.html#job-centers">
+          <div class="p-icon" aria-hidden="true">💼</div>
+          <div><div class="p-name">Job centers</div><div class="p-desc">The full class, plus an hour on the first paycheck.</div></div>
+        </a>
+        <a class="persona" href="program-kit.html#churches">
+          <div class="p-icon" aria-hidden="true">🙏</div>
+          <div><div class="p-name">Churches and small groups</div><div class="p-desc">The full class, plus a fair way to help with a bill.</div></div>
+        </a>
+        <a class="persona" href="program-kit.html#weeks">
+          <div class="p-icon" aria-hidden="true">🏦</div>
+          <div><div class="p-name">Credit unions, schools and everyone else</div><div class="p-desc">Pick the weeks that fit your people.</div></div>
+        </a>
       </div>
-      <div class="fw-panel">
-        <div class="fw-quote">Free to use. <em>Easy to hand out.</em></div>
-        <div class="fw-body">You do not need our permission, a contract or a login to use anything here. Start with the program kit. If your people keep asking about something we have not covered, tell us and we will put it on the list.</div>
+      <div class="fw-panel" id="handouts">
+        <div class="fw-quote">No class? <em>Hand out one page.</em></div>
+        <div class="fw-body">Our <a href="handouts.html">printable handouts</a> cover one problem each: who to call, behind on rent, a lost job, a debt collector and more. Leave a stack at the front desk.</div>
         <div class="fw-checks">
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Free for every client, with no account and no end date</div></div>
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Direct line to us — not a support ticket queue</div></div>
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">A say in which handouts, letters and lessons we build next</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Free to copy and hand out, whole and unchanged</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">No permission, contract or login needed</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">We can add your local phone numbers to "Who to call," free</div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ─── INQUIRY FORM ────────────────────────────────── -->
+<!-- ─── CONTACT FORM ────────────────────────────────── -->
 <section class="sec tools" id="inquire">
   <div class="sec-inner">
-    <div class="sec-eye">Let's Talk</div>
-    <h2 class="sec-h2">Tell us about your organization.</h2>
-    <p class="sec-sub">No sales pitch, no contract on the first call. Just tell us who you serve and we'll follow up directly.</p>
-    <p class="sec-sub">Need something today? The <a href="program-kit.html" style="text-decoration:underline">free program kit</a> has a ready-to-run four-week class, a one-hour library drop-in, 15-minute talks for case workers, a poster, and <a href="handouts.html" style="text-decoration:underline">one-page handouts</a>.</p>
+    <div class="sec-eye">Talk to us</div>
+    <h2 class="sec-h2">Tell us about your program.</h2>
+    <p class="sec-sub">You don't have to write to us to use any of this. But if you want your local numbers added, found something wrong, or need a topic we haven't covered, tell us here.</p>
     <div class="tool-card">
       <form id="partner-form" onsubmit="return false">
         <input type="hidden" name="_subject" value="New B2B Partner Inquiry — Hustlin' For You">
@@ -720,8 +728,10 @@
               <label class="f-lbl" for="pf-type">What kind of organization is this?</label>
               <select class="f-inp" name="org_type" id="pf-type">
                 <option>Reentry / Reintegration Program</option>
+                <option>Shelter</option>
+                <option>Library</option>
                 <option>Credit Union / Community Bank</option>
-                <option>Workforce Development Program</option>
+                <option>Job Center / Workforce Development</option>
                 <option>Nonprofit / Case Management</option>
                 <option>School / Church / Community Group</option>
                 <option>Other</option>
@@ -733,7 +743,7 @@
           <label class="f-lbl" for="pf-message">Anything else we should know?</label>
           <textarea class="f-inp" name="message" id="pf-message" rows="4" style="resize:vertical;font-family:var(--f-body)"></textarea>
         </div>
-        <button class="btn-a" type="submit" onclick="submitPartnerForm()" style="margin-top:8px">Send Inquiry <span>→</span></button>
+        <button class="btn-a" type="submit" onclick="submitPartnerForm()" style="margin-top:8px">Send <span>→</span></button>
         <div class="e-disc" style="text-align:left;margin-top:12px;color:#6B6047">We'll respond directly, usually within a few days. No spam, no auto-added mailing lists.</div>
       </form>
       <div class="ok-msg" id="pf-ok" style="margin-top:16px"><span>✓</span><span>Got it — we'll be in touch soon.</span></div>
@@ -783,21 +793,24 @@
         <a href="addiction-help.html">Addiction Help</a>
         <a href="money-and-mental-health.html">Money and Mental Health</a>
         <a href="car-repair-help.html">Car Repair and Rides</a>
-        <a href="handouts.html">Printable Handouts</a>
       </div>
     </div>
 
     
     <div>
+      <div class="hfy-ft-col-title">For Programs</div>
+      <div class="hfy-ft-links" style="margin-bottom:26px">
+        <a href="work-with-us.html"><strong>Start Here</strong></a>
+        <a href="program-kit.html">Free Class Kit</a>
+        <a href="handouts.html">Printable Handouts</a>
+      </div>
       <div class="hfy-ft-col-title">Company</div>
       <div class="hfy-ft-links">
         <a href="index.html">Home</a>
-        <a href="program-kit.html">Program Kit</a>
         <a href="search.html">Search</a>
         <a href="blog.html">Blog</a>
         <a href="about.html">About</a>
         <a href="about.html#how-this-is-funded">How This Is Funded</a>
-        <a href="work-with-us.html">Work With Us</a>
         <a href="contact.html">Contact</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-of-service.html">Terms of Service</a>
@@ -912,7 +925,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-0857"></script>
+<script src="app.js?v=20261231-1157"></script>
 <script>
 const PARTNER_FORM_ENDPOINT = 'https://formspree.io/f/xvzeknrv';
 
