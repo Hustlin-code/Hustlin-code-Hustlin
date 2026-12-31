@@ -116,6 +116,10 @@
   /* --------------------------------------------------------------- reading */
   /* L is the bar that is reading, or was last. Only one reads at a time. */
   var L = null, bars = [], rates = [1, 1.25, 1.5], rate = 0, wake = null;
+  /* works: a voice has really spoken on this page, so never say the browser can't. */
+  var works = false, hushed = 0;
+  /* Phones can drop a line that starts right after a cancel, so speak() leaves a short gap. */
+  function hush() { if (synth.speaking || synth.pending) hushed = Date.now(); synth.cancel(); }
   function mark(el, from, len) {
     if (!(window.CSS && CSS.highlights && window.Highlight)) return;
     if (!el) { CSS.highlights.delete('ls-word'); return; }
@@ -141,7 +145,7 @@
       if (L && L.on) { wake = k; k.addEventListener('release', function () { if (wake === k) wake = null; }); } else k.release();
     }).catch(function () {});
   }
-  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); synth.cancel(); awake(false); label(x); }
+  function stop(x) { x.on = false; x.run++; clearTimeout(x.t); hush(); awake(false); label(x); }
   function speak(x) {
     if (!x.on) return;
     var el = x.list[x.b];
@@ -154,28 +158,49 @@
       var r = el.getBoundingClientRect();
       if (r.top < 110 || r.bottom > innerHeight - 130) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     }
-    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice(), t0 = Date.now();
+    var u = new SpeechSynthesisUtterance(s.s), mine = ++x.run, v = voice(), t0 = 0;
     if (v) u.voice = v;
     u.lang = v ? v.lang : (es ? 'es-US' : 'en-US'); u.rate = rates[rate];
     u.onstart = function () { heard(x); };
     u.onboundary = function (e) {
+      if (mine === x.run && !x.heard) heard(x);
       if (mine !== x.run || (e.name && e.name !== 'word')) return;
       var w = /^\S+/.exec(s.s.slice(e.charIndex)); if (w) mark(el, s.o + e.charIndex, w[0].length);
     };
     u.onend = function () {
       if (!x.on || mine !== x.run) return;
       /* Some browsers list voices but have none that work: each sentence "ends" at once and never started. */
-      if (!x.heard) { if (Date.now() - t0 < s.s.length * 20) { noVoice(x); return; } heard(x); }
-      x.s++; speak(x);
+      if (!x.heard) { if (Date.now() - t0 < s.s.length * 20) { fail(x); return; } heard(x); }
+      x.tries = 0; x.s++; speak(x);
     };
-    u.onerror = function (e) { if (mine === x.run && e.error !== 'interrupted' && e.error !== 'canceled') { if (x.heard) stop(x); else noVoice(x); } };
-    x.u = u; synth.speak(u);
-    if (!x.heard) { clearTimeout(x.t); x.t = setTimeout(function () { if (x.on && !x.heard) noVoice(x); }, 8000); }
+    u.onerror = function (e) {
+      if (!x.on || mine !== x.run) return;
+      if (e.error === 'not-allowed' && !works) noVoice(x); else fail(x);
+    };
+    x.u = u; clearTimeout(x.t);
+    var go = function () {
+      if (!x.on || mine !== x.run) return;
+      t0 = Date.now(); synth.speak(u);
+      if (!x.heard) x.t = setTimeout(function () { quiet(x, mine, 1); }, 8000);
+    }, gap = 200 - (Date.now() - hushed);
+    /* No timer when there is nothing to wait for: iPhones want the first line inside the tap. */
+    if (gap > 0) setTimeout(go, gap); else go();
+  }
+  /* No start was reported. Some phones talk without ever saying so, so look before giving up. */
+  function quiet(x, mine, first) {
+    if (!x.on || x.heard || mine !== x.run) return;
+    if (first && synth.speaking && synth.getVoices().length) x.t = setTimeout(function () { quiet(x, mine, 0); }, 22000);
+    else if (works) fail(x); else noVoice(x);
+  }
+  /* The line was dropped: try it twice more, then stop on that line, or say there is no voice. */
+  function fail(x) {
+    if (x.tries++ < 2) { synth.cancel(); hushed = Date.now(); speak(x); }
+    else { x.tries = 0; if (works) stop(x); else noVoice(x); }
   }
   function heard(x) {
     var m = x.bar.querySelector('.ls-msg'); if (m) m.remove();
     if (!x.heard) tally();
-    x.heard = true; clearTimeout(x.t);
+    x.heard = works = true; clearTimeout(x.t);
   }
   /* Adds 1 to this page's count, once a voice has really started. */
   var URL_ = 'https://zddtobudaxyrndjgvhfd.supabase.co/rest/v1/rpc/count_listen';
@@ -204,9 +229,9 @@
     if (own) own.pause();
     var video = document.querySelector('.mv-frame iframe');
     if (video && video.contentWindow) video.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":[]}', '*');
-    synth.cancel();
+    hush();
     if (!x.b && !x.s) x.list = x.get();
-    x.on = true; label(x); awake(true); speak(x);
+    x.on = true; x.tries = 0; label(x); awake(true); speak(x);
   }
   function reset(x) { stop(x); clearNow(x); x.b = x.s = 0; x.ss = null; label(x); }
   function add(put, get, text) {
@@ -216,14 +241,14 @@
     var sp = document.createElement('button'); sp.type = 'button'; sp.className = 'ls-btn alt'; sp.setAttribute('aria-label', W.rate);
     var cl = document.createElement('button'); cl.type = 'button'; cl.className = 'ls-btn x'; cl.textContent = '\u00d7'; cl.setAttribute('aria-label', W.close);
     bar.appendChild(b); bar.appendChild(sp); bar.appendChild(cl);
-    var x = { bar: bar, btn: b, sp: sp, get: get, text: text, list: [], ss: null, b: 0, s: 0, on: false, run: 0, now: null, heard: false };
+    var x = { bar: bar, btn: b, sp: sp, get: get, text: text, list: [], ss: null, b: 0, s: 0, on: false, run: 0, tries: 0, now: null, heard: false };
     sp.textContent = rates[rate] + 'x'; label(x); put(bar); bars.push(x);
     b.onclick = function () { if (x.on) stop(x); else play(x); };
     cl.onclick = function () { reset(x); b.focus({ preventScroll: true }); };
     sp.onclick = function () {
       rate = (rate + 1) % rates.length;
       bars.forEach(function (y) { y.sp.textContent = rates[rate] + 'x'; });
-      if (x.on) { x.run++; synth.cancel(); speak(x); }
+      if (x.on) { x.run++; hush(); speak(x); }
     };
     return x;
   }
@@ -271,7 +296,11 @@
     if (document.querySelector('.course-main,#hfy-lesson')) {
       new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
       sync();
-    } else page();
+    } else {
+      page();
+      /* Get Help shows one part at a time: leaving a part stops its voice, so it never talks over the next one. */
+      window.addEventListener('hashchange', function () { if (L && !L.bar.parentNode.getClientRects().length) reset(L); });
+    }
   }
   window.HFY_LISTEN = { blocks: blocks, sentences: sentences, bars: function () { return bars; } };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

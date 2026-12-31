@@ -397,6 +397,34 @@
       "mb": 5,
       "t": "I need a lawyer and can’t pay for one",
       "old": []
+    },
+    "guide-1-prison": {
+      "file": "GUIDE-S1-M01",
+      "v": "v1-10640",
+      "mb": 11,
+      "t": "Coming Home After Prison",
+      "old": []
+    },
+    "help-1-payday": {
+      "file": "HELP-S1-M10",
+      "v": "v1-5280",
+      "mb": 5,
+      "t": "I am about to take a payday or title loan",
+      "old": []
+    },
+    "help-1-ride": {
+      "file": "HELP-S1-M11",
+      "v": "v1-4298",
+      "mb": 4,
+      "t": "I have no way to get there",
+      "old": []
+    },
+    "help-1-addiction": {
+      "file": "HELP-S1-M12",
+      "v": "v1-4281",
+      "mb": 4,
+      "t": "Addiction Help",
+      "old": []
     }
   };
   /* LOCAL:END */

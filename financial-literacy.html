@@ -91,7 +91,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261230-2257">
+<link rel="stylesheet" href="styles.css?v=20261230-2357">
 <style>
 /* ─ Page-specific additions only ─ */
 
@@ -1046,49 +1046,83 @@ ROME BADGE BUTTON (matches logo branding) ─ */
      point at learn.html, the noindex course shell; it points here now, so this
      id is load-bearing - removing it silently breaks the nav on 120 pages. -->
 <section class="sec for-who" id="guides">
+  <!-- Rebuilt 2026-12-30 (Adam): line icons like Get Help, even cards, the black panel full width below.
+       Guide names and one-liners match the homepage and the menu: change them together. -->
+  <style>
+    .fg-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px}
+    .fg-card{display:flex;align-items:center;gap:16px;background:#FFFDF6;border:1px solid var(--border);border-radius:16px;padding:18px 18px;color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+    .fg-card:hover{border-color:#B3810F;box-shadow:var(--sh-sm)}
+    .fg-card:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
+    .fg-ic{flex:0 0 48px;height:48px;border-radius:13px;background:#0B0B0B;display:flex;align-items:center;justify-content:center}
+    .fg-ic svg{width:25px;height:25px;fill:none;stroke:#F0C030;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+    .fg-tx{flex:1;min-width:0}
+    .fg-tx b{display:block;font-size:1.06rem;font-weight:800;line-height:1.3;color:var(--text-dark)}
+    .fg-tx span{display:block;margin-top:4px;font-size:.92rem;line-height:1.5;color:#5B5548}
+    .fg-go{flex:0 0 20px;width:20px;height:20px;fill:none;stroke:#7A4E00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+    #guides .fw-panel{margin-top:30px;display:grid;grid-template-columns:1.15fr 1fr;gap:18px 52px;align-items:center}
+    #guides .fw-quote{margin-bottom:16px}
+    #guides .fw-body{font-size:.97rem}
+    #guides .fw-checks{margin-top:0}
+    #guides .chk-txt{font-size:.97rem;color:#D8D8D8}
+    @media(max-width:900px){#guides .fw-panel{grid-template-columns:1fr;gap:24px}}
+    @media(max-width:760px){.fg-grid{grid-template-columns:1fr;gap:10px;margin-top:22px}.fg-card{padding:14px;gap:13px}.fg-ic{flex-basis:42px;height:42px}}
+  </style>
   <div class="sec-inner">
     <div class="fw-head">
-      <p class="sec-eye">Who This Is For</p>
-      <h2 class="sec-h2">Most Financial Advice Assumes You Have Something.</h2>
-      <p class="sec-sub">We start from nothing, because a lot of people have to. You don't need a certain income, and you don't need to know any of this already. Some things turn everything upside down at once, so each of these seven guides takes one of them a step at a time.</p>
+      <p class="sec-eye">Guides</p>
+      <h2 class="sec-h2">When Life Knocks You Down</h2>
+      <p class="sec-sub">Some things turn everything upside down at once. Each of our seven guides starts at day one and takes it a step at a time. You don't need a certain income, and you don't need to know any of this already.</p>
     </div>
-    <div class="fw-grid">
-      <div class="fw-cards">
-        <a class="persona" href="starting-over-after-prison.html">
-          <div class="p-icon">🔓</div>
-          <div><div class="p-name">Coming Home After Prison</div><div class="p-desc">Your ID, a bank account, benefits, and the child support that kept adding up. Starts with the first week.</div></div>
-        </a>
-        <a class="persona" href="recovering-from-divorce.html">
-          <div class="p-icon">⚖️</div>
-          <div><div class="p-name">Recovering from Divorce</div><div class="p-desc">Untangling shared money and debt: retirement accounts, joint cards, and a Social Security rule most people never hear about.</div></div>
-        </a>
-        <a class="persona" href="after-financial-collapse.html">
-          <div class="p-icon">💥</div>
-          <div><div class="p-name">After Financial Collapse</div><div class="p-desc">After bankruptcy, or after losing it all. What collectors can and can't do, which debts go away, and what to do first.</div></div>
-        </a>
-        <a class="persona" href="starting-late.html">
-          <div class="p-icon">🌱</div>
-          <div><div class="p-name">Starting Late</div><div class="p-desc">It's later than you wanted. Here's what still works, with the real math and no lecture about the years behind you.</div></div>
-        </a>
-        <a class="persona" href="disability-wealth-guide.html">
-          <div class="p-icon">♿</div>
-          <div><div class="p-name">Living With a Disability</div><div class="p-desc">How to save without losing SSI or SSDI, using ABLE accounts, Special Needs Trusts and the work rules.</div></div>
-        </a>
-        <a class="persona" href="death-of-a-spouse.html">
-          <div class="p-icon">🕊️</div>
-          <div><div class="p-name">After Losing a Spouse</div><div class="p-desc">What has to happen now, and what can wait. Benefits to claim, and debts you probably don't owe.</div></div>
-        </a>
-        <a class="persona" href="retirement-withdrawal.html">
-          <div class="p-icon">🏖️</div>
-          <div><div class="p-name">Spending It Down</div><div class="p-desc">Making what you saved last: how much to take, which account to use first, and what the IRS makes you take at 73 or 75.</div></div>
-        </a>
-      </div>
-      <div class="fw-panel">
+    <div class="fg-grid">
+      <a class="fg-card" href="starting-over-after-prison.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M13.5 9.5l2 2"/></svg></span>
+        <span class="fg-tx"><b>Coming Home After Prison</b><span>Your ID, a bank account, benefits, and the child support that kept adding up. Starts with the first week.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="recovering-from-divorce.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2 7a3.2 3.2 0 0 0 5 0L5 7M20 7l-2 7a3.2 3.2 0 0 0 5 0l-2-7" transform="translate(-.5 0)"/></svg></span>
+        <span class="fg-tx"><b>Recovering from Divorce</b><span>Untangling shared money and debt: retirement accounts, joint cards, and a Social Security rule most people never hear about.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="after-financial-collapse.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l6 7 4-4 7 9M20 11v6h-6"/></svg></span>
+        <span class="fg-tx"><b>After Financial Collapse</b><span>After bankruptcy, or after losing it all. What collectors can and can't do, which debts go away, and what to do first.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="starting-late.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></svg></span>
+        <span class="fg-tx"><b>Starting Late</b><span>It's later than you wanted. Here's what still works, with the real math and no lecture about the years behind you.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="disability-wealth-guide.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="4" r="1.6"/><path d="M11 8v6h5l3 5M11 10.5h5M8 11.5a5 5 0 1 0 6.5 6.5"/></svg></span>
+        <span class="fg-tx"><b>Living With a Disability</b><span>How to save without losing SSI or SSDI, using ABLE accounts, Special Needs Trusts and the work rules.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="death-of-a-spouse.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C6 16 3 12.7 3 9a4.6 4.6 0 0 1 9-1.6A4.6 4.6 0 0 1 21 9c0 3.7-3 7-9 11.5z"/></svg></span>
+        <span class="fg-tx"><b>After Losing a Spouse</b><span>What has to happen now, and what can wait. Benefits to claim, and debts you probably don't owe.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="retirement-withdrawal.html">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12M6 21h12M7 3v3.5c0 3 5 4 5 5.5s-5 2.500-5 5.500V21M17 3v3.5c0 3-5 4-5 5.5s5 2.500 5 5.500V21"/></svg></span>
+        <span class="fg-tx"><b>Spending It Down</b><span>Making what you saved last: how much to take, which account to use first, and what the IRS makes you take at 73 or 75.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="fg-card" href="need-help-today.html#legal">
+        <span class="fg-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></span>
+        <span class="fg-tx"><b>Need a Lawyer?</b><span>Got court papers? Free legal help, who qualifies, and what to say when you call.</span></span>
+        <svg class="fg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="fw-panel">
+      <div>
         <div class="fw-quote">
           Working hard was never the problem.
           We want you to <em>own something</em>, too.
         </div>
         <p class="fw-body">Getting the bills handled comes first, and there's no rush past it. When you're ready, Stage 4 shows you how the market works: what index funds are, how <a class="lingo-x" href="learn-the-lingo/compound-interest.html">compound interest</a> adds up over time, and how to read a brokerage statement. After that, <a href="technical-analysis.html">Technical Analysis</a>, <a href="fundamental-analysis.html">Fundamental Analysis</a> and <a href="trading-psychology.html">Trading Psychology</a> are free too, for later.</p>
+      </div>
         <div class="fw-checks">
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">You can start with no income and no savings</div></div>
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Shows you where to bank when other banks said no</div></div>
@@ -1096,7 +1130,6 @@ ROME BADGE BUTTON (matches logo branding) ─ */
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Built-in tools: Budget Builder, Debt Tracker, Life Just Happened Fund Planner</div></div>
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Saves your place on your device, so you can stop and come back</div></div>
         </div>
-      </div>
     </div>
   </div>
 </section>
@@ -1427,8 +1460,8 @@ ROME BADGE BUTTON (matches logo branding) ─ */
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261230-2257"></script>
-<script src="rewards.js?v=20261230-2257"></script>
+<script src="app.js?v=20261230-2357"></script>
+<script src="rewards.js?v=20261230-2357"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();
