@@ -138,7 +138,7 @@ export function backIndex(kind) {
 export const FIRST = {
   'starting-over-after-prison': [
     ['This week', [
-      ['File to change your child support order. Arrears that build up can never be erased later.', 'm5'],
+      ['File to change your child support order. A judge can’t go back and lower what already came due.', 'm5'],
       ['Freeze your credit at all three bureaus.', 'm7'],
       ['Move your release money off the prepaid card.', 'm2'],
       ['Start the document chain: birth certificate, then Social Security card, then state ID.', 'm1'],

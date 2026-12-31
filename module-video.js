@@ -41,6 +41,10 @@
       "id": "CCjpS1J3l4w",
       "t": "The Paperwork Is the Hustle"
     },
+    "fl-1-m32": {
+      "id": "ZU3JpVocxcY",
+      "t": "The Cost of a Habit"
+    },
     "fl-1-m4": {
       "id": "4kSOWhfBM-w",
       "t": "The Traps Designed to Keep You Broke"
