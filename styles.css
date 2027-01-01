@@ -3441,6 +3441,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 /* PAGE-TYPE tag under each title + STAGE-GUIDES line on FL stages
    (tools/stamp-page-type.mjs, 2026-12-16). Every title it sits under is on a
    dark hero or the dark stage banner, so the tag is gold-on-dark. */
+.pg-type a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .pg-type{margin:10px 0 14px;font-family:'Space Mono',monospace;font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#F0C030;line-height:1.5}
 /* The stage banner styles every <p> (muted, narrow, larger); the tag is not body copy. */
 .stage-banner p.pg-type{margin:10px 0 12px;max-width:none;font-size:.76rem;line-height:1.5;color:#F0C030}
@@ -3881,3 +3882,7 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
   @keyframes dyk-grow{from{transform:scaleX(0)}to{transform:none}}
 }}
 @media print{.dyk{background:#fff;color:#000;border:1px solid #000}.dyk *{color:#000!important}}
+
+/* 2027-01-01: the show link in the Blog panel is for computers and tablets; phones have it as its own row in the Learn menu. The bottom tab says "Calculators", which needs a smaller letter on the narrowest phones. */
+@media screen and (max-width:720px){.nav[data-sheet] .nav-desk-only{display:none}}
+@media screen and (max-width:350px){.hfy-tabs a{font-size:11px}}

@@ -334,3 +334,9 @@
 .dl-two{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px}
 .nh-card .dl-two h3{margin:6px 0 8px}
 @media(max-width:760px){.nh-card .dl-items li,.dl-two{grid-template-columns:1fr}.dl-strip{max-width:340px;width:100%}}
+
+/* Sources fold (style review, 2027-01-01): the list of source links sits under one line; the plain-words note after it stays open. */
+.nh-src{margin:18px 0 6px}
+.nh-src summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:.95rem;color:#3d3a33}
+.nh-src[open] summary{margin-bottom:4px}
+@media print{.nh-src>summary{display:none}}

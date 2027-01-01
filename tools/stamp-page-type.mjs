@@ -90,7 +90,7 @@ for (const s of SITUATIONS) {
   const f = `${s.guide}.html`, html = rd(f);
   const m = html.match(/data-read="(\d+)"/);
   if (!m) throw new Error(`${f}: no data-read on the banner`);
-  write(f, after(html, T_S, T_E, tag(['Guide', `${mods(html)} modules`, `About ${m[1]} min`, 'Any order']), BADGE, f));
+  write(f, after(html, T_S, T_E, tag(['<a href="/financial-literacy.html#guides">Guide</a>', `${mods(html)} modules`, `About ${m[1]} min`, 'Any order']), BADGE, f));
 }
 
 /* 2. Financial Literacy: masters, then the course page */
@@ -103,7 +103,7 @@ const guideLine = (up) => `${G_S}
 fl.forEach((f, i) => {
   let html = rd(f);
   const n = mods(html); flTotal += n;
-  html = after(html, T_S, T_E, tag(['Financial Literacy', `Stage ${i + 1} of ${fl.length}`, `${n} modules`]), BADGE, f);
+  html = after(html, T_S, T_E, tag(['<a href="/financial-literacy.html">Financial Literacy</a>', `Stage ${i + 1} of ${fl.length}`, `${n} modules`]), BADGE, f);
   html = before(html, G_S, G_E, guideLine('../'), '<div class="stage-complete-banner"', f);
   write(f, html);
 });
@@ -116,7 +116,7 @@ TRACK.forEach((c, i) => {
   let total = 0;
   st.forEach((f, j) => {
     const html = rd(f), n = mods(html); total += n;
-    write(f, after(html, T_S, T_E, tag(['The Market Track', c.name, `Stage ${j + 1} of ${st.length}`, `${n} modules`]),
+    write(f, after(html, T_S, T_E, tag(['The Market Track', `<a href="/${c.page}">${c.name}</a>`, `Stage ${j + 1} of ${st.length}`, `${n} modules`]),
       BADGE, f));
   });
   write(c.page, after(rd(c.page), T_S, T_E,

@@ -71,6 +71,7 @@
     [/\braise\b.{0,40}(benefit|snap|food stamp|medicaid|child ?care)|(benefit|snap|food stamp|medicaid|child ?care).{0,40}\braise\b|benefits? cliff/i, 'blog/medicaid-snap-80-hour-rule.html#raise', 'Will a raise cost me my benefits?', 'What usually happens to SNAP, Medicaid and child care help, and what to ask first.'],
     [/80 ?hours?|work requirement/i, 'blog/medicaid-snap-80-hour-rule.html', 'The 80-Hour Rules for Medicaid and SNAP', 'Is your state waiting, who is excused, what counts and how to prove it.'],
     [/repo(ssess\w*)?\b/i, 'blog/car-repossession-what-to-do.html', 'Behind on the Car? Before and After Repossession', 'What stops it, what they cannot do, and how to get the car back.'],
+    [/(?<!earned )income tax(?! credit)|take.?home pay|withh[eo]ld|\bw-?4\b|(tax(es)?|how much) .{0,20}(out of|from|taken) .{0,12}(pay|check)/i, 'paycheck-calculator.html', 'Paycheck and Income Tax Calculator', 'What lands in your account after federal, Social Security and state tax.'],
     [/lawyer|attorney|legal ?aid|free legal|public defender/i, 'need-help-today.html#legal', 'I need a lawyer and can\u2019t pay for one', 'Find your free legal aid office, and what to say.'],
     [/court|sued|lawsuit|summons/i, 'need-help-today.html#collector', 'I got court papers', 'Answer by the date on the page. Free legal help and what to say.']
   ];

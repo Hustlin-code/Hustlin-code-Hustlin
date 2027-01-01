@@ -235,7 +235,7 @@ ${NAV_BLOCK}
       <div class="breadcrumb">
         <a href="../index.html">Hustlin'</a>
         <span class="breadcrumb-sep">/</span>
-        <a href="../learn-the-lingo.html">Learn the Lingo</a>
+        <a href="../learn-the-lingo.html">Money Words</a>
         <span class="breadcrumb-sep">/</span>
         <span>${t.shortName}</span>
       </div>

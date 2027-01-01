@@ -25,7 +25,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CALCS, STAGES, NEAR } from './calc-content.mjs';
 import { BUSINESS } from './calc-widgets-business.mjs';
-import { navFor } from './nav-template.mjs';
+import { navFor, CALC_MENU } from './nav-template.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://hustlin.org';
@@ -737,23 +737,17 @@ for (const c of CALCS) {
 
 /* ---------- sidebar (identical on every page) ---------------------- */
 function sidebar(currentSlug) {
-  let out = '', lastGroup = null;
-  for (const c of CALCS) {
-    if (c.group !== lastGroup) {
-      out += `        <div class="cyh-side-group">${c.group}</div>\n`;
-      lastGroup = c.group;
+  /* Same groups, order and words as the menu (CALC_MENU in nav-template.mjs), so the
+     page and the menu are one map (2027-01-01). nav-template stops the build when a
+     calculator is missing from CALC_MENU. No NEW badges: see the 2026-08-15 note in git
+     history; do not reintroduce one without an expiry rule. */
+  let out = '';
+  for (const [group, rows] of CALC_MENU) {
+    out += `        <div class="cyh-side-group">${group}</div>\n`;
+    for (const [slug, label] of rows) {
+      const cur = slug === currentSlug;
+      out += `        <a href="${slug}.html"${cur ? ' aria-current="page"' : ''}>${label}</a>\n`;
     }
-    const cur = c.slug === currentSlug;
-    const name = c.h1.replace(/ Calculator$/, '').replace(/ Number Calculator$/, ' Number');
-    /* No NEW badge. Removed 2026-08-15 on Adam's call.
-       Fifteen of twenty-six carried `isNew: true`, and nothing ever expired it
-       - the flag was set when a calculator shipped and then stayed set, so by
-       August the sidebar was more than half gold NEW tags advertising tools
-       that were months old. A badge that never comes off is not information,
-       and on a page whose whole job is "pick the right tool" it was noise
-       pointing at the wrong ones. The `isNew` keys are gone from
-       calc-content.mjs too; do not reintroduce one without an expiry rule. */
-    out += `        <a href="${c.slug}.html"${cur ? ' aria-current="page"' : ''}>${name}</a>\n`;
   }
   return `<aside class="cyh-side">
   <details open>
@@ -891,7 +885,7 @@ ${NAV_BLOCK}
 <div class="cyh-wrap">
 
 <section class="cyh-hero cyh-hero-sm">
-  <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculate Your Hustle</a> / ${esc(c.h1)}</p>
+  <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculators</a> / ${esc(c.h1)}</p>
   <p class="cyh-eye">Free &middot; No Account &middot; Nothing Saved to a Server</p>
   <h1 class="cyh-h1">${esc(c.h1.replace(/ (Calculator|Planner)$/, ''))} <em>${/ Planner$/.test(c.h1) ? 'Planner' : 'Calculator'}.</em></h1>
   <p class="cyh-lede">${c.lede}</p>

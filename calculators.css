@@ -231,6 +231,8 @@
 .cyh-hero-sm .cyh-badges{gap:8px}
 .cyh-hero-sm .cyh-badge{font-size:10px;padding:6px 12px}
 @media(max-width:720px){ .cyh-hero-sm{padding:28px 18px 26px} }
+/* Phones: the card under the banner repeats the name and the one-line summary, so the banner keeps only the trail and the name and the first box is on the first screen (site walk, 2027-01-01). */
+@media(max-width:720px){ .cyh-hero-sm :is(.cyh-eye,.cyh-lede,.cyh-badges){display:none} .cyh-hero-sm .cyh-h1{margin-bottom:0} }
 
 /* The sticky rail sits 126px down to clear the fixed 108px site nav.
    The tool cards need matching scroll-margin or an in-page jump lands
@@ -273,3 +275,10 @@ main#calc{scroll-margin-top:126px}
   .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a{font-size:1rem;padding:10px 12px;background:#fff;border-color:#E4DFD3;margin-bottom:6px;break-inside:avoid}
   .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a:hover{border-color:#7A4E00;background:#FFF6D8}
 }}
+
+/* One page top for every landing page (style review, 2027-01-01): trail, heading and intro start at the left edge of the content, like Get Help. */
+.cyh-hero{text-align:left;padding-left:max(26px,calc((100% - 1268px)/2));padding-right:max(26px,calc((100% - 1268px)/2))}
+.cyh-hero .cyh-lede{margin-left:0;margin-right:0}
+.cyh-hero .cyh-badges{justify-content:flex-start}
+.cyh-more{margin:14px 0 6px}
+.cyh-more summary{cursor:pointer;padding:12px 0;font-weight:700;color:#3d3a33}
