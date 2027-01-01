@@ -488,6 +488,20 @@
         "sHMJacM9hbQ"
       ],
       "gone": true
+    },
+    "help-1-child-care": {
+      "file": "HELP-S1-M14",
+      "v": "v1-5870",
+      "mb": 6,
+      "t": "I can’t work because I have no child care",
+      "old": []
+    },
+    "guide-1-business": {
+      "file": "GUIDE-S1-M09",
+      "v": "v1-15146",
+      "mb": 15,
+      "t": "Starting a Business",
+      "old": []
     }
   };
   /* LOCAL:END */
