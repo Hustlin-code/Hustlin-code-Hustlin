@@ -3,7 +3,7 @@
    Owns two marker blocks:
      PAGE-TYPE     a one-line tag right under the page title, on every guide,
                    every course page and every course stage master:
-                     Guide · Read in any order · About 15 min
+                     Guide · 6 modules · About 15 min · Any order
                      Financial Literacy · Stage 2 of 5 · 12 modules
                      The Market Track · Course 1 of 4 · 5 stages · 40 modules
      STAGE-GUIDES  one quiet line near the top of each Financial Literacy
@@ -11,7 +11,7 @@
                    guide for it: ..." (replaced the Stage 1 disability banner,
                    which gave one situation more weight than the other six).
    Every number is read from the pages themselves (module counts = .module
-   divs; read time = the guide's own hero stat), never typed here.
+   divs; read time = data-read on the guide's banner), never typed here.
    Masters are edited in place: after a write, run build-public-stages.mjs and
    supabase/upload-courses.ps1 so the public copies and Storage match.
    --check: write nothing, exit 1 if any page would change.
@@ -81,16 +81,16 @@ const HERO_H1 = /<h1 class="hero-h1">[\s\S]*?<\/h1>/;
 /* On stage masters the tag goes ABOVE the title, after the badge: the public
    generators (build-public-stages / build-public-course-stages) anchor their
    byline on the title being followed directly by its intro <p>. */
-const BADGE = /<div class="stage-banner">\s*<div>\s*<div class="s-badge">[^<]*<\/div>/;
+const BADGE = /<div class="stage-banner"[^>]*>\s*<div>\s*<div class="s-badge">[^<]*<\/div>/;
 let changed = [], seen = 0;
 const write = (f, next) => { seen++; if (rd(f) !== next) { changed.push(f); if (!CHECK) fs.writeFileSync(path.join(ROOT, f), next); } };
 
 /* 1. Guides */
 for (const s of SITUATIONS) {
   const f = `${s.guide}.html`, html = rd(f);
-  const m = html.match(/stat-val"><span>~?(\d+)<\/span>min/);
-  if (!m) throw new Error(`${f}: no read-time stat in the hero`);
-  write(f, after(html, T_S, T_E, tag(['Guide', 'Read in any order', `About ${m[1]} min`]), HERO_H1, f));
+  const m = html.match(/data-read="(\d+)"/);
+  if (!m) throw new Error(`${f}: no data-read on the banner`);
+  write(f, after(html, T_S, T_E, tag(['Guide', `${mods(html)} modules`, `About ${m[1]} min`, 'Any order']), BADGE, f));
 }
 
 /* 2. Financial Literacy: masters, then the course page */

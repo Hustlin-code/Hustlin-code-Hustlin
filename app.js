@@ -806,6 +806,9 @@ window.HFY = (function(){
     head.appendChild(shut);
     layout.parentNode.insertBefore(open, layout);
     side.insertBefore(head, side.firstChild);
+    /* Computers: "Module 4 of 21" and a bar above the list (2026-12-31). */
+    var now = mk('div', 'csp-now', '<b class="csp-where"></b><span class="csp-track"><i></i></span>');
+    side.insertBefore(now, list);
     side.parentNode.insertBefore(shade, side);
     document.body.appendChild(bar);
     side.classList.add('csp-side');
@@ -895,7 +898,12 @@ window.HFY = (function(){
         if(i === at) item.setAttribute('aria-current', 'true'); else item.removeAttribute('aria-current');
       });
       var t = items[at].querySelector('.cs-txt'), where = 'Module ' + (at + 1) + ' of ' + total;
-      [open, bar].forEach(function(b){
+      now.querySelector('i').style.width = ((at + 1) / total * 100) + '%';
+      if(!small.matches && list.scrollHeight > list.clientHeight && list.dataset.at !== String(at)){
+        list.scrollTop = Math.max(0, items[at].offsetTop - list.offsetTop - list.clientHeight / 3);
+      }
+      list.dataset.at = String(at);
+      [open, bar, now].forEach(function(b){
         var w = b.querySelector('.csp-where'); if(w.textContent !== where) w.textContent = where;
       });
       var name = open.querySelector('.csp-name'), text = t ? t.textContent.trim() : '';

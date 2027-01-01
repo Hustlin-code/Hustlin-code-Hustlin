@@ -133,7 +133,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-1957">
+<link rel="stylesheet" href="styles.css?v=20261231-2157">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -230,34 +230,52 @@
          ids of the cards on the page: rename one there, rename it here. -->
     <li class="nav-item nav-item-help">
       <a class="nav-top" href="need-help-today.html">Get Help</a>
-      <div class="nav-panel nav-panel-wide">
-        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+      <!-- THREE DOORS FIRST (2026-12-31). Veterans and programs are groups of people,
+           not problems. As the last rows of a long list nobody saw them (Adam). Keep
+           all three at the top. Under them, every problem on the Get Help page, in the
+           page's own groups and words: tools/check-menu.mjs fails if one is missing. -->
+      <div class="nav-panel nav-panel-big">
+        <div class="nav-doors">
+          <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Get one page of steps, in order.</span></a>
+          <a class="nav-panel-star nav-door" href="veterans.html"><b>Veterans</b><span>Claims, housing, health care and who helps free.</span></a>
+          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>Programs and classes</b><span>Helping other people? Free class kit and handouts.</span></a>
+        </div>
         <p class="nav-panel-h">What is happening?</p>
-        <div class="nav-cols">
-          <a href="need-help-today.html#rent">Behind on rent</a>
-          <a href="need-help-today.html#power">Shutoff notice</a>
-          <a href="need-help-today.html#food">Need food</a>
-          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
-          <a href="need-help-today.html#job">Lost my job</a>
-          <a href="need-help-today.html#doctor">Need a doctor</a>
-          <a href="need-help-today.html#legal">Need a lawyer</a>
-          <a href="need-help-today.html#frozen">Bank account frozen</a>
-          <a href="need-help-today.html#collector">Debt collector or court papers</a>
-          <a href="need-help-today.html#payday">About to take a payday loan</a>
-          <a href="need-help-today.html#ride">No way to get there</a>
-          <a href="veterans.html">I am a veteran</a>
+        <div class="nav-grid">
+          <div class="nav-grp"><p class="nav-grp-h">Home, bills and family</p>
+            <a href="need-help-today.html#rent">Behind on rent</a>
+            <a href="need-help-today.html#power">Shutoff notice</a>
+            <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+            <a href="need-help-today.html#on-my-own">Partner controls the money, or not safe</a>
+            <a href="need-help-today.html#child-care">No child care</a>
+            <a href="need-help-today.html#parent-care">Caring for a parent</a>
+            <a href="unwanted-house-guest.html">Someone won&rsquo;t leave my home</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Food, health and rides</p>
+            <a href="need-help-today.html#food">Need food</a>
+            <a href="need-help-today.html#doctor">Need a doctor</a>
+            <a href="need-help-today.html#ride">No way to get there</a>
+            <a href="car-repair-help.html">My car broke down</a>
+            <a href="money-and-mental-health.html">Stressed, down or worn out</a>
+            <a href="addiction-help.html">Drugs, alcohol or gambling</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Work, debt and money</p>
+            <a href="need-help-today.html#job">Lost my job</a>
+            <a href="need-help-today.html#collector">Debt collector or court papers</a>
+            <a href="need-help-today.html#legal">Need a lawyer</a>
+            <a href="need-help-today.html#frozen">Bank account frozen</a>
+            <a href="need-help-today.html#sent-money">Sent money to a scammer</a>
+            <a href="need-help-today.html#payday">About to take a payday loan</a>
+          </div>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
-        <div class="nav-cols">
+        <div class="nav-cols nav-cols-3">
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
-        </div>
-        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
-        <div class="nav-cols">
-          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
-          <a href="work-with-us.html">For Programs</a>
+          <a href="program-kit.html">Free class kit</a>
+          <a href="what-changed.html">What Changed This Month</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -268,23 +286,23 @@
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
-            <p class="nav-panel-h">The free course &mdash; no account</p>
-            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
-            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
-            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
-            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
-            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+            <p class="nav-panel-h">Main course &mdash; five stages</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="Survive" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="Stabilize" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="Rebuild" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="Invest" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="Build Wealth" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5</b><span>Taxes, a home, something to pass on</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <p class="nav-panel-h">Extra courses &mdash; investing</p>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
-            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
-            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+            <a href="bitcoin-and-crypto.html"><b>Bitcoin and Crypto</b><span>Plain English, scams first</span></a>
           </div>
         </div>
+        <a class="nav-panel-all" href="financial-literacy.html">All about the main course, free with no account &rarr;</a>
       </div>
     </li>
 
@@ -320,27 +338,56 @@
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
            own. Same rule as the course and blog deep links. -->
-      <div class="nav-panel nav-panel-wide">
+      <!-- EVERY calculator, grouped. The rows come from CALC_MENU in
+           tools/nav-template.mjs, which stops the build when a calculator has no
+           place there. Typed by hand, this list had lost 13 of the 30. -->
+      <div class="nav-panel nav-panel-big nav-panel-calc">
         <p class="nav-panel-h">Thirty calculators, no sign-up</p>
-        <div class="nav-cols">
-          <a href="budget-calculator.html">Budget</a>
-          <a href="debt-payoff-calculator.html">Debt payoff</a>
-          <a href="debt-overview-calculator.html">Debt overview</a>
-          <a href="emergency-fund-calculator.html">Emergency fund</a>
-          <a href="paycheck-calculator.html">Paycheck</a>
-          <a href="paycheck-split-calculator.html">Paycheck split</a>
-          <a href="ssi-income-limit-calculator.html">SSI and work</a>
-          <a href="net-worth-calculator.html">Net worth</a>
-          <a href="credit-utilization-calculator.html">Credit utilization</a>
-          <a href="sinking-fund-calculator.html">Sinking fund</a>
-          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
-          <a href="compound-interest-calculator.html">Compound interest</a>
-          <a href="investment-growth-calculator.html">Investment growth</a>
-          <a href="financial-freedom-calculator.html">Financial freedom</a>
-          <a href="mortgage-calculator.html">Mortgage</a>
-          <a href="auto-loan-calculator.html">Auto loan</a>
-          <a href="roth-conversion-calculator.html">Roth conversion</a>
-          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        <div class="nav-flow">
+          <div class="nav-grp"><p class="nav-grp-h">Bills and debt</p>
+            <a href="budget-calculator.html">Budget</a>
+            <a href="which-bill-first-calculator.html">Which bill first</a>
+            <a href="debt-overview-calculator.html">Debt overview</a>
+            <a href="debt-payoff-calculator.html">Debt payoff</a>
+            <a href="payday-loan-calculator.html">Payday loan cost</a>
+            <a href="credit-utilization-calculator.html">Credit utilization</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Pay and taxes</p>
+            <a href="paycheck-calculator.html">Paycheck and income tax</a>
+            <a href="paycheck-split-calculator.html">Split my paycheck</a>
+            <a href="refund-planner-calculator.html">Tax refund planner</a>
+            <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Saving and growing it</p>
+            <a href="emergency-fund-calculator.html">Emergency fund</a>
+            <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+            <a href="net-worth-calculator.html">Net worth</a>
+            <a href="compound-interest-calculator.html">Compound interest</a>
+            <a href="investment-growth-calculator.html">Investment growth</a>
+            <a href="financial-freedom-calculator.html">Financial freedom</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Home and car</p>
+            <a href="mortgage-calculator.html">Mortgage</a>
+            <a href="auto-loan-calculator.html">Auto loan</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Retirement and family</p>
+            <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+            <a href="roth-conversion-calculator.html">Roth conversion</a>
+            <a href="step-up-in-basis-calculator.html">Step-up in basis</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Business</p>
+            <a href="pricing-breakeven-calculator.html">Pricing and breakeven</a>
+            <a href="business-cash-flow-calculator.html">Business cash flow</a>
+            <a href="business-loan-calculator.html">Business loan</a>
+            <a href="line-of-credit-payoff-calculator.html">Line of credit payoff</a>
+            <a href="business-ratios-calculator.html">Business ratios</a>
+            <a href="equipment-lease-vs-buy-calculator.html">Equipment: lease or buy</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Rental property</p>
+            <a href="rental-property-calculator.html">Rental property</a>
+            <a href="fix-and-flip-calculator.html">Fix and flip</a>
+            <a href="brrrr-calculator.html">BRRRR</a>
+          </div>
         </div>
         <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
       </div>
@@ -412,6 +459,7 @@
         <a href="free-stuff-and-deals.html#near">Stores near me</a>
         <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
         <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#ai">Use AI to shop smarter</a>
         <a href="free-stuff-and-deals.html#free">Free stuff</a>
         <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
         <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
@@ -700,95 +748,45 @@
 <span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
-<section class="hero guide-hero">
-  <div class="hero-wrap">
-    <div>
-      <div class="breadcrumb">
-        <a href="index.html">Hustlin'</a>
-        <span class="breadcrumb-sep">/</span>
-        <a href="financial-literacy.html">Financial Literacy Resource</a>
-        <span class="breadcrumb-sep">/</span>
-        <span>Start a Business</span>
-      </div>
-      <div class="free-pill"><span class="free-pill-dot"></span>100% Free · No Account Needed</div>
-      <h1 class="hero-h1">How to Start a Business<br><em>Without Betting the Rent</em></h1>
-<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; Read in any order &middot; About 9 min</p><!-- PAGE-TYPE:END -->
-      <p class="hero-sub">
-        You can do something people will pay for. Here is how to find out before
-        you spend much, what paperwork you really need, how taxes work, and the
-        plain truth about government grants.
-      </p>
-      <div class="cta-row">
-        <a class="btn-a" href="#guide">Start Reading — Free <span>→</span></a>
-        <a class="btn-b" href="financial-literacy.html">← Back to the full course</a>
-      </div>
-      <div class="hero-stats">
-        <div><div class="stat-val">$<span>0</span></div><div class="stat-lbl">Cost</div></div>
-        <div><div class="stat-val"><span>6</span></div><div class="stat-lbl">Sections</div></div>
-        <div><div class="stat-val"><span>~9</span>min</div><div class="stat-lbl">Read time</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- Same shape as a course stage since 2026-12-31: one banner, the module list, one module at a time.
+     Keep the two alike. See "Guides" in CLAUDE.md. -->
 <section class="sec stage-content" id="guide">
   <div class="sec-inner">
-    <div class="stage-banner guide-banner">
+    <div class="stage-banner" data-page="Start a Business" data-read="9">
       <div>
-        <div class="s-badge">● One Step at a Time</div>
-        <h2>Start Small. Keep Your Footing.</h2>
-        <p>This is the short version, on purpose. Read it in order if you're starting from zero, or jump to the part you need. Only here for the grant answer? It's in Section 05.</p>
+        <div class="s-badge">● Free · No Account Needed</div>
+<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; 6 modules &middot; About 9 min &middot; Any order</p><!-- PAGE-TYPE:END -->
+        <h1 class="guide-h1">How to Start a Business<br><em>Without Betting the Rent</em></h1>
+        <p>You can do something people will pay for. Here is how to find out before you spend much, what paperwork you really need, how taxes work, and the plain truth about government grants.</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Guide Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="guideCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="guideTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;margin-top:8px">Saved to this device · <a href="#" id="guideReset" style="text-decoration:underline">reset</a></div>
       </div>
     </div>
 
-    <div class="disc-top" style="margin-bottom:32px">
-      <strong>Before you read this</strong>
-      Education, not financial, legal or tax advice. Every example here is made up, and no result is promised. License rules and local programs differ by city and state, so check yours. Nobody paid to be named here.
-    </div>
+    <p class="stage-guides"><strong>Short on time?</strong> <a href="#sf-first-h">The few things to do first</a>. <strong>Need help today?</strong> <a href="need-help-today.html">Who to call for rent, food, bills or a lost job</a>.</p>
+    <details class="disc-top guide-disc">
+      <summary>Education, not legal, financial or benefits advice. <span>Read this first</span></summary>
+      <p>Education, not financial, legal or tax advice. Every example here is made up, and no result is promised. License rules and local programs differ by city and state, so check yours. Nobody paid to be named here.</p>
+    </details>
 
-<!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
-    <section class="sf-first" aria-labelledby="sf-first-h">
-      <span class="sh-eyebrow">First things first</span>
-      <h2 id="sf-first-h">If you only do a few things, do these</h2>
-      <p class="sf-lede">In order. Each one links to the section of this guide that explains it.</p>
-      <div class="sf-grid">
-      <div class="sf-col">
-        <h3>This week</h3>
-        <ol>
-          <li><a href="#m1" data-mod="m1">Say what you do, and who for, in one sentence.</a><span>Section 01</span></li>
-          <li><a href="#m3" data-mod="m3">Check whether your work needs a license first.</a><span>Section 03</span></li>
-          <li><a href="#m1" data-mod="m1">Tell 20 people, with a price.</a><span>Section 01</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>After the first job</h3>
-        <ol>
-          <li><a href="#m2" data-mod="m2">Work out what you made per hour.</a><span>Section 02</span></li>
-          <li><a href="#m4" data-mod="m4">Put the tax money in its own account.</a><span>Section 04</span></li>
-          <li><a href="#m3" data-mod="m3">Get a free EIN from the IRS.</a><span>Section 03</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>Before you spend or borrow</h3>
-        <ol>
-          <li><a href="#m5" data-mod="m5">Read the truth about grants.</a><span>Section 05</span></li>
-          <li><a href="#m6" data-mod="m6">Book a free advisor.</a><span>Section 06</span></li>
-          <li><a href="#m6" data-mod="m6">On benefits? Ask how income changes them.</a><span>Section 06</span></li>
-        </ol>
-      </div>
-      </div>
-    </section>
-    <!-- SITUATION-FIRST:END -->
-
-<div class="course-layout">
+    <div class="course-layout">
       <aside class="course-sidebar">
         <div class="cs-list">
-          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-txt">Get One Paying Customer First</span></div>
-          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-txt">See If It Really Pays</span></div>
-          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-txt">The Paperwork, in Order</span></div>
-          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-txt">Taxes, So April Isn't a Shock</span></div>
-          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-txt">Grants: What's Real and What Isn't</span></div>
-          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-txt">Real Money, Free Help, and Who Should Ask First</span></div>
+          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-txt">Get One Paying Customer First</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-txt">See If It Really Pays</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-txt">The Paperwork, in Order</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-txt">Taxes, So April Isn't a Shock</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-txt">Grants: What's Real and What Isn't</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-txt">Real Money, Free Help, and Who Should Ask First</span><span class="cs-check">$</span></div>
         </div>
       </aside>
 
@@ -797,20 +795,21 @@
       <div class="module cs-visible" id="m1">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 01</div>
+            <div class="mod-num">MODULE 01</div>
             <h2 class="mod-title">Get One Paying Customer First</h2>
             <div class="mod-sub">Test the idea before you spend on it</div>
           </div>
         </div>
         <div class="mod-body">
-          <p>You don't need a logo, a website or an LLC to find out if this works. You need one person who isn't family to pay you for it.</p><p>So start small, with something you can already do and tools you already own: cleaning, hauling, lawn care, repairs, hair, childcare, baking, selling things you find cheap. Some of these need a license before the first job. Section 03 covers that.</p><h3 style="margin-top:26px">Try this in the next two weeks</h3><ol><li><strong>Say it in one sentence.</strong> "I clean move-out apartments for landlords in my town." What you do, and who for.</li><li><strong>Tell 20 people.</strong> Text them, post it in a local group, ask the shop on the corner. Give a price.</li><li><strong>Do one job well.</strong> Ask for a review and one name of someone else who might need it.</li><li><strong>Write down</strong> what you charged, what you spent and how long it took. You need those numbers for the next section.</li></ol><p>If 20 people say no, that's worth knowing, and it cost you nothing. Change the price, the offer or who you ask, and try again.</p><div class="warn"><div class="warn-lbl">Before you start</div><div class="warn-txt">Don't use the rent, your emergency money or your retirement account. New businesses often take longer to pay than you expect. Start with what you could lose and still be okay.</div></div><div class="res-links"><a class="res-link" href="stage-2-stabilize.html#m3">Lesson: side income you can start this week</a><a class="res-link" href="how-to-use-ai.html#m7">Have AI poke holes in the idea</a></div>
+          <p><strong>Start Small. Keep Your Footing.</strong> This is the short version, on purpose. Read it in order if you're starting from zero, or jump to the part you need. Only here for the grant answer? It's in Module 05.</p>
+          <p>You don't need a logo, a website or an LLC to find out if this works. You need one person who isn't family to pay you for it.</p><p>So start small, with something you can already do and tools you already own: cleaning, hauling, lawn care, repairs, hair, childcare, baking, selling things you find cheap. Some of these need a license before the first job. Module 03 covers that.</p><h3 style="margin-top:26px">Try this in the next two weeks</h3><ol><li><strong>Say it in one sentence.</strong> "I clean move-out apartments for landlords in my town." What you do, and who for.</li><li><strong>Tell 20 people.</strong> Text them, post it in a local group, ask the shop on the corner. Give a price.</li><li><strong>Do one job well.</strong> Ask for a review and one name of someone else who might need it.</li><li><strong>Write down</strong> what you charged, what you spent and how long it took. You need those numbers for the next section.</li></ol><p>If 20 people say no, that's worth knowing, and it cost you nothing. Change the price, the offer or who you ask, and try again.</p><div class="warn"><div class="warn-lbl">Before you start</div><div class="warn-txt">Don't use the rent, your emergency money or your retirement account. New businesses often take longer to pay than you expect. Start with what you could lose and still be okay.</div></div><div class="res-links"><a class="res-link" href="stage-2-stabilize.html#m3">Lesson: side income you can start this week</a><a class="res-link" href="how-to-use-ai.html#m7">Have AI poke holes in the idea</a></div>
         </div>
       </div>
 
       <div class="module" id="m2">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 02</div>
+            <div class="mod-num">MODULE 02</div>
             <h2 class="mod-title">See If It Really Pays</h2>
             <div class="mod-sub">Ten minutes of math that can save you a year</div>
           </div>
@@ -823,7 +822,7 @@
       <div class="module" id="m3">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 03</div>
+            <div class="mod-num">MODULE 03</div>
             <h2 class="mod-title">The Paperwork, in Order</h2>
             <div class="mod-sub">What you need, what it costs, and what can wait</div>
           </div>
@@ -836,7 +835,7 @@
       <div class="module" id="m4">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 04</div>
+            <div class="mod-num">MODULE 04</div>
             <h2 class="mod-title">Taxes, So April Isn't a Shock</h2>
             <div class="mod-sub">Nobody takes it out for you now</div>
           </div>
@@ -849,7 +848,7 @@
       <div class="module" id="m5">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 05</div>
+            <div class="mod-num">MODULE 05</div>
             <h2 class="mod-title">Grants: What's Real and What Isn't</h2>
             <div class="mod-sub">The short answer, before you spend a dime looking</div>
           </div>
@@ -862,7 +861,7 @@
       <div class="module" id="m6">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 06</div>
+            <div class="mod-num">MODULE 06</div>
             <h2 class="mod-title">Real Money, Free Help, and Who Should Ask First</h2>
             <div class="mod-sub">Where small businesses actually get started</div>
           </div>
@@ -873,7 +872,41 @@
       </div>
 
       </div><!-- /course-main -->
-    </div><!-- /course-layout -->
+    </div>
+
+    <!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
+    <section class="sf-first" aria-labelledby="sf-first-h">
+      <span class="sh-eyebrow">First things first</span>
+      <h2 id="sf-first-h">If you only do a few things, do these</h2>
+      <p class="sf-lede">In order. Each one opens the module that explains it.</p>
+      <div class="sf-grid">
+      <div class="sf-col">
+        <h3>This week</h3>
+        <ol>
+          <li><a href="#m1" data-mod="m1">Say what you do, and who for, in one sentence.</a><span>Module 01</span></li>
+          <li><a href="#m3" data-mod="m3">Check whether your work needs a license first.</a><span>Module 03</span></li>
+          <li><a href="#m1" data-mod="m1">Tell 20 people, with a price.</a><span>Module 01</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>After the first job</h3>
+        <ol>
+          <li><a href="#m2" data-mod="m2">Work out what you made per hour.</a><span>Module 02</span></li>
+          <li><a href="#m4" data-mod="m4">Put the tax money in its own account.</a><span>Module 04</span></li>
+          <li><a href="#m3" data-mod="m3">Get a free EIN from the IRS.</a><span>Module 03</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>Before you spend or borrow</h3>
+        <ol>
+          <li><a href="#m5" data-mod="m5">Read the truth about grants.</a><span>Module 05</span></li>
+          <li><a href="#m6" data-mod="m6">Book a free advisor.</a><span>Module 06</span></li>
+          <li><a href="#m6" data-mod="m6">On benefits? Ask how income changes them.</a><span>Module 06</span></li>
+        </ol>
+      </div>
+      </div>
+    </section>
+    <!-- SITUATION-FIRST:END --><!-- /course-layout -->
   </div>
 </section>
 
@@ -1089,7 +1122,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-1957"></script>
+<script src="app.js?v=20261231-2157"></script>
 <script>
   window.HFY_COURSE = {
     "stage": "biz1",
@@ -1101,7 +1134,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261231-1957"></script>
+<script src="course-shell.js?v=20261231-2157"></script>
 
   <!-- SHARE:START -->
   <!-- Config for the share bar built by stage-outro.js. Attributes, not a
@@ -1118,7 +1151,7 @@
       b.dataset.shareSub  = "This guide is free. Send it to one person with an idea.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261231-1957" defer></script>
+  <script src="stage-outro.js?v=20261231-2157" defer></script>
   <!-- SHARE:END -->
 
 </body>

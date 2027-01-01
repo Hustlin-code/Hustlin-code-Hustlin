@@ -133,7 +133,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-1957">
+<link rel="stylesheet" href="styles.css?v=20261231-2157">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -238,34 +238,52 @@
          ids of the cards on the page: rename one there, rename it here. -->
     <li class="nav-item nav-item-help">
       <a class="nav-top" href="need-help-today.html">Get Help</a>
-      <div class="nav-panel nav-panel-wide">
-        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+      <!-- THREE DOORS FIRST (2026-12-31). Veterans and programs are groups of people,
+           not problems. As the last rows of a long list nobody saw them (Adam). Keep
+           all three at the top. Under them, every problem on the Get Help page, in the
+           page's own groups and words: tools/check-menu.mjs fails if one is missing. -->
+      <div class="nav-panel nav-panel-big">
+        <div class="nav-doors">
+          <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Get one page of steps, in order.</span></a>
+          <a class="nav-panel-star nav-door" href="veterans.html"><b>Veterans</b><span>Claims, housing, health care and who helps free.</span></a>
+          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>Programs and classes</b><span>Helping other people? Free class kit and handouts.</span></a>
+        </div>
         <p class="nav-panel-h">What is happening?</p>
-        <div class="nav-cols">
-          <a href="need-help-today.html#rent">Behind on rent</a>
-          <a href="need-help-today.html#power">Shutoff notice</a>
-          <a href="need-help-today.html#food">Need food</a>
-          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
-          <a href="need-help-today.html#job">Lost my job</a>
-          <a href="need-help-today.html#doctor">Need a doctor</a>
-          <a href="need-help-today.html#legal">Need a lawyer</a>
-          <a href="need-help-today.html#frozen">Bank account frozen</a>
-          <a href="need-help-today.html#collector">Debt collector or court papers</a>
-          <a href="need-help-today.html#payday">About to take a payday loan</a>
-          <a href="need-help-today.html#ride">No way to get there</a>
-          <a href="veterans.html">I am a veteran</a>
+        <div class="nav-grid">
+          <div class="nav-grp"><p class="nav-grp-h">Home, bills and family</p>
+            <a href="need-help-today.html#rent">Behind on rent</a>
+            <a href="need-help-today.html#power">Shutoff notice</a>
+            <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+            <a href="need-help-today.html#on-my-own">Partner controls the money, or not safe</a>
+            <a href="need-help-today.html#child-care">No child care</a>
+            <a href="need-help-today.html#parent-care">Caring for a parent</a>
+            <a href="unwanted-house-guest.html">Someone won&rsquo;t leave my home</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Food, health and rides</p>
+            <a href="need-help-today.html#food">Need food</a>
+            <a href="need-help-today.html#doctor">Need a doctor</a>
+            <a href="need-help-today.html#ride">No way to get there</a>
+            <a href="car-repair-help.html">My car broke down</a>
+            <a href="money-and-mental-health.html">Stressed, down or worn out</a>
+            <a href="addiction-help.html">Drugs, alcohol or gambling</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Work, debt and money</p>
+            <a href="need-help-today.html#job">Lost my job</a>
+            <a href="need-help-today.html#collector">Debt collector or court papers</a>
+            <a href="need-help-today.html#legal">Need a lawyer</a>
+            <a href="need-help-today.html#frozen">Bank account frozen</a>
+            <a href="need-help-today.html#sent-money">Sent money to a scammer</a>
+            <a href="need-help-today.html#payday">About to take a payday loan</a>
+          </div>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
-        <div class="nav-cols">
+        <div class="nav-cols nav-cols-3">
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
-        </div>
-        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
-        <div class="nav-cols">
-          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
-          <a href="work-with-us.html">For Programs</a>
+          <a href="program-kit.html">Free class kit</a>
+          <a href="what-changed.html">What Changed This Month</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -276,23 +294,23 @@
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
-            <p class="nav-panel-h">The free course &mdash; no account</p>
-            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
-            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
-            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
-            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
-            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+            <p class="nav-panel-h">Main course &mdash; five stages</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="Survive" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="Stabilize" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="Rebuild" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="Invest" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="Build Wealth" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5</b><span>Taxes, a home, something to pass on</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <p class="nav-panel-h">Extra courses &mdash; investing</p>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
-            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
-            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+            <a href="bitcoin-and-crypto.html"><b>Bitcoin and Crypto</b><span>Plain English, scams first</span></a>
           </div>
         </div>
+        <a class="nav-panel-all" href="financial-literacy.html">All about the main course, free with no account &rarr;</a>
       </div>
     </li>
 
@@ -328,27 +346,56 @@
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
            own. Same rule as the course and blog deep links. -->
-      <div class="nav-panel nav-panel-wide">
+      <!-- EVERY calculator, grouped. The rows come from CALC_MENU in
+           tools/nav-template.mjs, which stops the build when a calculator has no
+           place there. Typed by hand, this list had lost 13 of the 30. -->
+      <div class="nav-panel nav-panel-big nav-panel-calc">
         <p class="nav-panel-h">Thirty calculators, no sign-up</p>
-        <div class="nav-cols">
-          <a href="budget-calculator.html">Budget</a>
-          <a href="debt-payoff-calculator.html">Debt payoff</a>
-          <a href="debt-overview-calculator.html">Debt overview</a>
-          <a href="emergency-fund-calculator.html">Emergency fund</a>
-          <a href="paycheck-calculator.html">Paycheck</a>
-          <a href="paycheck-split-calculator.html">Paycheck split</a>
-          <a href="ssi-income-limit-calculator.html">SSI and work</a>
-          <a href="net-worth-calculator.html">Net worth</a>
-          <a href="credit-utilization-calculator.html">Credit utilization</a>
-          <a href="sinking-fund-calculator.html">Sinking fund</a>
-          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
-          <a href="compound-interest-calculator.html">Compound interest</a>
-          <a href="investment-growth-calculator.html">Investment growth</a>
-          <a href="financial-freedom-calculator.html">Financial freedom</a>
-          <a href="mortgage-calculator.html">Mortgage</a>
-          <a href="auto-loan-calculator.html">Auto loan</a>
-          <a href="roth-conversion-calculator.html">Roth conversion</a>
-          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        <div class="nav-flow">
+          <div class="nav-grp"><p class="nav-grp-h">Bills and debt</p>
+            <a href="budget-calculator.html">Budget</a>
+            <a href="which-bill-first-calculator.html">Which bill first</a>
+            <a href="debt-overview-calculator.html">Debt overview</a>
+            <a href="debt-payoff-calculator.html">Debt payoff</a>
+            <a href="payday-loan-calculator.html">Payday loan cost</a>
+            <a href="credit-utilization-calculator.html">Credit utilization</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Pay and taxes</p>
+            <a href="paycheck-calculator.html">Paycheck and income tax</a>
+            <a href="paycheck-split-calculator.html">Split my paycheck</a>
+            <a href="refund-planner-calculator.html">Tax refund planner</a>
+            <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Saving and growing it</p>
+            <a href="emergency-fund-calculator.html">Emergency fund</a>
+            <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+            <a href="net-worth-calculator.html">Net worth</a>
+            <a href="compound-interest-calculator.html">Compound interest</a>
+            <a href="investment-growth-calculator.html">Investment growth</a>
+            <a href="financial-freedom-calculator.html">Financial freedom</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Home and car</p>
+            <a href="mortgage-calculator.html">Mortgage</a>
+            <a href="auto-loan-calculator.html">Auto loan</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Retirement and family</p>
+            <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+            <a href="roth-conversion-calculator.html">Roth conversion</a>
+            <a href="step-up-in-basis-calculator.html">Step-up in basis</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Business</p>
+            <a href="pricing-breakeven-calculator.html">Pricing and breakeven</a>
+            <a href="business-cash-flow-calculator.html">Business cash flow</a>
+            <a href="business-loan-calculator.html">Business loan</a>
+            <a href="line-of-credit-payoff-calculator.html">Line of credit payoff</a>
+            <a href="business-ratios-calculator.html">Business ratios</a>
+            <a href="equipment-lease-vs-buy-calculator.html">Equipment: lease or buy</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Rental property</p>
+            <a href="rental-property-calculator.html">Rental property</a>
+            <a href="fix-and-flip-calculator.html">Fix and flip</a>
+            <a href="brrrr-calculator.html">BRRRR</a>
+          </div>
         </div>
         <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
       </div>
@@ -420,6 +467,7 @@
         <a href="free-stuff-and-deals.html#near">Stores near me</a>
         <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
         <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#ai">Use AI to shop smarter</a>
         <a href="free-stuff-and-deals.html#free">Free stuff</a>
         <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
         <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
@@ -708,97 +756,46 @@
 <span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
-<section class="hero guide-hero">
-  <div class="hero-wrap">
-    <div>
-      <div class="breadcrumb">
-        <a href="index.html">Hustlin'</a>
-        <span class="breadcrumb-sep">/</span>
-        <a href="financial-literacy.html">Financial Literacy Resource</a>
-        <span class="breadcrumb-sep">/</span>
-        <span>How to Use AI</span>
-      </div>
-      <div class="free-pill"><span class="free-pill-dot"></span>100% Free · No Account Needed</div>
-      <h1 class="hero-h1">How to Use AI<br><em>When You Don't Know Where to Begin</em></h1>
-<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; Read in any order &middot; About 12 min</p><!-- PAGE-TYPE:END -->
-      <p class="hero-sub">
-        Everybody says to use AI. Nobody says for what. Start with something
-        on your kitchen table: a letter you can't make sense of, a budget that
-        won't add up, a call you keep putting off. Here is what to type, what
-        to leave out, and how to tell when it's wrong.
-      </p>
-      <div class="cta-row">
-        <a class="btn-a" href="#guide">Start Reading — Free <span>→</span></a>
-        <a class="btn-b" href="financial-literacy.html">← Back to the full course</a>
-      </div>
-      <div class="hero-stats">
-        <div><div class="stat-val">$<span>0</span></div><div class="stat-lbl">Cost</div></div>
-        <div><div class="stat-val"><span>7</span></div><div class="stat-lbl">Sections</div></div>
-        <div><div class="stat-val"><span>~12</span>min</div><div class="stat-lbl">Read time</div></div>
-        <div><div class="stat-val aig-stat">Any phone</div><div class="stat-lbl">Is enough</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- Same shape as a course stage since 2026-12-31: one banner, the module list, one module at a time.
+     Keep the two alike. See "Guides" in CLAUDE.md. -->
 <section class="sec stage-content" id="guide">
   <div class="sec-inner">
-    <div class="stage-banner guide-banner">
+    <div class="stage-banner" data-page="How to Use AI" data-read="12">
       <div>
-        <div class="s-badge">● Start With One Problem</div>
-        <h2>Bring It Something Real.</h2>
-        <p>You don't need to know how AI works, and you don't need special words. If you can send a text, you can do this. Every section has something to copy, an example, and the mistake to watch for. Fill in the brackets and leave out the private parts.</p>
+        <div class="s-badge">● Free · No Account Needed</div>
+<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; 7 modules &middot; About 12 min &middot; Any order</p><!-- PAGE-TYPE:END -->
+        <h1 class="guide-h1">How to Use AI<br><em>When You Don't Know Where to Begin</em></h1>
+        <p>Everybody says to use AI. Nobody says for what. Start with something on your kitchen table: a letter you can't make sense of, a budget that won't add up, a call you keep putting off. Here is what to type, what to leave out, and how to tell when it's wrong.</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Guide Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="guideCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="guideTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;margin-top:8px">Saved to this device · <a href="#" id="guideReset" style="text-decoration:underline">reset</a></div>
       </div>
     </div>
 
-    <div class="disc-top" style="margin-bottom:32px">
-      <strong>Before you read this</strong>
-      Educational content, not financial, legal or medical advice. AI tools make mistakes, so check anything that matters before you act on it. Every example here is made up. No AI company paid to be named here, and free versions and their limits can change.
-    </div>
+    <p class="stage-guides"><strong>Short on time?</strong> <a href="#sf-first-h">The few things to do first</a>. <strong>Need help today?</strong> <a href="need-help-today.html">Who to call for rent, food, bills or a lost job</a>.</p>
+    <details class="disc-top guide-disc">
+      <summary>Education, not legal, financial or benefits advice. <span>Read this first</span></summary>
+      <p>Educational content, not financial, legal or medical advice. AI tools make mistakes, so check anything that matters before you act on it. Every example here is made up. No AI company paid to be named here, and free versions and their limits can change.</p>
+    </details>
 
-<!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
-    <section class="sf-first" aria-labelledby="sf-first-h">
-      <span class="sh-eyebrow">First things first</span>
-      <h2 id="sf-first-h">If you only do a few things, do these</h2>
-      <p class="sf-lede">In order. Each one links to the section of this guide that explains it.</p>
-      <div class="sf-grid">
-      <div class="sf-col">
-        <h3>Today</h3>
-        <ol>
-          <li><a href="#m1" data-mod="m1">Open one free AI tool and bring it one real problem.</a><span>Section 01</span></li>
-          <li><a href="#m3" data-mod="m3">Learn what never to type.</a><span>Section 03</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>This week</h3>
-        <ol>
-          <li><a href="#m4" data-mod="m4">Have it explain a letter in plain words.</a><span>Section 04</span></li>
-          <li><a href="#m4" data-mod="m4">Practice a call you are dreading.</a><span>Section 04</span></li>
-          <li><a href="#m5" data-mod="m5">Fit your resume to one job.</a><span>Section 05</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>This month</h3>
-        <ol>
-          <li><a href="#m6" data-mod="m6">Turn a messy list into a budget, then check the math.</a><span>Section 06</span></li>
-          <li><a href="#m7" data-mod="m7">Test a side business idea before you spend on it.</a><span>Section 07</span></li>
-          <li><a href="#m7" data-mod="m7">Save one prompt for a job you repeat.</a><span>Section 07</span></li>
-        </ol>
-      </div>
-      </div>
-    </section>
-    <!-- SITUATION-FIRST:END -->
-
-<div class="course-layout">
+    <div class="course-layout">
       <aside class="course-sidebar">
         <div class="cs-list">
-          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-txt">Your First Ten Minutes</span></div>
-          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-txt">How to Ask So It Actually Helps</span></div>
-          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-txt">What Never to Type, and How to Check It</span></div>
-          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-txt">Letters, Phone Calls and Bills</span></div>
-          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-txt">Finding Work</span></div>
-          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-txt">Your Money, Month to Month</span></div>
-          <div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-txt">Going Further</span></div>
+          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-txt">Your First Ten Minutes</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-txt">How to Ask So It Actually Helps</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-txt">What Never to Type, and How to Check It</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-txt">Letters, Phone Calls and Bills</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-txt">Finding Work</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-txt">Your Money, Month to Month</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-txt">Going Further</span><span class="cs-check">$</span></div>
         </div>
       </aside>
 
@@ -807,12 +804,13 @@
       <div class="module cs-visible" id="m1">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 01</div>
+            <div class="mod-num">MODULE 01</div>
             <h2 class="mod-title">Your First Ten Minutes</h2>
             <div class="mod-sub">Pick one tool, type one real problem, see what comes back</div>
           </div>
         </div>
         <div class="mod-body">
+          <p><strong>Bring It Something Real.</strong> You don't need to know how AI works, and you don't need special words. If you can send a text, you can do this. Every section has something to copy, an example, and the mistake to watch for. Fill in the brackets and leave out the private parts.</p>
           <p>An AI chat tool is a box you type in. You ask in your own words, and it writes back. You can ask a follow-up, tell it that it misunderstood, or say "shorter, please." That is the whole skill to begin with.</p><p>It helps to know what it is. It works by predicting good answers from a huge amount of writing. That makes it strong at explaining, sorting, rewriting and practicing. It also means it can be wrong and sound sure of itself. Treat it like a quick helper who has read a lot and has never met you.</p><h3 style="margin-top:26px">Step 1: Open one</h3><p>Four well-known ones, in A to Z order: <strong>ChatGPT, Claude, Copilot and Gemini</strong>. Each had a free version when we checked on December 31, 2026. Any of them can do what is in this guide. Nobody pays us to name them. Don't pay for one until the free version has helped you and you keep running into its limit.</p><div class="tip"><div class="tip-lbl">Watch for fakes</div><div class="tip-txt">The FTC has warned about ads for fake AI tools that put harmful software on your device. Don't tap an ad to get one. Type the address yourself, or use your phone's own app store and check the company name.</div></div><h3 style="margin-top:26px">Step 2: Ask it something real</h3><p>Skip "What can you do?" Bring a small thing that has been bugging you. If nothing comes to mind, try this one:</p><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-1">I've never used AI before. I'm going to tell you one thing on my to-do list that I keep putting off. Break it into small steps, and make the first step take less than five minutes. Here it is: [the thing you keep putting off]</p><button type="button" class="aig-copy" data-aig="aig-1" data-no-listen>Copy</button></div><h3 style="margin-top:26px">Step 3: Push back once</h3><p>The first answer is a draft. Type one of these and watch it change:</p><ul><li>"Shorter. Use plain words."</li><li>"That won't work for me because I don't have a car."</li><li>"What did you assume about me that I didn't say?"</li></ul><p>You can't break it, and you can't ask a dumb question. If it gets confused, start a new chat.</p><div class="res-links" style="margin-top:22px"><span class="res-src-lbl">Sources</span><a class="res-link" href="https://consumer.ftc.gov/consumer-alerts/2023/04/ads-fake-ai-other-software-spread-malicious-software" target="_blank" rel="noopener">FTC: ads for fake AI tools</a></div>
         </div>
       </div>
@@ -820,7 +818,7 @@
       <div class="module" id="m2">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 02</div>
+            <div class="mod-num">MODULE 02</div>
             <h2 class="mod-title">How to Ask So It Actually Helps</h2>
             <div class="mod-sub">Four things to say, and one sentence that does most of the work</div>
           </div>
@@ -833,7 +831,7 @@
       <div class="module" id="m3">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 03</div>
+            <div class="mod-num">MODULE 03</div>
             <h2 class="mod-title">What Never to Type, and How to Check It</h2>
             <div class="mod-sub">Read this one even if you skip the rest</div>
           </div>
@@ -846,7 +844,7 @@
       <div class="module" id="m4">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 04</div>
+            <div class="mod-num">MODULE 04</div>
             <h2 class="mod-title">Letters, Phone Calls and Bills</h2>
             <div class="mod-sub">The things sitting on the kitchen table right now</div>
           </div>
@@ -859,7 +857,7 @@
       <div class="module" id="m5">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 05</div>
+            <div class="mod-num">MODULE 05</div>
             <h2 class="mod-title">Finding Work</h2>
             <div class="mod-sub">A resume that fits, an interview you've already practiced, and what a stranger sees</div>
           </div>
@@ -872,20 +870,20 @@
       <div class="module" id="m6">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 06</div>
+            <div class="mod-num">MODULE 06</div>
             <h2 class="mod-title">Your Money, Month to Month</h2>
             <div class="mod-sub">Turn a messy list into a budget, compare two offers, plan the week's food</div>
           </div>
         </div>
         <div class="mod-body">
-          <h3 style="margin-top:26px">A budget from a messy list</h3><p>Don't clean it up first. Type it the way it comes to you.</p><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-10">Turn this mess into a monthly budget. Group it into needs, debts and everything else. Turn weekly amounts into monthly ones by multiplying by 52 and dividing by 12. Show me what's left. Then ask me about anything people usually forget. I'm paid [weekly, every two weeks, monthly] and bring home [amount]. I spend: [type it all, any order]</p><button type="button" class="aig-copy" data-aig="aig-10" data-no-listen>Copy</button></div><p><strong>Where it slips:</strong> weekly pay. If you bring home $550 a week, four checks make $2,200, but the average month is about <strong>$2,383</strong>, because some months have five paydays. Check its total in our <a href="budget-calculator.html">budget calculator</a>.</p><p>If your pay changes from week to week, tell it your lowest normal month and build on that one.</p><h3 style="margin-top:26px">Two offers, side by side</h3><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-11">Compare these two loan offers in a table: monthly payment, total I pay back, total interest and every fee. Tell me what questions to ask before I sign. Don't tell me which to pick. Offer A: [amount, <a class="lingo-x" href="learn-the-lingo/apr.html">APR</a>, months, fees]. Offer B: [amount, APR, months, fees]</p><button type="button" class="aig-copy" data-aig="aig-11" data-no-listen>Copy</button></div><div style="overflow-x:auto"><table class="cat-table"><thead><tr><th>Made-up $9,000 car loan</th><th>Payment</th><th>Interest you pay in all</th></tr></thead><tbody><tr><td>Offer A: 11.9% for 36 months</td><td>$298.50</td><td>$1,746</td></tr><tr><td>Offer B: 13.9% for 72 months</td><td>$184.97</td><td>$4,318</td></tr></tbody></table></div><p>Offer B looks easier every month and costs about $2,572 more. Seeing both numbers next to each other is the point. Run yours through the <a href="auto-loan-calculator.html">auto loan calculator</a> before you believe anybody's table, including the AI's.</p><h3 style="margin-top:26px">Dinner from what you have</h3><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-12">Plan five dinners for [number] people using what I already have, and keep the extra shopping under $[amount]. Nothing fancy, 30 minutes or less. Don't use: [allergies and dislikes]. I have: [what's in the kitchen]. End with a short shopping list.</p><button type="button" class="aig-copy" data-aig="aig-12" data-no-listen>Copy</button></div><p>It doesn't know your store's prices, so its total is a guess. Check it against your <a href="free-stuff-and-deals.html#ads">store's weekly ad</a>. If somebody has an allergy, read every label yourself.</p><div class="res-links"><a class="res-link" href="budget-calculator.html">Budget calculator</a><a class="res-link" href="payday-loan-calculator.html">What a payday loan really costs</a><a class="res-link" href="stage-1-survive.html#m3">Lesson: building a budget</a></div>
+          <h3 style="margin-top:26px">A budget from a messy list</h3><p>Don't clean it up first. Type it the way it comes to you.</p><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-10">Turn this mess into a monthly budget. Group it into needs, debts and everything else. Turn weekly amounts into monthly ones by multiplying by 52 and dividing by 12. Show me what's left. Then ask me about anything people usually forget. I'm paid [weekly, every two weeks, monthly] and bring home [amount]. I spend: [type it all, any order]</p><button type="button" class="aig-copy" data-aig="aig-10" data-no-listen>Copy</button></div><p><strong>Where it slips:</strong> weekly pay. If you bring home $550 a week, four checks make $2,200, but the average month is about <strong>$2,383</strong>, because some months have five paydays. Check its total in our <a href="budget-calculator.html">budget calculator</a>.</p><p>If your pay changes from week to week, tell it your lowest normal month and build on that one.</p><h3 style="margin-top:26px">Two offers, side by side</h3><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-11">Compare these two loan offers in a table: monthly payment, total I pay back, total interest and every fee. Tell me what questions to ask before I sign. Don't tell me which to pick. Offer A: [amount, <a class="lingo-x" href="learn-the-lingo/apr.html">APR</a>, months, fees]. Offer B: [amount, APR, months, fees]</p><button type="button" class="aig-copy" data-aig="aig-11" data-no-listen>Copy</button></div><div style="overflow-x:auto"><table class="cat-table"><thead><tr><th>Made-up $9,000 car loan</th><th>Payment</th><th>Interest you pay in all</th></tr></thead><tbody><tr><td>Offer A: 11.9% for 36 months</td><td>$298.50</td><td>$1,746</td></tr><tr><td>Offer B: 13.9% for 72 months</td><td>$184.97</td><td>$4,318</td></tr></tbody></table></div><p>Offer B looks easier every month and costs about $2,572 more. Seeing both numbers next to each other is the point. Run yours through the <a href="auto-loan-calculator.html">auto loan calculator</a> before you believe anybody's table, including the AI's.</p><h3 style="margin-top:26px">Dinner from what you have</h3><div class="aig-ask"><div class="aig-lbl">Copy this and fill in the brackets</div><p id="aig-12">Plan five dinners for [number] people using what I already have, and keep the extra shopping under $[amount]. Nothing fancy, 30 minutes or less. Don't use: [allergies and dislikes]. I have: [what's in the kitchen]. End with a short shopping list.</p><button type="button" class="aig-copy" data-aig="aig-12" data-no-listen>Copy</button></div><p>It doesn't know your store's prices, so its total is a guess. Check it against your <a href="free-stuff-and-deals.html#ads">store's weekly ad</a>. More shopping prompts are in <a href="free-stuff-and-deals.html#ai">Use AI to shop smarter</a>. If somebody has an allergy, read every label yourself.</p><div class="res-links"><a class="res-link" href="budget-calculator.html">Budget calculator</a><a class="res-link" href="payday-loan-calculator.html">What a payday loan really costs</a><a class="res-link" href="stage-1-survive.html#m3">Lesson: building a budget</a></div>
         </div>
       </div>
 
       <div class="module" id="m7">
         <div class="mod-head">
           <div>
-            <div class="mod-num">SECTION 07</div>
+            <div class="mod-num">MODULE 07</div>
             <h2 class="mod-title">Going Further</h2>
             <div class="mod-sub">Learn investing words, test a business idea, and hand off the job you repeat</div>
           </div>
@@ -896,7 +894,40 @@
       </div>
 
       </div><!-- /course-main -->
-    </div><!-- /course-layout -->
+    </div>
+
+    <!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
+    <section class="sf-first" aria-labelledby="sf-first-h">
+      <span class="sh-eyebrow">First things first</span>
+      <h2 id="sf-first-h">If you only do a few things, do these</h2>
+      <p class="sf-lede">In order. Each one opens the module that explains it.</p>
+      <div class="sf-grid">
+      <div class="sf-col">
+        <h3>Today</h3>
+        <ol>
+          <li><a href="#m1" data-mod="m1">Open one free AI tool and bring it one real problem.</a><span>Module 01</span></li>
+          <li><a href="#m3" data-mod="m3">Learn what never to type.</a><span>Module 03</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>This week</h3>
+        <ol>
+          <li><a href="#m4" data-mod="m4">Have it explain a letter in plain words.</a><span>Module 04</span></li>
+          <li><a href="#m4" data-mod="m4">Practice a call you are dreading.</a><span>Module 04</span></li>
+          <li><a href="#m5" data-mod="m5">Fit your resume to one job.</a><span>Module 05</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>This month</h3>
+        <ol>
+          <li><a href="#m6" data-mod="m6">Turn a messy list into a budget, then check the math.</a><span>Module 06</span></li>
+          <li><a href="#m7" data-mod="m7">Test a side business idea before you spend on it.</a><span>Module 07</span></li>
+          <li><a href="#m7" data-mod="m7">Save one prompt for a job you repeat.</a><span>Module 07</span></li>
+        </ol>
+      </div>
+      </div>
+    </section>
+    <!-- SITUATION-FIRST:END --><!-- /course-layout -->
   </div>
 </section>
 
@@ -1112,7 +1143,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-1957"></script>
+<script src="app.js?v=20261231-2157"></script>
 <script>
   window.HFY_COURSE = {
     "stage": "ai1",
@@ -1124,7 +1155,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261231-1957"></script>
+<script src="course-shell.js?v=20261231-2157"></script>
 <script>
 /* Copy buttons on the prompt boxes. Nothing is saved or sent. */
 document.addEventListener('click', function (e) {
@@ -1158,7 +1189,7 @@ document.addEventListener('click', function (e) {
       b.dataset.shareSub  = "This guide is free. Send it to one person who doesn’t know where to begin.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261231-1957" defer></script>
+  <script src="stage-outro.js?v=20261231-2157" defer></script>
   <!-- SHARE:END -->
 
 </body>

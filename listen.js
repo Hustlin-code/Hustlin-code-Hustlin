@@ -25,7 +25,7 @@
 (function () {
   'use strict';
   var ON = true, COUNT = true;
-  var REC_ALL = true, REC = { 'need-help-today': 'get-help' };
+  var REC_ALL = true, REC = { 'need-help-today': 'get-help', 'stage-1-survive': 'survive' };
   var NO_LISTEN = /\/(index|404|library|links|email|login|signup|search|symbol-check|auth-callback|(forgot|reset|change)-password|privacy-policy|terms-of-service|dmca|contact|blog|work-with-us|learn-the-lingo|calculate-your-hustle|letters-and-scripts|handouts|hojas-para-imprimir|program-kit|money-calendar|deadline-finder|my-plan|sinking-fund-calculator)(\.html)?$/;
   var synth = window.speechSynthesis;
   var path = location.pathname.replace(/\/$/, '/index.html');
@@ -120,7 +120,7 @@
   }
 
   /* ------------------------------------------------------- recorded voice */
-  /* list.json: { v, s: { card id: [[start, end, words], ...] } }, words as key() makes them. */
+  /* list.json: { v, s: { card or module id: [[start, end, words], ...] } }, words as key() makes them. */
   var recDir = '', recList = null;
   function key(t) {
     t = t.trim().replace(/\s+/g, ' ');
@@ -327,10 +327,10 @@
     var body = mod && mod.querySelector('.mod-body');
     removeAll(); shown = mod;
     if (!body) return;
-    var lesson = /\/stage-\d-|\/learn(\.html)?$/.test(path);
+    var lesson = /\/stage-\d-|\/learn(\.html)?$/.test(path) || !!document.getElementById('guideCircle');
     add(function (bar) {
       var v = body.querySelector('.mv'); body.insertBefore(bar, v ? v.nextSibling : body.firstChild);
-    }, function () { return blocks(body); }, lesson ? W.lesson : W.section);
+    }, function () { return blocks(body); }, lesson ? W.lesson : W.section).id = mod.id;
   }
   function page() {
     var q = function (s) { return document.querySelector(s); }, box;
@@ -356,6 +356,7 @@
     if (synth.getVoices) synth.getVoices();
     window.addEventListener('pagehide', function () { if (L && L.on) stop(L); });
     if (document.querySelector('.course-main,#hfy-lesson')) {
+      loadRec();
       new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
       sync();
     } else {

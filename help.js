@@ -169,7 +169,7 @@
   }
   if (picks.length) { markPick(); window.addEventListener('hashchange', markPick); }
   /* Short videos on the Get Help pages. module-video.js adds a button only where one is public. */
-  if (/\/(need-help-today|addiction-help|unwanted-house-guest)(\.html)?$/.test(location.pathname)) {
+  if (/\/(need-help-today|addiction-help|unwanted-house-guest|veterans|car-repair-help)(\.html)?$/.test(location.pathname)) {
     var me = document.querySelector('script[src*="help.js"]'), v = document.createElement('script');
     v.src = '/module-video.js' + ((me && me.src.match(/\?v=[\w-]+/)) || [''])[0];
     document.head.appendChild(v);

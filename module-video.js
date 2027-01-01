@@ -42,7 +42,7 @@
       "t": "Why We Hustle"
     },
     "fl-1-m31": {
-      "id": "CCjpS1J3l4w",
+      "id": "EuWuOTVjt5c",
       "t": "The Paperwork Is the Hustle"
     },
     "fl-1-m32": {
@@ -89,7 +89,8 @@
       "old": [
         "_C229IE1LFg",
         "CCjpS1J3l4w"
-      ]
+      ],
+      "gone": true
     },
     "fl-1-m1": {
       "file": "FL-S1-M03",
@@ -475,10 +476,25 @@
       "mb": 10,
       "t": "Rebuilding After Collections or Bankruptcy",
       "old": []
+    },
+    "fl-1-m30": {
+      "file": "FL-S1-M01",
+      "v": "v4-12705",
+      "mb": 13,
+      "t": "Why We Hustle",
+      "old": [
+        "XUnVwwKsjsg",
+        "sHMJacM9hbQ"
+      ],
+      "gone": true
     }
   };
   /* LOCAL:END */
   Object.keys(LOCAL).forEach(function (k) {
+    /* Our own picture stays on the card after the video moves to YouTube. */
+    if (VIDEOS[k]) VIDEOS[k].pic = '/assets/lessons/' + LOCAL[k].file + '.webp?v=' + LOCAL[k].v;
+    if (LOCAL[k].gone) return;   /* YouTube has it. Our copy is off the site or about to be; only the picture stays. */
+    LOCAL[k].pic = '/assets/lessons/' + LOCAL[k].file + '.webp?v=' + LOCAL[k].v;
     if (!VIDEOS[k] || LOCAL[k].old.indexOf(VIDEOS[k].id) > -1) VIDEOS[k] = LOCAL[k];
   });
 
@@ -513,7 +529,11 @@
     '.mv{margin:22px 0 24px}' +
     '.mv-frame{position:relative;width:100%;aspect-ratio:16/9;background:#060606;border-radius:12px;overflow:hidden}' +
     '.mv-frame iframe,.mv-frame video{position:absolute;top:0;left:0;width:100%;height:100%;border:0}' +
-    '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{min-height:48px;padding:10px 18px;border-radius:12px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#7A4E00;font-family:inherit;font-weight:700;font-size:1rem;line-height:1.3;cursor:pointer}' +
+    '.hv{margin:0 0 20px}.hv .mv-frame{margin:0}.hv-btn{display:flex;align-items:center;gap:16px;width:100%;max-width:520px;min-height:48px;padding:10px;border-radius:14px;border:1px solid rgba(122,78,0,.4);background:#fff;color:#1c1c1c;font-family:inherit;text-align:left;line-height:1.3;cursor:pointer}' +
+    '.hv-pic{position:relative;flex:0 0 46%;max-width:210px;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:#0A0A0A}.hv-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}' +
+    '.hv-go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;border:2px solid #060606;background:#F0C030;color:#060606;display:grid;place-items:center;box-shadow:0 3px 12px rgba(0,0,0,.55)}.hv-go svg{width:20px;height:20px;fill:currentColor;transform:translateX(1.5px)}' +
+    '.hv-txt b{display:block;font-size:1.05rem;color:#7A4E00}.hv-txt span{display:block;margin-top:4px;font-size:.92rem;color:#5B5548}' +
+    '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}' +
     '.hv-btn[hidden]{display:none}.hv-btn:hover{background:#FFF6D8}.hv-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:3px}.nh-body .hv-note,.hv .hv-note{margin:6px 0 0;font-size:.88rem;color:#5B5548}' +
     '.sw-play{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:clamp(64px,13%,88px);aspect-ratio:1;padding:0;border:3px solid #060606;border-radius:50%;background:#F0C030;color:#060606;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.6)}.sw-play svg{display:block;width:46%;margin:0 auto;transform:translateX(9%);fill:currentColor}.sw-play:hover{background:#FFE668}.sw-play:focus-visible{outline:3px solid #fff;outline-offset:3px}' +
     '.sw-share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}.sw-lbl{font-size:.92rem;font-weight:700;margin-right:2px}' +
@@ -577,18 +597,32 @@
   }
 
   /* ---------------------------------------------------------------- Get Help pages */
-  var HELP_PAGES = { 'need-help-today': '', 'addiction-help': 'addiction', 'unwanted-house-guest': 'guest' };
-  function videoButton(v, label) {   /* nothing loads from YouTube until it is tapped */
-    var box = document.createElement('div'), b = document.createElement('button'), n = document.createElement('p');
+  var HELP_PAGES = { 'need-help-today': '', 'addiction-help': 'addiction', 'unwanted-house-guest': 'guest', 'veterans': 'veterans', 'car-repair-help': 'car-repair' };
+  /* A card with the video's own picture (Adam, 2026-12-31: as a plain button it was "not clear to me it's
+     there"). The picture is ours, about 20 KB, and loads only when the card is near the screen. Nothing
+     comes from YouTube until the tap. One of our own files then plays at once; YouTube keeps its own play
+     button, because plays started by a script do not count as views. */
+  function videoButton(v, label) {
+    var box = document.createElement('div'), b = document.createElement('button');
     box.className = 'hv nh-noprint';
     box.setAttribute('data-no-listen', '');
-    b.type = 'button'; b.className = 'hv-btn'; b.textContent = label;
-    b.setAttribute('aria-label', 'Watch the video: ' + v.t);
-    n.className = 'hv-note'; n.textContent = 'Video uses data. Everything in it is also written on this page.';
-    box.appendChild(b); box.appendChild(n);
+    b.type = 'button'; b.className = 'hv-btn';
+    b.setAttribute('aria-label', label + ': ' + v.t + (v.mb ? ', about ' + v.mb + ' MB' : ''));
+    b.innerHTML = '<span class="hv-pic"><span class="hv-go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2.5v19L21 12z"/></svg></span></span>' +
+      '<span class="hv-txt"><b></b><span></span></span>';
+    b.querySelector('b').textContent = label;
+    b.querySelector('.hv-txt span').textContent = (v.mb ? 'Uses about ' + v.mb + ' MB of data. ' : 'Video uses data. ') + 'It\u2019s all written here too.';
+    if (v.pic) {
+      var i = document.createElement('img');
+      i.alt = ''; i.loading = 'lazy'; i.decoding = 'async';
+      i.addEventListener('error', function () { i.remove(); });
+      i.src = v.pic; b.querySelector('.hv-pic').insertBefore(i, b.querySelector('.hv-go'));
+    }
+    box.appendChild(b);
     b.addEventListener('click', function () {
       document.querySelectorAll('.hv .mv-frame').forEach(function (f) { f.parentNode.querySelector('.hv-btn').hidden = false; f.remove(); });
       b.hidden = true; addPlayer(box, v);
+      var p = v.file && box.querySelector('.sw-play'); if (p) p.click();
     });
     return box;
   }
@@ -602,21 +636,17 @@
       else { var card = document.getElementById(id); after = card && card.querySelector('.nh-calls'); }
       if (!after) return;
       css();
-      after.insertAdjacentElement('afterend', videoButton(VIDEOS[k], '\u25B6 Watch a short video about this'));
+      after.insertAdjacentElement('afterend', videoButton(VIDEOS[k], 'Watch a short video about this'));
     });
     return true;
   }
 
   /* ---------------------------------------------------------------- guides */
-  /* One video per guide (Adam, 2026-12-27), as a button above "If you only do a few things". Same ids as GUIDES in track.py. */
+  /* One video per guide (Adam, 2026-12-27), played at the top of its first module, like a lesson (2026-12-31). Same ids as GUIDES in track.py. */
   var GUIDE_PAGES = { 'starting-over-after-prison': 'prison', 'recovering-from-divorce': 'divorce', 'after-financial-collapse': 'collapse', 'starting-late': 'late', 'disability-wealth-guide': 'disability', 'death-of-a-spouse': 'spouse', 'retirement-withdrawal': 'retirement', 'how-to-use-ai': 'ai', 'start-a-business': 'business' };
-  function guideVideo() {
-    var id = GUIDE_PAGES[location.pathname.split('/').pop().replace(/\.html$/, '')], v = VIDEOS['guide-1-' + id], before = document.querySelector('.sf-first');
-    if (!id) return false;
-    if (!v || !before) return true;
-    css();
-    before.parentNode.insertBefore(videoButton(v, '\u25B6 Watch the video for this guide'), before);
-    return true;
+  function guideKey(mod) {
+    var id = GUIDE_PAGES[location.pathname.split('/').pop().replace(/\.html$/, '')];
+    return id && mod === document.querySelector('.course-main .module') ? 'guide-1-' + id : null;
   }
 
   /* ---------------------------------------------------------------- homepage */
@@ -755,8 +785,8 @@
     var mod = document.querySelector('.course-main .module.cs-visible');
     if (mod === shown && (!mod || mod.querySelector('.mv') || mod.hasAttribute('data-mv-none'))) return;
     close(); shown = mod;
-    var k = stageKey(); if (!mod || !k) return;
-    var key = k + '-' + mod.id, v = VIDEOS[key], body = mod.querySelector('.mod-body');
+    var k = stageKey(); if (!mod) return;
+    var key = k ? k + '-' + mod.id : guideKey(mod), v = VIDEOS[key], body = mod.querySelector('.mod-body');
     if (!body || !v) { mod.setAttribute('data-mv-none', ''); return; }
     css();
     var box = document.createElement('div'); box.className = 'mv'; body.insertBefore(box, body.firstChild);
@@ -764,7 +794,7 @@
   }
   function start() {
     showVideo(); showList();
-    if (introVideo() || helpVideos() || guideVideo()) return;
+    if (introVideo() || helpVideos()) return;
     new MutationObserver(sync).observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] });
     window.addEventListener('pagehide', close);
     sync();

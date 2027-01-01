@@ -54,7 +54,7 @@ function firstBlock(guide, html, file) {
     const li = items.map(([text, mod]) => {
       if (!/^m\d+$/.test(mod) || !html.includes(`id="${mod}"`)) throw new Error(`${file}: FIRST links to missing section ${mod}`);
       const n = String(mod.slice(1)).padStart(2, '0');
-      return `          <li><a href="#${mod}" data-mod="${mod}">${esc(text)}</a><span>Section ${n}</span></li>`;
+      return `          <li><a href="#${mod}" data-mod="${mod}">${esc(text)}</a><span>Module ${n}</span></li>`;
     }).join('\n');
     return `      <div class="sf-col">
         <h3>${esc(title)}</h3>
@@ -67,7 +67,7 @@ ${li}
     <section class="sf-first" aria-labelledby="sf-first-h">
       <span class="sh-eyebrow">First things first</span>
       <h2 id="sf-first-h">If you only do a few things, do these</h2>
-      <p class="sf-lede">In order. Each one links to the section of this guide that explains it.</p>
+      <p class="sf-lede">In order. Each one opens the module that explains it.</p>
       <div class="sf-grid">
 ${cols.map(col).join('\n')}
       </div>
@@ -137,7 +137,7 @@ const write = (f, next) => { seen++; if (rd(f) !== next) { changed.push(f); if (
 for (const s of SITUATIONS) {
   const f = `${s.guide}.html`; must(f);
   let html = place(rd(f), HUB_S, HUB_E, hubBlock(s), '<section class="callout-sec">', f);
-  html = place(html, FIRST_S, FIRST_E, firstBlock(s.guide, html, f), '<div class="course-layout">', f);
+  html = place(html, FIRST_S, FIRST_E, firstBlock(s.guide, html, f), '<!-- SF-HERE -->', f);
   write(f, html);
 }
 for (const [slug, list] of Object.entries(backIndex('posts'))) {

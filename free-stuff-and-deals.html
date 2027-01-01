@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-1957">
-<link rel="stylesheet" href="help.css?v=20261231-1957">
+<link rel="stylesheet" href="styles.css?v=20261231-2157">
+<link rel="stylesheet" href="help.css?v=20261231-2157">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -183,34 +183,52 @@
          ids of the cards on the page: rename one there, rename it here. -->
     <li class="nav-item nav-item-help">
       <a class="nav-top" href="need-help-today.html">Get Help</a>
-      <div class="nav-panel nav-panel-wide">
-        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+      <!-- THREE DOORS FIRST (2026-12-31). Veterans and programs are groups of people,
+           not problems. As the last rows of a long list nobody saw them (Adam). Keep
+           all three at the top. Under them, every problem on the Get Help page, in the
+           page's own groups and words: tools/check-menu.mjs fails if one is missing. -->
+      <div class="nav-panel nav-panel-big">
+        <div class="nav-doors">
+          <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Get one page of steps, in order.</span></a>
+          <a class="nav-panel-star nav-door" href="veterans.html"><b>Veterans</b><span>Claims, housing, health care and who helps free.</span></a>
+          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>Programs and classes</b><span>Helping other people? Free class kit and handouts.</span></a>
+        </div>
         <p class="nav-panel-h">What is happening?</p>
-        <div class="nav-cols">
-          <a href="need-help-today.html#rent">Behind on rent</a>
-          <a href="need-help-today.html#power">Shutoff notice</a>
-          <a href="need-help-today.html#food">Need food</a>
-          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
-          <a href="need-help-today.html#job">Lost my job</a>
-          <a href="need-help-today.html#doctor">Need a doctor</a>
-          <a href="need-help-today.html#legal">Need a lawyer</a>
-          <a href="need-help-today.html#frozen">Bank account frozen</a>
-          <a href="need-help-today.html#collector">Debt collector or court papers</a>
-          <a href="need-help-today.html#payday">About to take a payday loan</a>
-          <a href="need-help-today.html#ride">No way to get there</a>
-          <a href="veterans.html">I am a veteran</a>
+        <div class="nav-grid">
+          <div class="nav-grp"><p class="nav-grp-h">Home, bills and family</p>
+            <a href="need-help-today.html#rent">Behind on rent</a>
+            <a href="need-help-today.html#power">Shutoff notice</a>
+            <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+            <a href="need-help-today.html#on-my-own">Partner controls the money, or not safe</a>
+            <a href="need-help-today.html#child-care">No child care</a>
+            <a href="need-help-today.html#parent-care">Caring for a parent</a>
+            <a href="unwanted-house-guest.html">Someone won&rsquo;t leave my home</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Food, health and rides</p>
+            <a href="need-help-today.html#food">Need food</a>
+            <a href="need-help-today.html#doctor">Need a doctor</a>
+            <a href="need-help-today.html#ride">No way to get there</a>
+            <a href="car-repair-help.html">My car broke down</a>
+            <a href="money-and-mental-health.html">Stressed, down or worn out</a>
+            <a href="addiction-help.html">Drugs, alcohol or gambling</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Work, debt and money</p>
+            <a href="need-help-today.html#job">Lost my job</a>
+            <a href="need-help-today.html#collector">Debt collector or court papers</a>
+            <a href="need-help-today.html#legal">Need a lawyer</a>
+            <a href="need-help-today.html#frozen">Bank account frozen</a>
+            <a href="need-help-today.html#sent-money">Sent money to a scammer</a>
+            <a href="need-help-today.html#payday">About to take a payday loan</a>
+          </div>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
-        <div class="nav-cols">
+        <div class="nav-cols nav-cols-3">
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
-        </div>
-        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
-        <div class="nav-cols">
-          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
-          <a href="work-with-us.html">For Programs</a>
+          <a href="program-kit.html">Free class kit</a>
+          <a href="what-changed.html">What Changed This Month</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -221,23 +239,23 @@
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
-            <p class="nav-panel-h">The free course &mdash; no account</p>
-            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
-            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
-            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
-            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
-            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+            <p class="nav-panel-h">Main course &mdash; five stages</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="Survive" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="Stabilize" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="Rebuild" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="Invest" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="Build Wealth" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5</b><span>Taxes, a home, something to pass on</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <p class="nav-panel-h">Extra courses &mdash; investing</p>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
-            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
-            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+            <a href="bitcoin-and-crypto.html"><b>Bitcoin and Crypto</b><span>Plain English, scams first</span></a>
           </div>
         </div>
+        <a class="nav-panel-all" href="financial-literacy.html">All about the main course, free with no account &rarr;</a>
       </div>
     </li>
 
@@ -273,27 +291,56 @@
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
            own. Same rule as the course and blog deep links. -->
-      <div class="nav-panel nav-panel-wide">
+      <!-- EVERY calculator, grouped. The rows come from CALC_MENU in
+           tools/nav-template.mjs, which stops the build when a calculator has no
+           place there. Typed by hand, this list had lost 13 of the 30. -->
+      <div class="nav-panel nav-panel-big nav-panel-calc">
         <p class="nav-panel-h">Thirty calculators, no sign-up</p>
-        <div class="nav-cols">
-          <a href="budget-calculator.html">Budget</a>
-          <a href="debt-payoff-calculator.html">Debt payoff</a>
-          <a href="debt-overview-calculator.html">Debt overview</a>
-          <a href="emergency-fund-calculator.html">Emergency fund</a>
-          <a href="paycheck-calculator.html">Paycheck</a>
-          <a href="paycheck-split-calculator.html">Paycheck split</a>
-          <a href="ssi-income-limit-calculator.html">SSI and work</a>
-          <a href="net-worth-calculator.html">Net worth</a>
-          <a href="credit-utilization-calculator.html">Credit utilization</a>
-          <a href="sinking-fund-calculator.html">Sinking fund</a>
-          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
-          <a href="compound-interest-calculator.html">Compound interest</a>
-          <a href="investment-growth-calculator.html">Investment growth</a>
-          <a href="financial-freedom-calculator.html">Financial freedom</a>
-          <a href="mortgage-calculator.html">Mortgage</a>
-          <a href="auto-loan-calculator.html">Auto loan</a>
-          <a href="roth-conversion-calculator.html">Roth conversion</a>
-          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        <div class="nav-flow">
+          <div class="nav-grp"><p class="nav-grp-h">Bills and debt</p>
+            <a href="budget-calculator.html">Budget</a>
+            <a href="which-bill-first-calculator.html">Which bill first</a>
+            <a href="debt-overview-calculator.html">Debt overview</a>
+            <a href="debt-payoff-calculator.html">Debt payoff</a>
+            <a href="payday-loan-calculator.html">Payday loan cost</a>
+            <a href="credit-utilization-calculator.html">Credit utilization</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Pay and taxes</p>
+            <a href="paycheck-calculator.html">Paycheck and income tax</a>
+            <a href="paycheck-split-calculator.html">Split my paycheck</a>
+            <a href="refund-planner-calculator.html">Tax refund planner</a>
+            <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Saving and growing it</p>
+            <a href="emergency-fund-calculator.html">Emergency fund</a>
+            <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+            <a href="net-worth-calculator.html">Net worth</a>
+            <a href="compound-interest-calculator.html">Compound interest</a>
+            <a href="investment-growth-calculator.html">Investment growth</a>
+            <a href="financial-freedom-calculator.html">Financial freedom</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Home and car</p>
+            <a href="mortgage-calculator.html">Mortgage</a>
+            <a href="auto-loan-calculator.html">Auto loan</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Retirement and family</p>
+            <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+            <a href="roth-conversion-calculator.html">Roth conversion</a>
+            <a href="step-up-in-basis-calculator.html">Step-up in basis</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Business</p>
+            <a href="pricing-breakeven-calculator.html">Pricing and breakeven</a>
+            <a href="business-cash-flow-calculator.html">Business cash flow</a>
+            <a href="business-loan-calculator.html">Business loan</a>
+            <a href="line-of-credit-payoff-calculator.html">Line of credit payoff</a>
+            <a href="business-ratios-calculator.html">Business ratios</a>
+            <a href="equipment-lease-vs-buy-calculator.html">Equipment: lease or buy</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Rental property</p>
+            <a href="rental-property-calculator.html">Rental property</a>
+            <a href="fix-and-flip-calculator.html">Fix and flip</a>
+            <a href="brrrr-calculator.html">BRRRR</a>
+          </div>
         </div>
         <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
       </div>
@@ -365,6 +412,7 @@
         <a href="free-stuff-and-deals.html#near">Stores near me</a>
         <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
         <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#ai">Use AI to shop smarter</a>
         <a href="free-stuff-and-deals.html#free">Free stuff</a>
         <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
         <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
@@ -669,7 +717,7 @@
 <h2 class="nh-h2" id="pick" style="margin-top:0">What are you looking for?</h2>
 <div class="nh-groups">
   <div class="nh-group"><p class="nh-gh" id="nh-g1">Save at the store</p>
-  <ul class="nh-tiles" aria-labelledby="nh-g1"><li><a class="nh-tile" href="#ads"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>My store&rsquo;s weekly ad</span></a></li><li><a class="nh-tile" href="deals-calendar.html"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01"/></svg><span>Deals calendar: when to buy</span></a></li><li><a class="nh-tile" href="#near"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>Stores near me</span></a></li><li><a class="nh-tile" href="#coupons"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 7.700L20 17M8.500 16.300L20 7"/></svg><span>How to coupon</span></a></li><li><a class="nh-tile" href="#price-list"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Which one is the better deal?</span></a></li></ul></div>
+  <ul class="nh-tiles" aria-labelledby="nh-g1"><li><a class="nh-tile" href="#ads"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>My store&rsquo;s weekly ad</span></a></li><li><a class="nh-tile" href="deals-calendar.html"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h.01M12 14h.01M16 14h.01"/></svg><span>Deals calendar: when to buy</span></a></li><li><a class="nh-tile" href="#near"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.200-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.500"/></svg><span>Stores near me</span></a></li><li><a class="nh-tile" href="#coupons"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.500 7.700L20 17M8.500 16.300L20 7"/></svg><span>How to coupon</span></a></li><li><a class="nh-tile" href="#price-list"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg><span>Which one is the better deal?</span></a></li><li><a class="nh-tile" href="#ai"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"/></svg><span>Use AI to shop smarter</span></a></li></ul></div>
   <div class="nh-group"><p class="nh-gh" id="nh-g2">Free stuff and other deals</p>
   <ul class="nh-tiles" aria-labelledby="nh-g2"><li><a class="nh-tile" href="#free"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v10H4zM3 7h18v4H3zM12 7v14M12 7S7 7 7 4.500 11 3 12 7c1-4 5-5 5-2.500S12 7 12 7z"/></svg><span>Free stuff</span></a></li><li><a class="nh-tile" href="#card"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Deals with an EBT or Medicaid card</span></a></li><li><a class="nh-tile" href="#scams"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L2 20h20zM12 10v4M12 17h.01"/></svg><span>Is this deal fake?</span></a></li><li><a class="nh-tile" href="#questions"><svg class="nh-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.500 9.500a2.500 2.500 0 1 1 3.500 2.300c-.7.300-1 .8-1 1.700M12 17h.01"/></svg><span>Common questions</span></a></li></ul></div>
 </div>
@@ -793,6 +841,33 @@
   <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
 </section>
 
+<section class="nh-card" data-pick id="ai">
+  <h2>Use AI to shop smarter</h2>
+  <p>A free AI chat tool is good at planning and bad at prices. Let it do the thinking. Get the price from the store.</p>
+  <div class="nh-first"><h3>Don&rsquo;t trust it on these</h3><ul>
+    <li><strong>The lowest price.</strong> In October 2026 the consumer group Which? asked ChatGPT for the lowest price on 25 products in Britain. It got the price and the store right on 8.</li>
+    <li><strong>Coupon codes.</strong> Many are expired or made up. Use your store&rsquo;s own <a href="#coupons">app or site</a>.</li>
+    <li><strong>Whether a store is real.</strong> It can send you to a fake one. <a href="#scams">Check the signs</a> first.</li>
+  </ul></div>
+  <h3>Plan the week around the sale ad</h3>
+  <p>Open <a href="#ads">your store&rsquo;s weekly ad</a>. Type in the sale items you would eat, or add a screenshot.</p>
+  <div class="nh-say"><p id="ai-ad">Plan five dinners for ____ people for under $____. Use mostly these sale items: ____. I already have: ____. We can&rsquo;t eat: ____. Then give me one shopping list with the sale price next to each item. If a price isn&rsquo;t in what I gave you, write &ldquo;check&rdquo; and don&rsquo;t guess.</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="ai-ad">Copy these words</button></p>
+  <p>If somebody has an allergy, read every label yourself.</p>
+  <h3>Before you buy something big</h3>
+  <div class="nh-say"><p id="ai-big">I need a ____ for ____. The most I can spend is $____. Which three features matter for how I&rsquo;ll use it, and which can I skip? What usually breaks on the cheap ones? Would used or refurbished be a better buy? Give me five questions to ask before I pay. Don&rsquo;t pick one for me.</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="ai-big">Copy these words</button></p>
+  <p>Then see if this is a good month for it on the <a href="deals-calendar.html">deals calendar</a>.</p>
+  <h3>Before you click &ldquo;buy&rdquo;</h3>
+  <p>Paste in the words from the page. Leave out your name, address and card number.</p>
+  <div class="nh-say"><p id="ai-check">Read this offer. List every cost, including shipping, fees and anything that renews. What are the return rules? What is missing that I should ask about? Does anything here look like a scam? Here it is: ____</p></div>
+  <p class="nh-noprint"><button class="nh-btn nh-alt" type="button" data-copy="ai-check">Copy these words</button></p>
+  <h3>Is it really on sale?</h3>
+  <p>On Amazon, look for the &ldquo;Price history&rdquo; link next to the price. It shows up to a year, so you can see if the &ldquo;sale&rdquo; is the normal price. Anywhere else, check two other stores.</p>
+  <p><strong>Keep the buying for yourself.</strong> Don&rsquo;t give a chat tool your card number or let it order for you. New to this? <a href="how-to-use-ai.html">Start with our AI guide</a>.</p>
+  <p class="nh-up nh-noprint"><a href="#pick">Back to the list</a></p>
+</section>
+
 <section class="nh-card" data-pick id="scams">
   <h2>Is this deal fake?</h2>
   <div class="nh-first" style="margin-top:0"><h3>Close it if you see any of these</h3><ul>
@@ -840,7 +915,7 @@
   <p>If something here is dead, or you know a real freebie we missed, <a href="contact.html">tell us</a>. We check it before it goes up.</p>
 </section>
 
-<p class="nh-note"><strong>Checked December 26, 2026 (SpaceX shares December 28).</strong> Sources: <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">National Park Service, passes and free days</a>; <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">IRS, free tax help</a>; <a href="https://museums4all.org/about/" target="_blank" rel="noopener">Museums for All</a>; <a href="https://content.govdelivery.com/accounts/USTREAS/bulletins/4373b9c" target="_blank" rel="noopener">Treasury, SpaceX shares</a>; <a href="https://www.fcc.gov/lifeline-consumer" target="_blank" rel="noopener">FCC, Lifeline</a>; <a href="https://www.fna.usda.gov/snap/retailer/training/notice/equal-treatment-rule" target="_blank" rel="noopener">USDA, equal treatment for SNAP shoppers</a>; <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-424" target="_blank" rel="noopener">federal rule on advertised food prices</a>; <a href="https://consumer.ftc.gov/getting-out-free-trials-auto-renewals-negative-option-subscriptions" target="_blank" rel="noopener">FTC, free trials</a>; <a href="https://consumer.ftc.gov/articles/fake-prize-sweepstakes-lottery-scams" target="_blank" rel="noopener">FTC, prize scams</a>. Offers change and stores set their own rules, so check before you make a trip. Store names belong to their owners. None of them paid to be here. This is general education, not financial advice.</p>
+<p class="nh-note"><strong>Checked December 26, 2026 (SpaceX shares December 28, AI part December 31).</strong> Sources: <a href="https://www.nps.gov/planyourvisit/passes.htm" target="_blank" rel="noopener">National Park Service, passes and free days</a>; <a href="https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" target="_blank" rel="noopener">IRS, free tax help</a>; <a href="https://museums4all.org/about/" target="_blank" rel="noopener">Museums for All</a>; <a href="https://content.govdelivery.com/accounts/USTREAS/bulletins/4373b9c" target="_blank" rel="noopener">Treasury, SpaceX shares</a>; <a href="https://www.fcc.gov/lifeline-consumer" target="_blank" rel="noopener">FCC, Lifeline</a>; <a href="https://www.fna.usda.gov/snap/retailer/training/notice/equal-treatment-rule" target="_blank" rel="noopener">USDA, equal treatment for SNAP shoppers</a>; <a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-424" target="_blank" rel="noopener">federal rule on advertised food prices</a>; <a href="https://consumer.ftc.gov/getting-out-free-trials-auto-renewals-negative-option-subscriptions" target="_blank" rel="noopener">FTC, free trials</a>; <a href="https://consumer.ftc.gov/articles/fake-prize-sweepstakes-lottery-scams" target="_blank" rel="noopener">FTC, prize scams</a>; <a href="https://www.which.co.uk/news/article/can-you-get-a-good-deal-in-the-sales-using-ai-aJecz4r1AkR4" target="_blank" rel="noopener">Which?, ChatGPT price test</a>; <a href="https://www.aboutamazon.com/news/retail/how-to-check-amazon-price-history" target="_blank" rel="noopener">Amazon, price history</a>. Offers change and stores set their own rules, so check before you make a trip. Store names belong to their owners. None of them paid to be here. This is general education, not financial advice.</p>
 
 <div class="hz-mail" data-hz-mail="free-stuff-and-deals"><noscript><p>The weekly email sign-up needs JavaScript turned on.</p></noscript></div>
 
@@ -859,7 +934,7 @@
       b.dataset.shareSub  = "Free, no account. Send it to one person.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261231-1957" defer></script>
+  <script src="stage-outro.js?v=20261231-2157" defer></script>
   <!-- SHARE:END -->
 <div id="hfyShareMount"></div>
 
@@ -1040,8 +1115,8 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="help.js?v=20261231-1957"></script>
-<script src="app.js?v=20261231-1957"></script>
+<script src="help.js?v=20261231-2157"></script>
+<script src="app.js?v=20261231-2157"></script>
 <script>HFY.initNavOnly();</script>
 </body>
 </html>

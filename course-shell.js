@@ -117,11 +117,11 @@
     try {
       var mod = document.getElementById(id);
       if (!mod || !mod.classList.contains('module')) return;
-      var crumb = document.querySelector('.breadcrumb > span:last-child');
+      var crumb = document.querySelector('.breadcrumb > span:last-child'), ban = document.querySelector('.stage-banner[data-page]');
       var head = document.querySelector('.stage-banner h1, .stage-banner h2');
       localStorage.setItem(PLACE_KEY, JSON.stringify({
         href: location.pathname + location.search + '#' + id,
-        page: txt(crumb) || txt(head),
+        page: txt(crumb) || (ban && ban.getAttribute('data-page')) || txt(head),
         tag: txt(document.querySelector('.pg-type')),
         num: txt(mod.querySelector('.mod-num')),
         title: txt(mod.querySelector('.mod-title')),
@@ -205,11 +205,58 @@
         var rows = Array.from(mod.querySelectorAll('.ms-row'));
         allDone = rows.length > 0 && rows.every(function (r) { return r.classList.contains('done'); });
       }
-      item.classList.toggle('cs-done', allDone);
+      item.classList.toggle('cs-done', allDone || guideRead()[mod.id] === 1);
     });
   }
 
+  /* ---------- guides: a module counts once its end has been on screen (2026-12-31) ----
+     Courses tick off activities. Guides have none, so reaching the end is the tick.
+     Kept in this browser only, like course progress. */
+  var READ_KEY = 'hfy_guides_v1', readNow = null;
+  function isGuide() { return !!document.getElementById('guideCircle'); }
+  function readAll() { try { return JSON.parse(localStorage.getItem(READ_KEY) || '{}') || {}; } catch (e) { return {}; } }
+  function guideName() { return location.pathname.split('/').pop().replace(/\.html$/, ''); }
+  function guideRead() {
+    if (readNow === null) readNow = isGuide() ? (readAll()[guideName()] || {}) : {};
+    return readNow;
+  }
+  function saveRead() {
+    try { var all = readAll(); all[guideName()] = readNow; localStorage.setItem(READ_KEY, JSON.stringify(all)); } catch (e) {}
+    drawRead(); syncSidebar();
+  }
+  function drawRead() {
+    var c = document.getElementById('guideCircle'), t = document.getElementById('guideTxt');
+    if (!c) return;
+    var ids = moduleIds(), n = ids.filter(function (id) { return guideRead()[id] === 1; }).length;
+    var pct = ids.length ? Math.round(n / ids.length * 100) : 0;
+    c.style.strokeDashoffset = 207.3 - pct / 100 * 207.3;
+    if (t) t.textContent = pct + '%';
+  }
+  function markRead(id) {
+    if (isGuide() && guideRead()[id] !== 1) { readNow[id] = 1; saveRead(); }
+  }
+  var watching = false;
+  function watchRead() {
+    if (watching || !isGuide()) return;
+    watching = true; drawRead();
+    var r = document.getElementById('guideReset');
+    if (r) r.addEventListener('click', function (e) { e.preventDefault(); readNow = {}; saveRead(); });
+    if (!('IntersectionObserver' in window)) return;
+    var o = new IntersectionObserver(function (es) {
+      es.forEach(function (x) {
+        if (!x.isIntersecting) return;
+        /* Still there after a moment? Moving to the next module passes its end for an instant. */
+        setTimeout(function () {
+          var r = x.target.getBoundingClientRect(), m = x.target.closest('.module');
+          if (r.height && r.top < window.innerHeight && r.bottom > 0) markRead(m.id);
+        }, 1200);
+      });
+    });
+    document.querySelectorAll('.course-main .next-mod-wrap').forEach(function (w) { o.observe(w); });
+  }
+
   function goToNextModule(currentId) {
+    markRead(currentId);
     var ids = moduleIds();
     var idx = ids.indexOf(currentId);
     if (idx === -1 || idx === ids.length - 1) return;
@@ -398,6 +445,7 @@
 
     syncSidebar();
     addNextButtons();   // idempotent: skips any .mod-body already carrying a wrap
+    watchRead();
 
     // Keep the sidebar honest when activity boxes are ticked anywhere on the
     // page — those toggle a class rather than firing an event we could listen

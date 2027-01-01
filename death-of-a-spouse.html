@@ -89,7 +89,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261231-1957">
+<link rel="stylesheet" href="styles.css?v=20261231-2157">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
 
@@ -186,34 +186,52 @@
          ids of the cards on the page: rename one there, rename it here. -->
     <li class="nav-item nav-item-help">
       <a class="nav-top" href="need-help-today.html">Get Help</a>
-      <div class="nav-panel nav-panel-wide">
-        <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Pick them all and get one page of steps, in order.</span></a>
+      <!-- THREE DOORS FIRST (2026-12-31). Veterans and programs are groups of people,
+           not problems. As the last rows of a long list nobody saw them (Adam). Keep
+           all three at the top. Under them, every problem on the Get Help page, in the
+           page's own groups and words: tools/check-menu.mjs fails if one is missing. -->
+      <div class="nav-panel nav-panel-big">
+        <div class="nav-doors">
+          <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Get one page of steps, in order.</span></a>
+          <a class="nav-panel-star nav-door" href="veterans.html"><b>Veterans</b><span>Claims, housing, health care and who helps free.</span></a>
+          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>Programs and classes</b><span>Helping other people? Free class kit and handouts.</span></a>
+        </div>
         <p class="nav-panel-h">What is happening?</p>
-        <div class="nav-cols">
-          <a href="need-help-today.html#rent">Behind on rent</a>
-          <a href="need-help-today.html#power">Shutoff notice</a>
-          <a href="need-help-today.html#food">Need food</a>
-          <a href="need-help-today.html#sleep">Nowhere to sleep</a>
-          <a href="need-help-today.html#job">Lost my job</a>
-          <a href="need-help-today.html#doctor">Need a doctor</a>
-          <a href="need-help-today.html#legal">Need a lawyer</a>
-          <a href="need-help-today.html#frozen">Bank account frozen</a>
-          <a href="need-help-today.html#collector">Debt collector or court papers</a>
-          <a href="need-help-today.html#payday">About to take a payday loan</a>
-          <a href="need-help-today.html#ride">No way to get there</a>
-          <a href="veterans.html">I am a veteran</a>
+        <div class="nav-grid">
+          <div class="nav-grp"><p class="nav-grp-h">Home, bills and family</p>
+            <a href="need-help-today.html#rent">Behind on rent</a>
+            <a href="need-help-today.html#power">Shutoff notice</a>
+            <a href="need-help-today.html#sleep">Nowhere to sleep</a>
+            <a href="need-help-today.html#on-my-own">Partner controls the money, or not safe</a>
+            <a href="need-help-today.html#child-care">No child care</a>
+            <a href="need-help-today.html#parent-care">Caring for a parent</a>
+            <a href="unwanted-house-guest.html">Someone won&rsquo;t leave my home</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Food, health and rides</p>
+            <a href="need-help-today.html#food">Need food</a>
+            <a href="need-help-today.html#doctor">Need a doctor</a>
+            <a href="need-help-today.html#ride">No way to get there</a>
+            <a href="car-repair-help.html">My car broke down</a>
+            <a href="money-and-mental-health.html">Stressed, down or worn out</a>
+            <a href="addiction-help.html">Drugs, alcohol or gambling</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Work, debt and money</p>
+            <a href="need-help-today.html#job">Lost my job</a>
+            <a href="need-help-today.html#collector">Debt collector or court papers</a>
+            <a href="need-help-today.html#legal">Need a lawyer</a>
+            <a href="need-help-today.html#frozen">Bank account frozen</a>
+            <a href="need-help-today.html#sent-money">Sent money to a scammer</a>
+            <a href="need-help-today.html#payday">About to take a payday loan</a>
+          </div>
         </div>
         <p class="nav-panel-h nav-panel-h2">Tools</p>
-        <div class="nav-cols">
+        <div class="nav-cols nav-cols-3">
           <a href="letters-and-scripts.html">Letters and scripts</a>
           <a href="deadline-finder.html">Deadline Finder</a>
           <a href="money-calendar.html">Money Calendar</a>
-        </div>
-        <p class="nav-panel-h nav-panel-h2">Helping someone else?</p>
-        <div class="nav-cols">
-          <a href="program-kit.html">Free class kit</a>
           <a href="handouts.html">Pages to print</a>
-          <a href="work-with-us.html">For Programs</a>
+          <a href="program-kit.html">Free class kit</a>
+          <a href="what-changed.html">What Changed This Month</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
       </div>
@@ -224,23 +242,23 @@
       <div class="nav-panel nav-panel-learn">
         <div class="nav-learn-cols">
           <div class="nav-learn-free">
-            <p class="nav-panel-h">The free course &mdash; no account</p>
-            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1 &middot; Survive</b><span>Banking, income, the next 30 days</span></a>
-            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2 &middot; Stabilize</b><span>Bills, debt and a first cushion</span></a>
-            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3 &middot; Rebuild</b><span>Credit, records, better work</span></a>
-            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4 &middot; Invest</b><span>Making a little money grow</span></a>
-            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="" aria-hidden="true" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5 &middot; Build Wealth</b><span>Taxes, a home, something to pass on</span></a>
+            <p class="nav-panel-h">Main course &mdash; five stages</p>
+            <a href="stage-1-survive.html" data-stage="stage1" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Survive.webp" alt="Survive" width="556" height="200" loading="lazy" decoding="async"><b>Stage 1</b><span>Banking, income, the next 30 days</span></a>
+            <a href="stage-2-stabilize.html" data-stage="stage2" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Stabilize.webp" alt="Stabilize" width="556" height="200" loading="lazy" decoding="async"><b>Stage 2</b><span>Bills, debt and a first cushion</span></a>
+            <a href="stage-3-rebuild.html" data-stage="stage3" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Rebuild.webp" alt="Rebuild" width="556" height="200" loading="lazy" decoding="async"><b>Stage 3</b><span>Credit, records, better work</span></a>
+            <a href="stage-4-invest.html" data-stage="stage4" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/Invest.webp" alt="Invest" width="556" height="200" loading="lazy" decoding="async"><b>Stage 4</b><span>Making a little money grow</span></a>
+            <a href="stage-5-wealth.html" data-stage="stage5" class="nav-stage-link"><img class="nav-stage-btn" src="assets/buttons/BuildWealth.webp" alt="Build Wealth" width="556" height="200" loading="lazy" decoding="async"><b>Stage 5</b><span>Taxes, a home, something to pass on</span></a>
           </div>
           <div class="nav-learn-paid">
-            <p class="nav-panel-h">The Market Track &mdash; also free</p>
+            <p class="nav-panel-h">Extra courses &mdash; investing</p>
             <a href="fundamental-analysis.html"><b>Fundamental Analysis</b><span>Reading a business</span></a>
             <a href="economics.html"><b>Economics</b><span>What drives the cycle</span></a>
             <a href="technical-analysis.html"><b>Technical Analysis</b><span>Charts, trend, entries</span></a>
             <a href="trading-psychology.html"><b>Trading Psychology</b><span>The part that loses money</span></a>
-            <a class="nav-panel-all" href="financial-literacy.html">The whole free course &rarr;</a>
-            <a class="nav-panel-all" href="index.html#courses">Every course is free &rarr;</a>
+            <a href="bitcoin-and-crypto.html"><b>Bitcoin and Crypto</b><span>Plain English, scams first</span></a>
           </div>
         </div>
+        <a class="nav-panel-all" href="financial-literacy.html">All about the main course, free with no account &rarr;</a>
       </div>
     </li>
 
@@ -276,27 +294,56 @@
       <!-- Deep links go to the standalone pages, never the hub's fragments.
            Google indexes documents, not anchors — an anchor cannot rank on its
            own. Same rule as the course and blog deep links. -->
-      <div class="nav-panel nav-panel-wide">
+      <!-- EVERY calculator, grouped. The rows come from CALC_MENU in
+           tools/nav-template.mjs, which stops the build when a calculator has no
+           place there. Typed by hand, this list had lost 13 of the 30. -->
+      <div class="nav-panel nav-panel-big nav-panel-calc">
         <p class="nav-panel-h">Thirty calculators, no sign-up</p>
-        <div class="nav-cols">
-          <a href="budget-calculator.html">Budget</a>
-          <a href="debt-payoff-calculator.html">Debt payoff</a>
-          <a href="debt-overview-calculator.html">Debt overview</a>
-          <a href="emergency-fund-calculator.html">Emergency fund</a>
-          <a href="paycheck-calculator.html">Paycheck</a>
-          <a href="paycheck-split-calculator.html">Paycheck split</a>
-          <a href="ssi-income-limit-calculator.html">SSI and work</a>
-          <a href="net-worth-calculator.html">Net worth</a>
-          <a href="credit-utilization-calculator.html">Credit utilization</a>
-          <a href="sinking-fund-calculator.html">Sinking fund</a>
-          <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
-          <a href="compound-interest-calculator.html">Compound interest</a>
-          <a href="investment-growth-calculator.html">Investment growth</a>
-          <a href="financial-freedom-calculator.html">Financial freedom</a>
-          <a href="mortgage-calculator.html">Mortgage</a>
-          <a href="auto-loan-calculator.html">Auto loan</a>
-          <a href="roth-conversion-calculator.html">Roth conversion</a>
-          <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+        <div class="nav-flow">
+          <div class="nav-grp"><p class="nav-grp-h">Bills and debt</p>
+            <a href="budget-calculator.html">Budget</a>
+            <a href="which-bill-first-calculator.html">Which bill first</a>
+            <a href="debt-overview-calculator.html">Debt overview</a>
+            <a href="debt-payoff-calculator.html">Debt payoff</a>
+            <a href="payday-loan-calculator.html">Payday loan cost</a>
+            <a href="credit-utilization-calculator.html">Credit utilization</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Pay and taxes</p>
+            <a href="paycheck-calculator.html">Paycheck and income tax</a>
+            <a href="paycheck-split-calculator.html">Split my paycheck</a>
+            <a href="refund-planner-calculator.html">Tax refund planner</a>
+            <a href="ssi-income-limit-calculator.html">SSI and work</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Saving and growing it</p>
+            <a href="emergency-fund-calculator.html">Emergency fund</a>
+            <a href="life-just-happened-fund-calculator.html">Life Just Happened fund</a>
+            <a href="net-worth-calculator.html">Net worth</a>
+            <a href="compound-interest-calculator.html">Compound interest</a>
+            <a href="investment-growth-calculator.html">Investment growth</a>
+            <a href="financial-freedom-calculator.html">Financial freedom</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Home and car</p>
+            <a href="mortgage-calculator.html">Mortgage</a>
+            <a href="auto-loan-calculator.html">Auto loan</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Retirement and family</p>
+            <a href="retirement-withdrawal-calculator.html">Retirement withdrawal</a>
+            <a href="roth-conversion-calculator.html">Roth conversion</a>
+            <a href="step-up-in-basis-calculator.html">Step-up in basis</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Business</p>
+            <a href="pricing-breakeven-calculator.html">Pricing and breakeven</a>
+            <a href="business-cash-flow-calculator.html">Business cash flow</a>
+            <a href="business-loan-calculator.html">Business loan</a>
+            <a href="line-of-credit-payoff-calculator.html">Line of credit payoff</a>
+            <a href="business-ratios-calculator.html">Business ratios</a>
+            <a href="equipment-lease-vs-buy-calculator.html">Equipment: lease or buy</a>
+          </div>
+          <div class="nav-grp"><p class="nav-grp-h">Rental property</p>
+            <a href="rental-property-calculator.html">Rental property</a>
+            <a href="fix-and-flip-calculator.html">Fix and flip</a>
+            <a href="brrrr-calculator.html">BRRRR</a>
+          </div>
         </div>
         <a class="nav-panel-all" href="calculate-your-hustle.html">All calculators on one page &rarr;</a>
       </div>
@@ -368,6 +415,7 @@
         <a href="free-stuff-and-deals.html#near">Stores near me</a>
         <a href="free-stuff-and-deals.html#coupons">How to coupon</a>
         <a href="free-stuff-and-deals.html#price-list">Which one is the better deal?</a>
+        <a href="free-stuff-and-deals.html#ai">Use AI to shop smarter</a>
         <a href="free-stuff-and-deals.html#free">Free stuff</a>
         <a href="free-stuff-and-deals.html#card">Deals with an EBT or Medicaid card</a>
         <a href="free-stuff-and-deals.html#scams">Is this deal fake?</a>
@@ -656,103 +704,47 @@
 <span class="hfy-skip-target" id="hfy-content" tabindex="-1"></span>
 <!-- NAV:END -->
 
-<section class="hero guide-hero">
-  <div class="hero-wrap">
-    <div>
-      <div class="breadcrumb">
-        <a href="index.html">Hustlin'</a>
-        <span class="breadcrumb-sep">/</span>
-        <a href="financial-literacy.html">Financial Literacy Resource</a>
-        <span class="breadcrumb-sep">/</span>
-        <span>Death of a Spouse</span>
-      </div>
-      <div class="free-pill"><span class="free-pill-dot"></span>100% Free · No Account Needed</div>
-      <h1 class="hero-h1">When Your Spouse Dies.<br><em>One Step at a Time.</em></h1>
-<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; Read in any order &middot; About 18 min</p><!-- PAGE-TYPE:END -->
-      <p class="hero-sub">
-        Most of this can wait. A few things cannot, and this guide puts those
-        first, so you can take care of them and set the rest down. It covers
-        what has to happen in the first weeks, what to claim because nobody
-        will offer it, what you almost certainly do not owe, and the decisions
-        that can wait until you are ready.
-      </p>
-      <div class="cta-row">
-        <a class="btn-a" href="#m1" data-mod="m1">Start with the first two weeks <span>→</span></a>
-        <a class="btn-b" href="financial-literacy.html">← Back to the full course</a>
-      </div>
-      <div class="hero-stats">
-        <div><div class="stat-val"><span>7</span></div><div class="stat-lbl">Sections</div></div>
-        <div><div class="stat-val"><span>~18</span>min</div><div class="stat-lbl">Read time</div></div>
-        <div><div class="stat-val ds-stat-txt">No rush</div><div class="stat-lbl">Most of it waits</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- Same shape as a course stage since 2026-12-31: one banner, the module list, one module at a time.
+     Keep the two alike. See "Guides" in CLAUDE.md. -->
 <section class="sec stage-content" id="guide">
   <div class="sec-inner">
-    <div class="stage-banner guide-banner">
+    <div class="stage-banner" data-page="Death of a Spouse" data-read="18">
       <div>
-        <div class="s-badge">● Take What Time You Need</div>
-        <h2>Very Little Of This Is Actually Urgent.</h2>
-        <p>The world will act as though everything must be settled immediately. Almost none of it must. A small number of things genuinely have deadlines, and this guide puts those first so you can deal with them and stop thinking about the rest. Everything else — the house, the investments, what to do with their things — can wait months, and is usually decided better after it has. If you are reading this in the first week, read Section 01 and close the tab. The rest will still be here.</p>
+        <div class="s-badge">● Free · No Account Needed</div>
+<!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">Guide &middot; 7 modules &middot; About 18 min &middot; Any order</p><!-- PAGE-TYPE:END -->
+        <h1 class="guide-h1">When Your Spouse Dies.<br><em>One Step at a Time.</em></h1>
+        <p>Most of this can wait. A few things cannot, and this guide puts those first, so you can take care of them and set the rest down. It covers what has to happen in the first weeks, what to claim because nobody will offer it, what you almost certainly do not owe, and the decisions that can wait until you are ready.</p>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-lbl">Guide Progress</div>
+        <div class="prog-ring">
+          <svg width="76" height="76" viewBox="0 0 76 76">
+            <circle class="prog-bg" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+            <circle class="prog-fill" id="guideCircle" cx="38" cy="38" r="33" fill="none" stroke-width="6"/>
+          </svg>
+          <div class="prog-txt" id="guideTxt">0%</div>
+        </div>
+        <div style="font-size:.68rem;margin-top:8px">Saved to this device · <a href="#" id="guideReset" style="text-decoration:underline">reset</a></div>
       </div>
     </div>
 
-    <div class="disc-top" style="margin-bottom:32px">
-      <strong>⚠️ Before you read this</strong>
-      Educational content, not legal, tax or benefits advice. Probate, community property, spousal debt liability and intestacy are all governed by state law and differ substantially. If there is an estate of any size, or any confusion about a will, one consultation with an estate attorney is worth it — many will do a first meeting free, and the cost of getting this wrong is far higher than the fee.
-    </div>
+    <p class="stage-guides"><strong>Short on time?</strong> <a href="#sf-first-h">The few things to do first</a>. <strong>Need help today?</strong> <a href="need-help-today.html">Who to call for rent, food, bills or a lost job</a>.</p>
+    <p class="guide-988"><strong>If the days are hard to get through, you don’t have to do this alone.</strong> <a style="color:#7A4E00" href="money-and-mental-health.html">Free and low-cost help, and what can wait</a>. Thinking about ending your life? Call or text <a style="color:#7A4E00" href="tel:988">988</a>, any hour.</p>
+    <details class="disc-top guide-disc">
+      <summary>Education, not legal, financial or benefits advice. <span>Read this first</span></summary>
+      <p>Educational content, not legal, tax or benefits advice. <a class="lingo-x" href="learn-the-lingo/probate.html">Probate</a>, community property, spousal debt liability and intestacy are all governed by state law and differ substantially. If there is an estate of any size, or any confusion about a will, one consultation with an estate attorney is worth it — many will do a first meeting free, and the cost of getting this wrong is far higher than the fee.</p>
+    </details>
 
-    <!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
-    <section class="sf-first" aria-labelledby="sf-first-h">
-      <span class="sh-eyebrow">First things first</span>
-      <h2 id="sf-first-h">If you only do a few things, do these</h2>
-      <p class="sf-lede">In order. Each one links to the section of this guide that explains it.</p>
-      <div class="sf-grid">
-      <div class="sf-col">
-        <h3>The first two weeks</h3>
-        <ol>
-          <li><a href="#m1" data-mod="m1">Order 10 to 15 certified death certificates.</a><span>Section 01</span></li>
-          <li><a href="#m1" data-mod="m1">Confirm Social Security has been told, and don’t spend the last payment.</a><span>Section 01</span></li>
-          <li><a href="#m1" data-mod="m1">Find the will and check the beneficiary forms.</a><span>Section 01</span></li>
-          <li><a href="#m1" data-mod="m1">Make sure this month’s bills can be paid.</a><span>Section 01</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>The first months</h3>
-        <ol>
-          <li><a href="#m2" data-mod="m2">Apply for survivor benefits. They are claimed, not granted.</a><span>Section 02</span></li>
-          <li><a href="#m3" data-mod="m3">Don’t roll an inherited IRA into your own automatically if you are under 59½.</a><span>Section 03</span></li>
-          <li><a href="#m3" data-mod="m3">Take life insurance as a lump sum, not a &quot;retained asset account&quot;.</a><span>Section 03</span></li>
-          <li><a href="#m4" data-mod="m4">Ask collectors for written validation. Most debts belong to the estate, not you.</a><span>Section 04</span></li>
-        </ol>
-      </div>
-      <div class="sf-col">
-        <h3>When you’re ready</h3>
-        <ol>
-          <li><a href="#m6" data-mod="m6">Make no major, permanent money decision for six to twelve months if you can.</a><span>Section 06</span></li>
-          <li><a href="#m7" data-mod="m7">Rebuild the budget from what is coming in now.</a><span>Section 07</span></li>
-          <li><a href="#m7" data-mod="m7">Update your own will, beneficiaries and directives.</a><span>Section 07</span></li>
-          <li><a href="#m5" data-mod="m5">Plan for the tax change once you file as single.</a><span>Section 05</span></li>
-        </ol>
-      </div>
-      </div>
-    </section>
-    <!-- SITUATION-FIRST:END -->
-
-    <p style="margin:-12px 0 32px"><strong>If the days are hard to get through, you don’t have to do this alone.</strong> <a style="color:#7A4E00" href="money-and-mental-health.html">Free and low-cost help, and what can wait</a>. Thinking about ending your life? Call or text <a style="color:#7A4E00" href="tel:988">988</a>, any hour.</p>
-
-<div class="course-layout">
+    <div class="course-layout">
       <aside class="course-sidebar">
         <div class="cs-list">
-          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">📄</span><span class="cs-txt">The First Two Weeks</span></div>
-          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🛟</span><span class="cs-txt">Survivor Benefits Nobody Offers You</span></div>
-          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🏦</span><span class="cs-txt">Retirement Accounts and Life Insurance</span></div>
-          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">💳</span><span class="cs-txt">The Debts You Probably Do Not Owe</span></div>
-          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🧾</span><span class="cs-txt">Taxes and the Survivor's Penalty</span></div>
-          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🛑</span><span class="cs-txt">What Can Wait — and Who Is Circling</span></div>
-          <div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">✅</span><span class="cs-txt">One Income, One Name</span></div>
+          <div class="cs-item cs-active" onclick="selectModule('m1')" data-cs="m1"><span class="cs-ico">📄</span><span class="cs-txt">The First Two Weeks</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m2')" data-cs="m2"><span class="cs-ico">🛟</span><span class="cs-txt">Survivor Benefits Nobody Offers You</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m3')" data-cs="m3"><span class="cs-ico">🏦</span><span class="cs-txt">Retirement Accounts and Life Insurance</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m4')" data-cs="m4"><span class="cs-ico">💳</span><span class="cs-txt">The Debts You Probably Do Not Owe</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m5')" data-cs="m5"><span class="cs-ico">🧾</span><span class="cs-txt">Taxes and the Survivor's Penalty</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m6')" data-cs="m6"><span class="cs-ico">🛑</span><span class="cs-txt">What Can Wait — and Who Is Circling</span><span class="cs-check">$</span></div>
+          <div class="cs-item" onclick="selectModule('m7')" data-cs="m7"><span class="cs-ico">✅</span><span class="cs-txt">One Income, One Name</span><span class="cs-check">$</span></div>
         </div>
       </aside>
 
@@ -762,12 +754,13 @@
         <div class="mod-head">
           <div class="mod-icon">📄</div>
           <div>
-            <div class="mod-num">SECTION 01</div>
+            <div class="mod-num">MODULE 01</div>
             <h2 class="mod-title">The First Two Weeks</h2>
             <div class="mod-sub">The short list that genuinely cannot wait. Everything else can.</div>
           </div>
         </div>
         <div class="mod-body">
+          <p><strong>Very Little Of This Is Actually Urgent.</strong> The world will act as though everything must be settled immediately. Almost none of it must. A small number of things genuinely have deadlines, and this guide puts those first so you can deal with them and stop thinking about the rest. Everything else — the house, the investments, what to do with their things — can wait months, and is usually decided better after it has. If you are reading this in the first week, read Module 01 and close the tab. The rest will still be here.</p>
           <p>If you only read one section, read this one. It is deliberately short.</p>
 
           <div class="stack-row">
@@ -795,7 +788,7 @@
             <div class="stack-num">4</div>
             <div class="stack-txt">
               <strong>Find the will, and check the beneficiary forms</strong>
-              <p>Retirement accounts and life insurance pass by <strong>beneficiary designation</strong>, which overrides the will entirely. Much of an estate often never goes through <a class="lingo-x" href="learn-the-lingo/probate.html">probate</a> at all for that reason.</p>
+              <p>Retirement accounts and life insurance pass by <strong>beneficiary designation</strong>, which overrides the will entirely. Much of an estate often never goes through probate at all for that reason.</p>
             </div>
           </div>
           <div class="stack-row">
@@ -824,7 +817,7 @@
         <div class="mod-head">
           <div class="mod-icon">🛟</div>
           <div>
-            <div class="mod-num">SECTION 02</div>
+            <div class="mod-num">MODULE 02</div>
             <h2 class="mod-title">Survivor Benefits Nobody Offers You</h2>
             <div class="mod-sub">These are claimed, not granted. If you do not apply, they do not arrive.</div>
           </div>
@@ -888,7 +881,7 @@
         <div class="mod-head">
           <div class="mod-icon">🏦</div>
           <div>
-            <div class="mod-num">SECTION 03</div>
+            <div class="mod-num">MODULE 03</div>
             <h2 class="mod-title">Retirement Accounts and Life Insurance</h2>
             <div class="mod-sub">A spouse has options no other heir gets — and one of them is hard to reverse</div>
           </div>
@@ -929,7 +922,7 @@
         <div class="mod-head">
           <div class="mod-icon">💳</div>
           <div>
-            <div class="mod-num">SECTION 04</div>
+            <div class="mod-num">MODULE 04</div>
             <h2 class="mod-title">The Debts You Probably Do Not Owe</h2>
             <div class="mod-sub">Collectors will imply otherwise. Most of the time they are wrong.</div>
           </div>
@@ -970,7 +963,7 @@
         <div class="mod-head">
           <div class="mod-icon">🧾</div>
           <div>
-            <div class="mod-num">SECTION 05</div>
+            <div class="mod-num">MODULE 05</div>
             <h2 class="mod-title">Taxes and the Survivor's Penalty</h2>
             <div class="mod-sub">Income usually falls. The tax rate on it often rises. Both at once.</div>
           </div>
@@ -1029,7 +1022,7 @@
         <div class="mod-head">
           <div class="mod-icon">🛑</div>
           <div>
-            <div class="mod-num">SECTION 06</div>
+            <div class="mod-num">MODULE 06</div>
             <h2 class="mod-title">What Can Wait — and Who Is Circling</h2>
             <div class="mod-sub">Grief and large sums of money attract people. Some of them have business cards.</div>
           </div>
@@ -1046,7 +1039,7 @@
           </div>
 
           <h3 style="margin-top:22px">Watch for the scam that uses their name</h3>
-          <p>Fraud against the recently deceased is organized and it works from published notices. Two specific forms to expect: <strong>identity theft</strong> using their details to open new credit — which is why the credit bureau flag in Section 01 matters — and <strong>fake debt collectors</strong> claiming a debt you have no record of, hoping a grieving spouse will pay rather than argue. Legitimate collectors will validate a debt in writing. Ones that will not, are not.</p>
+          <p>Fraud against the recently deceased is organized and it works from published notices. Two specific forms to expect: <strong>identity theft</strong> using their details to open new credit — which is why the credit bureau flag in Module 01 matters — and <strong>fake debt collectors</strong> claiming a debt you have no record of, hoping a grieving spouse will pay rather than argue. Legitimate collectors will validate a debt in writing. Ones that will not, are not.</p>
           <p>Be careful too about how much detail goes into an obituary: a date of birth, a mother's maiden name and a full address are exactly the pieces someone needs.</p>
 
           <h3 style="margin-top:22px">What genuinely does have a clock on it</h3>
@@ -1064,7 +1057,7 @@
         <div class="mod-head">
           <div class="mod-icon">✅</div>
           <div>
-            <div class="mod-num">SECTION 07</div>
+            <div class="mod-num">MODULE 07</div>
             <h2 class="mod-title">One Income, One Name</h2>
             <div class="mod-sub">When you are ready. Not before.</div>
           </div>
@@ -1103,7 +1096,44 @@
       </div>
 
       </div><!-- /course-main -->
-    </div><!-- /course-layout -->
+    </div>
+
+    <!-- SITUATION-FIRST:START — generated by tools/stamp-situation-hubs.mjs from tools/situations.mjs. DO NOT EDIT BY HAND. -->
+    <section class="sf-first" aria-labelledby="sf-first-h">
+      <span class="sh-eyebrow">First things first</span>
+      <h2 id="sf-first-h">If you only do a few things, do these</h2>
+      <p class="sf-lede">In order. Each one opens the module that explains it.</p>
+      <div class="sf-grid">
+      <div class="sf-col">
+        <h3>The first two weeks</h3>
+        <ol>
+          <li><a href="#m1" data-mod="m1">Order 10 to 15 certified death certificates.</a><span>Module 01</span></li>
+          <li><a href="#m1" data-mod="m1">Confirm Social Security has been told, and don’t spend the last payment.</a><span>Module 01</span></li>
+          <li><a href="#m1" data-mod="m1">Find the will and check the beneficiary forms.</a><span>Module 01</span></li>
+          <li><a href="#m1" data-mod="m1">Make sure this month’s bills can be paid.</a><span>Module 01</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>The first months</h3>
+        <ol>
+          <li><a href="#m2" data-mod="m2">Apply for survivor benefits. They are claimed, not granted.</a><span>Module 02</span></li>
+          <li><a href="#m3" data-mod="m3">Don’t roll an inherited IRA into your own automatically if you are under 59½.</a><span>Module 03</span></li>
+          <li><a href="#m3" data-mod="m3">Take life insurance as a lump sum, not a &quot;retained asset account&quot;.</a><span>Module 03</span></li>
+          <li><a href="#m4" data-mod="m4">Ask collectors for written validation. Most debts belong to the estate, not you.</a><span>Module 04</span></li>
+        </ol>
+      </div>
+      <div class="sf-col">
+        <h3>When you’re ready</h3>
+        <ol>
+          <li><a href="#m6" data-mod="m6">Make no major, permanent money decision for six to twelve months if you can.</a><span>Module 06</span></li>
+          <li><a href="#m7" data-mod="m7">Rebuild the budget from what is coming in now.</a><span>Module 07</span></li>
+          <li><a href="#m7" data-mod="m7">Update your own will, beneficiaries and directives.</a><span>Module 07</span></li>
+          <li><a href="#m5" data-mod="m5">Plan for the tax change once you file as single.</a><span>Module 05</span></li>
+        </ol>
+      </div>
+      </div>
+    </section>
+    <!-- SITUATION-FIRST:END --><!-- /course-layout -->
   </div>
 </section>
 
@@ -1327,7 +1357,7 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20261231-1957"></script>
+<script src="app.js?v=20261231-2157"></script>
 <script>
   window.HFY_COURSE = {
     "stage": "ds1",
@@ -1339,7 +1369,7 @@
     }
   };
 </script>
-<script src="course-shell.js?v=20261231-1957"></script>
+<script src="course-shell.js?v=20261231-2157"></script>
 
   <!-- SHARE:START -->
   <!-- Config for the share bar built by stage-outro.js. Attributes, not a
@@ -1356,7 +1386,7 @@
       b.dataset.shareSub  = "This guide is free. Send it to one person who is in it right now.";
     })();
   </script>
-  <script src="stage-outro.js?v=20261231-1957" defer></script>
+  <script src="stage-outro.js?v=20261231-2157" defer></script>
   <!-- SHARE:END -->
 
 </body>

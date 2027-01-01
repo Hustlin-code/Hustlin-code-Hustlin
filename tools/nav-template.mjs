@@ -127,6 +127,70 @@ export const BLOG_CATS = CATEGORIES
   .map((c) => `          <a href="blog.html#cat-${c.key}">${c.name.replace(/&/g, '&amp;')}</a>`)
   .join('\n');
 
+/* The Calculators panel's rows (2026-12-31). The list used to be typed in
+   nav.template.html and had lost 13 of the 30 calculators, tax refund and payday
+   loan included. Now every calculator must have a place here, in the reader's
+   words and grouped by what they are trying to do, or the build stops. */
+/* Bills and debt leads because Google shows the budget calculator most (1,991 of
+   the impressions in the 2026-12-27 snapshot). Reorder only on numbers. */
+export const CALC_MENU = [
+  ['Bills and debt', [
+    ['budget-calculator', 'Budget'],
+    ['which-bill-first-calculator', 'Which bill first'],
+    ['debt-overview-calculator', 'Debt overview'],
+    ['debt-payoff-calculator', 'Debt payoff'],
+    ['payday-loan-calculator', 'Payday loan cost'],
+    ['credit-utilization-calculator', 'Credit utilization']]],
+  ['Pay and taxes', [
+    ['paycheck-calculator', 'Paycheck and income tax'],
+    ['paycheck-split-calculator', 'Split my paycheck'],
+    ['refund-planner-calculator', 'Tax refund planner'],
+    ['ssi-income-limit-calculator', 'SSI and work']]],
+  ['Saving and growing it', [
+    ['emergency-fund-calculator', 'Emergency fund'],
+    ['life-just-happened-fund-calculator', 'Life Just Happened fund'],
+    ['net-worth-calculator', 'Net worth'],
+    ['compound-interest-calculator', 'Compound interest'],
+    ['investment-growth-calculator', 'Investment growth'],
+    ['financial-freedom-calculator', 'Financial freedom']]],
+  ['Home and car', [
+    ['mortgage-calculator', 'Mortgage'],
+    ['auto-loan-calculator', 'Auto loan']]],
+  ['Retirement and family', [
+    ['retirement-withdrawal-calculator', 'Retirement withdrawal'],
+    ['roth-conversion-calculator', 'Roth conversion'],
+    ['step-up-in-basis-calculator', 'Step-up in basis']]],
+  ['Business', [
+    ['pricing-breakeven-calculator', 'Pricing and breakeven'],
+    ['business-cash-flow-calculator', 'Business cash flow'],
+    ['business-loan-calculator', 'Business loan'],
+    ['line-of-credit-payoff-calculator', 'Line of credit payoff'],
+    ['business-ratios-calculator', 'Business ratios'],
+    ['equipment-lease-vs-buy-calculator', 'Equipment: lease or buy']]],
+  ['Rental property', [
+    ['rental-property-calculator', 'Rental property'],
+    ['fix-and-flip-calculator', 'Fix and flip'],
+    ['brrrr-calculator', 'BRRRR']]],
+];
+{
+  const placed = CALC_MENU.flatMap(([, rows]) => rows.map(([slug]) => slug));
+  const real = CALCS.map((c) => c.slug);
+  const lost = real.filter((s) => !placed.includes(s));
+  const gone = placed.filter((s, i) => !real.includes(s) || placed.indexOf(s) !== i);
+  if (lost.length || gone.length) {
+    throw new Error(
+      `nav-template.mjs: CALC_MENU does not match the calculators. ` +
+      `Not in the menu: ${lost.join(', ') || 'none'}. No longer real, or listed twice: ${gone.join(', ') || 'none'}.`
+    );
+  }
+}
+export const CALC_GROUPS = CALC_MENU
+  .map(([name, rows]) =>
+    `          <div class="nav-grp"><p class="nav-grp-h">${name}</p>\n` +
+    rows.map(([slug, label]) => `            <a href="${slug}.html">${label}</a>`).join('\n') +
+    '\n          </div>')
+  .join('\n');
+
 /** Fill the count tokens in any string. */
 export function fillCounts(s) {
   return s
@@ -140,6 +204,7 @@ export function fillCounts(s) {
        it must not be re-scanned for tokens. A function replacement, not a string
        - a literal $ in the markup would otherwise be read as a capture group. */
     .replace(/^\{\{LINGO_GROUPS\}\}$/m, () => LINGO_GROUPS)
+    .replace(/^\{\{CALC_GROUPS\}\}$/m, () => CALC_GROUPS)
     .replace(/^\{\{BLOG_CATS\}\}$/m, () => BLOG_CATS);
 }
 
