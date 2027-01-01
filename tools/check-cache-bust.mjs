@@ -53,7 +53,7 @@ const SKIP_DIRS = new Set([
   'Financial Literacy Course', 'TA Course', 'Fundemental Course',
   'EconomicsCourse', 'TradingPsycologycourse',
 ]);
-const SKIP_DIR_RE = /^_backup-/;
+const SKIP_DIR_RE = /^_(backup-|to_delete)/;
 
 /* Templates are fragments, not pages, and are stripped from _deploy. They are
    still checked: nav.template.html is stamped INTO 48 pages, so an untokenised

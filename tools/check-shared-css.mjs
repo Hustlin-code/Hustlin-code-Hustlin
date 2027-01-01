@@ -105,7 +105,7 @@ const KNOWN = new Map([
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
-    if (name.startsWith('_backup-') || SKIP_DIRS.has(name)) continue;
+    if (name.startsWith('_backup-') || name.startsWith('_to_delete') || SKIP_DIRS.has(name)) continue;
     const p = join(dir, name);
     if (statSync(p).isDirectory()) walk(p, out);
     else if (name.endsWith('.html')) out.push(p);

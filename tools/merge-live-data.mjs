@@ -107,7 +107,7 @@ const HOLD_SOURCE = { 'MKT:owns': 'tools/series/marketcap.json' }
 
 function walk (dir, root = dir, out = []) {
   for (const name of readdirSync(dir)) {
-    if (SKIP_DIRS.has(name) || name.startsWith('_backup-')) continue
+    if (SKIP_DIRS.has(name) || name.startsWith('_backup-') || name.startsWith('_to_delete')) continue
     const full = join(dir, name)
     if (statSync(full).isDirectory()) walk(full, root, out)
     else if (name.endsWith('.html')) out.push(relative(root, full).split(sep).join('/'))

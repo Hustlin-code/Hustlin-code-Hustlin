@@ -724,7 +724,7 @@ function stampInline(html) {
 }
 
 /* ------------------------------------------------------------------ walk --- */
-const SKIP = /^(node_modules|\.git|_deploy|_gitwork|_backup-|_refactor-|_seo-)/
+const SKIP = /^(node_modules|\.git|_deploy|_gitwork|_backup-|_to_delete|_refactor-|_seo-)/
 function walk(dir, out = []) {
   for (const e of readdirSync(dir)) {
     if (SKIP.test(e)) continue
