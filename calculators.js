@@ -164,6 +164,55 @@
           nextLinks([['compound-interest-calculator.html', 'See what it can grow to'], ['stage-4-invest.html', 'Read Stage 4: Invest']]);
     }
     show($('cyh-budmsg'), m);
+    budgetBar(inc, br);
+  }
+
+  /* Phones: the answer stays on screen while the boxes above it are filled in (Adam's yes, 2026-12-31).
+     It shows once there is income, only while the real answer is still further down the page, and sits
+     on the keyboard when one is open. Tapping it goes to the answer. Nothing is saved. */
+  var bbar = null;
+  function budgetBar(inc, br) {
+    var stat = document.getElementById('cyh-br'), rows = document.getElementById('cyh-inc');
+    if (!stat || !rows) return;
+    if (!bbar) {
+      bbar = document.createElement('button');
+      bbar.type = 'button';
+      bbar.className = 'cyh-bar';
+      bbar.innerHTML = '<span></span><i></i>';
+      bbar.onclick = function () {
+        if (document.activeElement) document.activeElement.blur();
+        /* A moment for the keyboard to close, or the page lands in the wrong place. */
+        setTimeout(function () {
+          var msg = document.getElementById('cyh-budmsg');
+          (msg && msg.getClientRects().length ? msg : stat.parentElement).scrollIntoView({ block: 'center' });
+        }, 60);
+      };
+      document.body.appendChild(bbar);
+      var place = function () {
+        var v = window.visualViewport, kb = 0;
+        if (v && v.scale < 1.05) kb = Math.max(0, window.innerHeight - v.height - v.offsetTop);
+        bbar.style.setProperty('--kb', Math.round(kb) + 'px');
+        var bottom = v ? v.offsetTop + v.height : window.innerHeight;
+        var seen = rows.getClientRects().length > 0;
+        var typing = document.activeElement && document.activeElement.closest('#cyh-inc,#cyh-exp');
+        var tool = rows.getBoundingClientRect().top, ans = stat.getBoundingClientRect().top;
+        bbar.classList.toggle('is-on', bbar.hasAttribute('data-has') && seen && (typing || tool < bottom - 60) && ans > bottom - 110);
+      };
+      bbar.place = place;
+      window.addEventListener('scroll', place, { passive: true });
+      window.addEventListener('resize', place);
+      window.addEventListener('hashchange', place);
+      document.addEventListener('focusin', place);
+      if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', place);
+        window.visualViewport.addEventListener('scroll', place);
+      }
+    }
+    bbar.toggleAttribute('data-has', inc > 0);
+    bbar.firstChild.innerHTML = br < 0 ? 'Short <b class="neg">' + money(Math.abs(br)) + '</b> a month'
+      : br > 0 ? '<b class="pos">' + money(br) + '</b> left each month' : '<b>$0</b> left each month';
+    bbar.lastChild.textContent = br < 0 ? 'What to do →' : 'See more →';
+    bbar.place();
   }
 
   /* ---------- 02 paycheck ---------- */
