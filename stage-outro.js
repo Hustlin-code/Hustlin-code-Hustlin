@@ -221,7 +221,7 @@
      nothing there should compete with the phone numbers. */
   var FOLLOW = [
     ['Instagram', 'https://www.instagram.com/hustlin_org/'],
-    ['Facebook',  'https://www.facebook.com/profile.php?id=61591642476224'],
+    ['Facebook',  'https://www.facebook.com/hustlin.org'],
     ['YouTube',   'https://www.youtube.com/channel/UCBHWZIQw1GZ-BzJG8AF3J6A'],
     ['X',         'https://x.com/hustlin_org']
   ];

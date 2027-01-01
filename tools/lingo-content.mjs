@@ -71,12 +71,12 @@ export const TERMS = [
    {
     "id": "definition",
     "h2": "What APY actually measures",
-    "html": "<p>Two banks want your emergency fund. One advertises 4.00% compounded monthly. The other advertises 3.95% compounded daily. Which one pays more? Nothing on either page answers that. You would have to know how compounding frequency interacts with a rate, run the math on both, and then compare &mdash; which is exactly the kind of homework that stops people from moving their money at all.</p><p>APY exists to end that problem. It answers one question and only one: <strong>if I leave a dollar in this account for a full year, what percentage more will I have at the end?</strong> Every compounding schedule, every crediting quirk, every stepped rate gets collapsed into a single yearly percentage. Once both banks quote APY, the higher number wins. There is no second consideration on the rate itself.</p><p>That is not a market convention. It is a legal one. In the United States, APY comes from the Truth in Savings Act, implemented through <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/\" target=\"_blank\" rel=\"noopener\">Regulation DD</a> and administered by the Consumer Financial Protection Bureau. The regulation defines annual percentage yield as <em>&ldquo;a percentage rate reflecting the total amount of interest paid on an account, based on the interest rate and the frequency of compounding for a 365-day period.&rdquo;</em> In the same section it defines the interest rate as <em>&ldquo;the annual rate of interest paid on an account which does not reflect compounding.&rdquo;</em></p><p>Read those two definitions next to each other and the distinction stops being subtle. They are the same underlying number, described once with compounding and once without. The regulation went to the trouble of defining both because before it existed, a bank could pick whichever one made its account look best, and there was no way for a customer to tell which one they had been handed.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>The interest rate is the promise. The APY is the result. If a bank shows you only one of them, it is almost always showing you the one that serves it.</p></div>"
+    "html": "<p>Two banks want your emergency fund. One advertises 4.00% compounded monthly. The other advertises 3.95% compounded daily. Which one pays more? Nothing on either page answers that. You would have to know how compounding frequency interacts with a rate, run the math on both, and then compare &mdash; which is exactly the kind of homework that stops people from moving their money at all.</p><p>APY exists to end that problem. It answers one question and only one: <strong>if I leave a dollar in this account for a full year, what percentage more will I have at the end?</strong> Every compounding schedule, every crediting quirk, every stepped rate gets collapsed into a single yearly percentage. Once both banks quote APY, the higher number wins. There is no second consideration on the rate itself.</p><p>That is not a market convention. It is a legal one. In the United States, APY comes from the Truth in Savings Act, implemented through <a href=\"https://www.ecfr.gov/current/title-12/part-1030\" target=\"_blank\" rel=\"noopener\">Regulation DD</a> and administered by the Consumer Financial Protection Bureau. The regulation defines annual percentage yield as <em>&ldquo;a percentage rate reflecting the total amount of interest paid on an account, based on the interest rate and the frequency of compounding for a 365-day period.&rdquo;</em> In the same section it defines the interest rate as <em>&ldquo;the annual rate of interest paid on an account which does not reflect compounding.&rdquo;</em></p><p>Read those two definitions next to each other and the distinction stops being subtle. They are the same underlying number, described once with compounding and once without. The regulation went to the trouble of defining both because before it existed, a bank could pick whichever one made its account look best, and there was no way for a customer to tell which one they had been handed.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>The interest rate is the promise. The APY is the result. If a bank shows you only one of them, it is almost always showing you the one that serves it.</p></div>"
    },
    {
     "id": "how",
     "h2": "Where the extra comes from",
-    "html": "<p>Put $10,000 in an account paying 5.00% and leave it alone. If the bank pays all the interest in one lump at the end of the year, you get $500. If instead it pays a twelfth of that rate every month, the interest you earned in January is sitting in the account earning interest in February. By December you are earning interest on eleven months of previously earned interest. That is compounding, and it is the only reason APY and the interest rate ever differ.</p><p>Three separate mechanics decide how big that difference gets, and banks disclose all three because <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/4/\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4(b)</a> requires it.</p><h3>How often interest compounds</h3><p>Daily, monthly, quarterly, or annually. More often is better for you, though by far less than most people expect &mdash; the next section puts a dollar figure on it.</p><h3>How often interest is credited</h3><p>Compounding and crediting are two different events, and the regulation makes banks disclose both separately. Interest can accrue daily and be <em>credited</em> to your balance monthly. The reason this matters is buried in the same rule: if you close the account before the crediting date, some institutions do not pay the accrued interest at all. Regulation DD requires them to warn you in the disclosure if that is their policy. It is one of the few places where reading the boring paragraph saves real money.</p><h3>Which balance the rate is applied to</h3><p><a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">Section 1030.7</a> allows two methods, and only two: the <b>daily balance method</b> or the <b>average daily balance method</b>. Under either one, the institution must calculate interest on the full amount of principal in the account each day, using a daily rate of at least 1/365th of the interest rate. In a leap year it may use 1/366th. Notably, the same section states plainly that it <em>&ldquo;does not require institutions to compound or credit interest at any particular frequency.&rdquo;</em> The frequency is the bank's choice. Disclosing it is not.</p><p>Which of the two balance methods you get matters most if your balance swings during the month. Average daily balance smooths a mid-month dip. Daily balance does not smooth anything, which cuts both ways.</p>"
+    "html": "<p>Put $10,000 in an account paying 5.00% and leave it alone. If the bank pays all the interest in one lump at the end of the year, you get $500. If instead it pays a twelfth of that rate every month, the interest you earned in January is sitting in the account earning interest in February. By December you are earning interest on eleven months of previously earned interest. That is compounding, and it is the only reason APY and the interest rate ever differ.</p><p>Three separate mechanics decide how big that difference gets, and banks disclose all three because <a href=\"https://www.ecfr.gov/current/title-12/section-1030.4\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4(b)</a> requires it.</p><h3>How often interest compounds</h3><p>Daily, monthly, quarterly, or annually. More often is better for you, though by far less than most people expect &mdash; the next section puts a dollar figure on it.</p><h3>How often interest is credited</h3><p>Compounding and crediting are two different events, and the regulation makes banks disclose both separately. Interest can accrue daily and be <em>credited</em> to your balance monthly. The reason this matters is buried in the same rule: if you close the account before the crediting date, some institutions do not pay the accrued interest at all. Regulation DD requires them to warn you in the disclosure if that is their policy. It is one of the few places where reading the boring paragraph saves real money.</p><h3>Which balance the rate is applied to</h3><p><a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">Section 1030.7</a> allows two methods, and only two: the <b>daily balance method</b> or the <b>average daily balance method</b>. Under either one, the institution must calculate interest on the full amount of principal in the account each day, using a daily rate of at least 1/365th of the interest rate. In a leap year it may use 1/366th. Notably, the same section states plainly that it <em>&ldquo;does not require institutions to compound or credit interest at any particular frequency.&rdquo;</em> The frequency is the bank's choice. Disclosing it is not.</p><p>Which of the two balance methods you get matters most if your balance swings during the month. Average daily balance smooths a mid-month dip. Daily balance does not smooth anything, which cuts both ways.</p>"
    },
    {
     "id": "formula",
@@ -96,7 +96,7 @@ export const TERMS = [
    {
     "id": "rules",
     "h2": "What the law makes a bank tell you",
-    "html": "<p>Regulation DD is unusually specific about advertising, and knowing the specifics turns a savings ad from persuasion into a document you can audit.</p><h3>In advertising &mdash; &sect; 1030.8</h3><p>If an advertisement states a rate of return, it must state that rate as an <b>annual percentage yield</b>, using that exact term. The abbreviation &ldquo;APY&rdquo; is permitted only if the full phrase <em>&ldquo;annual percentage yield&rdquo;</em> appears at least once in the same advertisement. The plain interest rate may also appear, but only <em>&ldquo;in conjunction with, but not more conspicuously than, the annual percentage yield to which it relates&rdquo;</em> &mdash; and no other rate may be stated at all.</p><p>Two more prohibitions from the same section are worth carrying with you. An account cannot be described as <b>&ldquo;free&rdquo;</b> or &ldquo;no cost&rdquo; if any maintenance or activity fee may be imposed on it. And an institution may not use the word <b>&ldquo;profit&rdquo;</b> when referring to interest paid on an account.</p><h3>When you open the account &mdash; &sect; 1030.4(b)</h3><p>The disclosure must give you the annual percentage yield and the interest rate, using those terms; how long a fixed rate will stay in effect; and the frequency with which interest is compounded <b>and</b> credited. If closing the account early forfeits interest that has accrued but not been credited, the disclosure has to say so.</p><h3>How precise the number is &mdash; &sect; 1030.3(f)</h3><p>The APY, the APY earned and the interest rate must all be <em>&ldquo;rounded to the nearest one-hundredth of one percentage point (.01%) and expressed to two decimal places.&rdquo;</em> The accuracy tolerance is <b>one-twentieth of one percentage point</b> &mdash; not more than 0.05% above or below the true yield. A quoted APY is a tightly bounded figure, not an exact one.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The exception that catches savers</span><p><a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/5/\" target=\"_blank\" rel=\"noopener\">Section 1030.5</a> requires a bank to give you <b>30 calendar days' advance notice</b> before changing a disclosed term in a way that may reduce your APY. Then it lists what is exempt &mdash; and the first item is <em>&ldquo;changes in the interest rate and corresponding changes in the annual percentage yield in variable-rate accounts.&rdquo;</em> Ordinary savings and money market accounts are variable-rate accounts. <b>Your APY can be cut tomorrow, with no notice, legally.</b> That is not a loophole a bank found; it is written into the rule. It is also the single best argument for checking your yield twice a year instead of assuming the number you opened with is the number you have.</p></div>"
+    "html": "<p>Regulation DD is unusually specific about advertising, and knowing the specifics turns a savings ad from persuasion into a document you can audit.</p><h3>In advertising &mdash; &sect; 1030.8</h3><p>If an advertisement states a rate of return, it must state that rate as an <b>annual percentage yield</b>, using that exact term. The abbreviation &ldquo;APY&rdquo; is permitted only if the full phrase <em>&ldquo;annual percentage yield&rdquo;</em> appears at least once in the same advertisement. The plain interest rate may also appear, but only <em>&ldquo;in conjunction with, but not more conspicuously than, the annual percentage yield to which it relates&rdquo;</em> &mdash; and no other rate may be stated at all.</p><p>Two more prohibitions from the same section are worth carrying with you. An account cannot be described as <b>&ldquo;free&rdquo;</b> or &ldquo;no cost&rdquo; if any maintenance or activity fee may be imposed on it. And an institution may not use the word <b>&ldquo;profit&rdquo;</b> when referring to interest paid on an account.</p><h3>When you open the account &mdash; &sect; 1030.4(b)</h3><p>The disclosure must give you the annual percentage yield and the interest rate, using those terms; how long a fixed rate will stay in effect; and the frequency with which interest is compounded <b>and</b> credited. If closing the account early forfeits interest that has accrued but not been credited, the disclosure has to say so.</p><h3>How precise the number is &mdash; &sect; 1030.3(f)</h3><p>The APY, the APY earned and the interest rate must all be <em>&ldquo;rounded to the nearest one-hundredth of one percentage point (.01%) and expressed to two decimal places.&rdquo;</em> The accuracy tolerance is <b>one-twentieth of one percentage point</b> &mdash; not more than 0.05% above or below the true yield. A quoted APY is a tightly bounded figure, not an exact one.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The exception that catches savers</span><p><a href=\"https://www.ecfr.gov/current/title-12/section-1030.5\" target=\"_blank\" rel=\"noopener\">Section 1030.5</a> requires a bank to give you <b>30 calendar days' advance notice</b> before changing a disclosed term in a way that may reduce your APY. Then it lists what is exempt &mdash; and the first item is <em>&ldquo;changes in the interest rate and corresponding changes in the annual percentage yield in variable-rate accounts.&rdquo;</em> Ordinary savings and money market accounts are variable-rate accounts. <b>Your APY can be cut tomorrow, with no notice, legally.</b> That is not a loophole a bank found; it is written into the rule. It is also the single best argument for checking your yield twice a year instead of assuming the number you opened with is the number you have.</p></div>"
    },
    {
     "id": "reallife",
@@ -178,8 +178,8 @@ export const TERMS = [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.2\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.2 &mdash; Definitions</a> (definitions of annual percentage yield, interest and interest rate).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/appendix-Appendix%20A%20to%20Part%201030\" target=\"_blank\" rel=\"noopener\">Appendix A to Part 1030 &mdash; Annual Percentage Yield Calculation</a> (the official APY and APY earned formulas, and the 365-day term shortcut).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.3\" target=\"_blank\" rel=\"noopener\">&sect; 1030.3(f) &mdash; Rounding and accuracy rules</a> (two decimal places; &plusmn;0.05 percentage point tolerance).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/4/\" target=\"_blank\" rel=\"noopener\">&sect; 1030.4 &mdash; Account disclosures</a> (APY, interest rate, and compounding and crediting frequency must be disclosed).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/5/\" target=\"_blank\" rel=\"noopener\">&sect; 1030.5 &mdash; Subsequent disclosures</a> (30-day advance notice, and the variable-rate exemption).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1030.4\" target=\"_blank\" rel=\"noopener\">&sect; 1030.4 &mdash; Account disclosures</a> (APY, interest rate, and compounding and crediting frequency must be disclosed).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1030.5\" target=\"_blank\" rel=\"noopener\">&sect; 1030.5 &mdash; Subsequent disclosures</a> (30-day advance notice, and the variable-rate exemption).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">&sect; 1030.7 &mdash; Payment of interest</a> (daily balance and average daily balance methods; 1/365 daily rate; no required compounding frequency).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.8\" target=\"_blank\" rel=\"noopener\">&sect; 1030.8 &mdash; Advertising</a> (the &ldquo;annual percentage yield&rdquo; term requirement, conspicuousness rule, and the &ldquo;free&rdquo; and &ldquo;profit&rdquo; prohibitions).</li>",
    "<li>Federal Deposit Insurance Corporation, via Federal Reserve Bank of St. Louis, <a href=\"https://fred.stlouisfed.org/series/SNDR\" target=\"_blank\" rel=\"noopener\">National Rate: Savings (SNDR)</a> &mdash; 0.38%, July 2026, deposit-weighted across insured institutions.</li>",
@@ -284,7 +284,7 @@ export const TERMS = [
    {
     "id": "frequency",
     "h2": "Compounding frequency, and how much it really matters",
-    "html": "<p>Interest can compound annually, semiannually, quarterly, monthly, daily, or on any schedule an institution chooses. More frequent compounding produces a larger result, because the interest starts earning sooner. This is true, it is often oversold, and the size of the effect is easy to check.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">$10,000 at 5.00%, five schedules</span><p>The nominal rate is 5.00% in every row. Only the compounding frequency changes.</p><div class=\"gls-result\">Compounded       Effective yield    Year 1 interest\nannually             5.0000%            $500.00\nsemiannually         5.0625%            $506.25\nquarterly            5.0945%            $509.45\nmonthly              5.1162%            $511.62\ndaily                5.1267%            $512.67</div><p>Worst to best: <b>$12.67 on ten thousand dollars</b>. Worth having. Not worth choosing a lower rate for. If one account compounds daily and another pays a quarter of a point more, take the quarter point without thinking about it.</p></div><p>There is a hard ceiling on this, which is a useful thing to know because it stops the &ldquo;but what if it compounded even faster&rdquo; question dead. As compounding periods approach infinity, the result converges on <b>continuous compounding</b>, which at 5% produces an effective 5.1271%. Daily compounding already delivers 5.1267%. The entire remaining distance between daily compounding and the mathematical limit is four ten-thousandths of a percentage point. There is nowhere left to go.</p><p>On the disclosure side, US law separates two things that sound like one. <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/4/\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4(b)</a> requires a bank to tell you the frequency with which interest is compounded <b>and</b> the frequency with which it is credited &mdash; two separate disclosures, because they are often different. And <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">&sect; 1030.7</a> states outright that it <em>&ldquo;does not require institutions to compound or credit interest at any particular frequency.&rdquo;</em> The bank picks. It just has to tell you what it picked.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Why APY exists</span><p>Because compounding frequency changes the outcome, a bare interest rate is not comparable across two accounts. APY &mdash; annual percentage yield &mdash; is the number that folds compounding in so the comparison works. If you are looking at a deposit account, the yield is the number to read; the rate underneath it is trivia.</p></div>"
+    "html": "<p>Interest can compound annually, semiannually, quarterly, monthly, daily, or on any schedule an institution chooses. More frequent compounding produces a larger result, because the interest starts earning sooner. This is true, it is often oversold, and the size of the effect is easy to check.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">$10,000 at 5.00%, five schedules</span><p>The nominal rate is 5.00% in every row. Only the compounding frequency changes.</p><div class=\"gls-result\">Compounded       Effective yield    Year 1 interest\nannually             5.0000%            $500.00\nsemiannually         5.0625%            $506.25\nquarterly            5.0945%            $509.45\nmonthly              5.1162%            $511.62\ndaily                5.1267%            $512.67</div><p>Worst to best: <b>$12.67 on ten thousand dollars</b>. Worth having. Not worth choosing a lower rate for. If one account compounds daily and another pays a quarter of a point more, take the quarter point without thinking about it.</p></div><p>There is a hard ceiling on this, which is a useful thing to know because it stops the &ldquo;but what if it compounded even faster&rdquo; question dead. As compounding periods approach infinity, the result converges on <b>continuous compounding</b>, which at 5% produces an effective 5.1271%. Daily compounding already delivers 5.1267%. The entire remaining distance between daily compounding and the mathematical limit is four ten-thousandths of a percentage point. There is nowhere left to go.</p><p>On the disclosure side, US law separates two things that sound like one. <a href=\"https://www.ecfr.gov/current/title-12/section-1030.4\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4(b)</a> requires a bank to tell you the frequency with which interest is compounded <b>and</b> the frequency with which it is credited &mdash; two separate disclosures, because they are often different. And <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">&sect; 1030.7</a> states outright that it <em>&ldquo;does not require institutions to compound or credit interest at any particular frequency.&rdquo;</em> The bank picks. It just has to tell you what it picked.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Why APY exists</span><p>Because compounding frequency changes the outcome, a bare interest rate is not comparable across two accounts. APY &mdash; annual percentage yield &mdash; is the number that folds compounding in so the comparison works. If you are looking at a deposit account, the yield is the number to read; the rate underneath it is trivia.</p></div>"
    },
    {
     "id": "time",
@@ -381,10 +381,10 @@ export const TERMS = [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/\" target=\"_blank\" rel=\"noopener\">How does compound interest work?</a> (definition and the $1,000 at 5% two-year example).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/how-is-my-credit-card-interest-calculated-en-51/\" target=\"_blank\" rel=\"noopener\">How is my credit card interest calculated?</a> (daily periodic rate, average daily balance, daily accrual).</li>",
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/releases/g19/current/\" target=\"_blank\" rel=\"noopener\">Consumer Credit &mdash; G.19</a>, released 7 August 2026: commercial bank credit card plans, Q2 2026 &mdash; 20.94% on all accounts, 22.15% on accounts assessed interest.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/4/\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4 &mdash; Account disclosures</a> (compounding and crediting frequency must both be disclosed).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1030.4\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.4 &mdash; Account disclosures</a> (compounding and crediting frequency must both be disclosed).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.7\" target=\"_blank\" rel=\"noopener\">&sect; 1030.7 &mdash; Payment of interest</a> (no required compounding frequency; daily balance and average daily balance methods).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/5/\" target=\"_blank\" rel=\"noopener\">&sect; 1030.5 &mdash; Subsequent disclosures</a> (30-day advance notice, and the variable-rate exemption).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/7/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b)(12) &mdash; Repayment disclosures</a> (the minimum-payment payoff estimate and the 36-month payment figure required on card statements).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1030.5\" target=\"_blank\" rel=\"noopener\">&sect; 1030.5 &mdash; Subsequent disclosures</a> (30-day advance notice, and the variable-rate exemption).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.7\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b)(12) &mdash; Repayment disclosures</a> (the minimum-payment payoff estimate and the 36-month payment figure required on card statements).</li>",
    "<li>U.S. Bureau of Labor Statistics, <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener\">Consumer Price Index news release</a>, released 14 July 2026: CPI-U up 3.5% over the 12 months ending June 2026.</li>",
    "<li>Federal Deposit Insurance Corporation, via Federal Reserve Bank of St. Louis, <a href=\"https://fred.stlouisfed.org/series/SNDR\" target=\"_blank\" rel=\"noopener\">National Rate: Savings (SNDR)</a> &mdash; 0.38%, July 2026.</li>",
    "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc403\" target=\"_blank\" rel=\"noopener\">Topic no. 403, Interest received</a>, and <a href=\"https://www.irs.gov/instructions/i1099int\" target=\"_blank\" rel=\"noopener\">Instructions for Forms 1099-INT and 1099-OID</a> ($10 filing threshold; obligation to report all taxable interest).</li>"
@@ -597,7 +597,7 @@ export const TERMS = [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/\" target=\"_blank\" rel=\"noopener\">What is the difference between a mortgage interest rate and an APR?</a> (definitions of interest rate and APR).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/how-is-my-credit-card-interest-calculated-en-51/\" target=\"_blank\" rel=\"noopener\">How is my credit card interest calculated?</a> (daily periodic rate and average daily balance).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-a-variable-interest-rate-en-45/\" target=\"_blank\" rel=\"noopener\">What is a variable interest rate?</a> (variable APR moves with an index such as the prime rate).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/9/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.9</a> and <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/55/\" target=\"_blank\" rel=\"noopener\">&sect; 1026.55</a> (45-day notice, the index exception, and limits on raising a variable APR).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.9\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.9</a> and <a href=\"https://www.ecfr.gov/current/title-12/section-1026.55\" target=\"_blank\" rel=\"noopener\">&sect; 1026.55</a> (45-day notice, the index exception, and limits on raising a variable APR).</li>",
    "<li>U.S. Department of Education, Federal Student Aid, <a href=\"https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027\" target=\"_blank\" rel=\"noopener\">Interest Rates for Federal Direct Loans, 1 July 2026 to 30 June 2027</a> (6.52% undergraduate, set off the 10-year Treasury note auction and fixed for the life of the loan).</li>"
   ],
   "toc": [
@@ -805,8 +805,8 @@ export const TERMS = [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/monetarypolicy/openmarket.htm\" target=\"_blank\" rel=\"noopener\">Open Market Operations &mdash; target rate history</a> (every federal funds target range and effective date used in the comparison table).</li>",
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf\" target=\"_blank\" rel=\"noopener\">Statement and Implementation Note, 9 December 2026</a> (target range of 4 to 4-1/4 percent and primary credit rate of 4.25%, both effective 10 December 2026) and <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a1.htm\" target=\"_blank\" rel=\"noopener\">Implementation Note, 16 September 2026</a> (3-3/4 to 4 percent, effective 17 September 2026).</li>",
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-summary.htm\" target=\"_blank\" rel=\"noopener\">Monetary Policy Report</a>, 10 July 2026 (target range unchanged in the first half of 2026).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/9/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.9(c)(2)</a> (45-day notice requirement and the index exception at (v)(C)).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/55/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.55</a> (limits on increasing a credit card APR and the narrow variable-rate exception).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.9\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.9(c)(2)</a> (45-day notice requirement and the index exception at (v)(C)).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.55\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.55</a> (limits on increasing a credit card APR and the narrow variable-rate exception).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-a-variable-interest-rate-en-45/\" target=\"_blank\" rel=\"noopener\">What is a variable interest rate?</a> and <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-en-247/\" target=\"_blank\" rel=\"noopener\">Home equity loan vs. HELOC</a> (prime as the named index; HELOCs carry adjustable rates, home equity loans usually fixed).</li>",
    "<li>Freddie Mac Primary Mortgage Market Survey, via <a href=\"https://fred.stlouisfed.org/series/MORTGAGE30US\" target=\"_blank\" rel=\"noopener\">FRED series MORTGAGE30US</a> (30-year fixed average 7.21%, week ending 24 December 2026 &mdash; below prime).</li>",
    "<li>U.S. Department of Education, Federal Student Aid, <a href=\"https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027\" target=\"_blank\" rel=\"noopener\">Interest Rates for Federal Direct Loans, 1 July 2026 to 30 June 2027</a> (6.52% undergraduate, fixed for the life of the loan and unrelated to prime).</li>"
@@ -1001,12 +1001,12 @@ export const TERMS = [
    "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/4/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.4 &mdash; Finance charge</a> (the general definition, the included charges at (b), the exclusions at (c), insurance conditions at (d) and security interest charges at (e)).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/Interp-4/\" target=\"_blank\" rel=\"noopener\">Official Interpretations to &sect; 1026.4</a> (the comparable cash transaction test; credit card transaction charges, including cash advance, balance transfer and foreign transaction fees).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.4\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.4 &mdash; Finance charge</a> (the general definition, the included charges at (b), the exclusions at (c), insurance conditions at (d) and security interest charges at (e)).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/appendix-Supplement%20I%20to%20Part%201026\" target=\"_blank\" rel=\"noopener\">Official Interpretations to &sect; 1026.4</a> (the comparable cash transaction test; credit card transaction charges, including cash advance, balance transfer and foreign transaction fees).</li>",
    "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-A/section-1026.4\" target=\"_blank\" rel=\"noopener\">12 CFR 1026.4</a> (third-party charges at (a)(1), closing agent charges at (a)(2), mortgage broker fees at (a)(3)).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/18/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.18(d) &mdash; Finance charge</a> (the required disclosure wording and the accuracy tolerances for closed-end credit).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/38/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.38(o) &mdash; Loan calculations</a> (the Closing Disclosure page 5 box, with the prescribed labels and descriptions).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/7/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b) &mdash; Periodic statement, open-end plans</a> (the Interest Charged and Fees headings, and the calendar year-to-date totals).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.18\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.18(d) &mdash; Finance charge</a> (the required disclosure wording and the accuracy tolerances for closed-end credit).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.38\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.38(o) &mdash; Loan calculations</a> (the Closing Disclosure page 5 box, with the prescribed labels and descriptions).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.7\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b) &mdash; Periodic statement, open-end plans</a> (the Interest Charged and Fees headings, and the calendar year-to-date totals).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/owning-a-home/closing-disclosure/\" target=\"_blank\" rel=\"noopener\">Closing Disclosure explainer</a> (where the Loan Calculations box sits in the document).</li>"
   ],
   "toc": [
@@ -1198,11 +1198,11 @@ export const TERMS = [
    "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/5/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.5(b)(2)(ii)</a> (the 21-day statement rule and the definition of a grace period).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/54/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.54 &mdash; Limitations on the imposition of finance charges</a> (the two-cycle billing ban, protection for the portion repaid, and the two exceptions).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/60/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.60(b)(5) &mdash; Grace period</a> (the required disclosure and the prescribed table headings).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.5\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.5(b)(2)(ii)</a> (the 21-day statement rule and the definition of a grace period).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.54\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.54 &mdash; Limitations on the imposition of finance charges</a> (the two-cycle billing ban, protection for the portion repaid, and the two exceptions).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.60\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.60(b)(5) &mdash; Grace period</a> (the required disclosure and the prescribed table headings).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-for-a-credit-card-en-47/\" target=\"_blank\" rel=\"noopener\">What is a grace period for a credit card?</a> (not required, cash advances and issuer checks, carrying a balance).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/7/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b)(8)</a> (the grace period disclosure required on every periodic statement).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1026.7\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.7(b)(8)</a> (the grace period disclosure required on every periodic statement).</li>",
    "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-E/section-1026.37\" target=\"_blank\" rel=\"noopener\">12 CFR 1026.37(m)(4) &mdash; Late Payment</a> (the number of days before a mortgage late fee is triggered, disclosed on the Loan Estimate).</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-late-fees-on-a-mortgage-en-1927/\" target=\"_blank\" rel=\"noopener\">What are late fees on a mortgage?</a> (most mortgage contracts include a grace period; fees limited to what the documents authorize; Loan Estimate page 3 and Closing Disclosure page 4).</li>",
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/releases/g19/current/\" target=\"_blank\" rel=\"noopener\">Consumer Credit &mdash; G.19</a>, released 7 August 2026. Commercial bank credit card plans, Q2 2026: 20.94% on all accounts, 22.15% on accounts assessed interest.</li>"
@@ -2074,193 +2074,159 @@ export const TERMS = [
   "group": "saving-interest",
   "term": "Emergency Fund",
   "shortName": "Emergency Fund",
-  "title": "Emergency Fund: How Much You Actually Need | Learn the Lingo",
-  "metaDesc": "An emergency fund is cash for a real loss of income. Where the 3 to 6 month rule and the $1,000 target come from, and what federal data actually says.",
-  "ogTitle": "Emergency Fund &mdash; Learn the Lingo",
-  "ogDesc": "Cash you can reach today, held for the month everything stops working &mdash; and an honest look at where every number attached to it comes from.",
+  "title": "Emergency Fund: How Much to Save When Money Is Tight",
+  "metaDesc": "Start with $500, not six months. How to find it on a tight paycheck, who to call when trouble comes first, and how much you can save on SSI or SNAP.",
+  "ogTitle": "Emergency Fund: Learn the Lingo",
+  "ogDesc": "Start with $500. Where it can come from on a tight check, what to try before a payday loan, and the savings limits on SSI, SNAP and Medicaid.",
   "eyebrow": "Budgeting",
   "h1": "Emergency Fund",
   "h1span": "",
-  "heroSub": "Cash you can reach today, held for a real loss of income or a necessary expense you did not plan for &mdash; and an honest look at where every number attached to it actually comes from.",
-  "aka": "rainy day fund &middot; cash reserve &middot; emergency savings &middot; safety net &middot; starter fund",
-  "sourcedFrom": "the Federal Reserve, the FDIC, the CFPB, the IRS and the BLS",
-  "termDescription": "An emergency fund is money held in cash, in a federally insured deposit account, set aside for a genuine loss of income or an unplanned necessary expense. Targets in common use run from a small starter amount to three to six months of essential expenses. FDIC consumer guidance points to at least six months, and the CFPB deliberately sets no universal figure.",
+  "heroSub": "Money set aside for a bill you didn&rsquo;t see coming, or a check that stops. If you can barely cover the month, the first goal is $500, not six months.",
+  "aka": "rainy day fund &middot; emergency savings &middot; cash cushion &middot; starter fund",
+  "sourcedFrom": "the Federal Reserve, the CFPB, the FDIC, Social Security, the USDA, Medicaid.gov and the IRS",
+  "termDescription": "An emergency fund is money kept in cash or an insured bank or credit union account for an unplanned necessary expense or a loss of income. A 2015 CFPB workbook suggests $500 as a first goal. The FDIC says experts generally recommend at least six months of living expenses. People on SSI, SNAP or some kinds of Medicaid may have a limit on how much they can save.",
   "alternateName": [
    "Emergency Fund",
    "Rainy Day Fund",
    "Emergency Savings",
    "Cash Reserve"
   ],
-  "articleHeadline": "Emergency Fund: How Much You Need and Where the Numbers Come From",
-  "articleDescription": "A plain-language explanation of what an emergency fund is, how large the common targets are and which body actually publishes each one, what Federal Reserve survey data says about who has one, how to size a fund against unemployment duration rather than job title, where the money is insured, what holding cash costs in lost purchasing power, and what borrowing instead costs.",
+  "articleHeadline": "Emergency Fund: How Much to Save When You Can Barely Cover the Month",
+  "articleDescription": "How much to save for an emergency on a tight budget, how a three-paycheck month can fund the first $500, what to try before a payday loan when the emergency comes first, and the savings limits for SSI, SNAP and Medicaid.",
   "shortVersion": [
-   "<strong>An emergency fund is cash you keep in a federally insured deposit account for a real loss of income or an unplanned necessary expense &mdash; close enough to reach today, and insulated from the stock market.</strong>",
-   "The size is where the confusion starts. Three to six months of essential expenses is the range almost everyone repeats, but it comes from a commercial program rather than a regulator. FDIC consumer guidance points to at least six months, the SEC talks about up to six months of income, and the CFPB declines to publish a number at all. Wherever you land, the money belongs in savings rather than the market, and a partial fund is worth far more than none."
+   "<strong>If you can barely cover the month, aim for $500 first. If $500 is too far off, start with whatever one surprise would cost you, like a tire or a copay.</strong>",
+   "Bigger goals can wait. If the emergency is already here, skip to <a href=\"#first\">who to call before you borrow</a>. And if you get SSI, SNAP or Medicaid, check the <a href=\"#limits\">savings limits</a> before the pile grows."
   ],
   "keyTakeaways": [
-   "<b>The three-to-six-month rule is a convention, not a standard.</b> It comes from commercial personal-finance programs, not from any agency. FDIC consumer guidance says at least six months of living expenses, and the CFPB deliberately sets no universal number.",
-   "<b>37% of adults could not cover a $400 emergency expense</b> with cash or its equivalent, and <b>30% could not cover three months of expenses by any means at all</b> &mdash; not savings, not borrowing, not selling something. Federal Reserve, 2025 SHED.",
-   "Federal deposit insurance is <b>$250,000</b> per depositor, per insured bank, for each ownership category &mdash; and identical at a federally insured credit union through the NCUA's Share Insurance Fund.",
-   "<b>Holding cash costs you something certain.</b> The FDIC national savings rate was 0.38% in July 2026 against CPI-U inflation of 3.5%. You pay that spread to buy the one thing you cannot buy mid-crisis: the ability to not sell and not borrow.",
-   "<b>A $300 payday loan costs $345 in two weeks</b>, roughly a 400% APR &mdash; and CFPB research puts the median borrower at 10 loans, $458 in fees and nearly 200 days in debt over a year.",
-   "<b>Three months of expenses covers the median job search and misses about a quarter of them.</b> Median unemployment duration was 10.5 weeks in July 2026, but 25.5% of unemployed people had been out of work 27 weeks or more."
+   "<b>Look at the calendar.</b> If you are paid every two weeks, some months have three paydays. That can be most of your $500.",
+   "<b>Ask before you borrow.</b> The place you owe may give you more time, and that can cost nothing.",
+   "<b>A hospital bill may shrink.</b> Nonprofit hospitals must have a financial aid policy, and you have at least 240 days from the first bill to apply.",
+   "<b>On SSI, what you have on the first of the month counts.</b> The limit is $2,000, or $3,000 for a couple.",
+   "<b>You are not the only one.</b> About 3 in 10 adults couldn&rsquo;t cover a $500 expense from savings alone."
   ],
   "sections": [
    {
-    "id": "definition",
-    "h2": "What an emergency fund is, and what it is for",
-    "html": "<p>The transmission goes on a Tuesday. The quote is $1,400, rent is due Friday, and the next ninety days get decided by whether money was sitting somewhere with nothing else claiming it.</p><p>An emergency fund is that money: cash, in a deposit account, for a genuine loss of income or an unplanned necessary expense. Two properties define it. It is <b>liquid</b> &mdash; you can have all of it today without selling anything or asking anyone. And it is <b>insulated</b> &mdash; it does not move with the stock market, which matters because the month you lose your job tends to be a month the market is down too.</p><p>Stage 1 teaches it as the third layer of a safety net, after a small everyday buffer and a fund for predictable-but-irregular bills. A reserve you cannot finish for two years does nothing about the $200 problem arriving next month, and gets raided for it anyway.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The uncomfortable part</span><p>Nearly every number attached to this term &mdash; three months, six months, $1,000, $500 &mdash; is convention rather than evidence. Some comes from one commercial program, some from federal guidance, some from nowhere identifiable.</p></div>"
-   },
-   {
     "id": "howmuch",
-    "h2": "How much &mdash; and who actually says so",
-    "html": "<p>Five sources, four answers and one refusal.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Published emergency fund targets and who publishes them\"><table class=\"gls-tab\"><thead><tr><th>Who</th><th>The figure</th><th>What it is</th></tr></thead><tbody><tr><td><strong>Commercial programs</strong></td><td>$1,000 starter, then 3&ndash;6 months of expenses</td><td>Popular convention, no agency behind it</td></tr><tr><td><strong>FDIC</strong></td><td>At least six months of living expenses</td><td>Federal guidance</td></tr><tr><td><strong>SEC (Investor.gov)</strong></td><td>Up to six months of income</td><td>Federal guidance</td></tr><tr><td><strong>CFPB</strong></td><td>No number. It depends on your situation</td><td>Regulator, declining to set one</td></tr></tbody></table></div><p>The 3&ndash;6 month rule the course teaches, and that nearly everyone repeats, comes from commercial personal-finance programs rather than from any regulator &mdash; a widely repeated framework, not a standard. Its bottom end sits <b>below</b> the only federal figure available: FDIC <a href=\"https://www.fdic.gov/consumer-resource-center/2025-01/saving-unexpected-and-your-future\" target=\"_blank\" rel=\"noopener\">guidance</a> says <em>&ldquo;at least six months of living expenses in a federally insured product.&rdquo;</em> The SEC anchors at six too, against income rather than expenses.</p><p>The $1,000 starter figure has the same pedigree &mdash; it is the opening milestone of a widely sold commercial debt-payoff program, repeated until it sounds official. No government body publishes a starter-fund dollar target; the CFPB says only that <em>&ldquo;even a small amount can provide some financial security.&rdquo;</em></p><p>Two more numbers in circulation, this site included, have nothing behind them. The <b>$100 to $500 micro buffer</b> is a house convention, published by no agency. The split saying <b>three months if you are salaried, six if you are a gig worker or single-income household</b> is set by no federal body and no study. Both are reasonable rules of thumb; neither is a finding, and the FDIC's six-month figure carries no stable-employment carve-out.</p>"
+    "h2": "Why $500 first",
+    "html": "<p>A <a href=\"https://files.consumerfinance.gov/f/201508_cfpb_ymyg-toolkit-community-volunteers-modules1-2.pdf\" target=\"_blank\" rel=\"noopener\">2015 workbook from the Consumer Financial Protection Bureau</a> says to start with $500, then work toward $1,000. It picked $500 because that covers many car repairs and smaller medical costs.</p><p>You have probably heard six months. That one is real too. The FDIC says experts <a href=\"https://www.fdic.gov/consumer-resource-center/2025-01/saving-unexpected-and-your-future\" target=\"_blank\" rel=\"noopener\">generally recommend at least six months</a> of living expenses. It is meant for losing a job. It is not much use as a first goal when there is $10 left at the end of the month.</p><p>The CFPB&rsquo;s current guide sets no number. It says the amount <a href=\"https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/\" target=\"_blank\" rel=\"noopener\">depends on your situation</a>, and that even a little helps. When you are ready for the bigger number, our <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> works it out from your bills.</p><p>In the Federal Reserve&rsquo;s <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm\" target=\"_blank\" rel=\"noopener\">newest household survey</a>, taken in October 2025, 37% of adults wouldn&rsquo;t have covered a $400 surprise with cash or a card they&rsquo;d pay off right away. About 12% couldn&rsquo;t have paid it at all.</p>"
    },
    {
-    "id": "whohas",
-    "h2": "What most people actually have",
-    "html": "<p>The Federal Reserve measures this in its Survey of Household Economics and Decisionmaking, fielded 17&ndash;28 October 2025 and published 19 May 2026.</p><ul><li><b>63% of adults</b> would cover a hypothetical <b>$400</b> emergency expense entirely with cash or its equivalent &mdash; cash, savings, or a card paid off at the next statement. <b>37% could not</b>, unchanged from the prior year.</li><li><b>55% of adults</b> had money set aside to cover three months of expenses &mdash; unchanged from 2024, down from 59% in 2021.</li><li><b>30% of adults</b> could not cover three months of expenses <em>by any means at all</em>: not savings, not borrowing, not selling something.</li></ul><p>If you do not have this fund, you are in the ordinary case. The Bureau of Economic Analysis put the personal saving rate at <b>2.7%</b> of disposable personal income in June 2026, so a household saving at the national rate needs years to reach three months of expenses from income alone. That is the honest reason Stage 2 frames it as a 30-day sprint rather than a budget line.</p>"
+    "id": "find",
+    "h2": "Finding $500 on a tight check",
+    "html": "<p>Saving a little each week works, but slowly:</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Weeks to reach $500 at different weekly amounts\"><table class=\"gls-tab\"><thead><tr><th>Put away each week</th><th>Weeks to $500</th></tr></thead><tbody><tr><td>$5</td><td>100</td></tr><tr><td>$10</td><td>50</td></tr><tr><td>$20</td><td><b>25</b></td></tr></tbody></table></div><p>The faster way may be on the calendar. If you are paid every two weeks, most months have two paydays. A few have three. If rent and the monthly bills come out of two checks, the third one has room in it.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Example</span><p>You bring home <b>$850</b> every other Friday. Food and gas take <b>$240</b> out of each check. That leaves $610, or $1,220 from two checks. Rent and the other monthly bills are <b>$1,210</b>. You have <b>$10</b> left.</p></div><div class=\"gls-box\"><span class=\"gls-lbl\">The math</span><p>If your first 2027 payday is January 8, April has three: the 2nd, 16th and 30th.<br>January to April at $10 a month = <b>$40</b>.<br>Third April check, after food and gas: <b>$610</b>.<br>$40 + $460 of that check = <b>$500</b>, with $150 left for whatever is behind.</p></div><p>Paid on the other Fridays, starting January 1? Your three-check months in 2027 are <b>January, July and December</b>. Starting January 8, they are <b>April and October</b>. If you are paid every Friday, look for five-Friday months: January, April, July, October and December.</p><p>A tax refund can do the same job in one shot. Decide how much to keep before it lands.</p>"
    },
    {
-    "id": "sizing",
-    "h2": "Sizing it to the risk, not to your job title",
-    "html": "<p>The useful question is not what you do for work. It is how long you would go without income &mdash; at its worst, not its average.</p><p>In the Bureau of Labor Statistics Employment Situation for July 2026 the <b>median duration of unemployment was 10.5 weeks</b>, roughly 2.4 months &mdash; but <b>1.8 million people, 25.5% of everyone unemployed, had been out of work 27 weeks or more</b>. A three-month target covers the median job search with room to spare and runs out on about a quarter of them. Six months covers considerably more of that distribution, which is presumably where federal guidance gets its number.</p><p>The other input is what you count: <b>essential</b> expenses &mdash; housing, utilities, food, transport to work, insurance, minimum debt payments, medication &mdash; not the whole budget. <a href=\"../emergency-fund-calculator.html\">The emergency fund calculator</a> does the multiplication; the <a href=\"../life-just-happened-fund-calculator.html\">Life Just Happened Fund planner</a> handles the layer underneath, the predictable annual bills that otherwise drain this one.</p>"
+    "id": "first",
+    "h2": "When the emergency comes first",
+    "html": "<p>Try the ones that cost nothing before the ones that charge you. If someone is in danger, call 911 first.</p><ol><li><b>Call the place you owe.</b> Do it before the due date if you can. Ask for more time or a smaller payment.</li><li><b>If it is a hospital bill, ask for the financial assistance application.</b> Nonprofit hospitals must have a policy. They have to take applications for <a href=\"https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6\" target=\"_blank\" rel=\"noopener\">at least 240 days after the first bill</a> sent once you are home.</li><li><b>Dial 211.</b> In most places it connects you with <a href=\"https://www.fcc.gov/consumers/guides/dial-211-essential-community-services\" target=\"_blank\" rel=\"noopener\">local help for rent, utilities, food and more</a>. Our <a href=\"../need-help-today.html\">Get Help page</a> has other places to try.</li><li><b>Use what you have saved.</b> That is what it is for. If it can&rsquo;t cover everything, our <a href=\"../which-bill-first-calculator.html\">which bill first tool</a> can help you sort the pile.</li><li><b>Ask at work, or someone you trust.</b> Some employers will advance pay. Ask if there is a fee, and remember the next check will be short.</li><li><b>Ask a credit union about a small loan.</b> Federal credit unions can offer a <a href=\"https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans\" target=\"_blank\" rel=\"noopener\">payday alternative loan</a> of $200 to $1,000, over 1 to 6 months. The rate tops out at 28% a year and the application fee at $20. You usually have to be a member for a month first, so joining before you need it helps.</li></ol><div class=\"gls-box\"><span class=\"gls-lbl\">Say this</span><p>&ldquo;I can&rsquo;t pay the full amount by ____. I can pay $____ on ____. Can you set up a payment plan? Is there a hardship program? Will there be a fee, and can you send me that in writing?&rdquo;</p></div><p>Ask whether the service stays on, or the account stays out of collections, while you pay. Keep paying the plan. Missing it can put you back where you started.</p>"
+   },
+   {
+    "id": "payday",
+    "h2": "What a payday loan costs",
+    "html": "<p>A common fee is <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/\" target=\"_blank\" rel=\"noopener\">$15 for every $100</a>, which is almost 400% a year on a two-week loan. Borrow $300 and you owe <b>$345</b> in about two weeks. If you can only pay the $45 fee to push it back, <a href=\"https://www.consumerfinance.gov/ask-cfpb/should-i-get-a-payday-loan-if-i-need-money-now-en-1583/\" target=\"_blank\" rel=\"noopener\">you still owe $345</a> at the end.</p><p>For comparison, $300 for one month at a credit union&rsquo;s 28% limit is $7 in interest. Add the top $20 fee and it is $27.</p><p>Already have one? Contact the lender right away and ask for an <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-i-cant-repay-my-payday-loan-en-1601/\" target=\"_blank\" rel=\"noopener\">extended repayment plan</a>. Whether you can get one, and whether it is free, depends on your state or the lender.</p>"
+   },
+   {
+    "id": "limits",
+    "h2": "If you get SSI, SNAP or Medicaid",
+    "html": "<p>$500 by itself is under every dollar limit here. But these programs add up everything that counts, not just one account.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Savings limits for SSI, SNAP and Medicaid\"><table class=\"gls-tab\"><thead><tr><th style=\"width:24%\">Program</th><th>How much you can have</th></tr></thead><tbody><tr><td>SSI</td><td><b><a href=\"https://www.ssa.gov/ssi/text-resources-ussi.htm\" target=\"_blank\" rel=\"noopener\">$2,000</a></b>, or <b>$3,000</b> for a couple</td></tr><tr><td>SNAP</td><td><b><a href=\"https://www.fna.usda.gov/snap/recipient/eligibility\" target=\"_blank\" rel=\"noopener\">$3,000</a></b>, or <b>$4,750</b> if someone in the home is 60 or older or disabled. This is through September 30, 2027. Most states <a href=\"https://www.fna.usda.gov/snap/broad-based-categorical-eligibility\" target=\"_blank\" rel=\"noopener\">use looser rules</a>, often with no savings limit. Ask your state SNAP office.</td></tr><tr><td>Medicaid for most children, pregnant women, parents and adults</td><td><a href=\"https://www.medicaid.gov/medicaid/eligibility-policy\" target=\"_blank\" rel=\"noopener\">No savings limit</a>. It goes by income.</td></tr><tr><td>Medicaid because you are 65 or older, blind or disabled</td><td>There is often a limit, and <a href=\"https://www.medicaid.gov/resources-for-states/downloads/macpro-ig-age-and-disability-related-poverty-level.pdf\" target=\"_blank\" rel=\"noopener\">your state sets it</a>. Ask your state Medicaid office.</td></tr></tbody></table></div><p><b>SSI looks at the start of the month.</b> If you are over the limit then, you can&rsquo;t get SSI for that month. Cash and bank accounts count. Your home and one vehicle you use to get around don&rsquo;t. A federal tax refund doesn&rsquo;t count for 12 months after you get it.</p><p>If your disability began before you turned 46, an <a href=\"able-account.html\">ABLE account</a> can hold <a href=\"https://www.ssa.gov/payee/able_accounts.htm\" target=\"_blank\" rel=\"noopener\">up to $100,000</a> without counting toward the SSI limit.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Going over?</span><p>Tell Social Security about changes in your savings by <a href=\"https://www.ssa.gov/news/en/advocates/2026-10-07.html\" target=\"_blank\" rel=\"noopener\">the 10th of the next month</a>. Call <a href=\"tel:18007721213\">1-800-772-1213</a>. Don&rsquo;t give money away to get under the limit. Ask first. Giving it away can <a href=\"https://www.ssa.gov/ssi/spotlights/spot-transfer-resources.htm\" target=\"_blank\" rel=\"noopener\">cost you SSI for up to 36 months</a>.</p></div>"
    },
    {
     "id": "where",
-    "h2": "Where the money sits",
-    "html": "<p>An emergency fund belongs in a deposit account at a federally insured institution. <b>$250,000</b> is standard FDIC deposit insurance, per depositor, per insured bank, for each account ownership category, automatic the moment you open the account. At a federally insured credit union the NCUA's Share Insurance Fund covers the same $250,000 per member, per credit union, per ownership category. Stage 1 routes people to credit unions; on insurance you give up nothing.</p><p>What it earns there varies enormously. The FDIC's deposit-weighted <a href=\"https://fred.stlouisfed.org/series/SNDR\" target=\"_blank\" rel=\"noopener\">national rate for savings</a> was <b>0.43%</b> in December 2026, while the Federal Open Market Committee's target range for the federal funds rate was <b>4.00&ndash;4.25%</b>, effective 10 December 2026. High-yield savings accounts sit between those two; individual APYs are set by each bank and published by no public body, so no headline rate belongs here as a verified figure.</p><p>Interest on bank accounts, money market accounts and CDs is taxable interest, and the IRS is explicit that a Form 1099-INT &mdash; required at $10 or more &mdash; is not what creates the duty: <em>&ldquo;You must report all taxable and tax-exempt interest on your federal income tax return, even if you don't receive a Form 1099-INT or Form 1099-OID.&rdquo;</em></p>"
-   },
-   {
-    "id": "cost",
-    "h2": "What holding the cash costs you",
-    "html": "<p>Cash is a poor investment. Over the twelve months ending June 2026 the Consumer Price Index for All Urban Consumers rose <b>3.5%</b>, core <b>2.6%</b>. An account paying the 0.38% national average lost roughly <b>3.1 percentage points</b> of purchasing power across that year.</p><p>The trade, as Stage 4 states it: you pay a small, certain annual cost to buy the one thing that cannot be bought mid-crisis, which is the ability to not sell. In an ordinary month there are five ways to raise cash &mdash; sell something, use a card, draw a credit line, borrow from family, pick up a shift &mdash; and in a real crisis they tend to close at once. The month you lose your job is the month nobody will lend to you.</p>"
-   },
-   {
-    "id": "noalternative",
-    "h2": "What it costs to not have one",
-    "html": "<p>The alternative is a product priced for it. <b>Payday loans.</b> The CFPB describes a typical two-week payday loan as carrying a fee of <b>$15 per $100 borrowed</b>, which it says <em>&ldquo;equates to an annual percentage rate (APR) of almost 400 percent&rdquo;</em>; its research puts the median at <b>391% APR</b> on a 14-day loan. On $300 that fee is $45: you borrow $300 and repay <b>$345</b> two weeks later. The repeat is where the damage lives: CFPB research reports a <b>median of 10 transactions</b> per borrower over twelve months &mdash; a median, not an average &mdash; on a median storefront loan of $350, producing <b>$458 in fees</b> across the year and <b>nearly 200 days a year in debt</b>. 14% take 20 or more loans annually.</p><p><b>Raiding retirement.</b> Taking money out before age 59&frac12; triggers a 10% additional tax on the early distribution, on top of ordinary income tax, unless an exception applies &mdash; separation from service at 55 or older, unreimbursed medical expenses above 7.5% of adjusted gross income, health insurance premiums while unemployed, disability, and up to $5,000 per child for a birth or adoption.</p><p><b>211.</b> If the fund is not there yet, 211 is the number. The FCC assigned it nationwide for community information and referral services in its Third Report and Order, released 31 July 2000. The assignment is national; services are delivered locally.</p>"
-   },
-   {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<ul><li><b>Treating three months as the standard.</b> It is the low end of one commercial program's range; the FDIC says at least six.</li><li><b>Waiting until you can do it properly.</b> A partial fund still turns a crisis into a bad week.</li><li><b>Keeping it in checking.</b> Money one tap away in the banking app gets spent. Friction is a feature.</li><li><b>Investing it.</b> Money you may need inside one to two years does not belong in the market.</li><li><b>Leaving it at the national average.</b> 0.38% against 3.5% inflation is a guaranteed loss.</li></ul>"
+    "h2": "Where to keep it",
+    "html": "<p>Somewhere you can reach it the same day or the next, but not where you will spend it by accident. A separate savings account with no monthly fee does that. At an insured bank, the FDIC covers <a href=\"https://www.fdic.gov/resources/deposit-insurance/\" target=\"_blank\" rel=\"noopener\">$250,000 per depositor</a>, for each type of ownership. Look for the FDIC sign, or NCUA at a credit union. Our <a href=\"fdic-insurance.html\">FDIC insurance</a> page explains it.</p><p>Don&rsquo;t put it in stocks. They can be down the week you need the money. And leave yourself enough in checking, because an <a href=\"overdraft-fee.html\">overdraft fee</a> can eat weeks of saving.</p>"
    }
   ],
   "faq": [
    {
-    "q": "How much should I have in an emergency fund?",
-    "a": "There is no official answer, and the sources disagree. The three-to-six-months-of-expenses range almost everyone repeats comes from commercial personal-finance programs rather than from a regulation. FDIC consumer guidance points to at least six months of living expenses in a federally insured product, and the SEC's Investor.gov talks about up to six months of income. The CFPB refuses to set a universal figure, saying the amount depends on your situation. If you want a data-driven anchor instead of a convention, the BLS reported median unemployment lasting 10.5 weeks in July 2026, while 25.5% of unemployed people had been out 27 weeks or more."
-   },
-   {
-    "q": "Is $1,000 enough for an emergency fund?",
-    "a": "$1,000 is the opening milestone of a widely sold commercial debt-payoff program. It is a product's milestone, not a federal or regulatory benchmark, and no government body publishes a starter-fund dollar target. What the CFPB does say is that even a small amount can provide some financial security. In practice $1,000 covers many common single events, such as a car repair or a deductible, and covers none of a job loss. The Federal Reserve found 37% of adults could not cover even a $400 expense with cash or its equivalent, so $1,000 is well above where most of that group currently sits."
-   },
-   {
-    "q": "Where should I keep an emergency fund?",
-    "a": "In a deposit account at a federally insured institution, separate from the checking account you spend from. FDIC insurance covers $250,000 per depositor, per insured bank, for each ownership category, and it is automatic when you open the account. A federally insured credit union offers the identical $250,000 through the NCUA's Share Insurance Fund. Rate matters too: the FDIC national savings rate was 0.43% in December 2026 while the federal funds target range was 4.00 to 4.25%, so an ordinary savings account pays a fraction of what short-term cash currently earns. Whatever the account pays, the interest is taxable income."
-   },
-   {
-    "q": "How many Americans have an emergency fund?",
-    "a": "The Federal Reserve's 2025 Survey of Household Economics and Decisionmaking, published 19 May 2026, found 55% of adults had set aside money to cover three months of expenses. That was unchanged from 2024 and down from 59% in 2021. Separately, 30% of adults said they could not cover three months of expenses by any means at all, including borrowing or selling something. On the smaller shock, 63% said they could cover a $400 emergency expense entirely with cash or its equivalent, which leaves 37% who could not."
-   },
-   {
-    "q": "Should I pay off debt or build an emergency fund first?",
-    "a": "No federal body prescribes an order, and the CFPB explicitly leaves the amount to your situation. What can be stated is the trade. Money in savings earns very little right now against 3.5% inflation, so parking cash while carrying high-rate debt has a measurable cost. On the other side, having no cushion is what turns an ordinary expense into a payday loan at roughly a 400% APR, where CFPB research finds the median borrower takes 10 loans, pays $458 in fees and spends nearly 200 days a year in debt. The Financial Literacy course builds a small buffer first for that reason, then attacks the debt, then finishes the full fund."
+    "q": "Should I pay off debt or save first?",
+    "a": "There is no official order. Keep making at least the minimum payments, because a missed one can add a fee. Many people build a small cushion first, so the next surprise doesn&rsquo;t go on a card. After that, paying down a card usually saves more than a savings account pays, because the card&rsquo;s rate is usually higher."
    },
    {
     "q": "What counts as an emergency?",
-    "a": "The working test Stage 2 uses is whether the expense threatens your housing, your job, your health, or your transportation to work if you do not cover it right now. A job loss, an eviction notice, a medical event, a car repair that stops you getting to work, an urgent home repair. A sale ending tonight is not an emergency. A predictable annual bill like registration or a holiday is not an emergency either, which is why those belong in a separate planned-expense fund. If you find yourself building a justification, that is usually the answer."
+    "a": "Ask whether your housing, job, health or ride to work is at risk if you don&rsquo;t pay it soon. Car registration or back-to-school costs are real, but you know they are coming. Those fit better in a <a href=\"sinking-fund.html\">sinking fund</a>."
    },
    {
-    "q": "What happens if I use my retirement account instead of an emergency fund?",
-    "a": "Withdrawing from a retirement account before age 59 and a half generally triggers a 10% additional tax on the early distribution, on top of ordinary income tax on the amount withdrawn. The IRS lists exceptions, and several are relevant to an emergency: separation from service at age 55 or older, unreimbursed medical expenses above 7.5% of adjusted gross income, health insurance premiums while you are unemployed, disability, and up to $5,000 per child for a birth or adoption. Even where an exception removes the penalty, the income tax remains, and the money leaves an account that was compounding."
+    "q": "Can I take money out of my 401(k) or IRA?",
+    "a": "Before age 59&frac12; you usually owe income tax plus a 10% extra tax. There is an exception to the 10% for <a href=\"https://www.irs.gov/pub/irs-pdf/p575.pdf\" target=\"_blank\" rel=\"noopener\">one emergency withdrawal a year</a>, up to $1,000, if your plan allows it and you would still have $1,000 left in the account. Income tax still applies. If you don&rsquo;t pay it back, you generally can&rsquo;t do it again for the next three calendar years."
+   },
+   {
+    "q": "I used it all. Did I fail?",
+    "a": "No. It did its job. Go back to the smallest amount that would have helped this time, and restart there."
    }
   ],
   "related": [
    {
-    "label": "APY",
-    "blurb": "What the account holding your fund actually pays",
-    "slug": "apy"
+    "label": "Sinking Fund",
+    "blurb": "For the bills you know are coming, so they don&rsquo;t drain this one.",
+    "slug": "sinking-fund"
    },
    {
-    "label": "Inflation",
-    "blurb": "The certain annual cost of holding cash",
-    "slug": "inflation"
+    "label": "ABLE Account",
+    "blurb": "A place to save past $2,000 without losing SSI.",
+    "slug": "able-account"
+   },
+   {
+    "label": "SSI",
+    "blurb": "How the program counts your income and savings.",
+    "slug": "ssi"
+   },
+   {
+    "label": "Overdraft Fee",
+    "blurb": "What a too-low balance can cost, and how to turn it off.",
+    "slug": "overdraft-fee"
    },
    {
     "label": "APR",
-    "blurb": "The number on the loan you take when the fund is empty",
+    "blurb": "How to compare the cost of two loans.",
     "slug": "apr"
-   },
-   {
-    "label": "Credit Utilization",
-    "blurb": "Why leaning on a card in a crisis shows up fast",
-    "slug": "credit-utilization"
-   },
-   {
-    "label": "Roth IRA",
-    "blurb": "The account people raid when there is nothing else",
-    "slug": "roth-ira"
-   },
-   {
-    "label": "Compound Interest",
-    "blurb": "What the money you withdraw early stops doing",
-    "slug": "compound-interest"
    }
   ],
   "next": [
-   "<li>Size yours in about a minute with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> &mdash; free, no account.</li>",
-   "<li>Build the layer underneath it with the <a href=\"../life-just-happened-fund-calculator.html\">Life Just Happened Fund calculator</a>, so registration and deductibles stop draining the main fund.</li>",
-   "<li>Read <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a> for the 30-day sprint version of this.</li>",
-   "<li>If a bank has turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
-   "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> and <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> &mdash; all five stages are free with no account &mdash; or browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
+   "<li><a href=\"../need-help-today.html\">Get Help</a>: who to call if the emergency is now.</li>",
+   "<li><a href=\"../life-just-happened-fund-calculator.html\">Life Just Happened Fund planner</a>: spread yearly bills over the months.</li>",
+   "<li><a href=\"../blog/how-to-save-your-first-1000.html\">How to save your first $1,000</a>, once the $500 is there.</li>",
+   "<li><a href=\"../blog/second-chance-bank-accounts.html\">Second-chance bank accounts</a>, if a bank has turned you down.</li>",
+   "<li><a href=\"../stage-1-survive.html\">Stage 1: Survive</a> and <a href=\"../stage-2-stabilize.html\">Stage 2: Stabilize</a>: the free course this fits into.</li>",
+   "<li><a href=\"../learn-the-lingo.html\">Money Words</a>: every term, in plain English.</li>"
   ],
   "sources": [
-   "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm\" target=\"_blank\" rel=\"noopener\">Report on the Economic Well-Being of U.S. Households in 2025 &mdash; Executive Summary</a> and <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm\" target=\"_blank\" rel=\"noopener\">Savings and Investments</a> (63% could cover $400; 55% had three months set aside; 30% could not cover three months by any means).</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/consumer-resource-center/2025-01/saving-unexpected-and-your-future\" target=\"_blank\" rel=\"noopener\">Saving for the Unexpected and Your Future</a> (January 2025) &mdash; at least six months of living expenses, in a federally insured product.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/\" target=\"_blank\" rel=\"noopener\">An essential guide to building an emergency fund</a> (the amount depends on your situation; even a small amount can provide some financial security).</li>",
-   "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day\" target=\"_blank\" rel=\"noopener\">Save for a Rainy Day</a> (Investor.gov) &mdash; up to six months of income.</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/\" target=\"_blank\" rel=\"noopener\">Deposit Insurance</a>, and National Credit Union Administration, <a href=\"https://www.ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">Share Insurance Coverage</a> (the $250,000 limits, per depositor or member, per institution, per ownership category).</li>",
-   "<li>Federal Deposit Insurance Corporation via Federal Reserve Bank of St. Louis, <a href=\"https://fred.stlouisfed.org/series/SNDR\" target=\"_blank\" rel=\"noopener\">National Rate: Savings (SNDR)</a> &mdash; 0.38%, July 2026, and 0.43%, December 2026 &mdash; and Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/monetarypolicy/openmarket.htm\" target=\"_blank\" rel=\"noopener\">Open Market Operations</a> (federal funds target range 4.00&ndash;4.25%, effective 10 December 2026).</li>",
-   "<li>U.S. Bureau of Labor Statistics, <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener\">Consumer Price Index news release</a> (released 14 July 2026: CPI-U up 3.5% over the twelve months ending June 2026, core up 2.6%), and U.S. Bureau of Economic Analysis, <a href=\"https://www.bea.gov/data/income-saving/personal-saving-rate\" target=\"_blank\" rel=\"noopener\">Personal Saving Rate</a> (2.7% of disposable personal income, June 2026).</li>",
-   "<li>U.S. Bureau of Labor Statistics, <a href=\"https://www.bls.gov/news.release/empsit.nr0.htm\" target=\"_blank\" rel=\"noopener\">Employment Situation &mdash; July 2026</a>, and <a href=\"https://fred.stlouisfed.org/series/UEMPMED\" target=\"_blank\" rel=\"noopener\">Median Duration of Unemployment (UEMPMED)</a> (10.5 weeks median; 1.8 million people, 25.5% of the unemployed, jobless 27 weeks or more).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-en-1567/\" target=\"_blank\" rel=\"noopener\">What is a payday loan?</a>, <a href=\"https://files.consumerfinance.gov/f/201304_cfpb_payday-factsheet.pdf\" target=\"_blank\" rel=\"noopener\">Payday Loans factsheet</a> and <a href=\"https://files.consumerfinance.gov/f/documents/Payday_Loans_Highlights_From_CFPB_Research.pdf\" target=\"_blank\" rel=\"noopener\">Highlights from CFPB Research: Payday Loans</a> ($15 per $100; almost 400% APR, median 391%; median 10 transactions, $350 median loan, $458 in annual fees, nearly 200 days a year in debt).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc403\" target=\"_blank\" rel=\"noopener\">Topic no. 403, Interest received</a> (interest is taxable; report it with or without a 1099-INT), and <a href=\"https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-tax-on-early-distributions\" target=\"_blank\" rel=\"noopener\">Retirement topics &mdash; Tax on early distributions</a> (the 10% additional tax and its exceptions).</li>",
-   "<li>Federal Communications Commission, <a href=\"https://docs.fcc.gov/public/attachments/FCC-00-256A1.pdf\" target=\"_blank\" rel=\"noopener\">Third Report and Order, FCC 00-256</a> (released 31 July 2000, assigning 211), and <a href=\"https://www.fcc.gov/consumers/guides/dial-211-essential-community-services\" target=\"_blank\" rel=\"noopener\">Dial 211 for Essential Community Services</a>.</li>"
+   "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm\" target=\"_blank\" rel=\"noopener\">Economic Well-Being of U.S. Households in 2025: Savings and Investments</a>, May 2026: the $400 and $500 survey answers.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://files.consumerfinance.gov/f/201508_cfpb_ymyg-toolkit-community-volunteers-modules1-2.pdf\" target=\"_blank\" rel=\"noopener\">Your Money, Your Goals, Modules 1 and 2</a>, 2015: $500 as a first goal, then $1,000. Its benefit limits are out of date, so we don&rsquo;t use them.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/\" target=\"_blank\" rel=\"noopener\">An essential guide to building an emergency fund</a>: no set amount.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/should-i-get-a-payday-loan-if-i-need-money-now-en-1583/\" target=\"_blank\" rel=\"noopener\">Should I get a payday loan?</a>, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/\" target=\"_blank\" rel=\"noopener\">Costs and fees</a> and <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-i-cant-repay-my-payday-loan-en-1601/\" target=\"_blank\" rel=\"noopener\">If you can&rsquo;t repay</a>: the $345 example, other things to try, and repayment plans.</li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/consumer-resource-center/2025-01/saving-unexpected-and-your-future\" target=\"_blank\" rel=\"noopener\">Saving for the Unexpected and Your Future</a> and <a href=\"https://www.fdic.gov/resources/deposit-insurance/\" target=\"_blank\" rel=\"noopener\">Deposit Insurance</a>: six months of expenses, and the $250,000 coverage.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/charities-non-profits/billing-and-collections-section-501r6\" target=\"_blank\" rel=\"noopener\">Billing and Collections, Section 501(r)(6)</a>: the 240-day application period at nonprofit hospitals.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions\" target=\"_blank\" rel=\"noopener\">Exceptions to tax on early distributions</a> and <a href=\"https://www.irs.gov/pub/irs-pdf/p575.pdf\" target=\"_blank\" rel=\"noopener\">Publication 575</a>: the $1,000 emergency withdrawal and the three-year wait.</li>",
+   "<li>Federal Communications Commission, <a href=\"https://www.fcc.gov/consumers/guides/dial-211-essential-community-services\" target=\"_blank\" rel=\"noopener\">Dial 211 for Essential Community Services</a>.</li>",
+   "<li>National Credit Union Administration, <a href=\"https://mycreditunion.gov/manage-your-money/consumer-loans-credit-cards/payday-alternative-loans\" target=\"_blank\" rel=\"noopener\">Payday Alternative Loans</a>: amounts, length, rate and fee.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/ssi/text-resources-ussi.htm\" target=\"_blank\" rel=\"noopener\">Understanding SSI: Resources</a>, <a href=\"https://www.ssa.gov/news/en/cola/factsheets/2027.html\" target=\"_blank\" rel=\"noopener\">2027 Social Security Changes</a>, <a href=\"https://www.ssa.gov/payee/able_accounts.htm\" target=\"_blank\" rel=\"noopener\">ABLE Accounts</a>, <a href=\"https://www.ssa.gov/ssi/spotlights/spot-transfer-resources.htm\" target=\"_blank\" rel=\"noopener\">Transfers of Resources</a> and <a href=\"https://www.ssa.gov/news/en/advocates/2026-10-07.html\" target=\"_blank\" rel=\"noopener\">SSI Reporting Responsibilities</a>.</li>",
+   "<li>USDA Food and Nutrition Administration, <a href=\"https://www.fna.usda.gov/snap/recipient/eligibility\" target=\"_blank\" rel=\"noopener\">SNAP Eligibility</a> and <a href=\"https://www.fna.usda.gov/snap/broad-based-categorical-eligibility\" target=\"_blank\" rel=\"noopener\">Broad-Based Categorical Eligibility</a>: limits for October 2026 through September 2027, and state rules.</li>",
+   "<li>Centers for Medicare &amp; Medicaid Services, <a href=\"https://www.medicaid.gov/medicaid/eligibility-policy\" target=\"_blank\" rel=\"noopener\">Medicaid Eligibility Policy</a>: who has no savings test.</li>"
   ],
   "toc": [
    {
-    "href": "#definition",
-    "label": "What it is"
-   },
-   {
     "href": "#howmuch",
-    "label": "How much, and who says"
+    "label": "Why $500 first"
    },
    {
-    "href": "#whohas",
-    "label": "What people actually have"
+    "href": "#find",
+    "label": "Finding $500"
    },
    {
-    "href": "#sizing",
-    "label": "Sizing it to the risk"
+    "href": "#first",
+    "label": "If it&rsquo;s already here"
+   },
+   {
+    "href": "#payday",
+    "label": "Payday loan cost"
+   },
+   {
+    "href": "#limits",
+    "label": "SSI, SNAP, Medicaid"
    },
    {
     "href": "#where",
-    "label": "Where the money sits"
-   },
-   {
-    "href": "#cost",
-    "label": "What cash costs you"
-   },
-   {
-    "href": "#noalternative",
-    "label": "The cost of not having one"
-   },
-   {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "label": "Where to keep it"
    },
    {
     "href": "#faq",
@@ -2268,13 +2234,15 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Add up your essential expenses and see what three and six months of them actually looks like &mdash; free, no account.",
+   "blurb": "Add up your essential expenses and see what three and six months of them actually looks like. Free, no account.",
    "href": "../emergency-fund-calculator.html",
    "label": "Emergency fund calculator"
   },
-  "indexBlurb": "Cash reserve covering three to six months of essentials",
+  "indexBlurb": "money set aside for a surprise bill or a lost check, starting with $500",
   "letter": "E",
-  "generated": true
+  "generated": true,
+  "reviewed": "1 January 2027",
+  "modified": "2027-01-01"
  },
  {
   "slug": "roth-ira",
@@ -3537,17 +3505,17 @@ export const TERMS = [
   "group": "rights",
   "term": "ABLE Account",
   "shortName": "ABLE Account",
-  "title": "ABLE Account: Save Without Losing SSI | Learn the Lingo",
-  "metaDesc": "An ABLE account lets a disabled person save past the $2,000 SSI resource limit. The 2027 limits, the new age-46 rule, and how SSA treats the first $100,000.",
-  "ogTitle": "ABLE Account &mdash; Learn the Lingo",
-  "ogDesc": "The one savings account a person on SSI can build without losing the check &mdash; what the 2027 limits are, what the money can buy, and where the rules bite.",
+  "title": "ABLE Account 2027: Save Without Losing SSI, and the Catches",
+  "metaDesc": "Who can open an ABLE account in 2027, the $20,000 limit, and the catches: rent money held past the 1st, yearly fees, and what the state can claim after death.",
+  "ogTitle": "ABLE Account in 2027: Learn the Lingo",
+  "ogDesc": "Savings that don&rsquo;t count against SSI, up to $100,000. Here is who can open one now, and what happens when you take the money out.",
   "eyebrow": "Benefits &amp; Disability",
   "h1": "Achieving a Better Life Experience Account",
   "h1span": "(ABLE)",
-  "heroSub": "For a person on SSI, ordinary savings stop at $2,000. An ABLE account holds up to $100,000 that Social Security does not count &mdash; and starting with the 2026 tax year it is open to people whose disability began before age 46, not 26.",
-  "aka": "529A account &middot; ABLE savings account &middot; disability savings account &middot; state ABLE plan &middot; ABLE plan",
-  "sourcedFrom": "26 U.S.C. &sect; 529A, IRS Revenue Procedures 2025-32 and 2026-35, the SSA Program Operations Manual and the HHS poverty guidelines",
-  "termDescription": "An ABLE account is a tax-advantaged savings and investment account authorized by 26 U.S.C. section 529A and run by state programs, owned by a person whose blindness or disability began before age 46. Earnings grow tax-free and distributions are tax-free when spent on qualified disability expenses. Social Security excludes the first $100,000 of the balance from the SSI resource limit, which is the reason the account exists.",
+  "heroSub": "A savings account for people whose disability began before age 46. Social Security doesn&rsquo;t count the first $100,000 against the SSI limit. The catches are mostly in how the money comes out.",
+  "aka": "529A account &middot; ABLE savings account &middot; disability savings account &middot; state ABLE plan",
+  "sourcedFrom": "the Social Security staff manual, federal tax law and the IRS",
+  "termDescription": "An ABLE account is a savings and investment account, run through a state program, for a person whose blindness or disability began before age 46. Social Security does not count the first $100,000 toward the SSI resource limit, and money spent on disability-related expenses comes out free of federal income tax. In 2027, up to $20,000 can go in from all sources, plus more for some people who work.",
   "alternateName": [
    "ABLE Account",
    "529A Account",
@@ -3555,142 +3523,122 @@ export const TERMS = [
    "ABLE Savings Account",
    "Disability Savings Account"
   ],
-  "articleHeadline": "ABLE Accounts: How to Save on SSI Without Losing the Check",
-  "articleDescription": "A plain-language explanation of ABLE accounts under 26 U.S.C. section 529A, with the verified 2026 and 2027 contribution limits, the ABLE to Work addition, the age-of-onset change from 26 to 46 that takes effect for the 2026 tax year, how SSA treats the first $100,000 and the excess above it, why housing distributions are handled differently from every other qualified expense, a worked eight-year dollar example, program fees, and the Medicaid claim on death.",
+  "articleHeadline": "ABLE Accounts in 2027: Who Can Open One, and What Happens When You Take Money Out",
+  "articleDescription": "What an ABLE account is, who can open one in 2027 under the age-46 rule, how much can go in, why rent withdrawals are treated differently from other withdrawals, a worked savings example, and the catches: fees, taxes, and the state&rsquo;s claim after death.",
   "shortVersion": [
-   "<strong>An ABLE account is a state-run savings and investment account that a disabled person can own and fill without it counting against the $2,000 SSI resource limit &mdash; up to $100,000 of the balance is simply invisible to Social Security, and money spent on anything related to the disability comes out tax-free.</strong>",
-   "It exists because the ordinary rules punish saving. Supplemental Security Income cuts off at $2,000 in countable resources for an individual, a figure fixed in 1989 and never adjusted since, so every dollar a recipient sets aside walks them toward losing the check. Congress carved out one exception in 2014 and widened it twice: the employed can now contribute above the annual cap, and from the 2026 tax year the eligibility window covers disabilities that began before age 46 instead of before 26."
+   "<strong>An ABLE account is a savings account where up to $100,000 doesn&rsquo;t count against SSI&rsquo;s $2,000 limit. You can open one in 2027 if your disability began before you turned 46, whatever your age is now.</strong>",
+   "Putting money in is the easy part. What trips people up is taking it out. Money for groceries and money for rent follow different rules."
   ],
   "keyTakeaways": [
-   "<b>The first $100,000 does not count as an SSI resource.</b> SSA's own manual, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">POMS SI 01130.740</a>, instructs staff to exclude up to and including $100,000 of the balance. The <a href=\"ssi.html\">SSI</a> limit on ordinary savings is $2,000 for an individual and $3,000 for a couple (<a href=\"https://www.law.cornell.edu/cfr/text/20/416.1205\" target=\"_blank\" rel=\"noopener\">20 CFR &sect; 416.1205</a>).",
-   "<b>The annual contribution limit is $20,000 for 2026 and again for 2027.</b> The 2025 tax act gave &sect; 529A(b)(2)(B)(i) its own inflation base, so the ABLE limit no longer equals the gift tax annual exclusion. Both figures are in <a href=\"https://www.irs.gov/pub/irs-drop/rp-25-32.pdf\" target=\"_blank\" rel=\"noopener\">Rev. Proc. 2025-32</a>: ABLE $20,000 at &sect; 4.34, gift exclusion $19,000 at &sect; 4.42. For 2027 the gift exclusion also reaches $20,000, so the two match for the year, but they still run on separate formulas (<a href=\"https://www.irs.gov/pub/irs-drop/rp-26-35.pdf\" target=\"_blank\" rel=\"noopener\">Rev. Proc. 2026-35</a>).",
-   "<b>The age-of-onset ceiling moves from 26 to 46 for tax years beginning after December 31, 2025.</b> Congress amended &sect; 529A(e)(1)(A) and (e)(2)(A)(i)(II) in the 2022 year-end act. 2026 is the first year it applies. It is the <em>onset</em> date that matters, not your age today.",
-   "<b>A working beneficiary can go above the cap.</b> Under &sect; 529A(b)(2)(B)(ii) they may add the lesser of their own pay or the one-person poverty line for the prior year &mdash; <b>$15,960</b> for 2027 in the 48 contiguous states, and $15,650 for 2026, from the 2026 and <a href=\"https://www.federalregister.gov/documents/2025/01/17/2025-01377/annual-update-of-the-hhs-poverty-guidelines\" target=\"_blank\" rel=\"noopener\">2025 HHS guidelines</a>. Only if no workplace retirement plan received contributions for them that year.",
-   "<b>Going over $100,000 suspends SSI, it does not end it.</b> POMS SI 01130.740 says benefits are suspended without time limit and the recipient stays eligible for Medicaid. Payments resume when the balance comes back down &mdash; no new application.",
-   "<b>Housing distributions are the trap.</b> A distribution for a non-housing qualified expense stays excluded from resources even if you hold it past the month. A distribution for rent, utilities or a mortgage counts as a resource if it is still there the following month.",
-   "<b>On death, the state can claim back Medicaid it paid.</b> Section 529A(f) lets the state file a claim for medical assistance paid after the account was opened, after outstanding qualified expenses including burial. It is claim-based, and some state programs have published that they will not file one."
+   "<b>Turned away before 2026?</b> The cutoff used to be 26. That answer is out of date.",
+   "<b>Rent money has a clock on it.</b> Take it out and pay the rent in the same calendar month.",
+   "<b>Gifts work better going straight in</b> than being handed to you as cash.",
+   "<b>A yearly fee can eat a small balance.</b> Look at it before you pick a state&rsquo;s plan.",
+   "<b>When you die, the state may ask for what is left,</b> to pay back Medicaid."
   ],
   "sections": [
    {
     "id": "definition",
-    "h2": "What an ABLE account actually is",
-    "html": "<p>You are on SSI. There is $1,840 in your savings account and it took two years of forty dollars a month to get there. The car needs a timing belt and the shop quoted $600. You also know that if that account ever touches $2,000, the check stops.</p><p>So you run the arithmetic every SSI recipient eventually runs: four more months of saving takes you over the line. The discipline is the thing that costs you. That is not a misreading of the rules. That <em>is</em> the rules.</p><p>An <b>ABLE account</b> is the one exception Congress carved out. It is a savings and investment account, set up through a state program, owned by the disabled person, and Social Security does not count the first $100,000 of it. Earnings inside are not taxed, and money coming out is not taxed either as long as it goes to something connected to the disability &mdash; a category that turns out to include rent, a used car, a phone and a training course.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>An ABLE account is the only place a person on SSI can pile up real money &mdash; up to $100,000 &mdash; without it counting against the $2,000 resource limit.</p></div><p>The authority is <a href=\"https://www.law.cornell.edu/uscode/text/26/529A\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 529A</a>, added to the tax code at the end of 2014 and filled in by Treasury's final regulations in 2020 (<a href=\"https://www.federalregister.gov/documents/2020/11/19/2020-22144/guidance-under-section-529a-qualified-able-programs\" target=\"_blank\" rel=\"noopener\">T.D. 9923</a>). Nothing in the statute requires you to use your own state's program.</p><h3>Three things it is not</h3><p><b>Not a trust</b> &mdash; no attorney, no trustee, no drafting fee, and you open it online. <b>Not a benefit</b> &mdash; nobody deposits money into it for you; it starts empty and stays empty until somebody funds it. <b>Not an unlimited shelter</b> &mdash; one account per person (<a href=\"https://www.law.cornell.edu/uscode/text/26/529A\" target=\"_blank\" rel=\"noopener\">&sect; 529A(b)(1)(B)</a>), a hard $100,000 line for SSI, and a state claim on whatever is left when you die.</p>"
-   },
-   {
-    "id": "why",
-    "h2": "Why the $2,000 limit is the whole reason this exists",
-    "html": "<p>SSI is needs-based, which in practice means resource-tested. <a href=\"https://www.law.cornell.edu/cfr/text/20/416.1205\" target=\"_blank\" rel=\"noopener\">20 CFR &sect; 416.1205</a> sets the countable resource limit at <b>$2,000</b> for an individual and <b>$3,000</b> for a couple. Look at the table of effective dates in that regulation and notice where it stops: January 1, 1989. The limit has not moved in nearly forty years.</p><p>What it gates is not small. For 2027 the maximum federal SSI payment is <b>$1,029 a month</b> for an individual and <b>$1,544</b> for a couple, per <a href=\"https://www.ssa.gov/oact/cola/SSI.html\" target=\"_blank\" rel=\"noopener\">SSA's payment amounts</a> &mdash; and the Medicaid that usually travels with it. Put the two accounts side by side and the design stops being abstract.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"An ordinary savings account compared with an ABLE account for someone on SSI\"><table class=\"gls-tab\"><thead><tr><th></th><th>Ordinary savings account</th><th>ABLE account</th></tr></thead><tbody><tr><td>Counts toward the $2,000 SSI limit</td><td>Yes, every dollar</td><td><b>No, up to $100,000</b></td></tr><tr><td>Tax on the growth</td><td>Interest is taxable income</td><td>Tax-free if spent on qualified disability expenses</td></tr><tr><td>Who can put money in</td><td>Practically, you</td><td>Anyone &mdash; you, family, friends, an employer</td></tr><tr><td>If you go over the line</td><td>SSI stops; you are over the resource limit</td><td>Above $100,000 SSI is <em>suspended</em>, and Medicaid continues</td></tr><tr><td>Can be pledged for a loan</td><td>Yes</td><td>No &mdash; prohibited by &sect; 529A(b)(5)</td></tr><tr><td>Claim against it when you die</td><td>None beyond ordinary <a href=\"probate.html\">probate</a></td><td>The state may claim back Medicaid it paid</td></tr></tbody></table></div><h3>If you are on SSDI and not SSI</h3><p>SSDI is not resource-tested. There is no $2,000 limit on a Social Security Disability Insurance beneficiary's savings and never was, and Medicare does not care what is in your bank account. If SSDI is your only benefit, the resource-shielding half of this page does not apply to you &mdash; what is left is the tax treatment, and the fact that other means-tested programs ignore the balance too. HUD excludes <em>&ldquo;the value of any Achieving a Better Life Experience (ABLE) account&rdquo;</em> from net family assets under <a href=\"https://www.law.cornell.edu/cfr/text/24/5.603\" target=\"_blank\" rel=\"noopener\">24 CFR &sect; 5.603</a>, so it does not touch a housing voucher.</p><p>Many people are on both, or on SSDI with Medicaid through a resource-tested pathway. The <a href=\"../disability-wealth-guide.html\">disability wealth guide</a> works through which you are.</p>"
+    "h2": "What it is",
+    "html": "<p>It is an account in your name, set up through a state program. You can save in it, and most plans also let you invest. Any growth is free of federal income tax when the money goes to <a href=\"https://uscode.house.gov/us/usc/119-118/t26/s529A/\" target=\"_blank\" rel=\"noopener\">expenses related to your disability</a>. You get one. A second account generally gets <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">counted like ordinary savings</a>.</p><p>Nobody puts money in it for you. It starts at zero. What you get is room to save, and that matters because SSI stops for any month you start with more than <a href=\"https://www.ssa.gov/ssi/text-resources-ussi.htm\" target=\"_blank\" rel=\"noopener\">$2,000 that counts, or $3,000 for a couple</a>. That limit <a href=\"https://www.ssa.gov/OP_Home/cfr20/416/416-1205.htm\" target=\"_blank\" rel=\"noopener\">hasn&rsquo;t gone up since 1989</a>.</p>"
    },
    {
     "id": "eligible",
-    "h2": "Who qualifies, and the age rule that changed this year",
-    "html": "<p>There are two doors into eligibility and both have the same lock on them.</p><h3>Door one: you already get SSI or SSDI</h3><p>Under &sect; 529A(e)(1)(A), someone entitled to benefits based on blindness or disability under Title II or Title XVI of the Social Security Act is an eligible individual. No paperwork, no doctor's letter &mdash; your benefit award is the qualification.</p><h3>Door two: a disability certification</h3><p>You do not have to be on benefits at all. Section 529A(e)(2) lets you certify to the program on the strength of <em>&ldquo;a copy of the individual's diagnosis &hellip; signed by a physician.&rdquo;</em> The standard is the one Social Security uses: an impairment producing <b>marked and severe functional limitations</b>, lasting or expected to last at least twelve months or to result in death. Blindness qualifies on its own terms.</p><h3>The lock: onset before age 46</h3><p>Both doors require that the blindness or disability began <b>before the individual attained age 46</b>. Until 2026 that number was 26, which excluded most of the people this site is written for &mdash; anyone disabled by an accident at 33, a diagnosis at 40, a back that gave out at 44.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Watch this</span><p>Congress raised the ceiling from 26 to 46 in the December 2022 year-end tax act, amending &sect; 529A(e)(1)(A) and &sect; 529A(e)(2)(A)(i)(II). The change is <b>effective for taxable years beginning after December 31, 2025</b>, making 2026 the first year anyone can use it. If you were turned away on age grounds before 2026, that answer is out of date.</p></div><p>Read the test carefully, because it is routinely misread. It is not a limit on <em>your current age</em>. A 61-year-old whose multiple sclerosis was diagnosed at 39 qualifies. A 30-year-old whose disability began at 47 does not, and never will. For anyone already on benefits, SSA's established onset date is the number in the file.</p><h3>One account, and the state reports it monthly</h3><p>You get exactly one (&sect; 529A(b)(1)(B)), and programs must have safeguards against a second. There is also no hiding it: &sect; 529A(d)(4) requires states to <em>&ldquo;submit electronically on a monthly basis to the Commissioner of Social Security &hellip; statements on relevant distributions and account balances from all ABLE accounts.&rdquo;</em> SSA sees the balance every month by design &mdash; which is what stops a caseworker treating the account as an undisclosed resource.</p>"
+    "h2": "Who can open one in 2027",
+    "html": "<p>Your disability or blindness has to have started <b>before your 46th birthday</b>. You can be 61 today. Then you need one of these:</p><ul><li><b>You get SSI or SSDI</b> because of that disability. That includes benefits as a disabled adult child or a disabled widow or widower.</li><li><b>Your SSI is paused</b> only because of too much income or savings.</li><li><b>You get no benefits, but you certify it.</b> You sign that your condition severely limits you and has lasted, or is expected to last, at least 12 months or to end in death. You need a diagnosis signed by a doctor.</li></ul><p>These come from <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">Social Security&rsquo;s staff rules</a> and <a href=\"https://uscode.house.gov/us/usc/119-118/t26/s529A/\" target=\"_blank\" rel=\"noopener\">the tax law</a>. Signing that form doesn&rsquo;t prove disability for SSI or SSDI. If you get SSI only because you are 65 or older, you would need the third route.</p><p>You don&rsquo;t have to use your own state&rsquo;s plan, but not every plan takes everybody. <a href=\"https://www.ablenrc.org/state-review/alabama/\" target=\"_blank\" rel=\"noopener\">Alabama&rsquo;s</a> is open to people in other states. <a href=\"https://www.ablenrc.org/state-review/florida/\" target=\"_blank\" rel=\"noopener\">Florida&rsquo;s</a> isn&rsquo;t.</p>"
    },
    {
-    "id": "limits",
-    "h2": "What you can put in for 2026 and 2027",
-    "html": "<p>Many explainers tell you the ABLE annual limit equals the federal gift tax annual exclusion. For 2026 that is wrong, and the sites saying $19,000 are $1,000 low. For 2027 both figures happen to be $20,000, but they are set separately and can split again.</p><p>Section 70115 of the 2025 tax act rewrote the inflation mechanism in &sect; 529A(b)(2)(B)(i) so that it runs off a different base year than &sect; 2503(b) does. The IRS spelled out the result in <a href=\"https://www.irs.gov/pub/irs-drop/rp-25-32.pdf\" target=\"_blank\" rel=\"noopener\">Rev. Proc. 2025-32</a>, which now carries two separate figures: &sect; 4.34 sets the ABLE aggregate limit at <b>$20,000</b> for tax years beginning in 2026, and &sect; 4.42 sets the gift tax annual exclusion at <b>$19,000</b> for calendar 2026. For 2027, <a href=\"https://www.irs.gov/pub/irs-drop/rp-26-35.pdf\" target=\"_blank\" rel=\"noopener\">Rev. Proc. 2026-35</a> sets the ABLE limit at <b>$20,000</b> (&sect; 3.36) and the gift exclusion at <b>$20,000</b> (&sect; 3.46).</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"2026 and 2027 ABLE account contribution and resource limits with their sources\"><table class=\"gls-tab\"><thead><tr><th>Limit</th><th>2026</th><th>2027</th><th>Where it comes from</th></tr></thead><tbody><tr><td>All contributors combined, per year</td><td><b>$20,000</b></td><td><b>$20,000</b></td><td>&sect; 529A(b)(2)(B)(i); Rev. Proc. 2025-32 &sect; 4.34; Rev. Proc. 2026-35 &sect; 3.36</td></tr><tr><td>Extra, if the beneficiary works and no workplace plan received contributions for them</td><td>the lesser of their pay or <b>$15,650</b></td><td>the lesser of their pay or <b>$15,960</b></td><td>&sect; 529A(b)(2)(B)(ii); the prior year's HHS poverty guideline</td></tr><tr><td>Most a working beneficiary could see go in during the year</td><td>$35,650</td><td>$35,960</td><td>the two rows above, added &mdash; our arithmetic</td></tr><tr><td>Balance Social Security ignores</td><td>first <b>$100,000</b></td><td>first <b>$100,000</b></td><td>POMS SI 01130.740</td></tr><tr><td>Lifetime cap on the account</td><td>whatever the state's 529 college-savings cap is</td><td>same rule</td><td>&sect; 529A(b)(6) &mdash; no federal dollar figure exists</td></tr><tr><td>For contrast: gift tax annual exclusion</td><td>$19,000</td><td>$20,000</td><td>Rev. Proc. 2025-32 &sect; 4.42; Rev. Proc. 2026-35 &sect; 3.46</td></tr></tbody></table></div><h3>ABLE to Work, and its one disqualifier</h3><p>The extra contribution in row two is called ABLE to Work. It comes out of the beneficiary's <em>own</em> earnings &mdash; nobody else can fund it &mdash; and it is capped at the poverty line for a one-person household <em>&ldquo;as determined for the calendar year preceding the calendar year in which the taxable year begins.&rdquo;</em> For 2026 that is the 2025 guideline: <b>$15,650</b> in the 48 contiguous states and DC, <b>$19,550</b> in Alaska, <b>$17,990</b> in Hawaii (<a href=\"https://www.federalregister.gov/documents/2025/01/17/2025-01377/annual-update-of-the-hhs-poverty-guidelines\" target=\"_blank\" rel=\"noopener\">2025 HHS poverty guidelines</a>). For 2027 it is the 2026 guideline: <b>$15,960</b>, <b>$19,950</b> in Alaska and <b>$18,360</b> in Hawaii (<a href=\"https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines\" target=\"_blank\" rel=\"noopener\">HHS</a>).</p><p>The disqualifier is in &sect; 529A(b)(7): you cannot use ABLE to Work for a year in which contributions were made on your behalf to a workplace defined contribution plan, a 403(b) or a 457(b). If your employer put anything into a retirement plan for you, that year is off the table. This provision used to expire at the end of 2025; the 2025 tax act struck the sunset, so it is now permanent.</p><h3>Three details that catch people out</h3><p>Contributions must be in <b>cash</b> (&sect; 529A(b)(2)(A)) &mdash; you cannot transfer appreciated stock in. They are <b>not deductible federally</b>, though some states allow a deduction against state income tax for their own residents.</p><p>Money in a 529 college-savings plan can be rolled in for the same beneficiary or a family member under &sect; 529(c)(3)(C)(i)(III). The amount is limited, and the 2025 tax act changed how a rollover interacts with the annual cap &mdash; confirm the figure with the program, not with a page written before that change.</p><p>The beneficiary's own contributions can count toward the retirement savings contributions credit under <a href=\"https://www.law.cornell.edu/uscode/text/26/25B\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 25B(d)(1)</a> &mdash; but the credit is nonrefundable, so it does nothing if you owe no federal income tax. Most people on SSI owe none.</p>"
+    "id": "money-in",
+    "h2": "How much can go in",
+    "html": "<div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"ABLE account contribution limits for 2027\"><table class=\"gls-tab\"><thead><tr><th style=\"width:58%\">2027</th><th>Limit</th></tr></thead><tbody><tr><td>From everybody combined, for the year</td><td><b>$20,000</b></td></tr><tr><td>Extra from your own pay, if you work</td><td>your pay for the year or <b>$15,960</b>, whichever is less</td></tr><tr><td>Same extra, Alaska / Hawaii</td><td>$19,950 / $18,360</td></tr></tbody></table></div><p>The first number is from <a href=\"https://www.irs.gov/pub/irs-drop/rp-26-35.pdf\" target=\"_blank\" rel=\"noopener\">the IRS</a> and is the same as 2026. The extra is last year&rsquo;s <a href=\"https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines\" target=\"_blank\" rel=\"noopener\">poverty line for one person</a>. You can&rsquo;t use it in a year when you or your boss put money in a workplace retirement plan for you, and keeping track of that is your job.</p><p>When a friend or relative pays into the account, it isn&rsquo;t your income. Your own money is different. Having your wages sent straight there <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">doesn&rsquo;t hide them</a>. They still count as income for SSI.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">More than $20,000 coming?</span><p>With a settlement, an inheritance or a large gift, talk to a special needs planning attorney before the money is in your name.</p></div>"
+   },
+   {
+    "id": "money-out",
+    "h2": "Taking money out: rent is different",
+    "html": "<p>A withdrawal is never SSI income. The question is whether it counts as savings if you still have it on the 1st of the next month.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"How Social Security treats ABLE withdrawals still held on the first of the next month\"><table class=\"gls-tab\"><thead><tr><th style=\"width:62%\">You took it out for</th><th>Still have it on the 1st?</th></tr></thead><tbody><tr><td>Food, health care, rides, school, job training, and other needs tied to your disability</td><td><b>Not counted,</b> while it is unspent, you can show which money it is, and you still plan to use it that way</td></tr><tr><td>Rent, mortgage, property tax, heat, gas, electric, water, sewer, trash</td><td><b>Counted</b></td></tr><tr><td>Anything that has nothing to do with your disability</td><td><b>Counted,</b> and part of it can be taxed</td></tr></tbody></table></div><p>So if you take out $500 on May 28 for June rent, that $500 counts on June 1. Take it out on June 1 or later and pay the landlord in June, and it doesn&rsquo;t. Groceries are not on the housing list.</p><p>Changing your mind matters too. If you held money for a class and used it on rent instead, the part you used <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">counts for that month</a>. Write down the date, the amount and what each withdrawal was for. A note in your phone is fine.</p>"
    },
    {
     "id": "example",
-    "h2": "A worked example: $150 a month for eight years",
-    "html": "<p>Maria is 44. She receives SSI and works part-time shelving books. She opens her state's ABLE program and sets up a transfer averaging <b>$150 a month</b> &mdash; some months $40, some months $300 &mdash; and picks a moderate stock-and-bond option inside the program.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p><b>The assumption, stated plainly:</b> a 5% average annual return, compounded monthly. That is our own assumption for illustration, not a promise and not sourced from anybody. Real returns arrive out of order, and some of the years in the middle will be negative.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Balance of a 150 dollar monthly ABLE contribution over ten years at five percent\"><table class=\"gls-tab\"><thead><tr><th>After</th><th>She put in</th><th>Balance at 5%</th><th>Counts against the $2,000 SSI limit?</th></tr></thead><tbody><tr><td>3 years</td><td>$5,400</td><td>about $5,815</td><td>No</td></tr><tr><td>5 years</td><td>$9,000</td><td>about $10,200</td><td>No</td></tr><tr><td><b>8 years</b></td><td><b>$14,400</b></td><td><b>about $17,660</b></td><td><b>No</b></td></tr><tr><td>10 years</td><td>$18,000</td><td>about $23,290</td><td>No</td></tr></tbody></table></div><p><b>Now the same discipline in an ordinary savings account.</b> $150 a month reaches $1,950 on the thirteenth deposit and <b>$2,100 on the fourteenth</b>. Somewhere in month fourteen Maria is over the resource limit and her SSI check, up to $1,029 a month in 2027, is gone, in year two, for the crime of saving $2,100.</p><p class=\"gls-result\">Eight years in the ABLE account: $14,400 of her own money, roughly $3,260 of growth, and not one month of SSI at risk. Eight years in a savings account: benefits lost in year two.</p></div><h3>Two honest footnotes on that table</h3><p>First, the growth is the smaller half and the only uncertain part. Many programs offer a cash or FDIC-insured option that returns close to nothing; choose it and the eight-year balance is <b>exactly $14,400</b> &mdash; still fully shielded. The shielding is the product; the return is a maybe.</p><p>Second, Maria never gets near $100,000 on this path, and most people won't: at $150 a month and 5%, that takes roughly 25 years. If money arrives in a lump &mdash; back pay, an inheritance, a settlement &mdash; the ceiling stops being theoretical fast, and that is a different conversation involving trusts.</p><p>Run your own version in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a> or the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>. Both are free with no account, and both let you set the return to zero.</p>"
-   },
-   {
-    "id": "spending",
-    "h2": "What the money can be spent on",
-    "html": "<p>People underestimate this part, because &ldquo;qualified disability expenses&rdquo; sounds like it means wheelchairs and copays. Here is the definition from &sect; 529A(e)(5), and the first eight words are the whole test:</p><div class=\"gls-box\"><span class=\"gls-lbl\">Section 529A(e)(5)</span><p><em>&ldquo;Any expenses related to the eligible individual's blindness or disability&rdquo;</em> &mdash; including education, housing, transportation, employment training and support, assistive technology and personal support services, health, prevention and wellness, financial management and administrative services, legal fees, expenses for oversight and monitoring, funeral and burial expenses, <em>&ldquo;and other expenses.&rdquo;</em></p></div><p>Note the shape of that. The list is illustrative and ends with &ldquo;other expenses.&rdquo; Housing and transportation are on it by name. Treasury's final regulations (<a href=\"https://www.federalregister.gov/documents/2020/11/19/2020-22144/guidance-under-section-529a-qualified-able-programs\" target=\"_blank\" rel=\"noopener\">T.D. 9923</a>) read the category broadly rather than as a list of medical goods, on the reasoning that what the expense must relate to is health, independence and quality of life. In practice that covers rent, utilities, a used car and its insurance, a bus pass, a laptop, a smartphone, job training, tuition, a service animal's vet bills, and a funeral. It does not cover a vacation, a gift to your brother, or a bet.</p><h3>Housing is treated differently &mdash; by SSA, not the IRS</h3><p>For tax purposes housing is a qualified expense like any other. Social Security handles it differently, and this is the most practical thing on the page. <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">POMS SI 01130.740</a> excludes a distribution taken for a <em>non-housing</em> qualified expense from your countable resources even if you are still holding the cash months later, as long as it is unspent and identifiable. A distribution for <b>housing</b> gets no such grace: if it is still sitting there the month after you took it, it counts as a resource.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Watch this</span><p>Take the money out for rent in the same calendar month you pay the rent. Withdraw $900 on March 28 for April's rent and you are holding $900 in countable resources on April 1. Withdraw it on April 2 and pay the landlord on April 3 and you are not. Nothing about the expense changed &mdash; only the calendar did.</p></div><h3>Records</h3><p>You file receipts with nobody. The program reports distributions to the IRS on Form 1099-QA and your balance to SSA monthly. What you owe is the ability to connect a distribution to the disability if asked &mdash; and a note in your phone with the date, the amount and what it went to is the difference between an easy answer and a reconstruction two years later.</p>"
-   },
-   {
-    "id": "ssi",
-    "h2": "How Social Security actually treats the account",
-    "html": "<p>Everything in this section comes from one document: <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">POMS SI 01130.740</a>, the instruction SSA's own staff follow. If a caseworker tells you something that contradicts it, that is the section number to bring.</p><ul><li><b>Contributions are not your income.</b> The instruction is to <em>&ldquo;exclude contributions to an ABLE account from the income of the designated beneficiary.&rdquo;</em> Your aunt deposits $500 and it does not reduce your check. It is still income to <em>her</em> if it came from her wages &mdash; the exclusion protects the beneficiary, not the giver.</li><li><b>Earnings inside the account are not your income</b> either &mdash; interest, dividends and gains alike.</li><li><b>The first $100,000 of the balance is an excluded resource.</b> That figure has been $100,000 since 2014 and is not indexed to inflation.</li><li><b>Above $100,000, the excess counts</b> &mdash; added to your other countable resources and measured against the $2,000 limit like anything else.</li><li><b>If the excess alone puts you over, SSI is suspended, not terminated.</b> POMS is explicit: benefits are suspended <em>&ldquo;without time limit (as long as they remain otherwise eligible)&rdquo;</em> and <em>&ldquo;the recipient is SSI eligible for Medical Assistance (Medicaid).&rdquo;</em> Spend the balance back down and cash payments resume without a new application and without a new disability determination.</li><li><b>Non-housing qualified distributions stay excluded from resources</b> even if held past the month received, while unspent and identifiable.</li><li><b>Housing distributions and non-qualified distributions become resources</b> if retained past the month received.</li></ul><p>Read that suspension rule twice. Ordinary savings over $2,000 makes you <em>ineligible</em>, and getting back on means a new application. An ABLE balance over $100,000 pauses the cash and keeps the health coverage. Those are not the same failure.</p><div class=\"gls-where\"><span class=\"gls-lbl\">Where you'll see it</span><p>On your SSI redetermination, as a resource SSA already knows the balance of. In a caseworker conversation about back pay you cannot spend down in nine months. On a HUD asset certification, where <a href=\"https://www.law.cornell.edu/cfr/text/24/5.603\" target=\"_blank\" rel=\"noopener\">24 CFR &sect; 5.603</a> excludes it from net family assets. And in the fine print of an injury settlement, where the choice between an ABLE account and a special needs trust is a real one.</p></div>"
+    "h2": "A worked example",
+    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Example</span><p>Maria is 44 and gets SSI. Her disability began at 38, so before 2026 she couldn&rsquo;t have opened an account. She saves <b>$150 a month</b> and has nothing else put away.</p></div><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Maria&rsquo;s savings at 150 dollars a month\"><table class=\"gls-tab\"><thead><tr><th>After</th><th>She put in</th><th>If it earns 5% a year</th></tr></thead><tbody><tr><td>3 years</td><td><b>$5,400</b></td><td>about $5,813</td></tr><tr><td>5 years</td><td><b>$9,000</b></td><td>about $10,201</td></tr><tr><td>8 years</td><td><b>$14,400</b></td><td>about $17,661</td></tr></tbody></table></div><div class=\"gls-box\"><span class=\"gls-lbl\">What it means</span><p><b>In the ABLE account:</b> none of it counts against SSI.<br><b>In a regular savings account:</b> 14 deposits make <b>$2,100</b>. If that is still there on the 1st, she isn&rsquo;t owed a check for the month, up to <a href=\"https://www.ssa.gov/oact/cola/SSI.html\" target=\"_blank\" rel=\"noopener\">$1,029 in 2027</a>.</p></div><p>The 5% is our guess to show the math, before fees. Investments can lose money, and a cash option may earn almost nothing. The middle column is the part she controls.</p>"
    },
    {
     "id": "catches",
-    "h2": "Where it bites: fees, frozen choices and the claim on death",
-    "html": "<p>Four costs, one of which arrives after you are gone.</p><h3>Fees, which can eat a small balance</h3><p>Programs charge an annual maintenance fee &mdash; commonly between nothing and about $65 &mdash; plus the expense ratios of the funds inside. <b>No agency sets these and there is no national schedule</b>; the only authority is the program's own disclosure document, so treat that range as an observation, not a sourced figure. A $45 fee on a $2,000 balance is <b>2.25% a year</b>, which will comfortably outrun the interest on a cash option. Fees are a rounding error at $30,000 and a real problem at $1,500.</p><h3>Two investment changes a year, and no borrowing against it</h3><p>Section 529A(b)(4) lets a beneficiary direct the investment of contributions and earnings <em>&ldquo;no more than 2 times in any calendar year.&rdquo;</em> Want out of a stock option during a bad stretch with both changes used, and you wait. Section 529A(b)(5) separately voids a program that lets an account secure a loan &mdash; the balance is not collateral for anything.</p><h3>Non-qualified withdrawals</h3><p>Take money out for something unrelated to the disability and the earnings portion is pulled into your gross income pro rata under the &sect; 72 rules, and &sect; 529A(c)(3) adds <b>10%</b> of that includible amount as an additional tax. Your own contributions are never taxed &mdash; only the growth. The 10% does not apply after the beneficiary's death, or to excess contributions returned in time.</p><h3>The Medicaid claim on death</h3><p>Section 529A(f) is the provision people find out about too late. When the beneficiary dies, remaining funds first satisfy outstanding qualified disability expenses, which the statute confirms includes funeral and burial. After that the state may recover up to the medical assistance it paid under its Medicaid plan <b>after the account was established</b> &mdash; only that, which is a real argument for opening one early rather than waiting until there is money to put in.</p><p>The statute also operates on the state <b>filing a claim</b>. It is not an automatic sweep, and some programs have published that they will not file one: California's states that <em>&ldquo;Medi-Cal will not file a claim directly on the ABLE account,&rdquo;</em> per <a href=\"https://calable.ca.gov/faqs/what-happens-after-the-death-of-a-beneficiary-is-there-a-medi-cal-or-medicaid-payback\" target=\"_blank\" rel=\"noopener\">CalABLE's own FAQ</a>. That is one state's published policy, not a federal rule and not a promise about yours. There is no central list; the answer is in your program's disclosure document.</p><p>While you are alive, &sect; 529A(c)(1)(C) allows a 60-day rollover into another ABLE account for you or an eligible family member. After death the state's claim ranks ahead of any successor &mdash; the one respect in which a third-party special needs trust does something this cannot, since money a parent puts into a properly drafted one carries no payback. That trust also costs money to draft, and it is not yours to control. The <a href=\"../disability-wealth-guide.html\">disability wealth guide</a> lays them side by side.</p><h3>What is solid here and what is not</h3><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Confidence ledger for the claims on this page\"><table class=\"gls-tab\"><thead><tr><th>Confidence</th><th>Claims</th></tr></thead><tbody><tr><td><b>Confirmed</b></td><td>$20,000 limit and $19,000 gift exclusion for 2026 (Rev. Proc. 2025-32 &sect;&sect; 4.34, 4.42), and $20,000 for both in 2027 (Rev. Proc. 2026-35 &sect;&sect; 3.36, 3.46) &middot; ABLE to Work amounts of $15,650 for 2026 and $15,960 for 2027 (2025 and 2026 HHS guidelines) &middot; onset before age 46 for tax years beginning after 12/31/2025 (&sect; 529A(e)) &middot; $100,000 exclusion, suspension not termination, housing distributions (POMS SI 01130.740) &middot; $2,000 / $3,000 resource limits (20 CFR &sect; 416.1205) &middot; $994 / $1,491 SSI payment for 2026 and $1,029 / $1,544 for 2027 (SSA) &middot; the 10% tax, two investment changes, no pledging, the Medicaid claim (&sect; 529A)</td></tr><tr><td><b>Unverified or program-specific</b></td><td>The lifetime cap in dollars &mdash; &sect; 529A(b)(6) points at each state's 529 limit and no federal figure exists &middot; which states decline to file a Medicaid claim, beyond California &middot; how the 2025 tax act changed the 529-to-ABLE rollover cap</td></tr><tr><td><b>Convention or our arithmetic</b></td><td>The 5% return &mdash; our assumption, no source, not a forecast &middot; the $0&ndash;$65 annual fee range &mdash; observed across program disclosures, set by nobody &middot; the $35,650 combined figure &mdash; two sourced numbers added</td></tr></tbody></table></div>"
+    "h2": "The catches",
+    "html": "<ul><li><b>Fees.</b> Each plan sets its own. <a href=\"https://www.ablenrc.org/state-review/alabama/\" target=\"_blank\" rel=\"noopener\">Alabama&rsquo;s plan</a> is listed at $35 a year and <a href=\"https://www.ablenrc.org/state-review/massachusetts/\" target=\"_blank\" rel=\"noopener\">Massachusetts&rsquo;s</a> at $0. On a $500 balance, $35 is 7% gone. Investment and debit card fees can be extra.</li><li><b>Tax on the wrong withdrawal.</b> Spend it on something unrelated and the growth part is taxed as income, plus <a href=\"https://uscode.house.gov/us/usc/119-118/t26/s529A/\" target=\"_blank\" rel=\"noopener\">10% of that part</a>. What you put in isn&rsquo;t taxed again.</li><li><b>Two changes a year.</b> You can move your investments only twice in a calendar year.</li><li><b>No loans against it.</b> It can&rsquo;t be used as collateral.</li><li><b>Going past $100,000.</b> The extra counts as savings. If that puts you over, SSI cash pauses with no time limit and Medicaid stays. But if your <em>other</em> savings are over $2,000 by themselves, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">Medicaid stops too</a>, and after 12 months in a row your SSI case closes.</li></ul><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">After you die</span><p>Bills for disability expenses come out first, and funeral and burial costs qualify. Then the state can file a claim for what Medicaid paid for you <b>after the account was opened</b>, minus any Medicaid buy-in premiums you paid. Some states don&rsquo;t file. Florida&rsquo;s plan listing says its Medicaid program may not. Ask before you build up a big balance.</p></div>"
    },
    {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<ul><li><b>Believing the age rule is still 26.</b> It moved to 46 for tax years beginning after December 31, 2025. A rejection you got in 2024 tells you nothing about today.</li><li><b>Reading the age rule as a limit on current age.</b> It is the date the disability began. Being 60 is fine if onset was at 41.</li><li><b>Trusting $19,000 as the contribution limit.</b> That was the 2026 gift tax exclusion. The ABLE figure is $20,000 for both 2026 and 2027, and it has its own inflation formula.</li><li><b>Pulling out rent money in the wrong month.</b> A housing distribution left over into the next month is a countable resource. Non-housing distributions are not, which is why people forget housing is.</li><li><b>Assuming crossing $100,000 ends everything.</b> It suspends the cash payment without a time limit and Medicaid continues. Ordinary savings over $2,000 is the harsher outcome.</li><li><b>Waiting to open one until there is money.</b> The Medicaid claim at death only reaches assistance paid <em>after</em> the account was established. An empty account opened today carries a smaller payback than a funded one opened in five years.</li><li><b>Letting family send money the wrong way.</b> A relative who hands you $2,000 in cash has just created a countable resource. The same $2,000 contributed directly to the account is excluded from your income and your resources.</li><li><b>Treating it as the emergency fund itself.</b> It shields savings; it does not create them. The <a href=\"emergency-fund.html\">emergency fund</a> arithmetic is unchanged &mdash; only the container is different.</li></ul>"
+    "id": "open",
+    "h2": "Before you open one",
+    "html": "<p>The ABLE National Resource Center lets you <a href=\"https://www.ablenrc.org/compare-states/\" target=\"_blank\" rel=\"noopener\">compare three states&rsquo; plans</a> side by side. Listings can lag, so check with the plan itself.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Ask the plan</span><p>&ldquo;Do you take people from my state? What is the yearly fee if I get statements online? What does the debit card cost? Is there an insured cash option? How many days before a deposit or withdrawal goes through? Does your state file a Medicaid claim after death?&rdquo;</p></div><p>On SSI, tell Social Security you opened it, at <a href=\"tel:18007721213\">1-800-772-1213</a>, <a href=\"https://www.ssa.gov/ssi/text-report-ussi.htm\" target=\"_blank\" rel=\"noopener\">within 10 days after the end of that month</a>. Most states also send them your balance every month.</p>"
    }
   ],
   "faq": [
    {
-    "q": "What is an ABLE account?",
-    "a": "An ABLE account is a tax-advantaged savings and investment account authorized by 26 U.S.C. section 529A and run by state programs, owned by a person whose blindness or disability began before age 46. Earnings grow tax-free, and distributions are tax-free when spent on expenses related to the disability. The reason it exists is the resource test: Social Security excludes the first $100,000 of the balance from the $2,000 SSI resource limit, so a recipient can accumulate real savings without losing benefits. One account per person, and it must be opened through a state program."
+    "q": "I only get SSDI. Do I need an ABLE account?",
+    "a": "Not to protect your check. SSDI has no limit on savings. It can still help if you also get SSI or another benefit that looks at your savings, or if you want the tax break."
    },
    {
-    "q": "How much can go into an ABLE account in 2026 and 2027?",
-    "a": "The limit on contributions from everyone combined is $20,000 for 2026 and $20,000 for 2027, set in IRS Revenue Procedures 2025-32 and 2026-35. Some sites still quote $19,000, which was the 2026 gift tax exclusion; the ABLE limit has had its own inflation formula since the 2025 tax act. A beneficiary who works may add the lesser of their own pay or the prior year's one-person poverty guideline, $15,650 for 2026 and $15,960 for 2027 in the 48 contiguous states, but only if no workplace retirement plan received contributions for them that year."
+    "q": "Will an ABLE account affect my housing voucher?",
+    "a": "HUD&rsquo;s rules leave the value of an ABLE account out of your family&rsquo;s assets. Tell the housing office about it anyway when they ask, and bring a statement."
    },
    {
-    "q": "Did the ABLE account age limit change to 46?",
-    "a": "Yes. Congress amended section 529A(e)(1)(A) and section 529A(e)(2)(A)(i)(II) in the December 2022 year-end tax act to raise the age-of-onset ceiling from before age 26 to before age 46, effective for taxable years beginning after December 31, 2025. It first applied in 2026. The test is the date the blindness or disability began, not your age now, so someone who is 60 today qualifies if their disability started at 41. Anyone turned away on age grounds before 2026 should ask again."
+    "q": "Can my SSI or Social Security be deposited straight into it?",
+    "a": "Social Security allows it. Ask the plan if it can take the deposit. The money still counts as income the way it always did, and it uses up part of the yearly limit."
    },
    {
-    "q": "Does an ABLE account affect SSI or Medicaid?",
-    "a": "Up to and including $100,000 of the balance is excluded from countable resources under SSA's POMS SI 01130.740, so it does not affect SSI at all. Contributions from other people and earnings inside the account are also excluded from your income. Above $100,000 the excess counts, and if that excess alone puts you over the resource limit, SSI cash payments are suspended without a time limit rather than terminated, and you remain eligible for Medicaid throughout. When the balance drops back down, payments resume without a new application."
+    "q": "Can somebody else open or run the account for me?",
+    "a": "Yes, if you can&rsquo;t manage it yourself. The order is someone with your power of attorney, then a guardian or conservator, spouse, parent, brother or sister, grandparent, or your Social Security representative payee. The account is still yours."
    },
    {
-    "q": "Can ABLE account money be used for rent?",
-    "a": "Yes. Housing is named in the statutory list of qualified disability expenses at section 529A(e)(5), so rent, a mortgage payment and utilities are tax-free uses. Social Security handles the timing differently, though. Under POMS SI 01130.740, a distribution taken for a non-housing qualified expense stays excluded from your resources even if you hold the cash past the month you received it, but a housing distribution counts as a resource if it is still there the following month. Take housing money out and spend it in the same calendar month."
-   },
-   {
-    "q": "What happens to an ABLE account when the beneficiary dies?",
-    "a": "Section 529A(f) sets the order. Outstanding qualified disability expenses are paid first, and the statute confirms that funeral and burial expenses count. After that the state may file a claim to recover up to the total medical assistance it paid under its Medicaid plan after the account was established, which is one argument for opening an account early. Recovery depends on the state actually filing a claim, and some state programs have published that they will not. California's program says Medi-Cal will not file a claim directly on the account. Check your own program's disclosure document."
-   },
-   {
-    "q": "What are the drawbacks of an ABLE account?",
-    "a": "Five. Programs charge an annual maintenance fee plus fund expenses, which is a real drag on a small balance. You may change the investment choices only twice per calendar year under section 529A(b)(4). The balance cannot be pledged as security for a loan under section 529A(b)(5). A withdrawal for something unrelated to the disability pulls the earnings portion into your income and adds a 10% additional tax under section 529A(c)(3). And whatever is left at death is exposed to a state Medicaid claim, which a third-party special needs trust would not be."
+    "q": "Can I switch to another state&rsquo;s plan later?",
+    "a": "Yes. Ask the new plan for a direct transfer, which closes the old account. If you take the money out and move it yourself, you have 60 days, and you can do that only once in 12 months."
    }
   ],
   "related": [
    {
     "label": "SSI",
-    "blurb": "The needs-based check and the $2,000 limit that shapes everything",
+    "blurb": "The check with the $2,000 limit, and how the payment is figured.",
     "slug": "ssi"
    },
    {
+    "label": "Substantial Gainful Activity",
+    "blurb": "How much you can earn before it affects disability benefits.",
+    "slug": "substantial-gainful-activity"
+   },
+   {
+    "label": "Overpayment Waiver",
+    "blurb": "What to do if Social Security says you were over and owe money back.",
+    "slug": "ssa-overpayment-waiver"
+   },
+   {
     "label": "Emergency Fund",
-    "blurb": "The cushion an ABLE account finally lets you build",
+    "blurb": "How much to aim for, starting small.",
     "slug": "emergency-fund"
    },
    {
-    "label": "Compound Interest",
-    "blurb": "What tax-free growth does over eight years",
-    "slug": "compound-interest"
-   },
-   {
-    "label": "Net Worth",
-    "blurb": "The number an ABLE balance is allowed to move",
-    "slug": "net-worth"
-   },
-   {
     "label": "Probate",
-    "blurb": "Where the state's claim on what is left gets sorted out",
+    "blurb": "What happens to what you leave behind.",
     "slug": "probate"
    }
   ],
   "next": [
-   "<li>Read the <a href=\"../disability-wealth-guide.html\">disability wealth guide</a> &mdash; SSDI versus SSI, ABLE accounts and special needs trusts side by side, and how work income interacts with a check. Free, no account.</li>",
-   "<li>Run a monthly contribution forward in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>, then set the return to zero and look at the difference.</li>",
-   "<li>If banking itself is the current obstacle, <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> covers getting an account open with a thin or damaged record.</li>",
-   "<li>Once the account exists and is funded, <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> covers what to actually do with money inside it.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
+   "<li><a href=\"../blog/save-money-on-ssi.html\">How to save money on SSI</a>: one person&rsquo;s month-end, line by line, with a tax refund and an early check.</li>",
+   "<li><a href=\"../disability-wealth-guide.html\">Disability Wealth Guide</a>: ABLE accounts and special needs trusts side by side.</li>",
+   "<li><a href=\"../ssi-income-limit-calculator.html\">SSI income calculator</a>: what a paycheck does to the payment.</li>",
+   "<li><a href=\"../stage-4-invest.html\">Stage 4: Invest</a>, if your plan offers funds and you want to know what they are.</li>"
   ],
   "sources": [
-   "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/529A\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 529A &mdash; Qualified ABLE programs</a> &mdash; the contribution limit in (b)(2)(B), one account per beneficiary in (b)(1)(B), two investment changes in (b)(4), the pledging ban in (b)(5), the state lifetime cap in (b)(6), the ABLE to Work conditions in (b)(7), the 10% additional tax in (c)(3), monthly SSA reporting in (d)(4), eligibility and the age-46 onset test in (e)(1) and (e)(2), qualified disability expenses in (e)(5), and the Medicaid claim in (f).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/pub/irs-drop/rp-25-32.pdf\" target=\"_blank\" rel=\"noopener\">Revenue Procedure 2025-32</a> &mdash; &sect; 4.34 sets the 2026 ABLE aggregate contribution limit at $20,000; &sect; 4.42 sets the 2026 gift tax annual exclusion at $19,000; &sect; 2.13 explains that the 2025 tax act decoupled the two inflation adjustments. <a href=\"https://www.irs.gov/pub/irs-drop/rp-26-35.pdf\" target=\"_blank\" rel=\"noopener\">Rev. Proc. 2026-35</a> &sect;&sect; 3.36 and 3.46 set both at $20,000 for 2027.</li>",
-   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">POMS SI 01130.740 &mdash; Achieving a Better Life Experience (ABLE) Accounts</a> &mdash; the $100,000 resource exclusion, the treatment of contributions and earnings as excluded income, suspension without time limit rather than termination, continued Medicaid eligibility, and the different resource treatment of housing versus non-housing distributions.</li>",
-   "<li>Federal Register, <a href=\"https://www.federalregister.gov/documents/2025/01/17/2025-01377/annual-update-of-the-hhs-poverty-guidelines\" target=\"_blank\" rel=\"noopener\">Annual Update of the HHS Poverty Guidelines (2025)</a> &mdash; the one-person guideline of $15,650 for the 48 contiguous states and DC, $19,550 for Alaska and $17,990 for Hawaii, which is the ABLE to Work ceiling for the 2026 tax year. The 2027 ceiling uses the <a href=\"https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines\" target=\"_blank\" rel=\"noopener\">2026 guidelines</a>: $15,960, $19,950 and $18,360.</li>",
-   "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/cfr/text/20/416.1205\" target=\"_blank\" rel=\"noopener\">20 CFR &sect; 416.1205 &mdash; Limitation on resources</a> &mdash; the $2,000 individual and $3,000 couple SSI countable resource limits, and the fact that the table of effective dates ends at January 1, 1989.</li>",
-   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/SSI.html\" target=\"_blank\" rel=\"noopener\">SSI Federal Payment Amounts</a> &mdash; the 2027 maximum monthly federal SSI payment of $1,029 for an individual and $1,544 for a couple.</li>",
-   "<li>Federal Register, <a href=\"https://www.federalregister.gov/documents/2020/11/19/2020-22144/guidance-under-section-529a-qualified-able-programs\" target=\"_blank\" rel=\"noopener\">Guidance Under Section 529A: Qualified ABLE Programs (T.D. 9923)</a> &mdash; Treasury's final regulations, including the broad reading of qualified disability expenses and program recordkeeping.</li>",
-   "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/25B\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 25B &mdash; Elective deferrals and IRA contributions by certain individuals</a> &mdash; subsection (d)(1) includes a designated beneficiary's own ABLE contributions in the retirement savings contributions credit; the credit is nonrefundable.</li>",
-   "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/cfr/text/24/5.603\" target=\"_blank\" rel=\"noopener\">24 CFR &sect; 5.603 &mdash; Definitions (net family assets)</a> &mdash; HUD excludes the value of any ABLE account authorized under section 529A from net family assets for housing assistance.</li>"
+   "<li>Social Security Administration, <a href=\"https://secure.ssa.gov/poms.nsf/lnx/0501130740\" target=\"_blank\" rel=\"noopener\">Staff manual SI 01130.740</a>: who can open an account, the $100,000 rule, rent and other withdrawals, and Medicaid.</li>",
+   "<li>U.S. Code, <a href=\"https://uscode.house.gov/us/usc/119-118/t26/s529A/\" target=\"_blank\" rel=\"noopener\">26 U.S.C. 529A</a>: age 46, one account, two investment changes, the 10% tax and the state&rsquo;s claim after death.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/pub/irs-drop/rp-26-35.pdf\" target=\"_blank\" rel=\"noopener\">Revenue Procedure 2026-35</a>, section 3.36: the $20,000 limit for 2027.</li>",
+   "<li>Department of Health and Human Services, <a href=\"https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines\" target=\"_blank\" rel=\"noopener\">2026 Poverty Guidelines</a>: the extra amount for people who work, for 2027.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/ssi/text-resources-ussi.htm\" target=\"_blank\" rel=\"noopener\">Understanding SSI: Resources</a>: the $2,000 and $3,000 limits.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/OP_Home/cfr20/416/416-1205.htm\" target=\"_blank\" rel=\"noopener\">20 CFR 416.1205</a>: the limit by year, ending in 1989.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/SSI.html\" target=\"_blank\" rel=\"noopener\">SSI Federal Payment Amounts for 2027</a>.</li>",
+   "<li>Social Security Administration, <a href=\"https://choosework.ssa.gov/blog/2019-03-21-myths-busted-able-accounts\" target=\"_blank\" rel=\"noopener\">Myths Busted: ABLE Accounts</a>: no savings limit on SSDI. Its age-26 rule is out of date.</li>",
+   "<li>Department of Housing and Urban Development, <a href=\"https://www.ecfr.gov/current/title-24/subtitle-A/part-5/subpart-F/section-5.603\" target=\"_blank\" rel=\"noopener\">24 CFR 5.603</a>: ABLE accounts left out of family assets.</li>",
+   "<li>ABLE National Resource Center, <a href=\"https://www.ablenrc.org/compare-states/\" target=\"_blank\" rel=\"noopener\">Compare State Programs</a>: plan fees and who each plan accepts.</li>"
   ],
   "toc": [
    {
@@ -3698,36 +3646,28 @@ export const TERMS = [
     "label": "What it is"
    },
    {
-    "href": "#why",
-    "label": "Why the $2,000 limit matters"
-   },
-   {
     "href": "#eligible",
-    "label": "Who qualifies, and age 46"
+    "label": "Who can open one"
    },
    {
-    "href": "#limits",
-    "label": "Contribution limits"
+    "href": "#money-in",
+    "label": "How much can go in"
+   },
+   {
+    "href": "#money-out",
+    "label": "Taking money out"
    },
    {
     "href": "#example",
     "label": "Worked example"
    },
    {
-    "href": "#spending",
-    "label": "What it can buy"
-   },
-   {
-    "href": "#ssi",
-    "label": "How SSA treats it"
-   },
-   {
     "href": "#catches",
-    "label": "Where it bites"
+    "label": "The catches"
    },
    {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "href": "#open",
+    "label": "Before you open one"
    },
    {
     "href": "#faq",
@@ -3735,14 +3675,14 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Run a monthly ABLE contribution forward at a return you pick &mdash; then set the return to zero and see how much of the balance is your own money. Free, no account.",
+   "blurb": "Run a monthly ABLE contribution forward at a return you pick, then set the return to zero and see how much of the balance is your own money. Free, no account.",
    "href": "../investment-growth-calculator.html",
    "label": "Investment growth calculator"
   },
-  "indexBlurb": "The one account that doesn't count against the SSI limit",
+  "indexBlurb": "savings that don't count against the SSI limit, if your disability began before 46",
   "letter": "A",
-  "reviewed": "24 December 2026",
-  "modified": "2026-12-24",
+  "reviewed": "1 January 2027",
+  "modified": "2027-01-01",
   "generated": true
  },
  {
@@ -4658,7 +4598,7 @@ export const TERMS = [
    {
     "id": "debts",
     "h2": "Who owes the debts",
-    "html": "<p>This is where survivors get hurt, and they get hurt over the phone.</p><p>The Federal Trade Commission's position: a person's debts do not disappear at death, but <em>&ldquo;those debts are owed by and paid from the deceased person's estate,&rdquo;</em> and <em>&ldquo;family members usually don't have to pay the debts of a deceased relative from their own money. If there isn't enough money in the estate to cover the debt, it usually goes unpaid.&rdquo;</em> The CFPB says the same; both are linked below.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"When a surviving relative is personally liable for a deceased person's debt\"><table class=\"gls-tab\"><thead><tr><th>Your situation</th><th>Personally liable?</th></tr></thead><tbody><tr><td>You co-signed the loan</td><td><b>Yes.</b> You always were &mdash; the death changes nothing</td></tr><tr><td>Joint account holder on the card</td><td><b>Yes.</b> It was your account too</td></tr><tr><td><b>Authorized user</b> on the card</td><td><b>No.</b> The CFPB: <em>&ldquo;being an authorized user generally does not obligate you to pay the debt&rdquo;</em></td></tr><tr><td>Surviving spouse in a community property state</td><td>Possibly. Community debts can be reached; the CFPB lists the states</td></tr><tr><td>Your state makes a spouse liable for certain expenses, often medical</td><td>Possibly. State law, varies</td></tr><tr><td>Personal representative who distributed the estate without paying valid claims</td><td>Possibly &mdash; for the mistake, not the debt</td></tr><tr><td>Secured debt: a mortgage, a car loan</td><td>Nobody owes it personally; the lender can still take the collateral</td></tr><tr><td>Adult child, and the bill is a parent's nursing home</td><td>Usually no &mdash; but read on</td></tr></tbody></table></div><p>That last row gets used to frighten people. The National Conference of State Legislatures counts <b>27 states</b> with colonial-era <a href=\"https://www.ncsl.org/resources/map-monday-states-spell-out-when-adult-children-have-a-duty-to-care-for-parents\" target=\"_blank\" rel=\"noopener\">filial responsibility laws</a> requiring adult children to support indigent parents, and says in the same sentence that they are <em>&ldquo;rarely invoked.&rdquo;</em> The case every article cites is a single 2012 Pennsylvania decision. A statute on the books, not a live billing practice &mdash; and a collector invoking it should be asked to name the section number.</p><h3>Who a collector is even allowed to talk to</h3><p>That part is federal. The Fair Debt Collection Practices Act and its rule, <b>Regulation F</b> at 12 CFR part 1006, define who counts as the &ldquo;consumer&rdquo; a collector may discuss the debt with. <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/6/\" target=\"_blank\" rel=\"noopener\">Section 1006.6(a)</a> makes it a closed list: the consumer, their spouse, their parent if they are a minor, their legal guardian, <em>&ldquo;the executor or administrator of the consumer's estate, if the consumer is deceased,&rdquo;</em> and a confirmed successor in interest. A sibling, a neighbor, an employer, an adult child who is not the personal representative &mdash; not on it.</p><p>Telling you that you personally owe a debt you do not owe is a false representation under the FDCPA. The fastest way to end the calls is a short written statement that you are not the personal representative and that claims go to the estate &mdash; keep a copy. <a href=\"../after-financial-collapse.html\">The after-collapse guide</a> covers validation letters.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>Same estate, probate value <b>$21,200</b>. Claims: $1,400 of administration costs, $9,200 in funeral expenses, $9,000 in final medical bills and the $16,500 card &mdash; <b>$36,100</b> in all. Administration and funeral come first: $21,200 &minus; $1,400 &minus; $9,200 = <b>$10,600</b> left. The medical bill and the card share that pro rata: $10,600 &divide; $25,500 = <b>41.6%</b>, so medical gets <b>$3,741</b> and the card gets <b>$6,859</b>.</p><p class=\"gls-result\">$14,900 of debt goes unpaid and the daughter pays <b>$0</b> of her own money. <em>Whether medical expenses of the last illness outrank credit cards is set by state statute &mdash; this example assumes they do not.</em></p></div>"
+    "html": "<p>This is where survivors get hurt, and they get hurt over the phone.</p><p>The Federal Trade Commission's position: a person's debts do not disappear at death, but <em>&ldquo;those debts are owed by and paid from the deceased person's estate,&rdquo;</em> and <em>&ldquo;family members usually don't have to pay the debts of a deceased relative from their own money. If there isn't enough money in the estate to cover the debt, it usually goes unpaid.&rdquo;</em> The CFPB says the same; both are linked below.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"When a surviving relative is personally liable for a deceased person's debt\"><table class=\"gls-tab\"><thead><tr><th>Your situation</th><th>Personally liable?</th></tr></thead><tbody><tr><td>You co-signed the loan</td><td><b>Yes.</b> You always were &mdash; the death changes nothing</td></tr><tr><td>Joint account holder on the card</td><td><b>Yes.</b> It was your account too</td></tr><tr><td><b>Authorized user</b> on the card</td><td><b>No.</b> The CFPB: <em>&ldquo;being an authorized user generally does not obligate you to pay the debt&rdquo;</em></td></tr><tr><td>Surviving spouse in a community property state</td><td>Possibly. Community debts can be reached; the CFPB lists the states</td></tr><tr><td>Your state makes a spouse liable for certain expenses, often medical</td><td>Possibly. State law, varies</td></tr><tr><td>Personal representative who distributed the estate without paying valid claims</td><td>Possibly &mdash; for the mistake, not the debt</td></tr><tr><td>Secured debt: a mortgage, a car loan</td><td>Nobody owes it personally; the lender can still take the collateral</td></tr><tr><td>Adult child, and the bill is a parent's nursing home</td><td>Usually no &mdash; but read on</td></tr></tbody></table></div><p>That last row gets used to frighten people. The National Conference of State Legislatures counts <b>27 states</b> with colonial-era <a href=\"https://www.ncsl.org/resources/map-monday-states-spell-out-when-adult-children-have-a-duty-to-care-for-parents\" target=\"_blank\" rel=\"noopener\">filial responsibility laws</a> requiring adult children to support indigent parents, and says in the same sentence that they are <em>&ldquo;rarely invoked.&rdquo;</em> The case every article cites is a single 2012 Pennsylvania decision. A statute on the books, not a live billing practice &mdash; and a collector invoking it should be asked to name the section number.</p><h3>Who a collector is even allowed to talk to</h3><p>That part is federal. The Fair Debt Collection Practices Act and its rule, <b>Regulation F</b> at 12 CFR part 1006, define who counts as the &ldquo;consumer&rdquo; a collector may discuss the debt with. <a href=\"https://www.ecfr.gov/current/title-12/section-1006.6\" target=\"_blank\" rel=\"noopener\">Section 1006.6(a)</a> makes it a closed list: the consumer, their spouse, their parent if they are a minor, their legal guardian, <em>&ldquo;the executor or administrator of the consumer's estate, if the consumer is deceased,&rdquo;</em> and a confirmed successor in interest. A sibling, a neighbor, an employer, an adult child who is not the personal representative &mdash; not on it.</p><p>Telling you that you personally owe a debt you do not owe is a false representation under the FDCPA. The fastest way to end the calls is a short written statement that you are not the personal representative and that claims go to the estate &mdash; keep a copy. <a href=\"../after-financial-collapse.html\">The after-collapse guide</a> covers validation letters.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>Same estate, probate value <b>$21,200</b>. Claims: $1,400 of administration costs, $9,200 in funeral expenses, $9,000 in final medical bills and the $16,500 card &mdash; <b>$36,100</b> in all. Administration and funeral come first: $21,200 &minus; $1,400 &minus; $9,200 = <b>$10,600</b> left. The medical bill and the card share that pro rata: $10,600 &divide; $25,500 = <b>41.6%</b>, so medical gets <b>$3,741</b> and the card gets <b>$6,859</b>.</p><p class=\"gls-result\">$14,900 of debt goes unpaid and the daughter pays <b>$0</b> of her own money. <em>Whether medical expenses of the last illness outrank credit cards is set by state statute &mdash; this example assumes they do not.</em></p></div>"
    },
    {
     "id": "cost",
@@ -4744,7 +4684,7 @@ export const TERMS = [
   "sources": [
    "<li>Federal Trade Commission, <a href=\"https://consumer.ftc.gov/articles/debts-and-deceased-relatives\" target=\"_blank\" rel=\"noopener\">Debts and Deceased Relatives</a> &mdash; that debts are owed by and paid from the estate, that family members usually do not pay from their own money, and the short list of situations creating personal liability.</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/does-a-persons-debt-go-away-when-they-die-en-1463/\" target=\"_blank\" rel=\"noopener\">Does a person's debt go away when they die?</a> &mdash; the statement that a debt an estate cannot pay generally goes unpaid, and the community property state list.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/6/\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR &sect; 1006.6 &mdash; Communications in connection with debt collection</a> &mdash; the closed list in &sect; 1006.6(a) of who counts as the &ldquo;consumer&rdquo; a collector may discuss a debt with, including the executor or administrator of a deceased consumer's estate.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1006.6\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR &sect; 1006.6 &mdash; Communications in connection with debt collection</a> &mdash; the closed list in &sect; 1006.6(a) of who counts as the &ldquo;consumer&rdquo; a collector may discuss a debt with, including the executor or administrator of a deceased consumer's estate.</li>",
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/i-was-an-authorized-user-on-my-deceased-relatives-credit-card-account-am-i-liable-to-repay-the-debt-en-1485/\" target=\"_blank\" rel=\"noopener\">Authorized user liability on a deceased relative's card</a> &mdash; that an authorized user generally is not obligated to pay the debt.</li>",
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/wex/uniform_probate_code\" target=\"_blank\" rel=\"noopener\">Uniform Probate Code</a> &mdash; the model act's role and the count of 18 states adopting it at least in part, which is the basis for this page's refusal to quote national rules.</li>",
    "<li>Minnesota Office of the Revisor of Statutes, <a href=\"https://www.revisor.mn.gov/statutes/cite/524.3-803\" target=\"_blank\" rel=\"noopener\">Minn. Stat. &sect; 524.3-803, Limitations on presentation of claims</a> &mdash; the four-month window after published notice, the one-month-after-service alternative, and the one-year bar measured from the date of death.</li>",
@@ -5020,195 +4960,154 @@ export const TERMS = [
   "group": "credit-debt",
   "term": "Secured Credit Card",
   "shortName": "Secured Credit Card",
-  "title": "Secured Credit Card: How the Deposit Works | Learn the Lingo",
-  "metaDesc": "A secured credit card is a normal credit card backed by your own deposit. The 25% first-year fee cap, the utilization math on a $300 limit, what to ask first.",
-  "ogTitle": "Secured Credit Card &mdash; Learn the Lingo",
-  "ogDesc": "Your own $300, pledged as collateral and borrowed back to build a credit file &mdash; the fee cap almost nobody mentions, the arithmetic of a small limit, and the question that decides everything.",
+  "title": "Secured Credit Card: How the Deposit Works and Comes Back",
+  "metaDesc": "Follow a $200 deposit month by month: what gets reported, what one missed payment costs, how to get the money back, and who should wait.",
+  "ogTitle": "Secured Credit Card: Learn the Lingo",
+  "ogDesc": "One $200 deposit, followed month by month. What gets reported, what a missed payment does, and how you get the money back.",
   "eyebrow": "Credit &amp; Debt",
   "h1": "Secured Credit Card",
-  "heroSub": "You hand a bank $300 and it lends you your own $300 back, one purchase at a time, and reports how you handle it. The deposit is collateral, not a payment &mdash; you still get a bill, and you still have to pay it.",
+  "heroSub": "A credit card backed by your own cash. You hand over a deposit, often the same amount as your limit, and the bank can keep it if you don&rsquo;t pay. You still get a bill every month.",
   "aka": "collateralized credit card &middot; deposit-secured card &middot; credit-building card &middot; share-secured card",
-  "sourcedFrom": "Regulation Z, the CFPB, the FDIC, the NCUA and the FTC",
-  "termDescription": "A secured credit card is an ordinary credit card on which the cardholder gives the issuer a cash deposit that the issuer holds as collateral, usually equal to the credit limit. It is governed by Regulation Z (12 CFR part 1026) like any other credit card, including the first-year fee cap in section 1026.52(a) that limits required fees to 25 percent of the opening credit limit. The deposit is security for the debt, not a payment toward it, and the card only builds a credit file if the issuer chooses to report the account to the credit bureaus, which no law requires it to do.",
+  "sourcedFrom": "federal credit card rules, the CFPB, the FDIC and the Social Security Administration",
+  "termDescription": "A secured credit card is a credit card backed by a cash deposit that the card company holds as collateral, usually equal to the credit limit. The deposit does not pay the bill. It can help build a credit record if the company reports the account to the credit bureaus, and the deposit can be returned when the account is paid off and closed or moved to a regular card.",
   "alternateName": [
    "Secured Credit Card",
    "Collateralized Credit Card",
    "Deposit-Secured Credit Card",
    "Share-Secured Credit Card"
   ],
-  "articleHeadline": "Secured Credit Cards: The Deposit, the Fee Cap and the Utilization Math",
-  "articleDescription": "A plain-language explanation of secured credit cards for someone rebuilding a credit file from nothing: what the security deposit actually is and when you get it back, the Regulation Z first-year fee cap of 25 percent of the credit limit and the cliff in month thirteen, why credit bureau reporting is voluntary and must be confirmed before applying, a worked example showing how a $178 balance on a $300 limit reports as 59 percent or 8 percent depending on which day you pay, the five questions to ask an issuer, and an honest comparison with credit-builder loans, authorized-user status and co-signed cards.",
+  "articleHeadline": "Secured Credit Card: One $200 Deposit, Month by Month",
+  "articleDescription": "How a secured credit card works, shown with one $200 deposit followed month by month: what gets reported, what a missed payment costs, how to get the deposit back, what to ask first, and who should wait.",
   "shortVersion": [
-   "<strong>A secured credit card is an ordinary credit card that you back with a cash deposit. The deposit is collateral the issuer can seize if you stop paying &mdash; it is not a payment, not a prepaid balance, and it does not cover your bill. You still get a statement every month and you still owe every dollar of it.</strong>",
-   "It exists because lenders price credit off a credit file, and a file that does not exist cannot be priced. Your deposit removes the lender's downside, which is the only reason it can say yes to someone with no history or a wrecked one. That is the whole trade: you give up access to a few hundred dollars for a year or two, and in exchange an account with your name on it starts showing up on your credit report every month."
+   "<strong>A secured card can help you rebuild, but only if the company reports it to the credit bureaus and you pay on time. You get the deposit back when you pay the card to zero and close it, or when the company moves you to a regular card.</strong>",
+   "The deposit is not a payment. It sits there as a promise, and the bank can take it if you stop paying. No one can tell you how many points you will gain."
   ],
   "keyTakeaways": [
-   "<b>The deposit is collateral, not a payment.</b> Charge $178 and you owe $178. The deposit sits there untouched and only gets used if you stop paying &mdash; at which point you lose the money <i>and</i> take the <a href=\"charge-off.html\">charge-off</a> on your report.",
-   "<b>Regulation Z caps first-year fees at 25% of the opening credit limit</b> &mdash; <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.52(a)</a>. On a $300 limit that is $75. Late, over-limit and returned-payment fees sit outside the cap, and <b>the cap covers the first year only</b>.",
-   "<b>Reporting is voluntary and it is the entire point.</b> No law requires a creditor to furnish anything to a credit bureau. The CFPB's own checklist tells you to <em>&ldquo;ask your card issuer about reporting to the credit reporting companies&rdquo;</em> &mdash; a card that does not report is a debit card with an annual fee.",
-   "<b>A small limit makes the arithmetic brutal.</b> On a $300 limit, $90 is 30% <a href=\"credit-utilization.html\">utilization</a>. The same $60 tank of gas is 30% on a $200 limit and 1.2% on a $5,000 limit.",
-   "<b>The reported number is normally the statement balance, not what you owe after paying.</b> Paying by the due date protects you from interest and late marks; paying <i>before the statement closes</i> is what moves utilization.",
-   "<b>The deposit normally sits in an insured account</b> &mdash; $250,000 per depositor, per insured bank, per ownership category at an FDIC bank, the same at an NCUA credit union. That insures you against the <i>institution failing</i>. It does not stop the issuer applying your deposit to a balance you did not pay.",
-   "<b>Nothing requires an issuer to convert you to unsecured or return the deposit on a schedule.</b> The cardholder agreement decides. Issuers with 10,000+ accounts must post their agreements publicly and file them with the CFPB (<a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.58\" target=\"_blank\" rel=\"noopener\">&sect; 1026.58</a>) &mdash; read it before you apply."
+   "<b>Ask about reporting first.</b> No reporting, no rebuilding.",
+   "<b>One small bill is enough.</b> You don&rsquo;t need to fill the card up.",
+   "<b>In the first year, required fees can&rsquo;t pass 25% of your limit.</b> Late fees are extra, and the cap ends after that year.",
+   "<b>Get the refund terms in writing</b> before you send money.",
+   "<b>Behind on rent, facing a court judgment, or on SSI?</b> Read <a href=\"#wait\">who should wait</a> before you hand over cash."
   ],
   "sections": [
    {
-    "id": "definition",
-    "h2": "What a secured credit card actually is",
-    "html": "<p>Fourteen months out. A warehouse job paying into a credit union account that took three tries and two forms of ID to open. Three hundred and forty dollars in savings, the most there has ever been. And four declined card applications &mdash; not because the score is bad, but because there is no file to score. The one card that said yes, two years ago, charged $95 to open and $75 a year to keep, and after twelve months of on-time payments it had never appeared on a credit report.</p><p>A <b>secured credit card</b> is a credit card. That is the most useful sentence on this page: there is no secured credit card statute and no separate rulebook. It is an open-end, not-home-secured consumer credit plan under <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026\" target=\"_blank\" rel=\"noopener\">Regulation Z, 12 CFR part 1026</a>, exactly like the card in a millionaire's wallet. The single difference: you give the issuer a cash deposit, it holds that deposit as collateral, and the deposit usually sets your limit.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>You pledge $300 you can't touch, the bank lends you $300 you can spend, and every month it tells the credit bureaus how you handled it.</p></div><p>Being an ordinary card under Regulation Z is the reassuring part: the same rate-and-fee disclosure box before you apply, the same billing-error rights when a charge is wrong, the same advance notice before a rate goes up. Not a favor the issuer is doing you &mdash; the same regulation, which has no separate version for people with bad credit.</p><h3>The obstacle that usually comes first</h3><p>Most people rebuilding do not get stopped by the card. They get stopped one step earlier, at the deposit account, because a checking-account screening company like ChexSystems or Early Warning Services has a file on them. The CFPB is direct: you may be unable to open an account because <a href=\"https://www.consumerfinance.gov/ask-cfpb/i-was-denied-a-checking-account-because-of-a-report-what-can-i-do-en-1113/\" target=\"_blank\" rel=\"noopener\"><em>&ldquo;a checking account reporting company has negative information in its files about your checking history&rdquo;</em></a> &mdash; usually an unpaid overdraft left behind when an old account closed. Those companies answer to the Fair Credit Reporting Act, so you can pull your report and you get a free one after a denial. The <a href=\"../starting-over-after-prison.html\">starting over after prison guide</a> and <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> both walk that step. Solve it first.</p>"
+    "id": "months",
+    "h2": "One $200 deposit, month by month",
+    "html": "<p>Say you put down <b>$200</b> and get a <b>$200</b> limit, with no yearly fee. You put one thing on the card: a <b>$25</b> phone bill.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"A $200 secured card deposit followed month by month\"><table class=\"gls-tab\"><thead><tr><th>When</th><th>What you do</th><th>What gets reported</th><th>Your deposit</th></tr></thead><tbody><tr><td>Day 1</td><td>Send $200</td><td>Nothing yet</td><td>$200, held</td></tr><tr><td>Month 1</td><td>Charge $25, pay $25 by the due date</td><td>Open account, $200 limit, the balance, paid on time</td><td>$200</td></tr><tr><td>Months 2 to 6</td><td>The same</td><td>One more on-time month each time</td><td>$200</td></tr><tr><td>Month 7</td><td>Miss the payment, catch up two weeks later</td><td>Usually no late mark. You may owe a late fee</td><td>$200, if you caught up</td></tr><tr><td>Months 8 to 12</td><td>Back to paying on time</td><td>On-time months again</td><td>$200</td></tr><tr><td>After a year</td><td>Ask about a regular card, or pay to zero and close</td><td>Open, or closed with nothing owed</td><td>Due back to you</td></tr></tbody></table></div><p>That is the plan, not a promise. Lenders <a href=\"https://files.consumerfinance.gov/f/documents/cfpb_understand_your_credit_report_handout.pdf\" target=\"_blank\" rel=\"noopener\">typically update credit reports monthly</a>, but reporting is <a href=\"https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf\" target=\"_blank\" rel=\"noopener\">voluntary</a>. Ask when yours starts.</p><p>Why only $25? Scores look at how close you are to your limit. Some experts say stay under 30% of it, and <a href=\"https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/how-to-rebuild-your-credit/\" target=\"_blank\" rel=\"noopener\">others say under 10%</a>. On a $200 limit, $25 is 12.5%. A $60 tank of gas is already 30%.</p><p>The balance that gets reported is often the one on your statement, even if you pay it off a week later. If you had to charge more, paying some of it before the statement closes can bring that number down.</p>"
    },
    {
-    "id": "deposit",
-    "h2": "What the deposit is, and when you get it back",
-    "html": "<p>This is the misunderstanding that costs people the most, so it goes first and it goes in a box.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Watch this</span><p>The deposit is <b>not a payment</b>. It is not a prepaid balance and it is not credit you have already covered. When the statement arrives you owe the full amount on it, in cash, out of your checking account. People who assume the bank &ldquo;already has my money&rdquo; stop paying, lose the deposit, and take a charge-off on top of it.</p></div><p>The mechanic: you send $300, the issuer holds it, your limit is $300. You buy $62 of gas, a statement shows $62 due, you pay $62 from checking. The deposit does not move, and never will for as long as you pay.</p><p>It does not move because it is a <b>pledge</b> &mdash; security, in the legal sense &mdash; sitting there so the issuer can make itself whole if you walk away. If you stop paying and the account is <a href=\"charge-off.html\">charged off</a>, the issuer takes the deposit and applies it to the balance. You lose the cash, the charge-off still lands for anything it did not cover, and your file is worse than before you started.</p><h3>Where the money sits</h3><p>Usually in a deposit account at an FDIC-insured bank or a share account at an NCUA-insured credit union. Standard federal deposit insurance is <b>$250,000 per depositor, per insured bank, for each account ownership category</b>, and the <a href=\"https://ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">NCUA</a> insures member shares on the same terms.</p><p>Be precise, because this is routinely oversold. Deposit insurance protects you if <b>the institution fails</b>, and nothing else. It does not stop the issuer applying your deposit to a balance you did not pay, and it does not apply if the issuer is not an insured depository or parks the money outside an insured deposit account. So the question is not &ldquo;is it FDIC insured&rdquo; but <b>&ldquo;where exactly does this sit, and does the agreement say so.&rdquo;</b></p><h3>Getting it back</h3><p>No rule in Regulation Z sets a deadline for returning a security deposit. The agreement governs, and there are three endings:</p><ul><li><b>You close it in good standing.</b> The issuer clears the final balance and refunds the rest, on the agreement's timetable.</li><li><b>The issuer releases it and leaves the account open</b> &mdash; &ldquo;graduating&rdquo; to unsecured. The outcome people want, and the one nobody is required to give you: it is generally discretionary rather than contractual. Ask to see it in writing, and expect not to find it.</li><li><b>You default.</b> The deposit is gone and the derogatory record stays.</li></ul><p>This is money parked, not money working. Don't pledge what you might need &mdash; that is what an <a href=\"emergency-fund.html\">emergency fund</a> is for.</p>"
+    "id": "missed",
+    "h2": "What a missed payment does to the deposit",
+    "html": "<p>A payment that arrives <a href=\"https://www.consumerfinance.gov/ask-cfpb/when-is-my-credit-card-payment-considered-to-be-late-en-79/\" target=\"_blank\" rel=\"noopener\">by 5 p.m. on the due date</a> is on time. After that, it gets worse in steps.</p><ul><li><b>The first days.</b> You can get a late fee. It <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/appendix-Supplement%20I%20to%20Part%201026\" target=\"_blank\" rel=\"noopener\">can&rsquo;t be more than the minimum payment</a> you missed. If your minimum was $25, the fee can be $25 at most. Then you owe $50, plus any interest.</li><li><b>30 days late.</b> This is the first late mark <a href=\"https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf\" target=\"_blank\" rel=\"noopener\">credit reports usually show</a>. Most negative marks <a href=\"https://files.consumerfinance.gov/f/documents/cfpb_understand_your_credit_report_handout.pdf\" target=\"_blank\" rel=\"noopener\">stay for seven years</a>.</li><li><b>Any time you are behind.</b> The bank may <a href=\"https://www.fdic.gov/resources/consumers/consumer-news/documents/2021/2021-08.pdf\" target=\"_blank\" rel=\"noopener\">use part of your deposit</a> to make the payment. Your agreement says when.</li><li><b>By 180 days.</b> Banks generally have to <a href=\"https://www.occ.gov/news-issuances/bulletins/2014/bulletin-2014-37.html\" target=\"_blank\" rel=\"noopener\">write the account off as a loss</a> by then, and some do it sooner. That is a <a href=\"charge-off.html\">charge-off</a>.</li></ul><div class=\"gls-box\"><span class=\"gls-lbl\">If you never catch up</span><p>Say fees and interest push what you owe to <b>$260</b>. The bank keeps your $200.<br>$260 &minus; $200 = <b>$60 you still owe</b>, and the charge-off is on your report.</p></div><p>If you know a payment will be late, call before the due date and ask what they can do. Paying even the minimum on time keeps the late mark off.</p>"
    },
    {
-    "id": "reporting",
-    "h2": "Reporting is the whole point, and nobody is required to do it",
-    "html": "<p>Almost every article on secured cards skips this, and it decides whether the product works at all.</p><p><b>No federal law requires a creditor to report anything to a credit bureau.</b> The Fair Credit Reporting Act governs the accuracy of what furnishers report and lets you dispute errors. It does not compel a lender to furnish at all. The CFPB's own study of the system, <a href=\"https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf\" target=\"_blank\" rel=\"noopener\">Key Dimensions and Processes in the U.S. Credit Reporting System</a>, says so in its section on furnisher incentives: reporting to credit bureaus and other consumer reporting agencies by creditors is voluntary, and historically has been.</p><p>A secured card that does not report is a debit card with an annual fee: pay it perfectly for twelve months and finish with the same empty file, minus the fees. The CFPB's building-credit checklist puts it in one clause to treat as an instruction: <em>&ldquo;be sure to ask your card issuer about reporting to the credit reporting companies.&rdquo;</em></p><h3>Ask it properly</h3><p>&ldquo;Do you report to the bureaus?&rdquo; gets a yes from almost everyone. The version that gets a real answer has three parts:</p><ul><li><b>Which bureaus?</b> There are three nationwide agencies &mdash; Equifax, Experian and TransUnion &mdash; and lenders pull different ones, so a single-bureau tradeline is worth about a third of what you think.</li><li><b>How often?</b> Monthly is the norm. Get the word &ldquo;monthly.&rdquo;</li><li><b>Starting when?</b> Some issuers report from the first statement, some after a cycle or two.</li></ul><p>One thing you cannot resolve by asking: whether a tradeline flagged <i>secured</i> is scored differently from an unsecured one. The model developers do not publish it, so a confident answer is a guess.</p><h3>Reporting runs both ways</h3><p>A card that reports on-time payments reports late ones with the same diligence, and on a thin file a single payment reported 30 days late is disproportionately damaging, because there is nothing else to dilute it. That is the case for one small recurring charge on autopay rather than using the card as a spending account &mdash; not because the card is dangerous, but because a thin <a href=\"credit-score.html\">credit file</a> is fragile. <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> has the sequencing.</p>"
+    "id": "refund",
+    "h2": "How to get your deposit back",
+    "html": "<p>There are two ways. You close the card, or the company moves you to a regular card and lets go of the deposit. Many secured cards <a href=\"https://files.consumerfinance.gov/f/documents/201612_cfpb_credit_invisible_checklist.PDF\" target=\"_blank\" rel=\"noopener\">have a path to a regular card</a>, but it is up to the company.</p><ol><li>Stop using the card. Move any bill that charges it by itself.</li><li>Pay the balance to zero. Wait for one more statement, because leftover interest can show up.</li><li>Ask to close it, or to switch to a regular card. Ask what date the deposit goes out, how it comes, and what address they have for you.</li><li>Write down the date and the name of the person. Keep the last statement showing $0.</li></ol><p>We found no federal rule that sets a deadline for the refund. Your card agreement sets it. If you can&rsquo;t find yours, ask. The company has to post it online or <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.58\" target=\"_blank\" rel=\"noopener\">send a copy within 30 days</a>.</p><p>Before you close, know that <a href=\"https://www.consumerfinance.gov/ask-cfpb/does-it-hurt-my-credit-to-close-a-credit-card-en-1231/\" target=\"_blank\" rel=\"noopener\">closing a card can lower your score</a>, sometimes only for a while. If the card has a yearly fee, closing may still be the better deal.</p><div class=\"gls-box\"><span class=\"gls-lbl\">If the money doesn&rsquo;t come</span><p>File a complaint with the Consumer Financial Protection Bureau (CFPB) <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener\">online</a> or at <a href=\"tel:18554112372\">1-855-411-2372</a>. Most companies answer within 15 days.</p></div>"
    },
    {
     "id": "fees",
-    "h2": "The 25% first-year fee cap, and the cliff in month thirteen",
-    "html": "<p>The best consumer-protection fact about this product, and almost never mentioned.</p><p><a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.52(a)(1)</a> says the total fees a consumer is required to pay on a credit card account <em>&ldquo;during the first year after account opening must not exceed 25 percent of the credit limit in effect when the account is opened.&rdquo;</em> It applies to every consumer credit card, secured or not.</p><div class=\"gls-formula\"><code>first-year fee ceiling = 25% &times; opening credit limit</code></div><table><thead><tr><th>Opening credit limit</th><th>Most the required fees can total in year one</th></tr></thead><tbody><tr><td>$200</td><td>$50</td></tr><tr><td>$300</td><td>$75</td></tr><tr><td>$500</td><td>$125</td></tr><tr><td>$1,000</td><td>$250</td></tr></tbody></table><p>Section 1026.52(a)(2) excludes <em>&ldquo;late payment fees, over-the-limit fees, and returned-payment fees.&rdquo;</em> So a card can sit at the ceiling on annual fees and still charge for a missed payment on top.</p><h3>What the cap does not do</h3><p>It does not make the ceiling reasonable: 25% is a maximum, not a benchmark, and plenty of credit-union secured cards charge <b>nothing</b>. And it runs one year &mdash; in month thirteen it is gone, which is where fee-loaded programs make their money.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p>A $300 limit with a $75 annual fee. Year one: $75 of required fees &mdash; exactly 25% of $300, right at the ceiling and compliant. Year two: the same $75 plus an $8.25 monthly &ldquo;account servicing&rdquo; charge. $75 + ($8.25 &times; 12) = <b>$174</b> in one year on a $300 limit.</p><p class=\"gls-result\">$174 is 58% of the credit limit &mdash; and &sect; 1026.52(a) has nothing to say about it, because the cap covered year one only.</p></div><p>Second bite: a fee billed <i>to the card</i> eats the limit. A $75 annual fee on a $300 account leaves $225 of room and 25% utilization before you buy anything.</p><h3>Why the APR is not the number to shop on</h3><p>On a credit card, Regulation Z computes the APR from the periodic rate (<a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.14\" target=\"_blank\" rel=\"noopener\">&sect; 1026.14(b)</a>), and <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-A/section-1026.4\" target=\"_blank\" rel=\"noopener\">&sect; 1026.4(c)(4)</a> excludes from the finance charge <em>&ldquo;fees charged for participation in a credit plan, whether assessed on an annual or other periodic basis.&rdquo;</em> So <b>a card's annual fee is not in its APR</b> &mdash; the opposite of a closed-end loan like a mortgage, where the APR folds fees in (see <a href=\"apr.html\">APR</a> and <a href=\"finance-charge.html\">finance charge</a>). So 24.99% on a no-fee card and 24.99% on a card carrying $174 in annual fees are not the same product. And if you pay in full, the <a href=\"grace-period.html\">grace period</a> means no interest on purchases at all &mdash; making the fees the whole cost of ownership.</p><h3>Three patterns aimed at this audience</h3><ul><li><b>Fee-harvester cards.</b> An <i>unsecured</i> subprime card with an application or program fee, a monthly maintenance charge and a $300 limit. It costs about what a bad secured card costs, except there is no deposit, so nothing comes back.</li><li><b>Cards that do not report.</b> The fee is real and the benefit is zero.</li><li><b>Credit repair outfits charging up front.</b> The Credit Repair Organizations Act is flat: <a href=\"https://www.law.cornell.edu/uscode/text/15/1679b\" target=\"_blank\" rel=\"noopener\">15 U.S.C. &sect; 1679b(b)</a> bars charging for a service <em>&ldquo;before such service is fully performed,&rdquo;</em> and the FTC's <a href=\"https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule\" target=\"_blank\" rel=\"noopener\">Telemarketing Sales Rule</a> restricts advance fees on phone sales. Per the CFPB you also get three business days to cancel, and nobody can lawfully remove negative information that is accurate and current.</li></ul>"
-   },
-   {
-    "id": "utilization",
-    "h2": "The arithmetic of a small limit",
-    "html": "<p>Credit utilization is one division problem.</p><div class=\"gls-formula\"><code>utilization = reported balance &divide; credit limit</code></div><p>The commonly cited target is 30%, and it is worth being exact about its provenance. The CFPB says <em>&ldquo;experts advise keeping your use of credit at no more than 30 percent of your total credit limit&rdquo;</em> &mdash; note the phrasing. It attributes the figure to experts, not a rule. <b>No agency sets 30% and no statute mentions it.</b> A useful convention, not law. On a rebuilding-sized limit it means this:</p><table><thead><tr><th>Credit limit</th><th>Balance that is 30%</th><th>Balance that is 10%</th></tr></thead><tbody><tr><td>$200</td><td>$60</td><td>$20</td></tr><tr><td>$300</td><td>$90</td><td>$30</td></tr><tr><td>$500</td><td>$150</td><td>$50</td></tr><tr><td>$1,000</td><td>$300</td><td>$100</td></tr><tr><td>$5,000</td><td>$1,500</td><td>$500</td></tr></tbody></table><p>One tank of gas. Sixty dollars is <b>30% utilization on a $200 limit</b> and <b>1.2% on a $5,000 limit</b>. Nothing about the person or the behavior changed &mdash; the denominator changed. That is the structural unfairness of a small limit, and the only way to beat it is to control the numerator, which is a question of timing.</p><h3>The two dates on a credit card</h3><p>Every card has a <b>statement closing date</b>, when the cycle ends and the balance is struck, and a <b>payment due date</b> weeks after it. Most people only know the second.</p><p>The balance an issuer furnishes to the bureaus is normally the <b>statement balance</b>: the number as of the closing date, before your payment arrives. That is industry practice rather than a rule, so ask yours. Where it holds, the consequence is entirely under your control:</p><div class=\"gls-box\"><span class=\"gls-lbl\">The thing to take away</span><p>Paying <b>by the due date</b> protects you from interest and from a late mark. Paying <b>before the statement closes</b> is what moves the utilization number that gets reported. Two different actions on two different days &mdash; and doing only the first is why people pay a card in full every month and still see 59% on their report.</p></div><p>So find the closing date and pay the card down a few days before it. You can run $178 through a $300 card every month and have it report $25, forever, without a cent of interest. Run your own figures with the <a href=\"../credit-utilization-calculator.html\">credit utilization calculator</a>, and see <a href=\"credit-utilization.html\">credit utilization</a> for how the ratio works across several accounts.</p>"
-   },
-   {
-    "id": "example",
-    "h2": "Worked example: $300 deposit, one month, two payment dates",
-    "html": "<p>Same card, same spending, same total paid, same perfect payment history. The only variable is the day the money leaves checking.</p><p>Setup: a $300 deposit, a $300 limit, no annual fee, a statement closing on the <b>20th</b>. Spending: $62 of gas on the 3rd, a $45 phone bill on the 8th, $71 of groceries on the 15th &mdash; <b>$178 total</b>.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p><b>Version A &mdash; pay in full, after the statement.</b> Nothing is paid during the cycle. The statement closes on the 20th showing $178, and that is the figure furnished to the bureaus: $178 &divide; $300 = <b>59.3% utilization</b>. You then pay the full $178 by the due date, so no interest, no late mark, deposit untouched.</p><p><b>Version B &mdash; pay before the statement closes.</b> Identical $178 of spending. On the 18th, two days before the cycle ends, you pay $153. The statement closes on the 20th showing $178 &minus; $153 = $25, and that is what gets furnished: $25 &divide; $300 = <b>8.3% utilization</b>. You pay the remaining $25 by the due date. Again no interest, no late mark, deposit untouched.</p><p class=\"gls-result\">Reported utilization: <b>59.3% in Version A, 8.3% in Version B.</b> Same $178 spent, same $178 paid, same month, zero interest either way. The entire difference is a two-day shift in when you hit &ldquo;pay.&rdquo;</p></div><h3>Now the cost of the card itself</h3><p>Twelve months of Version B on a no-fee credit-union secured card costs <b>$0</b> in fees. Your total outlay is the $300 you cannot touch, and you get that back.</p><p>Identical behavior on a card with a $75 annual fee costs <b>$75</b>, the fee occupies a quarter of the limit the day it posts, and in year two the cap no longer applies. Two identical credit files at $0 and $75 &mdash; with a $174 second year waiting on the wrong one. The arithmetic here is our own calculation on realistic numbers, not anyone's published figure.</p>"
+    "h2": "The fee rule, and where it stops",
+    "html": "<p>In the first year, the fees you are required to pay can&rsquo;t add up to <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">more than 25% of your starting limit</a>. On $200, that is <b>$50</b>. Late fees and returned-payment fees don&rsquo;t count toward it.</p><p>A $50 yearly fee is usually charged to the card itself. So you would start with $150 to spend and 25% of the limit used before you buy anything. From the second year on, this cap is gone. Ask for that number too.</p>"
    },
    {
     "id": "questions",
-    "h2": "Five questions to ask before you apply",
-    "html": "<p>Ask on the phone, or find them in the agreement. Every one has a bad answer, and the bad answer is the useful part.</p><ol><li><p><b>&ldquo;Do you report this account to all three nationwide credit bureaus, and how often?&rdquo;</b></p><p>You want three names and the word &ldquo;monthly.&rdquo; A rep who cannot name the bureaus, or who says &ldquo;we report to the credit agencies&rdquo; and moves on, has not answered. Confirm it in writing.</p></li><li><p><b>&ldquo;What is the total of every fee I am required to pay in the first twelve months &mdash; and what changes in month thirteen?&rdquo;</b></p><p>Get a dollar figure and check it against 25% of the limit offered. Ask about year two separately, because that is where the cap stops.</p></li><li><p><b>&ldquo;Where does my deposit sit, does it earn anything, and exactly what has to happen for me to get it back?&rdquo;</b></p><p>You want a named account type at a named insured institution and a written release condition. &ldquo;We hold it&rdquo; is not an answer about your money.</p></li><li><p><b>&ldquo;Is there a written path to an unsecured card, and if I convert, is it the same account?&rdquo;</b></p><p>The second half matters more than it sounds. Account history is one of the few assets a thin file has, so converting an existing account and opening a new one are different outcomes. Whether an issuer preserves the account is its own practice, not a rule.</p></li><li><p><b>&ldquo;What day does my statement close?&rdquo;</b></p><p>Nobody asks this, and it hands you control of the number two sections above.</p></li></ol><div class=\"gls-where\"><span class=\"gls-lbl\">Where you'll see it</span><p>You do not have to take a rep's word for any of it. Under <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.58\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.58</a>, a card issuer must post its agreements on a publicly available website and file them quarterly with the CFPB, with a de minimis exception below 10,000 open accounts. So for most issuers the actual contract, deposit terms included, is public before you apply. Read the deposit section and the fee schedule: twenty minutes against a year of fees.</p></div>"
+    "h2": "What to ask before you hand over a deposit",
+    "html": "<div class=\"gls-box\"><span class=\"gls-lbl\">Say this</span><p>&ldquo;Do you report this card to Equifax, Experian and TransUnion every month, and starting when? What is every fee I have to pay in year one, and in year two? When exactly do I get my deposit back, and how long does it take? If I miss a payment, when do you take it out of the deposit? Can you show me where that is written?&rdquo;</p></div><p>&ldquo;We report to the bureaus&rdquo; is not a full answer. Get the three names. And look for the deposit in the paperwork. A card company <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/appendix-Supplement%20I%20to%20Part%201026\" target=\"_blank\" rel=\"noopener\">can&rsquo;t just bury a claim</a> on your bank account in the fine print. You have to know about it and agree to it.</p><p>Ask which bank or credit union holds the money, too. <a href=\"fdic-insurance.html\">Deposit insurance</a> covers you if an insured bank fails. It does not stop the bank from taking the deposit for a bill you didn&rsquo;t pay.</p>"
    },
    {
-    "id": "alternatives",
-    "h2": "The other three doors, and what each one costs you",
-    "html": "<p>A secured card is one of four common ways to put a payment history on an empty file. Different instruments, reporting different things, and none is the right answer for everyone.</p><table><thead><tr><th>Route</th><th>What you put up</th><th>What lands on your report</th><th>What can go wrong</th></tr></thead><tbody><tr><td><b>Secured card</b></td><td>A cash deposit, usually equal to the limit</td><td>A revolving account in your own name &mdash; <i>if</i> the issuer reports</td><td>Fees; a non-reporting issuer; losing the deposit to a charge-off</td></tr><tr><td><b>Credit-builder loan</b></td><td>Nothing up front &mdash; the loan sits locked in savings while you repay it</td><td>An <i>installment</i> account, not revolving; you end with savings, not a refund</td><td>You cannot spend it while paying for it; a missed payment reports as loan delinquency</td></tr><tr><td><b>Authorized user</b></td><td>Nothing. Someone adds you to their card</td><td>Their account history, on your file &mdash; if that issuer reports authorized users, and not all do</td><td>Their utilization and their late payments land on you; they can remove you at any time</td></tr><tr><td><b>Co-signed card</b></td><td>Your signature, or theirs</td><td>The account, on both files</td><td>The co-signer is on the hook for the whole balance, and it is the hardest to unwind</td></tr></tbody></table><p>On the credit-builder loan the CFPB describes the structure directly: institutions, typically credit unions, deposit a small loan of often $300 to $1,000 into a locked savings account and you repay it over 6 to 24 months. It reports as installment credit, so no utilization ratio attaches at all.</p><p>On co-signing the CFPB is blunt: <em>&ldquo;If you co-sign a loan, you're legally obligated to repay the loan if the primary borrower is unable to.&rdquo;</em> The risk runs both directions between two people who are usually family, which makes it the one to think hardest about. Rebuilding after a bankruptcy, <a href=\"../after-financial-collapse.html\">the after-financial-collapse guide</a> covers what to open and when.</p><h3>What is sourced here, and what isn't</h3><table><thead><tr><th>Confidence</th><th>Claim</th></tr></thead><tbody><tr><td><b>Confirmed</b></td><td>The 25% first-year fee cap and its exclusions (&sect; 1026.52(a)); annual fees excluded from a card's APR (&sect;&sect; 1026.14(b), 1026.4(c)(4)); agreements posted and filed above 10,000 accounts (&sect; 1026.58); voluntary creditor reporting (CFPB white paper); $250,000 of FDIC and NCUA insurance; the credit-repair advance-fee ban (15 U.S.C. &sect; 1679b(b))</td></tr><tr><td><b>Convention</b></td><td>The 30% utilization target &mdash; the CFPB attributes it to &ldquo;experts&rdquo; and no agency sets it; that the <i>statement</i> balance is the figure furnished to the bureaus &mdash; industry practice, not a rule; the $200&ndash;$500 deposit framing &mdash; an observed range, and the CFPB's checklist cites $50&ndash;$300</td></tr><tr><td><b>Unverified</b></td><td>Whether a tradeline flagged &ldquo;secured&rdquo; is scored differently from an unsecured one; whether a small reported balance scores better than $0; whether an issuer's conversion preserves the original account and its age</td></tr></tbody></table>"
-   },
-   {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<ul><li><b>Treating the deposit as a payment.</b> The most expensive mistake here. You still get a bill and you still owe it. Not paying because the bank &ldquo;already has my money&rdquo; costs you the deposit <i>and</i> hands you a <a href=\"charge-off.html\">charge-off</a> &mdash; worse than where you started.</li><li><b>Not confirming that it reports.</b> Twelve months of flawless payments on a non-reporting card is twelve months of nothing.</li><li><b>Shopping on APR.</b> Pay in full every month and you never touch the interest rate. The annual fee, which is not in the APR, is the whole cost of the card &mdash; and the 25% ceiling on it is a first-year rule, so ask about month thirteen before you sign.</li><li><b>Paying by the due date and wondering why utilization is still 59%.</b> The due date protects your payment history. The closing date sets the reported balance.</li><li><b>Maxing the card because the deposit &ldquo;covers&rdquo; it.</b> A $300 balance on a $300 limit reports as 100% utilization no matter how much collateral sits behind it. The bureaus never see the deposit.</li><li><b>Closing it the moment it goes unsecured.</b> That account is now the oldest thing on your file, and the history is what you spent a year building. Straight trade-off against the annual fee &mdash; write both numbers down first.</li><li><b>Paying someone to fix it.</b> Advance fees for credit repair are barred by statute, no company can lawfully remove accurate current information, and disputing a real error is free.</li></ul>"
+    "id": "wait",
+    "h2": "Who should not get one yet",
+    "html": "<ul><li><b>You are behind on rent, lights or food.</b> That $200 does more there. You can&rsquo;t count on getting it back fast. <a href=\"../need-help-today.html\">Get Help</a> lists who to call.</li><li><b>You lost a debt lawsuit, or your bank account is frozen.</b> With a court order, a collector can <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-a-debt-collector-take-my-social-security-or-va-benefits-en-1157/\" target=\"_blank\" rel=\"noopener\">take money from a bank account</a>. A deposit in your name could be at risk too. Talk to legal aid first.</li><li><b>You can&rsquo;t cover one small bill every month yet.</b> A card reports late payments the same way it reports good ones.</li></ul><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">On SSI? Ask before you send a deposit</span><p>You can have <a href=\"https://www.ssa.gov/news/en/cola/factsheets/2027.html\" target=\"_blank\" rel=\"noopener\">$2,000 in countable resources, or $3,000 for a couple</a>. Money counts if you <a href=\"https://www.ssa.gov/OP_Home/cfr20/416/416-1201.htm\" target=\"_blank\" rel=\"noopener\">have the right to turn it into cash</a>. We found no Social Security rule that names card deposits, so don&rsquo;t guess. Call <a href=\"tel:18007721213\">1-800-772-1213</a>, tell them how you would get the deposit back, and ask for the answer in writing.</p></div>"
    }
   ],
   "faq": [
    {
-    "q": "What is a secured credit card?",
-    "a": "A secured credit card is an ordinary credit card that you back with a cash deposit the issuer holds as collateral. The deposit usually sets your credit limit, so a $300 deposit typically buys a $300 limit. Legally it is an open-end, not-home-secured consumer credit plan under Regulation Z, 12 CFR part 1026, exactly like any other credit card, which means the same disclosure, billing-error and rate-change-notice protections apply. The deposit is security for the debt, not a payment toward it. You still receive a monthly statement and you still owe every dollar on it."
+    "q": "Can I be turned down even if I have the deposit?",
+    "a": "Yes. A card company has to look at <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.51\" target=\"_blank\" rel=\"noopener\">whether you can make the payments</a>, based on your income or assets and what you already owe. Ask what they check before you apply."
    },
    {
-    "q": "Does the security deposit pay my credit card bill?",
-    "a": "No, and this is the most common and most expensive misunderstanding about the product. The deposit is collateral, held in reserve in case you stop paying. If you charge $178, you owe $178 in cash out of your own checking account, and the deposit does not move. It only gets used if you default, at which point the issuer applies it against the balance, the charge-off still appears on your credit report for anything the deposit did not cover, and you have lost both the money and the record."
+    "q": "Is a prepaid card the same thing?",
+    "a": "No. With a prepaid card you spend your own money, and <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/\" target=\"_blank\" rel=\"noopener\">it does not build credit</a>. Neither does a debit card."
    },
    {
-    "q": "How much can a secured credit card charge in fees?",
-    "a": "During the first year after the account opens, 12 CFR 1026.52(a) limits the total fees you are required to pay to 25 percent of the credit limit in effect at opening. On a $300 limit that is $75. Late payment fees, over-the-limit fees and returned-payment fees are excluded from the cap, as are fees you are not required to pay. The cap covers the first year only, so a fee schedule can rise sharply in month thirteen. Some credit-union secured cards charge no fee at all."
+    "q": "Is there a way to build credit without a deposit?",
+    "a": "A credit-builder loan. The bank or credit union holds the loan money while you make small payments, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-some-ways-to-start-or-rebuild-a-good-credit-history-en-2155/\" target=\"_blank\" rel=\"noopener\">usually over 6 to 24 months</a>, and you get the money at the end. Ask about fees. A missed payment can hurt you there too."
    },
    {
-    "q": "Do all secured credit cards report to the credit bureaus?",
-    "a": "No. Reporting is voluntary. No federal law requires a creditor to furnish account information to a credit bureau, and the CFPB's own study of the credit reporting system says that reporting by creditors is voluntary and historically has been. That makes it the single most important question to settle before you apply, because a card that does not report builds nothing. The CFPB's building-credit checklist tells you directly to ask your card issuer about reporting. Ask which of the three nationwide bureaus, and ask how often."
+    "q": "What if no bank will open an account for me?",
+    "a": "You may have an old unpaid account on a checking account report. If a bank turns you down because of one, you can <a href=\"https://www.consumerfinance.gov/ask-cfpb/i-was-denied-a-checking-account-because-of-a-report-what-can-i-do-en-1113/\" target=\"_blank\" rel=\"noopener\">get that report free</a> and dispute what is wrong. Some banks have accounts with no overdrafts that are easier to get."
    },
    {
-    "q": "Why is my utilization high when I pay the card in full every month?",
-    "a": "Because the balance sent to the credit bureaus is normally the statement balance, struck on your statement closing date, not the zero balance you leave after paying. Paying by the due date protects you from interest and from a late mark. Paying before the closing date is what lowers the number that gets reported. On a $300 limit, a $178 statement balance reports as 59 percent; paying $153 two days before the cycle closes leaves $25 on the statement, which reports as 8 percent. Same spending, same interest, different reported figure."
-   },
-   {
-    "q": "When do I get my security deposit back?",
-    "a": "When the cardholder agreement says, because no rule in Regulation Z sets a deadline. In practice there are three endings: you close the account in good standing and the issuer refunds what is left after the final balance clears; the issuer converts the account to unsecured and releases the deposit; or you default and the deposit is applied to the debt. Graduation to unsecured is generally discretionary rather than guaranteed, so read the deposit-release terms in the agreement before you apply rather than after."
-   },
-   {
-    "q": "Is a secured card better than a credit-builder loan?",
-    "a": "They are different instruments and neither is universally better. A secured card reports a revolving account, gives you a card you can actually use, and returns your deposit at the end. A credit-builder loan reports an installment account with no utilization ratio attached, requires no money up front because the loan sits locked in a savings account while you repay it, and leaves you with savings rather than a refund. The card exposes you to fees and utilization arithmetic; the loan locks up the money you are paying for and reports a missed payment as loan delinquency."
+    "q": "Should I pay a company to fix my credit?",
+    "a": "Be careful. A credit repair company <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-credit-repair-companies-en-1343/\" target=\"_blank\" rel=\"noopener\">can&rsquo;t charge you before the work is done</a>, and you can cancel within three business days. Nobody can remove bad marks that are true and current. Disputing a mistake yourself is free."
    }
   ],
   "related": [
    {
     "label": "Credit Utilization",
-    "blurb": "The ratio a small limit makes brutal",
+    "blurb": "How much of your limit you are using, and why a small limit makes it jump",
     "slug": "credit-utilization"
    },
    {
     "label": "Credit Score",
-    "blurb": "What the reported account is actually feeding",
+    "blurb": "What the reported account feeds into",
     "slug": "credit-score"
    },
    {
     "label": "Charge-Off",
-    "blurb": "What it means when a creditor gives up on you",
+    "blurb": "What it means when a lender writes your account off",
     "slug": "charge-off"
    },
    {
-    "label": "Grace Period",
-    "blurb": "Why paying in full means the APR never touches you",
-    "slug": "grace-period"
-   },
-   {
-    "label": "Finance Charge",
-    "blurb": "The fees that count as interest, and the ones that don't",
-    "slug": "finance-charge"
+    "label": "Emergency Fund",
+    "blurb": "The cash to have before you lock any away",
+    "slug": "emergency-fund"
    }
   ],
   "next": [
-   "<li>Run the numbers on your own limit with the <a href=\"../credit-utilization-calculator.html\">credit utilization calculator</a> &mdash; balance and limit in, the reported percentage out.</li>",
-   "<li>Work through <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a>, where the credit file, the records and the order to do things in are laid out &mdash; free, no account.</li>",
-   "<li>If the deposit account is the thing blocking you, start at <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> or the <a href=\"../starting-over-after-prison.html\">starting over after prison guide</a>.</li>",
-   "<li>If this follows a bankruptcy or a collapse, <a href=\"../after-financial-collapse.html\">the after-financial-collapse guide</a> covers collectors, timelines and what to rebuild first.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
+   "<li><a href=\"../credit-utilization-calculator.html\">Credit utilization calculator</a>: put in a balance and a limit, see the percent.</li>",
+   "<li><a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> covers credit, records and what to do in what order.</li>",
+   "<li><a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> if you still need a bank account or the rent comes first.</li>",
+   "<li><a href=\"../starting-over-after-prison.html\">Starting over after prison</a> and <a href=\"../after-financial-collapse.html\">after a financial collapse</a> walk through rebuilding from zero.</li>"
   ],
   "sources": [
-   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.52 &mdash; Limitations on fees</a> &mdash; the first-year cap of 25 percent of the opening credit limit in (a)(1), and the exclusion of late payment, over-the-limit and returned-payment fees in (a)(2).</li>",
-   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-A/section-1026.4\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.4 &mdash; Finance charge</a> &mdash; subsection (c)(4) excludes fees charged for participation in a credit plan, annual or otherwise, from the finance charge, which together with the periodic-rate method in <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-B/section-1026.14\" target=\"_blank\" rel=\"noopener\">&sect; 1026.14(b)</a> is why a card's annual fee is not in its APR.</li>",
-   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.58\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.58 &mdash; Internet posting of credit card agreements</a> &mdash; the requirement to post agreements publicly and submit them quarterly to the Bureau, and the exception for issuers with fewer than 10,000 open accounts.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf\" target=\"_blank\" rel=\"noopener\">Key Dimensions and Processes in the U.S. Credit Reporting System</a> &mdash; the statement, in the section on furnisher incentives, that reporting to credit bureaus and other consumer reporting agencies by creditors is voluntary and historically has been.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://files.consumerfinance.gov/f/documents/201612_cfpb_credit_invisible_checklist.PDF\" target=\"_blank\" rel=\"noopener\">Building credit from scratch</a> &mdash; the instruction to ask your card issuer about reporting to the credit reporting companies, the $50&ndash;$300 deposit range, and the description of a credit-builder loan.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/\" target=\"_blank\" rel=\"noopener\">How do I get and keep a good credit score?</a> &mdash; the 30 percent utilization figure, attributed by the CFPB to experts rather than to any rule.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-credit-repair-companies-en-1343/\" target=\"_blank\" rel=\"noopener\">What should I know about credit repair companies?</a> &mdash; the advance-fee ban, the three-business-day cancellation right, and that no company can lawfully remove accurate current information. The statutory basis is <a href=\"https://www.law.cornell.edu/uscode/text/15/1679b\" target=\"_blank\" rel=\"noopener\">15 U.S.C. &sect; 1679b(b)</a>, with the FTC's <a href=\"https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule\" target=\"_blank\" rel=\"noopener\">Telemarketing Sales Rule</a> restricting advance fees on phone sales.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/i-was-denied-a-checking-account-because-of-a-report-what-can-i-do-en-1113/\" target=\"_blank\" rel=\"noopener\">I was denied a checking account because of a report. What can I do?</a> &mdash; checking-account screening companies, your FCRA rights after a denial, and the seven-year limit on most negative information.</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance\" target=\"_blank\" rel=\"noopener\">Deposit Insurance At A Glance</a> &mdash; the standard $250,000 per depositor, per insured bank, for each account ownership category, and what deposit insurance does not cover. The <a href=\"https://ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">NCUA's share insurance</a> is the same $250,000 per share owner, per insured credit union, per ownership category.</li>"
+   "<li>Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">12 CFR 1026.52</a>: the 25% first-year fee cap and what it leaves out.</li>",
+   "<li>Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/appendix-Supplement%20I%20to%20Part%201026\" target=\"_blank\" rel=\"noopener\">Official comments to Regulation Z</a>: a late fee can&rsquo;t pass the minimum payment (comment 52(b)(2)(i)), and what it takes for a card company to have a claim on a deposit (comment 12(d)(2)).</li>",
+   "<li>Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.58\" target=\"_blank\" rel=\"noopener\">12 CFR 1026.58</a>: your right to a copy of your card agreement.</li>",
+   "<li>Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.51\" target=\"_blank\" rel=\"noopener\">12 CFR 1026.51</a>: the card company has to consider your ability to pay.</li>",
+   "<li>CFPB, <a href=\"https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/how-to-rebuild-your-credit/\" target=\"_blank\" rel=\"noopener\">How to rebuild your credit</a>: secured cards, the refund, and the 30% and 10% figures.</li>",
+   "<li>CFPB, <a href=\"https://files.consumerfinance.gov/f/documents/201612_cfpb_credit_invisible_checklist.PDF\" target=\"_blank\" rel=\"noopener\">Building credit from scratch</a>: ask about reporting, and moving to a regular card.</li>",
+   "<li>CFPB, <a href=\"https://files.consumerfinance.gov/f/201212_cfpb_credit-reporting-white-paper.pdf\" target=\"_blank\" rel=\"noopener\">Key Dimensions and Processes in the U.S. Credit Reporting System</a>: reporting is voluntary, and the 30-days-late mark.</li>",
+   "<li>CFPB, <a href=\"https://files.consumerfinance.gov/f/documents/cfpb_understand_your_credit_report_handout.pdf\" target=\"_blank\" rel=\"noopener\">Understand your credit report</a>: monthly updates and seven years for most negative marks.</li>",
+   "<li>FDIC, <a href=\"https://www.fdic.gov/resources/consumers/consumer-news/documents/2021/2021-08.pdf\" target=\"_blank\" rel=\"noopener\">Consumer News, August 2021</a>: the bank can use part of the deposit to make a missed payment.</li>",
+   "<li>Office of the Comptroller of the Currency, <a href=\"https://www.occ.gov/news-issuances/bulletins/2014/bulletin-2014-37.html\" target=\"_blank\" rel=\"noopener\">Consumer Debt Sales</a>: charge-off at 180 days past due.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/OP_Home/cfr20/416/416-1201.htm\" target=\"_blank\" rel=\"noopener\">20 CFR 416.1201</a> and <a href=\"https://www.ssa.gov/news/en/cola/factsheets/2027.html\" target=\"_blank\" rel=\"noopener\">2027 fact sheet</a>: what counts as a resource, and the SSI limits.</li>"
   ],
   "toc": [
    {
-    "href": "#definition",
-    "label": "What it is"
+    "href": "#months",
+    "label": "Month by month"
    },
    {
-    "href": "#deposit",
-    "label": "The deposit"
+    "href": "#missed",
+    "label": "A missed payment"
    },
    {
-    "href": "#reporting",
-    "label": "Reporting is voluntary"
+    "href": "#refund",
+    "label": "Getting it back"
    },
    {
     "href": "#fees",
-    "label": "The 25% fee cap"
-   },
-   {
-    "href": "#utilization",
-    "label": "Small-limit arithmetic"
-   },
-   {
-    "href": "#example",
-    "label": "Worked example"
+    "label": "The fee rule"
    },
    {
     "href": "#questions",
-    "label": "Five questions to ask"
+    "label": "What to ask"
    },
    {
-    "href": "#alternatives",
-    "label": "The other three doors"
-   },
-   {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "href": "#wait",
+    "label": "Who should wait"
    },
    {
     "href": "#faq",
@@ -5216,14 +5115,15 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Put a $300 limit and a $178 balance in and watch 59% come out &mdash; then find the balance that lands under 30%. Free, no account.",
+   "blurb": "Put in a $200 limit and a balance and see the percent before it gets reported. Free, no account.",
    "href": "../credit-utilization-calculator.html",
    "label": "Credit utilization calculator"
   },
-  "indexBlurb": "Your own deposit, borrowed back to build a credit file",
+  "indexBlurb": "Your own deposit, held by the bank while you build a credit record",
   "letter": "S",
-  "reviewed": "12 August 2026",
-  "generated": true
+  "reviewed": "1 January 2027",
+  "generated": true,
+  "modified": "2027-01-01"
  },
  {
   "slug": "sinking-fund",
@@ -8698,7 +8598,7 @@ export const TERMS = [
    {
     "id": "promise",
     "h2": "Why this is not a savings yield",
-    "html": "<p>Both are percentages. Both are called yields. They are not the same species of claim: one is a debt somebody owes you, the other a decision somebody might make.</p><p>A savings <a href=\"apy.html\">APY</a> is defined in federal regulation. The Truth in Savings Act, implemented as <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/\" target=\"_blank\" rel=\"noopener\">Regulation DD</a>, tells the bank what annual percentage yield means, forces the arithmetic onto a 365-day basis, and pins the figure to two decimals within five hundredths of a point. Two banks' APYs are comparable because a regulation made them comparable, and credited interest is money the bank owes you.</p><p>None of that is true of dividend yield. No regulator defines it, no rule fixes the numerator, and the payment is discretionary: Delaware's General Corporation Law &mdash; Delaware being where a large share of major U.S. public companies are incorporated &mdash; says directors <em>&ldquo;may declare and pay dividends&rdquo;</em> out of surplus, or, absent surplus, out of net profits for the current or preceding fiscal year. <em>May.</em> Each dividend is a separate decision at a separate board meeting, and until it is declared you have no claim to it.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Savings APY compared with dividend yield\"><table class=\"gls-tab\"><thead><tr><th></th><th>Savings APY</th><th>Dividend yield</th></tr></thead><tbody><tr><td><strong>Who defines it</strong></td><td>Regulation DD, 12 CFR 1030</td><td>Nobody. Market practice</td></tr><tr><td><strong>Standardized math</strong></td><td>Yes &mdash; 365-day basis, &plusmn;0.05 pt</td><td>No &mdash; three numerators in use</td></tr><tr><td><strong>Owed to you?</strong></td><td>Yes. Credited interest is a debt of the bank</td><td>Only once the board declares it</td></tr><tr><td><strong>Which way it looks</strong></td><td>Backward &mdash; what the balance earned</td><td>Usually forward &mdash; extrapolated</td></tr><tr><td><strong>Can it change?</strong></td><td>Yes on a variable-rate account, which Regulation DD's 30-day notice rule exempts. A CD is fixed for its term</td><td>Cut or eliminated at any meeting, no notice, no recourse</td></tr><tr><td><strong>Your principal</strong></td><td>Does not move; insured to $250,000 per depositor, per institution, per ownership category</td><td>Moves whenever the market is open. No insurance</td></tr></tbody></table></div><p>Put the failure modes side by side. On a savings account the bank drops your rate and your $3,000 earns less than you hoped &mdash; you still have $3,000. On a dividend stock the payout is eliminated <em>and</em> the shares are worth $1,700, usually as the same news on the same day. That is not an argument against owning stocks. It is an argument against reading a 7.2% dividend yield as if it were a 7.2% APY. <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> covers what equity ownership actually is &mdash; free, no account.</p>"
+    "html": "<p>Both are percentages. Both are called yields. They are not the same species of claim: one is a debt somebody owes you, the other a decision somebody might make.</p><p>A savings <a href=\"apy.html\">APY</a> is defined in federal regulation. The Truth in Savings Act, implemented as <a href=\"https://www.ecfr.gov/current/title-12/part-1030\" target=\"_blank\" rel=\"noopener\">Regulation DD</a>, tells the bank what annual percentage yield means, forces the arithmetic onto a 365-day basis, and pins the figure to two decimals within five hundredths of a point. Two banks' APYs are comparable because a regulation made them comparable, and credited interest is money the bank owes you.</p><p>None of that is true of dividend yield. No regulator defines it, no rule fixes the numerator, and the payment is discretionary: Delaware's General Corporation Law &mdash; Delaware being where a large share of major U.S. public companies are incorporated &mdash; says directors <em>&ldquo;may declare and pay dividends&rdquo;</em> out of surplus, or, absent surplus, out of net profits for the current or preceding fiscal year. <em>May.</em> Each dividend is a separate decision at a separate board meeting, and until it is declared you have no claim to it.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Savings APY compared with dividend yield\"><table class=\"gls-tab\"><thead><tr><th></th><th>Savings APY</th><th>Dividend yield</th></tr></thead><tbody><tr><td><strong>Who defines it</strong></td><td>Regulation DD, 12 CFR 1030</td><td>Nobody. Market practice</td></tr><tr><td><strong>Standardized math</strong></td><td>Yes &mdash; 365-day basis, &plusmn;0.05 pt</td><td>No &mdash; three numerators in use</td></tr><tr><td><strong>Owed to you?</strong></td><td>Yes. Credited interest is a debt of the bank</td><td>Only once the board declares it</td></tr><tr><td><strong>Which way it looks</strong></td><td>Backward &mdash; what the balance earned</td><td>Usually forward &mdash; extrapolated</td></tr><tr><td><strong>Can it change?</strong></td><td>Yes on a variable-rate account, which Regulation DD's 30-day notice rule exempts. A CD is fixed for its term</td><td>Cut or eliminated at any meeting, no notice, no recourse</td></tr><tr><td><strong>Your principal</strong></td><td>Does not move; insured to $250,000 per depositor, per institution, per ownership category</td><td>Moves whenever the market is open. No insurance</td></tr></tbody></table></div><p>Put the failure modes side by side. On a savings account the bank drops your rate and your $3,000 earns less than you hoped &mdash; you still have $3,000. On a dividend stock the payout is eliminated <em>and</em> the shares are worth $1,700, usually as the same news on the same day. That is not an argument against owning stocks. It is an argument against reading a 7.2% dividend yield as if it were a 7.2% APY. <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> covers what equity ownership actually is &mdash; free, no account.</p>"
    },
    {
     "id": "dates",
@@ -8808,7 +8708,7 @@ export const TERMS = [
    "<li>Legal Information Institute, Cornell Law School, <a href=\"https://www.law.cornell.edu/uscode/text/26/1\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 1(h)(11)</a> and <a href=\"https://www.law.cornell.edu/uscode/text/26/246\" target=\"_blank\" rel=\"noopener\">&sect; 246(c)</a> &mdash; the definition of qualified dividend income, the substitution of 60 days for 45 and 121-day for 91-day, the preferred-stock window, and the exclusion of REIT dividends.</li>",
    "<li>Legal Information Institute, Cornell Law School, <a href=\"https://www.law.cornell.edu/uscode/text/26/857\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 857(a)(1)</a> &mdash; the requirement that a REIT's deduction for dividends paid equal or exceed 90% of REIT taxable income.</li>",
    "<li>State of Delaware, <a href=\"https://delcode.delaware.gov/title8/c001/sc05/index.html\" target=\"_blank\" rel=\"noopener\">General Corporation Law &sect; 170 &mdash; Dividends; payment; wasting asset corporations</a> &mdash; directors <em>may</em> declare and pay dividends out of surplus, or out of net profits for the current or preceding fiscal year.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1030/\" target=\"_blank\" rel=\"noopener\">Regulation DD (12 CFR 1030)</a>, and U.S. Securities and Exchange Commission, <a href=\"https://www.sec.gov/rules/final/33-8176.htm\" target=\"_blank\" rel=\"noopener\">Conditions for Use of Non-GAAP Financial Measures (Regulation G)</a> &mdash; the standardization behind APY, and why free cash flow must be reconciled to a GAAP measure.</li>"
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/part-1030\" target=\"_blank\" rel=\"noopener\">Regulation DD (12 CFR 1030)</a>, and U.S. Securities and Exchange Commission, <a href=\"https://www.sec.gov/rules/final/33-8176.htm\" target=\"_blank\" rel=\"noopener\">Conditions for Use of Non-GAAP Financial Measures (Regulation G)</a> &mdash; the standardization behind APY, and why free cash flow must be reconciled to a GAAP measure.</li>"
   ],
   "toc": [
    {
@@ -10996,179 +10896,158 @@ export const TERMS = [
   "group": "credit-debt",
   "term": "Overdraft Fee",
   "shortName": "Overdraft Fee",
-  "title": "Overdraft Fee: What It Costs and How to Stop It | Learn the Lingo",
-  "metaDesc": "An overdraft fee is a flat charge for spending money you don't have. What it costs, why $2 over costs the same as $200, and the opt-in you can revoke today.",
-  "ogTitle": "Overdraft Fee — Learn the Lingo",
-  "ogDesc": "A flat fee for going negative, priced the same whether you missed by two dollars or two hundred. What it costs and how to switch it off.",
+  "title": "Overdraft Fee: How to Stop It and Ask for a Refund",
+  "metaDesc": "Turn off debit card overdraft coverage and ask for the fee back. One bad week on a bank statement, line by line, and the exact words to say to your bank.",
+  "ogTitle": "Overdraft Fee: Learn the Lingo",
+  "ogDesc": "One bad week on a bank statement, line by line. Then what to say to turn the fee off, and what to say to ask for it back.",
   "eyebrow": "Credit &amp; Debt",
   "h1": "Overdraft Fee",
   "h1span": "",
-  "heroSub": "A flat charge for spending money you don&rsquo;t have &mdash; priced the same whether you missed by two dollars or two hundred, and switchable off with one phone call most people never make.",
-  "aka": "OD fee &middot; insufficient funds fee &middot; NSF fee &middot; overdraft item fee &middot; returned item fee",
-  "sourcedFrom": "the CFPB, Regulation E and Bankrate's checking account survey",
-  "termDescription": "An overdraft fee is a flat charge a bank imposes when it pays a transaction that your available balance cannot cover, leaving the account negative. It is functionally a very short-term loan priced as a per-item fee rather than as interest.",
+  "heroSub": "What a bank charges when it pays for something your balance can&rsquo;t cover. You can turn it off for your debit card any time, and you can ask for the last ones back.",
+  "aka": "OD fee &middot; overdraft item fee &middot; NSF fee and returned item fee (close cousins)",
+  "sourcedFrom": "federal banking rules, the CFPB, the FDIC and the OCC",
+  "termDescription": "An overdraft fee is what a bank or credit union charges when it pays a transaction your account balance cannot cover. For ATM withdrawals and one-time debit card purchases, it cannot charge the fee unless you agreed to overdraft coverage, and you can take that agreement back at any time.",
   "alternateName": [
-   "Overdraft Fee",
    "OD Fee",
-   "Insufficient Funds Fee",
-   "NSF Fee"
+   "Overdraft Item Fee",
+   "Overdraft Charge"
   ],
-  "articleHeadline": "Overdraft Fee: What It Is, What It Costs, and How to Turn It Off",
-  "articleDescription": "A plain-language explanation of overdraft fees: how they are charged, why the size of the overdraft barely matters, the difference between an overdraft fee and a returned item (NSF) fee, the Regulation E opt-in that covers debit card purchases and the transactions it does not cover, how posting order multiplies the charges, why there is currently no federal cap, and the specific steps that stop the fees.",
+  "articleHeadline": "Overdraft Fee: How to Turn It Off, and How to Ask for a Refund",
+  "articleDescription": "One bad week read line by line on a bank statement, which charges you can switch off and which you can not, and the words to use to turn off debit card overdraft coverage and ask for the fees back.",
   "shortVersion": [
-   "<strong>An overdraft fee is a flat charge for spending money that isn't in your account. It has almost nothing to do with how far you went over.</strong>",
-   "Going $2 negative costs about the same as going $200 negative, because the fee is priced per item rather than as interest on the amount. That single design choice is why a handful of small purchases on a thin balance can cost more than the purchases did &mdash; and why the fee lands hardest on the accounts least able to absorb it."
+   "<strong>To stop overdraft fees on your debit card, tell your bank to turn off overdraft coverage for debit card and ATM transactions. To get a fee back, ask for it. Banks sometimes say yes, mostly for the first one.</strong>",
+   "Those are two separate requests. Turning coverage off doesn&rsquo;t bring back a fee you already paid, and getting a refund doesn&rsquo;t stop the next one. The words for both are below."
   ],
   "keyTakeaways": [
-   "<b>The fee is flat, not proportional.</b> Most banks charge one fee per item that overdraws the account, so the cost tracks the <i>number</i> of transactions, not the size of the shortfall.",
-   "Two different fees wear similar names. An <b>overdraft fee</b> means the bank paid the transaction and charged you. A <b>returned item or NSF fee</b> means the bank declined it <i>and</i> charged you &mdash; and the company that didn't get paid may charge you as well.",
-   "<b>For debit card purchases and ATM withdrawals, overdraft coverage is opt-in.</b> Regulation E &sect; 1005.17 requires your affirmative consent. If you opt out, the card is simply declined at the register, at no cost.",
-   "<b>The opt-in does not cover checks, ACH payments or recurring debits.</b> Those can overdraw the account and generate fees whether you opted in or not &mdash; a gap almost nobody is told about.",
-   "<b>Posting order can multiply the damage.</b> Processing the largest transaction of the day first drains the balance faster, so more of the small items behind it each trigger their own fee.",
-   "<b>There is currently no federal cap.</b> A CFPB rule that would have limited the fee to $5 was nullified by Congress in May 2025, so the number is whatever your bank's fee schedule says &mdash; from $0 at some institutions to about $35 at others."
+   "<b>You had to say yes first.</b> Without your consent, a bank can&rsquo;t charge this fee on a store purchase or an ATM withdrawal.",
+   "<b>Checks and autopay play by other rules.</b> They can still cost you with coverage off.",
+   "<b>Ask about every fee, not just one.</b> The first is the easiest to get back.",
+   "<b>Your statement has to add them up for you,</b> for the month and for the year.",
+   "<b>Don&rsquo;t let a negative balance sit.</b> Many banks add another fee after a few days."
   ],
   "sections": [
    {
-    "id": "definition",
-    "h2": "What an overdraft fee actually is",
-    "html": "<p>You have $18 in checking. A $23 charge posts. Your bank has two choices: pay the $23 and let the account go negative, or decline it. Either way it can charge you, and the charge is roughly the same size in both directions.</p><p>An <strong>overdraft fee</strong> is what you're charged when the bank takes the first option &mdash; it covers the shortfall and your balance drops below zero. Strip away the vocabulary and the bank has made you a five-dollar loan for a few days and charged you around twenty-seven dollars for it. That is not a metaphor; the Consumer Financial Protection Bureau's own rulemaking treated overdraft coverage as an extension of credit. It is simply priced as a flat fee instead of as interest, which is why it never appears as an APR anywhere on your statement.</p><p>The flat pricing is the whole story. Because the fee is charged <em>per item</em>, what determines your bill is not how badly you miscounted &mdash; it's how many separate transactions happened to land while the balance was thin. Three small purchases on a $5 cushion cost three times what one large purchase would have.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>The fee is priced by the transaction, not by the dollar. Going two dollars over costs about what going two hundred dollars over costs, and the way you get hurt is volume.</p></div>"
+    "id": "statement",
+    "h2": "One bad week, line by line",
+    "html": "<p>Say you have $40 in checking, and payday is Monday. Your bank charges $27 per overdraft item. Here is the week, and the same week with debit card coverage turned off.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"One week on a bank statement, with and without debit card overdraft coverage\"><table class=\"gls-tab\"><thead><tr><th>On the statement</th><th>Amount</th><th>Balance</th><th>With coverage off</th></tr></thead><tbody><tr><td>Mon: starting balance</td><td></td><td>$40</td><td>$40</td></tr><tr><td>Tue: groceries, debit card</td><td>&minus;$35</td><td>$5</td><td>Goes through. $5 left</td></tr><tr><td>Thu: corner store, debit card</td><td>&minus;$10</td><td>&minus;$5</td><td>Declined</td></tr><tr><td>Thu: OVERDRAFT ITEM FEE</td><td>&minus;$27</td><td>&minus;$32</td><td>No fee</td></tr><tr><td>Fri: pharmacy, debit card</td><td>&minus;$8</td><td>&minus;$40</td><td>Declined</td></tr><tr><td>Fri: OVERDRAFT ITEM FEE</td><td>&minus;$27</td><td><b>&minus;$67</b></td><td>No fee. Still $5</td></tr></tbody></table></div><div class=\"gls-box\"><span class=\"gls-lbl\">The math</span><p>Fees: $27 + $27 = <b>$54</b>.<br>That last $18 of purchases cost you <b>$72</b>.</p></div><p>The fee didn&rsquo;t care that one purchase was $10 and the other was $8. It is charged by the item. On Monday, the first $67 of the paycheck goes to filling the hole.</p><p>The other side is real too. With coverage off, you leave the pharmacy without the medicine. That is the trade, and it should be your call.</p>"
    },
    {
-    "id": "nsf",
-    "h2": "Overdraft fee vs. returned item (NSF) fee",
-    "html": "<p>These two get used interchangeably and they are not the same event. Knowing which one hit you changes what you do next.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Overdraft fee compared with returned item fee\"><table class=\"gls-tab\"><thead><tr><th></th><th>Overdraft fee</th><th>Returned item / NSF fee</th></tr></thead><tbody><tr><td><strong>Did the payment go through?</strong></td><td>Yes &mdash; the bank covered it</td><td>No &mdash; the bank declined it</td></tr><tr><td><strong>Are you charged?</strong></td><td>Yes</td><td>Yes</td></tr><tr><td><strong>Balance after</strong></td><td>Negative, plus the fee</td><td>Unchanged, minus the fee</td></tr><tr><td><strong>Second charge from the payee?</strong></td><td>No</td><td>Often &mdash; a returned check or failed payment fee</td></tr><tr><td><strong>Statement wording</strong></td><td>&ldquo;OVERDRAFT ITEM FEE&rdquo;</td><td>&ldquo;RETURNED ITEM FEE&rdquo;, &ldquo;NSF FEE&rdquo;</td></tr></tbody></table></div><p>The returned item version is the one that can cost you twice for a single failed payment: once from your bank for declining it, and once from the landlord, utility or insurer whose payment bounced. Worse, some payees automatically re-present the same payment a few days later. If the balance is still short, the whole cycle can run again on the same original bill.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Ask this specific question</span><p>If a payment is going to fail, it is usually cheaper to have it declined at the register than returned by your bank. But that trade only exists on debit card purchases. On a check or an automatic payment, both outcomes carry a fee &mdash; so the only real fix is to know the date and get money in before it.</p></div>"
-   },
-   {
-    "id": "example",
-    "h2": "Worked example",
-    "html": "<p>The arithmetic is the argument here, so it's worth doing slowly.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">One thin balance, three ordinary purchases</span><p>You have <b>$40</b> in checking. Your bank charges <b>$27 per overdraft item</b> and permits up to three a day. Three charges post the same afternoon.</p><div class=\"gls-result\">Charge   Balance after   Fee\n $35         $5.00        &mdash;\n $10       &minus;$5.00        $27\n  $8      &minus;$13.00        $27</div><p>You bought <b>$53</b> of things. Your balance is &minus;$13, and you have been charged <b>$54</b> in fees, so you owe the bank <b>$67</b>. The last $18 of purchases cost you <b>$72</b>.</p><p>Now price it as what it is. The bank advanced you $13 for a few days and charged $54 for the service. Annualize that and the rate lands in the four figures &mdash; a payday lender would not be permitted to quote it.</p></div><div class=\"gls-eg\"><span class=\"gls-lbl\">The same day, opted out</span><p>Identical account, identical purchases, except you opted out of debit card overdraft coverage.</p><div class=\"gls-result\">Charge   Result                    Fee\n $35     approved, balance $5      &mdash;\n $10     declined at the register  $0\n  $8     declined at the register  $0</div><p>You leave with $35 of things instead of $53, and you are told at the counter that the card didn't go through. That is the entire downside. It costs <b>$54 less</b> than the version above.</p></div><p>Whether that trade is worth it is a real question and the answer isn't automatic &mdash; a declined card at the pharmacy counter is not the same as a declined card at a convenience store. But it should be your decision, made on purpose, and for most people it currently isn't.</p>"
+    "id": "total",
+    "h2": "Find the line that adds it all up",
+    "html": "<p>Banks have to print a box on your statement called <b><a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.11\" target=\"_blank\" rel=\"noopener\">Total Overdraft Fees</a></b>. It shows the total for that statement period and for the calendar year so far. Fees for payments the bank sent back unpaid get their own total.</p><p>The year count starts over each January. So pull up the statement that covers the end of December: it has last year&rsquo;s whole number. Write it down before you call. &ldquo;I paid you $216 last year&rdquo; is harder to wave away than &ldquo;I keep getting fees.&rdquo;</p>"
    },
    {
     "id": "optin",
-    "h2": "The opt-in you probably don't remember making",
-    "html": "<p>Here is the part that changes what you can do today. Under <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1005/17/\" target=\"_blank\" rel=\"noopener\">Regulation E &sect; 1005.17</a>, a bank may not charge you an overdraft fee on an <b>ATM withdrawal</b> or a <b>one-time debit card purchase</b> unless it has given you a specific notice, offered you the choice, and obtained your <em>affirmative consent</em> &mdash; and it must confirm that consent to you in writing.</p><p>In practice that consent is a checkbox during account opening, sitting inside a stack of paperwork, phrased as protection rather than as a fee. Many people genuinely do not remember agreeing to it. The regulation also says you may revoke consent <b>at any time</b>, by the same methods you could have given it. One phone call, or a settings toggle in the app.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The gap in the rule, which matters more than the rule</span><p>The opt-in requirement covers ATM withdrawals and one-time debit card purchases. <b>It does not cover checks, ACH transfers, or recurring debit card payments</b> &mdash; your rent autopay, your insurance premium, your subscription. Those can overdraw the account and generate fees whether or not you ever opted in.</p><p>So opting out is worth doing and it is not a force field. It removes the category of fee you trigger at a register. It does nothing about the category you trigger on a due date.</p></div><p>There is one more thing worth asking about on the same call: <b>overdraft transfer</b> or <b>overdraft protection</b> linked to a savings account. Many banks will pull from your own savings to cover a shortfall, either free or for a much smaller transfer fee than the overdraft fee. It is not automatic and you usually have to ask for it by name.</p>"
+    "h2": "What you can turn off, and what you can&rsquo;t",
+    "html": "<p>Under <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.17\" target=\"_blank\" rel=\"noopener\">a federal rule called Regulation E</a>, a bank needs your consent before it charges an overdraft fee on an ATM withdrawal or a one-time debit card purchase. In practice that consent is a checkbox during account opening. In <a href=\"https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-consumer-experiences-with-overdraft-programs/full-report/\" target=\"_blank\" rel=\"noopener\">CFPB interviews</a>, many people didn&rsquo;t recall agreeing to it.</p><p>The regulation also says you may revoke consent at any time, the same way you could have given it. One phone call, or a settings toggle in the app. After that, the card is simply declined at the register, at no cost. If a purchase slips through anyway, the bank still can&rsquo;t charge the fee for it.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The gap</span><p>It does not cover checks, ACH transfers, or recurring debit card payments. That means rent checks, autopay from your bank account, and subscriptions.</p></div><p>When one of those hits a short account, the bank can pay it and charge an overdraft fee. Or it can send it back unpaid and charge a <b>returned item fee</b>, also called an NSF fee, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-my-bank-charged-me-a-fee-for-overdrawing-my-account-en-1037/\" target=\"_blank\" rel=\"noopener\">often the same amount</a>. The company you were paying may add its own. A bounced check may be <a href=\"https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/overdraft-protection-programs/overdraft-resubmitted.html\" target=\"_blank\" rel=\"noopener\">tried two or three times</a>, with a fee each time.</p>"
    },
    {
-    "id": "order",
-    "h2": "Posting order, and why the small stuff gets hit",
-    "html": "<p>Two accounts can start the same day with the same balance and the same purchases and end it with different fees, purely because of the sequence the bank processes them in.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">$100 balance, four purchases, two orders</span><p>Purchases of <b>$90</b>, <b>$12</b>, <b>$9</b> and <b>$6</b> post on the same day. Fee is $27 per item.</p><div class=\"gls-result\">Smallest first          Largest first\n $6  &rarr; $94            $90 &rarr; $10\n $9  &rarr; $85            $12 &rarr; &minus;$2   +$27\n $12 &rarr; $73             $9 &rarr; &minus;$11  +$27\n $90 &rarr; &minus;$17  +$27     $6 &rarr; &minus;$17  +$27\n\n Total fees: $27         Total fees: $81</div><p>Same money, same day, same balance. <b>A $54 difference created entirely by sequence.</b></p></div><p>High-to-low posting is not universal and it is less common than it once was, but it has never been banned outright. Your account agreement describes the order your bank uses, usually under a heading like &ldquo;the order in which we process transactions.&rdquo; It is worth finding once. If your bank posts largest first, that is a concrete, checkable reason to consider a different bank rather than a vague one.</p>"
+    "id": "turn-off",
+    "h2": "What to say to turn it off",
+    "html": "<div class=\"gls-box\"><span class=\"gls-lbl\">Say this</span><p>&ldquo;Please turn off overdraft coverage for my debit card and ATM withdrawals. Do it today, and send me confirmation in writing.</p><p>Now, what happens if a check or an autopay comes in and I&rsquo;m short? Do you pay it or send it back, what does each one cost, and is there a daily limit on fees?&rdquo;</p></div><p>Do this for each checking account you have. The bank has to make the change <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.17\" target=\"_blank\" rel=\"noopener\">as soon as reasonably practicable</a>, which isn&rsquo;t always the same minute, so go easy on the card that day. Write down the date and who you talked to.</p>"
+   },
+   {
+    "id": "refund",
+    "h2": "What to say to ask for the money back",
+    "html": "<p>Which words you use depends on whether you ever agreed to the coverage.</p><div class=\"gls-box\"><span class=\"gls-lbl\">If you don&rsquo;t remember agreeing</span><p>&ldquo;I see overdraft fees on debit card purchases. I don&rsquo;t remember opting in. Please show me when I agreed and the confirmation you sent me. If you don&rsquo;t have it, I want those fees refunded.&rdquo;</p></div><p>This one isn&rsquo;t a favor. No consent means no fee. The bank was also supposed to send you a written confirmation.</p><div class=\"gls-box\"><span class=\"gls-lbl\">If you did agree</span><p>&ldquo;I was charged two overdraft fees this week, $54 in total. I&rsquo;ve turned coverage off so it won&rsquo;t happen again. Can you refund both?&rdquo;</p></div><p>This one is a favor. The bank <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005/appendix-Supplement%20I%20to%20Part%201005\" target=\"_blank\" rel=\"noopener\">doesn&rsquo;t have to refund</a> fees from before you turned coverage off. In those same CFPB interviews, people often got the first fee back but not the rest. Some did better in person, or with a branch manager instead of a teller. So name the full amount. If they offer one, take it, then ask who can decide on the other.</p><p>If you never agreed and the bank won&rsquo;t budge, <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener\">file a complaint with the CFPB</a> or call <a href=\"tel:18554112372\">1-855-411-2372</a>, weekdays 9 a.m. to 6 p.m. Eastern. Most companies answer within 15 days. Put everything in the first time, because you generally can&rsquo;t send a second complaint about the same problem.</p>"
+   },
+   {
+    "id": "gap",
+    "h2": "Closing the gap on autopay and checks",
+    "html": "<ul><li><b>Move the due date.</b> Ask the biller for a date a day or two after payday.</li><li><b>Link a savings account.</b> The bank pulls from your own money first. There may be a transfer fee, <a href=\"https://www.consumerfinance.gov/consumer-tools/bank-accounts/know-your-overdraft-options/\" target=\"_blank\" rel=\"noopener\">less than an overdraft fee</a>.</li><li><b>Turn on low-balance alerts</b> by text or email.</li><li><b>Ask about an account that doesn&rsquo;t charge these fees at all.</b> The FDIC says some banks offer accounts with <a href=\"https://www.fdic.gov/consumer-resource-center/2021-12/overdraft-and-account-fees\" target=\"_blank\" rel=\"noopener\">no overdraft or NSF fees</a>, and points to ones certified by a program called Bank On.</li></ul>"
    },
    {
     "id": "cap",
-    "h2": "Why there is no federal cap",
-    "html": "<p>People sometimes assume there's a legal maximum. There isn't, and the recent history is worth knowing because it explains why the number on your fee schedule is drifting the way it is.</p><p>In December 2024 the CFPB finalized a rule that would have required large banks either to cap overdraft fees at <b>$5</b> or to treat overdraft coverage as a credit product with full disclosure and an ability-to-repay assessment. It was scheduled to take effect on 1 October 2025. It never did: a Congressional Review Act resolution nullifying the rule was signed on <b>9 May 2025</b>, which under the CRA also bars the agency from issuing a substantially similar rule without new authority from Congress.</p><p>So the price is set by each institution. Bankrate's checking account survey puts the average at around <b>$27</b>, with individual banks ranging from <b>$0 to about $35</b>. The National Consumer Law Center, tracking the aggregate, has reported overdraft and NSF revenue back above <b>$12 billion</b> a year.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The useful half of that story</span><p>That $0 end of the range is real and it is not a promotional gimmick. Several sizable banks have eliminated overdraft fees outright, and others cut theirs to around $10. This is one of the few consumer fees where the spread between institutions is the entire cost &mdash; and where moving accounts genuinely removes the problem rather than shrinking it.</p></div>"
-   },
-   {
-    "id": "avoid",
-    "h2": "How to actually stop paying them",
-    "html": "<p>In rough order of how much each one is worth.</p><h3>1. Revoke the debit card opt-in</h3><p>One call or one toggle. It removes every fee you could trigger at a register or an ATM. If a declined card in an emergency worries you, note that the cash you'd need in that emergency is exactly what the fees have been taking.</p><h3>2. Link a savings account for overdraft transfer</h3><p>Covers the gap from your own money. Often free, and where it isn't, the transfer fee is typically a fraction of the overdraft fee. Ask for it by name; it is rarely on by default.</p><h3>3. Turn on low-balance alerts</h3><p>A text when the balance drops under a threshold you set. Most fees are timing failures rather than spending failures, and this is the cheapest fix for a timing failure.</p><h3>4. Move the autopay dates</h3><p>Most billers will change a due date on request, and it costs nothing. Getting the automatic payments to land a day or two after payday rather than a day or two before removes the exposure the opt-in never covered.</p><h3>5. Ask for a refund on the ones you already paid</h3><p>Banks routinely waive overdraft fees on request, particularly for a first occurrence or a customer with a clean history. Call, be straightforward, and ask. The success rate is far higher than people expect and it costs one phone call.</p><h3>6. Change banks</h3><p>The final answer if the first five don't hold. Accounts with no overdraft fee at all exist at real, insured institutions. And if a past account closure is what's standing in the way, that problem has its own solution &mdash; a denial is not a permanent lockout.</p><div class=\"gls-box\"><span class=\"gls-lbl\">One frame worth carrying</span><p>Overdraft fees are not a verdict on your discipline. They are a pricing decision your bank made about the moment your balance runs thin, and it is a decision another bank has made differently. Treat it as a product problem, because that's what it is.</p></div>"
-   },
-   {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<ul><li><b>Assuming a small overdraft means a small fee.</b> The fee is flat. Two dollars over and two hundred over cost the same.</li><li><b>Thinking opting out covers everything.</b> It covers debit card purchases and ATM withdrawals. Checks, ACH and recurring payments sit outside it entirely.</li><li><b>Reading the app balance as the available balance.</b> Pending transactions and holds &mdash; a gas station pre-authorization is the classic &mdash; can make the displayed number wrong in exactly the direction that costs money.</li><li><b>Not knowing the daily cap.</b> Most banks limit how many overdraft fees they'll charge per day. Knowing yours tells you the worst case; not knowing it means the worst case is a surprise.</li><li><b>Never asking for a waiver.</b> A refund is frequently available on request and almost nobody asks.</li><li><b>Treating it as a personal failing rather than a price.</b> Some institutions charge $35 for this and some charge $0. That range is not about you.</li></ul>"
+    "h2": "Is there a legal limit on the fee?",
+    "html": "<p>No federal one. In December 2024 the CFPB finished <a href=\"https://www.consumerfinance.gov/archive/newsroom/cfpb-closes-overdraft-loophole-to-save-americans-billions-in-fees/\" target=\"_blank\" rel=\"noopener\">a rule for banks and credit unions with more than $10 billion in assets</a>. They would have had to cap the fee at $5, charge only enough to cover their costs, or treat it like any other loan. It was due to start October 1, 2025. Congress threw it out first, and <a href=\"https://www.congress.gov/119/plaws/publ10/PLAW-119publ10.htm\" target=\"_blank\" rel=\"noopener\">that became law on May 9, 2025</a>. The rule has &ldquo;no force or effect.&rdquo;</p><p>So <a href=\"https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/overdraft-protection-programs/overdraft-fee-excessive.html\" target=\"_blank\" rel=\"noopener\">each bank sets its own fee</a>. The CFPB says many charge $30 or more. Yours is in the fee schedule, and the bank has to tell you ahead of time if it goes up.</p>"
    }
   ],
   "faq": [
    {
-    "q": "How much is an overdraft fee?",
-    "a": "There is no federal cap, so it depends entirely on your bank. Bankrate's checking account survey puts the average at roughly $27 per item, with individual institutions ranging from $0 to about $35. Several large banks have eliminated the fee altogether and others have cut it to around $10. Because the fee is flat and charged per transaction, the total on a bad day depends on how many items posted, not on how far below zero you went. Your bank's fee schedule, usually in the account disclosures, has the exact number."
+    "q": "It&rsquo;s a joint account. Do we both have to agree to turn it off?",
+    "a": "No. Either owner can turn it off for the whole account. Either owner can also turn it on, so talk to each other, and check your settings if a fee shows up again."
    },
    {
-    "q": "What is the difference between an overdraft fee and an NSF fee?",
-    "a": "An overdraft fee means the bank paid the transaction and let your balance go negative, then charged you. A returned item or NSF fee means the bank declined the transaction and charged you anyway. The second one can cost you twice, because the company whose payment failed may add its own returned payment fee, and some payees automatically re-present the payment a few days later, which can trigger the whole sequence again on the same original bill."
+    "q": "Will the bank treat me worse if I turn it off?",
+    "a": "It isn&rsquo;t allowed to. You have to get the same account terms and features as people who keep it on. The bank also can&rsquo;t start sending back your checks or autopay just because you turned off debit card coverage."
    },
    {
-    "q": "Can I turn off overdraft fees?",
-    "a": "Partly, and it is worth doing. Under Regulation E section 1005.17, banks need your affirmative consent to charge overdraft fees on ATM withdrawals and one-time debit card purchases, and you can revoke that consent at any time by phone, in a branch, or usually in the app. Once you opt out, those transactions are simply declined at no cost. The opt-in rule does not extend to checks, ACH payments or recurring debit card charges, so opting out reduces your exposure rather than eliminating it."
+    "q": "My paycheck was already pending. Can they still charge me?",
+    "a": "Yes. Banks generally post deposits before withdrawals, but <a href=\"https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/nsf-fees/nsf-deposit-pending.html\" target=\"_blank\" rel=\"noopener\">the law doesn&rsquo;t require it</a>. Money that shows as pending may not be yours to spend yet."
    },
    {
-    "q": "Why did I get charged multiple overdraft fees in one day?",
-    "a": "Because the fee is charged per item. Every transaction that posts while the account is short can carry its own fee, up to whatever daily maximum your bank sets. Posting order makes it worse: if the bank processes the largest transaction of the day first, the balance is drained before the small items are processed, so each of them overdraws the account separately. The same purchases in a different order can produce a materially different total."
-   },
-   {
-    "q": "Will my bank refund an overdraft fee?",
-    "a": "Often, if you ask. Banks routinely waive overdraft fees on request, especially for a first occurrence or an account with an otherwise clean record, and many have an informal one-per-year courtesy waiver that is never advertised. Call, explain plainly what happened, and ask for the fee to be reversed. It costs one phone call and the success rate is considerably higher than most people assume."
-   },
-   {
-    "q": "Is there a legal limit on overdraft fees?",
-    "a": "Not currently. The CFPB finalized a rule in December 2024 that would have capped the fee at $5 for large banks or required overdraft coverage to be treated as a credit product, with an effective date of 1 October 2025. A Congressional Review Act resolution nullifying that rule was signed on 9 May 2025, so it never took effect, and the CRA also restricts the agency from issuing a substantially similar rule without new authority from Congress. Pricing is set institution by institution."
+    "q": "What if I already owe the bank and can&rsquo;t pay it?",
+    "a": "Call before the bank closes the account, and ask for the fees to be taken off and the rest split into payments. If it has already been closed, see <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts</a>."
    }
   ],
   "related": [
    {
+    "label": "DDA Closure",
+    "blurb": "What happens when a bank shuts the account, and how to get back in.",
+    "slug": "dda-closure"
+   },
+   {
+    "label": "FDIC Insurance",
+    "blurb": "Before you switch to an app, check that the money is covered.",
+    "slug": "fdic-insurance"
+   },
+   {
     "label": "Net Pay",
-    "blurb": "The number the fees are actually coming out of",
+    "blurb": "The number to plan around: what actually lands on payday.",
     "slug": "net-pay"
    },
    {
-    "label": "Grace Period",
-    "blurb": "The window where borrowing costs nothing, and where it doesn't",
-    "slug": "grace-period"
-   },
-   {
-    "label": "Finance Charge",
-    "blurb": "What a fee looks like once it's priced as interest",
-    "slug": "finance-charge"
-   },
-   {
     "label": "Emergency Fund",
-    "blurb": "The buffer that makes a thin Tuesday stop costing money",
+    "blurb": "Even a small cushion keeps the next short week from costing extra.",
     "slug": "emergency-fund"
-   },
-   {
-    "label": "Secured Credit Card",
-    "blurb": "Rebuilding access after an account goes bad",
-    "slug": "secured-credit-card"
    }
   ],
   "next": [
-   "<li>Find your own number: open your bank's fee schedule and write down the overdraft fee, the daily maximum, and the posting order. Ten minutes, once.</li>",
-   "<li>Call and revoke the debit card opt-in, then ask to link savings for overdraft transfer. Same call.</li>",
-   "<li>Line up the due dates against the pay dates with the <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a> &mdash; most overdrafts are a timing problem, not a spending problem.</li>",
-   "<li>Build the buffer that ends the exposure with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and read <a href=\"../blog/how-to-save-your-first-1000.html\">How to Save Your First $1,000</a>.</li>",
-   "<li>If a past account closure is blocking you, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>"
+   "<li><a href=\"../paycheck-split-calculator.html\">Paycheck split calculator</a>: line up which bill comes out of which check.</li>",
+   "<li><a href=\"../letters-and-scripts.html\">Letters and scripts</a>: more words to use when you have to call.</li>",
+   "<li><a href=\"../blog/second-chance-bank-accounts.html\">Second-chance bank accounts</a>, if an old account is keeping you out.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a>, if the fees ate the rent or grocery money.</li>"
   ],
   "sources": [
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1005/17/\" target=\"_blank\" rel=\"noopener\">Regulation E &sect; 1005.17 &mdash; Requirements for overdraft services</a> (affirmative consent for ATM and one-time debit card transactions, written confirmation, revocation at any time).</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-en-1035/\" target=\"_blank\" rel=\"noopener\">What is an overdraft?</a> (how coverage works and what the opt-in does and does not cover).</li>",
-   "<li>Bankrate, <a href=\"https://www.bankrate.com/banking/checking/checking-account-survey/\" target=\"_blank\" rel=\"noopener\">Checking Account and ATM Fee Survey</a> (average overdraft fee of roughly $27; institutional range from $0 to about $35).</li>",
-   "<li>Bankrate, <a href=\"https://www.bankrate.com/banking/checking/banks-eliminated-overdraft-fees/\" target=\"_blank\" rel=\"noopener\">Banks that have cut or eliminated overdraft fees</a> (institutions at $0 and at reduced fee levels).</li>",
-   "<li>National Consumer Law Center, <a href=\"https://www.nclc.org/resources/overdraft-fees-rising-in-absence-of-cfpb-rule/\" target=\"_blank\" rel=\"noopener\">Overdraft fees rising in the absence of a CFPB rule</a> (the December 2024 rule, the 1 October 2025 effective date, and the Congressional Review Act resolution signed 9 May 2025).</li>",
-   "<li>National Consumer Law Center, <a href=\"https://www.nclc.org/overdraft-and-nsf-fees-rise-above-12-billion/\" target=\"_blank\" rel=\"noopener\">Overdraft and NSF fees rise above $12 billion</a> (aggregate annual revenue).</li>"
+   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005/subpart-A/section-1005.17\" target=\"_blank\" rel=\"noopener\">12 CFR 1005.17</a>: consent, written confirmation, turning it off at any time, joint accounts and equal terms.</li>",
+   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005/appendix-Supplement%20I%20to%20Part%201005\" target=\"_blank\" rel=\"noopener\">Official interpretations of Regulation E</a>: fees from before you turned it off, and purchases that slip through.</li>",
+   "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.11\" target=\"_blank\" rel=\"noopener\">12 CFR 1030.11</a>: the Total Overdraft Fees box on your statement.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/consumer-tools/bank-accounts/know-your-overdraft-options/\" target=\"_blank\" rel=\"noopener\">Know your overdraft options</a>: what fees run, fees for staying negative, linked savings and alerts.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-my-bank-charged-me-a-fee-for-overdrawing-my-account-en-1037/\" target=\"_blank\" rel=\"noopener\">What can I do if my bank charged me a fee for overdrawing my account?</a>: checks, recurring payments and NSF fees.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/data-research/research-reports/data-spotlight-consumer-experiences-with-overdraft-programs/full-report/\" target=\"_blank\" rel=\"noopener\">Consumer experiences with overdraft programs</a>: what happened when people asked for a refund.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/archive/newsroom/cfpb-closes-overdraft-loophole-to-save-americans-billions-in-fees/\" target=\"_blank\" rel=\"noopener\">December 2024 overdraft rule announcement</a> (archived): the $5 option and the October 1, 2025 start date.</li>",
+   "<li>Congress.gov, <a href=\"https://www.congress.gov/119/plaws/publ10/PLAW-119publ10.htm\" target=\"_blank\" rel=\"noopener\">Public Law 119-10</a>: the May 9, 2025 law that canceled the rule.</li>",
+   "<li>Office of the Comptroller of the Currency, <a href=\"https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/overdraft-protection-programs/overdraft-fee-excessive.html\" target=\"_blank\" rel=\"noopener\">Is there a limit on overdraft fees?</a> and <a href=\"https://www.helpwithmybank.gov/help-topics/bank-accounts/nsf-fees-overdraft-protection/overdraft-protection-programs/overdraft-resubmitted.html\" target=\"_blank\" rel=\"noopener\">How many times can a check be resubmitted?</a></li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/consumer-resource-center/2021-12/overdraft-and-account-fees\" target=\"_blank\" rel=\"noopener\">Overdraft and Account Fees</a>: accounts without overdraft fees.</li>"
   ],
   "toc": [
    {
-    "href": "#definition",
-    "label": "What it is"
+    "href": "#statement",
+    "label": "One bad week"
    },
    {
-    "href": "#nsf",
-    "label": "Overdraft vs. NSF"
-   },
-   {
-    "href": "#example",
-    "label": "Worked example"
+    "href": "#total",
+    "label": "Your yearly total"
    },
    {
     "href": "#optin",
-    "label": "The opt-in"
+    "label": "What you can turn off"
    },
    {
-    "href": "#order",
-    "label": "Posting order"
+    "href": "#turn-off",
+    "label": "How to turn it off"
+   },
+   {
+    "href": "#refund",
+    "label": "How to ask for a refund"
+   },
+   {
+    "href": "#gap",
+    "label": "Autopay and checks"
    },
    {
     "href": "#cap",
-    "label": "Why there's no cap"
-   },
-   {
-    "href": "#avoid",
-    "label": "How to stop paying"
-   },
-   {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "label": "Is there a legal limit?"
    },
    {
     "href": "#faq",
@@ -11176,183 +11055,169 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Most overdrafts are a timing problem. See which paycheck is responsible for which bill &mdash; free, no account.",
+   "blurb": "Most short weeks are about timing. See which bill comes out of which paycheck. Free, no account.",
    "href": "../paycheck-split-calculator.html",
    "label": "Paycheck split calculator"
   },
-  "indexBlurb": "The flat fee for going negative, and how to switch it off",
+  "indexBlurb": "The fee for going below zero, how to switch it off, and how to ask for it back",
   "letter": "O",
-  "reviewed": "13 August 2026",
-  "generated": true
+  "reviewed": "1 January 2027",
+  "generated": true,
+  "modified": "2027-01-01"
  },
  {
   "slug": "net-pay",
   "group": "taxes",
   "term": "Net Pay",
   "shortName": "Net Pay",
-  "title": "Net Pay (Take-Home Pay): What It Is | Learn the Lingo",
-  "metaDesc": "Net pay is what lands in your account after withholding. Why a $52,000 job deposits about $36,000, the order deductions come out in, and what to budget on.",
-  "ogTitle": "Net Pay (Take-Home Pay) — Learn the Lingo",
-  "ogDesc": "The reason a $52,000 job doesn't put $52,000 in your account, worked line by line down a real pay stub.",
+  "title": "Net Pay (Take-Home Pay): Why Your 2027 Check Is Smaller",
+  "metaDesc": "A first paycheck read line by line with 2027 tax figures: child support, a garnishment, a uniform charge, pay card fees, and what to do if a line is wrong.",
+  "ogTitle": "Net Pay (Take-Home Pay): Learn the Lingo",
+  "ogDesc": "$1,360 earned, $859.42 paid. Every line in between, what the law allows, and who to call if one is wrong.",
   "eyebrow": "Taxes",
   "h1": "Net Pay",
   "h1span": "(Take-Home Pay)",
-  "heroSub": "Gross pay is the number they hire you at. Net pay is the number that lands in your account &mdash; and the gap is both bigger and more fixable than most people expect.",
-  "aka": "take-home pay &middot; net wages &middot; net earnings &middot; what actually hits the account",
-  "sourcedFrom": "the IRS, the Social Security Administration and Publication 15",
-  "termDescription": "Net pay is gross wages minus every withholding and deduction taken by the employer, including federal, state and local income tax withholding, FICA taxes for Social Security and Medicare, and pre-tax and post-tax benefit deductions. It is the amount actually deposited to the employee.",
+  "heroSub": "Gross pay is what you earned. Net pay is what you get. Here is every line in between on one real-size check, including the ones nobody warns you about.",
+  "aka": "take-home pay &middot; net wages &middot; net earnings",
+  "sourcedFrom": "the IRS, the Social Security Administration, the Labor Department and the federal child support office",
+  "termDescription": "Net pay, or take-home pay, is what is left of your gross pay after taxes, court-ordered withholding and other deductions come out. In 2027 the federal lines on most paychecks are income tax withholding, 6.2% for Social Security and 1.45% for Medicare. Child support, garnishments and employer deductions can come out too, and federal law limits each of them.",
   "alternateName": [
    "Net Pay",
    "Take-Home Pay",
    "Net Wages"
   ],
-  "articleHeadline": "Net Pay (Take-Home Pay): What It Is and How It Is Calculated",
-  "articleDescription": "A plain-language explanation of net pay: the three categories of deduction that separate it from gross pay, the order in which they are applied and why the order changes the answer, a worked pay stub, the 2026 and 2027 FICA rates and Social Security wage base, why pre-tax health premiums reduce FICA wages while 401(k) deferrals do not, and how to read a stub for the payroll errors that nobody catches for you.",
+  "articleHeadline": "Net Pay in 2027: A First Paycheck, Read Line by Line",
+  "articleDescription": "Why take-home pay is smaller than the pay you were promised, shown on one 2027 paycheck with taxes, child support, a garnishment and a uniform charge, the federal limits on each line, and what to do if one is wrong.",
   "shortVersion": [
-   "<strong>Gross pay is the number in the job offer. Net pay is the number in your account. They are never the same, and the difference is usually around a quarter to a third of the total.</strong>",
-   "Everything between the two falls into three buckets: taxes, pre-tax deductions, and post-tax deductions. Only the first bucket is money that leaves. The other two frequently contain money that is still yours &mdash; which is why net pay is the right number to budget on and the wrong number to judge a job offer by."
+   "<strong>They told you your gross pay. Taxes come out of that first, then anything a court or child support agency ordered, then things like a uniform. What is left is your net pay.</strong>",
+   "On the check below, $1,360 earned becomes $859.42. Less than half of what came out is tax. Some of the other lines can be fixed, if you know who to ask."
   ],
   "keyTakeaways": [
-   "<b>Budget on net, evaluate offers on gross.</b> Rent, car payments and every monthly plan you make run on take-home. A job offer runs on gross plus benefits. Using the wrong one in either direction is a real and common mistake.",
-   "<b>FICA is 7.65% and it barely moves:</b> 6.2% for Social Security plus 1.45% for Medicare. Social Security stops at <b>$184,500</b> of wages in 2026 and <b>$192,300</b> in 2027; Medicare has no cap, and an extra 0.9% applies above $200,000 for a single filer.",
-   "<b>Order matters, and it is not intuitive.</b> Pre-tax health premiums under a Section 125 plan reduce your income-tax <i>and</i> FICA wages. Traditional 401(k) deferrals reduce income-tax wages but <b>not</b> FICA wages.",
-   "<b>Not every deduction is a loss.</b> The money going to a 401(k) or an HSA is still yours; it just moved. Separate &ldquo;gone&rdquo; from &ldquo;relocated&rdquo; before you conclude the gap is all tax.",
-   "<b>Your federal withholding is a setting, not a fact.</b> It is produced by the Form W-4 on file. A wrong filing status or a stale W-4 quietly changes your net pay every period until someone notices.",
-   "<b>Payroll errors are common and silent.</b> Wrong state, a benefit deduction still running after you dropped the plan, a missed rate change. Nobody catches these for you."
+   "<b>Social Security and Medicare take 7.65%.</b> No form changes that.",
+   "<b>Federal income tax depends on your W-4.</b> You can hand in a new one any time.",
+   "<b>Child support and garnishments have limits.</b> Your boss can&rsquo;t fire you over garnishments for one debt.",
+   "<b>A uniform or tool charge can&rsquo;t push you below minimum wage</b> or cut into your overtime.",
+   "<b>You don&rsquo;t have to take a pay card.</b> You get at least one other choice."
   ],
   "sections": [
    {
-    "id": "definition",
-    "h2": "The gap between the offer and the deposit",
-    "html": "<p>Someone offers you $52,000. You do the division &mdash; a bit over $4,300 a month &mdash; and you start planning around it. Then the first deposit arrives and it's about $3,000, and there is a moment of genuine confusion about where a fifth of the job went.</p><p>Nothing went wrong. <strong>Gross pay</strong> is total earnings before anything is taken out, and it is the number every job posting, offer letter and salary survey quotes. <strong>Net pay</strong> is what remains after the employer applies every legally required withholding and every deduction you authorized. Both numbers appear on every pay stub, usually with a column of subtractions between them that almost nobody reads line by line.</p><p>The gap is typically <b>25% to 35%</b> of gross for a typical wage earner, which means a rule of thumb is worth carrying: <b>assume roughly 70% of gross reaches your account</b>, then check the real figure once your first stub arrives. That estimate is close enough to plan with and wrong enough that you should replace it with the actual number as soon as you have one.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>Gross is what you earn. Net is what you have. Every budget, rent calculation and monthly commitment belongs on the second number.</p></div>"
+    "id": "stub",
+    "h2": "A first paycheck, line by line",
+    "html": "<p>Say you have been away from work a long time. You start at <b>$17 an hour</b>, full time, paid every two weeks. That is 80 hours. You are single and your W-4 has nothing extra on it. You have a child support order for <b>$200</b> a check and an old credit card debt that went to court. Your state doesn&rsquo;t tax wages.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"A two-week paycheck in 2027, from gross pay to net pay\"><table class=\"gls-tab\"><thead><tr><th>Line on the stub</th><th>What it is</th><th>Amount</th></tr></thead><tbody><tr><td>Gross pay</td><td>80 hours &times; $17</td><td><b>$1,360.00</b></td></tr><tr><td>Fed tax, FIT or FWT</td><td>Federal income tax</td><td>&minus;$76.74</td></tr><tr><td>SS, OASDI or FICA</td><td>Social Security, 6.2%</td><td>&minus;$84.32</td></tr><tr><td>Med or FICA-M</td><td>Medicare, 1.45%</td><td>&minus;$19.72</td></tr><tr><td>Child support</td><td>Ordered amount</td><td>&minus;$200.00</td></tr><tr><td>Garnishment</td><td>The credit card judgment</td><td>&minus;$94.80</td></tr><tr><td>Uniform</td><td>One shirt charge</td><td>&minus;$25.00</td></tr><tr><td>Net pay</td><td>What you get</td><td><b>$859.42</b></td></tr></tbody></table></div><p>Total taken out: $500.58. Of that, $180.78 is tax. Most states tax pay too, so yours may have one more line. Some also take a little for disability or family leave.</p><p>Look at the <b>pay period dates</b> as well. A first check often covers only part of a period. If you started three days before it closed, you get paid for 24 hours, or $408 before taxes, not 80. The rest comes on the next one.</p>"
    },
    {
-    "id": "stack",
-    "h2": "The three buckets, in the order they apply",
-    "html": "<p>Deductions come off in a specific sequence, and the sequence changes the answer because each layer decides what the next layer is calculated on.</p><h3>1. Pre-tax deductions come out first</h3><p>Health, dental and vision premiums run through a <b>Section 125 cafeteria plan</b>, plus HSA and FSA contributions and traditional 401(k) or 403(b) deferrals. These reduce the wages that tax is then calculated on, which is the entire point of them &mdash; a dollar into pre-tax benefits costs you less than a dollar of take-home.</p><h3>2. Taxes are calculated on what's left</h3><p><b>FICA</b> is the fixed part: 6.2% Social Security and 1.45% Medicare, <b>7.65% combined</b>. <b>Federal income tax withholding</b> is the variable part, computed from your Form W-4 using the tables in IRS Publication 15-T. <b>State and local income tax</b> applies where your state imposes one; nine states do not tax wage income at all.</p><h3>3. Post-tax deductions come off the remainder</h3><p>Roth 401(k) contributions, union dues, life insurance above the employer-paid amount, charitable payroll giving, and court-ordered items such as a <a href=\"wage-garnishment.html\">wage garnishment</a> or child support. These reduce your deposit and give you no tax benefit.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The exception people get wrong</span><p>Pre-tax is not one uniform category. A <b>Section 125 health premium reduces both your income-tax wages and your FICA wages.</b> A <b>traditional 401(k) deferral reduces your income-tax wages but not your FICA wages</b> &mdash; elective deferrals are still subject to Social Security and Medicare tax.</p><p>This is why the Social Security wages box on your W-2 is usually <i>higher</i> than the federal wages box, and it confuses people every January. It is not an error.</p></div>"
+    "id": "tax",
+    "h2": "The tax lines",
+    "html": "<p>Social Security and Medicare are <a href=\"https://www.irs.gov/taxtopics/tc751\" target=\"_blank\" rel=\"noopener\">flat rates</a>. They come out of the first dollar.</p><p>Federal income tax is a guess. The IRS method takes this check, <a href=\"https://www.irs.gov/publications/p15t\" target=\"_blank\" rel=\"noopener\">pretends you earn it all year</a>, and works out the tax on that.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The math on $1,360</span><p>$1,360 &times; 26 checks = $35,360 a year<br>$35,360 &minus; $8,600 set aside by the IRS table = $26,760<br>$1,280 + 12% of the part over $20,800 = $1,995.20<br>$1,995.20 &divide; 26 = <b>$76.74</b></p></div><p>If you start work in the fall, that guess is too high. You get the extra back when you file a tax return. Or you can ask your boss, in writing, to use the <a href=\"https://www.irs.gov/publications/p15t\" target=\"_blank\" rel=\"noopener\">part-year method</a> if you expect to be employed 245 days or less this year. They may say no.</p><ul><li><b>No W-4 turned in?</b> They must <a href=\"https://www.irs.gov/taxtopics/tc753\" target=\"_blank\" rel=\"noopener\">treat you as single</a> with nothing else filled in.</li><li><b>Claiming a child on your taxes?</b> The <a href=\"https://www.irs.gov/pub/irs-pdf/fw4.pdf\" target=\"_blank\" rel=\"noopener\">2027 W-4</a> counts $2,300 for each one under 17. That is about $88 a check, enough to wipe out the $76.74 here. Put it down only if you will really claim the child.</li><li><b>Owed no federal income tax in 2026?</b> You can mark yourself exempt only if you also expect to owe none in 2027. A full-time job usually means you will owe some. If you claim it and you&rsquo;re wrong, the bill comes later. It also runs out, so you would need a new form by February 15, 2028.</li></ul><p>A changed W-4 can take <a href=\"https://www.irs.gov/taxtopics/tc753\" target=\"_blank\" rel=\"noopener\">a month or so</a> to show up on your check.</p>"
    },
    {
-    "id": "example",
-    "h2": "A worked pay stub",
-    "html": "<p>One job, one stub, every line in order.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">$52,000 a year, paid biweekly</span><p>Twenty-six checks of <b>$2,000</b> gross. Health premium of $120 through a Section 125 plan, a 5% traditional 401(k) deferral, and a state income tax of 4%.</p><div class=\"gls-result\">Gross pay                              $2,000.00\n\n  Health insurance (Section 125)        &minus;$120.00\n  401(k) deferral, 5% of gross          &minus;$100.00\n\n  Social Security  6.2% &times; $1,880       &minus;$116.56\n  Medicare        1.45% &times; $1,880        &minus;$27.26\n  Federal withholding (per Form W-4)    &minus;$170.00\n  State income tax   4% &times; $1,780        &minus;$71.20\n\nNet pay                                $1,394.98</div><p>Take-home is about <b>70% of gross</b>. Annualized, that &ldquo;$52,000 job&rdquo; deposits roughly <b>$36,269</b> &mdash; about <b>$15,700</b> less than the headline.</p></div><p>Two details in that stub are worth pointing at, because they are where the arithmetic stops being obvious.</p><p><strong>FICA is calculated on $1,880, not $2,000.</strong> The $120 health premium came out first and reduced FICA wages. The $100 going to the 401(k) did not &mdash; elective deferrals are still subject to Social Security and Medicare, so it is not subtracted before those two lines.</p><p><strong>Income tax is calculated on $1,780.</strong> Both the health premium and the 401(k) deferral reduce income-tax wages, so the federal and state lines work off a smaller base than FICA does. Same stub, two different taxable wage figures.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">Now separate what's gone from what moved</span><div class=\"gls-result\">Actually paid in tax     $116.56 + $27.26 + $170.00 + $71.20  =  $385.02\nStill your money         $100.00 401(k)\nBought you something     $120.00 health coverage\n\nTotal off the check                                            $605.02</div><p>The number that left is <b>$385</b>, not $605. The $100 changed accounts and the $120 bought a thing with a price. That distinction is the difference between &ldquo;I lose a third of my pay&rdquo; and an accurate picture.</p></div>"
+    "id": "support",
+    "h2": "Child support and garnishments",
+    "html": "<p>Both limits are based on <b>disposable earnings</b>: your pay after the taxes the law requires. Here that is $1,360 &minus; $180.78 = <b>$1,179.22</b>. The uniform doesn&rsquo;t lower it.</p><ul><li><b>Child support</b> can take <a href=\"https://www.dol.gov/agencies/whd/fact-sheets/30-cppa\" target=\"_blank\" rel=\"noopener\">up to 50%</a> if you support another spouse or child, or 60% if you don&rsquo;t. Add 5% if you are more than 12 weeks behind. Your state may let your boss add a small <a href=\"https://acf.gov/archive/ocse/outreach-material/processing-income-withholding-order-or-notice\" target=\"_blank\" rel=\"noopener\">processing fee</a>.</li><li><b>A regular debt</b> can take 25% at most. On a two-week check it also can&rsquo;t touch <a href=\"https://www.dol.gov/agencies/whd/fact-sheets/30-cppa\" target=\"_blank\" rel=\"noopener\">the first $435</a> of disposable earnings.</li></ul><p>Support <a href=\"https://acf.gov/archive/ocse/outreach-material/processing-income-withholding-order-or-notice\" target=\"_blank\" rel=\"noopener\">goes ahead of almost everything else</a>, and it uses up the same 25%. Here 25% is $294.80. Support took $200, so the card company gets only <b>$94.80</b>. If support had taken $294.80 or more, the card company would get nothing.</p><p>Back taxes and some bankruptcy orders don&rsquo;t follow these limits. Defaulted federal student loans can take up to 15%. If your state protects more of your pay, the state rule wins. See <a href=\"wage-garnishment.html\">wage garnishment</a> for how to fight one.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Been away or out of work?</span><p>A child support order <a href=\"https://acf.gov/css/parents\" target=\"_blank\" rel=\"noopener\">does not change by itself</a>. Ask your <a href=\"https://acf.gov/css/parents/sign-up-pay-or-change-order\" target=\"_blank\" rel=\"noopener\">state child support office</a> for a review now. Past-due support generally <a href=\"https://www.ecfr.gov/current/title-45/subtitle-B/chapter-III/part-303/section-303.106\" target=\"_blank\" rel=\"noopener\">can&rsquo;t be lowered</a> for the months before you asked.</p></div>"
    },
    {
-    "id": "fica",
-    "h2": "FICA: the part that doesn't depend on you",
-    "html": "<p>Income tax withholding varies with your W-4, your state and your situation. FICA mostly doesn't, which makes it the one piece of the stack you can predict exactly.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"FICA rates and limits for 2026 and 2027\"><table class=\"gls-tab\"><thead><tr><th></th><th>Rate (employee)</th><th>2026 wage cap</th><th>2027 wage cap</th></tr></thead><tbody><tr><td><strong>Social Security</strong></td><td>6.2%</td><td>$184,500</td><td>$192,300</td></tr><tr><td><strong>Medicare</strong></td><td>1.45%</td><td>No cap</td><td>No cap</td></tr><tr><td><strong>Additional Medicare</strong></td><td>+0.9%</td><td>Above $200,000 (single filer)</td><td>Above $200,000 (single filer)</td></tr><tr><td><strong>Combined, standard</strong></td><td><b>7.65%</b></td><td>&mdash;</td><td>&mdash;</td></tr></tbody></table></div><p>Your employer pays a matching 6.2% and 1.45% that never appears on your stub, so 15.3% of your wages goes to these programs in total. If you are self-employed you pay both halves yourself, which is what self-employment tax is.</p><p>The Social Security wage base rises most years &mdash; it is <b>$184,500 in 2026</b> and <b>$192,300 in 2027</b>, making the most an employee can owe <b>$11,439</b> for 2026 and <b>$11,922.60</b> for 2027. If you earn above the cap, your take-home <em>rises</em> partway through the year when Social Security withholding stops. It is not a raise, and it reverses every January.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Two jobs, one cap</span><p>Each employer applies the wage base on its own. Work two jobs that together exceed the cap and both will withhold Social Security on your wages independently &mdash; neither knows about the other. You claim the excess back as a credit when you file. It is refundable, but only if you notice and claim it.</p></div>"
+    "id": "uniform",
+    "h2": "Uniforms, tools and a short register",
+    "html": "<p>Under federal law, your boss can charge you for a uniform, tools or a short cash drawer. But the charge <a href=\"https://www.dol.gov/agencies/whd/fact-sheets/16-flsa-wage-deductions\" target=\"_blank\" rel=\"noopener\">can&rsquo;t take you below $7.25 an hour</a> in any week, or cut into overtime pay. That is true even if the loss was your fault. Making you pay in cash instead doesn&rsquo;t get around it.</p><div class=\"gls-eg\"><span class=\"gls-lbl\">The Labor Department&rsquo;s own example</span><p>You make $7.75 an hour and work 30 hours. The most they can take that week is 50 cents &times; 30 = <b>$15</b>. At $7.25 an hour, they can take nothing.</p></div><p>At $17, the $25 shirt passes the federal test. Your state may have a higher minimum wage or a stricter rule. Ask your <a href=\"https://www.dol.gov/agencies/whd/state/contacts\" target=\"_blank\" rel=\"noopener\">state labor office</a>.</p>"
    },
    {
-    "id": "budget",
-    "h2": "Which number goes where",
-    "html": "<p>Both numbers are correct. They answer different questions, and using the wrong one is expensive in both directions.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"When to use gross pay and when to use net pay\"><table class=\"gls-tab\"><thead><tr><th>Use <strong>net pay</strong> for</th><th>Use <strong>gross pay</strong> for</th></tr></thead><tbody><tr><td>Every monthly budget</td><td>Comparing two job offers</td></tr><tr><td>What rent you can carry</td><td>Loan and credit applications</td></tr><tr><td>Any recurring commitment</td><td>Rental income requirements</td></tr><tr><td>Savings and debt payoff plans</td><td>Retirement contribution percentages</td></tr><tr><td>Whether a purchase fits</td><td>Salary negotiation</td></tr></tbody></table></div><p>Budgeting off the $52,000 headline is how someone ends up about $15,700 short over a year and cannot account for it. The money was never there; it was withheld before the deposit was made.</p><p>The reverse error is quieter and costs more. Comparing two offers on take-home penalizes the job with better benefits &mdash; a role with a richer health plan and a bigger 401(k) match shows a <em>lower</em> net pay precisely because more of your compensation is being routed somewhere useful. Compare offers on gross plus the value of the benefits, then rebuild the budget on whichever net you end up with.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one that catches renters</span><p>Landlords and lenders almost always test income against <b>gross</b> &mdash; the common &ldquo;three times the rent&rdquo; screen is three times gross. That means an apartment you formally qualify for on paper can be one your take-home cannot comfortably carry. The screen is not a budget. Run your own.</p></div>"
+    "id": "card",
+    "h2": "Pay card and direct deposit fees",
+    "html": "<p>Some jobs put your pay on a card. They <a href=\"https://www.consumerfinance.gov/ask-cfpb/if-my-employer-offers-me-a-payroll-card-do-i-have-to-accept-it-en-407/\" target=\"_blank\" rel=\"noopener\">can&rsquo;t make you take it</a>. They have to give you at least one other choice, such as direct deposit or, at some jobs, a paper check. If you already have the card, you can ask to switch.</p><p>The fees don&rsquo;t show on your stub. They come out after payday: cash machines, balance checks, sometimes each purchase. Ask for the fee list first. If a cash machine cost you $3 and you used it twice a check, that would be $156 a year.</p>"
    },
    {
-    "id": "errors",
-    "h2": "Reading the stub for what's wrong",
-    "html": "<p>Payroll mistakes are common, quiet, and almost never caught by the employer. They compound every pay period until somebody says something, and the somebody is you.</p><ul><li><b>Wrong state.</b> Especially after a move, a remote arrangement, or work across a state line. You can end up owing one state and over-withheld in another, and it is a mess to unwind after year-end.</li><li><b>Stale or wrong W-4.</b> A filing status that no longer matches your life &mdash; after a marriage, a divorce, a second job &mdash; changes every check until it's updated. The IRS Tax Withholding Estimator is the fastest way to check it.</li><li><b>A benefit deduction that kept running.</b> You dropped the dental plan; the $18 kept coming out. This one is easy to miss for a year and easy to recover once spotted.</li><li><b>Missing overtime or a rate change.</b> Check the hours and the rate on the stub against what you actually worked, particularly in the first period after a raise.</li><li><b>401(k) percentage applied to the wrong base.</b> Confirm the deferral is calculated the way you elected, and that any employer match is showing up.</li><li><b>Year-to-date figures that don't add up.</b> The YTD column is the fastest audit available: it should equal the sum of the periods. When it doesn't, something was adjusted without telling you.</li></ul><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Do this once a year, in January</span><p>Compare the first stub of the year against the last stub of the prior year, and both against your W-2. New rates, new caps and new benefit elections all take effect at once, and January is where a wrong setting gets locked in for twelve months.</p></div>"
-   },
-   {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<ul><li><b>Dividing the salary by 12 and budgeting on that.</b> The result overstates your actual money by roughly a third.</li><li><b>Treating every deduction as a loss.</b> 401(k) and HSA money is still yours. Insurance premiums bought something. Only the tax lines are gone.</li><li><b>Comparing job offers on take-home.</b> It penalizes the offer with better benefits. Compare gross plus benefits.</li><li><b>Assuming a 401(k) contribution cuts your FICA.</b> It doesn't. Only the income-tax lines shrink.</li><li><b>Forgetting the three-paycheck months.</b> On a biweekly schedule you get 26 checks, so twice a year a month contains three. Budget on 26 &times; net divided by 12, not on two checks a month.</li><li><b>Ignoring a big refund or a big bill at tax time.</b> Either one means the W-4 is set wrong. A large refund is not a windfall; it is a year of your own money you lent out at 0%.</li><li><b>Never reading the stub.</b> It is the only document that shows what you earned, what was taken, and why &mdash; and errors in it stay until you find them.</li></ul>"
+    "id": "wrong",
+    "h2": "If a line is wrong",
+    "html": "<p>Keep your own note of the days and hours you work. Then match it to the stub.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Who to contact about each line on a paycheck\"><table class=\"gls-tab\"><thead><tr><th>What looks wrong</th><th>Who can fix it</th></tr></thead><tbody><tr><td>Hours, pay rate, overtime</td><td>Payroll first, in writing. Then the Labor Department</td></tr><tr><td>Uniform, tools, register charge</td><td>Payroll, then the Labor Department or your state labor office</td></tr><tr><td>Federal tax</td><td>You, with a new W-4</td></tr><tr><td>Child support amount</td><td>The agency or court that sent the order. Your boss has to follow it</td></tr><tr><td>Garnishment</td><td>The court named on the papers, or legal aid. Look for a deadline to object</td></tr></tbody></table></div><div class=\"gls-box\"><span class=\"gls-lbl\">Say this to payroll</span><p>&ldquo;My check dated ____ shows ____ for ____. I have ____. Can you show me how you got that number, and if it&rsquo;s wrong, when will it be fixed?&rdquo;</p></div><p>If that doesn&rsquo;t work, call the Labor Department&rsquo;s Wage and Hour Division at <a href=\"tel:18664879243\">1-866-487-9243</a>. It is free, and <a href=\"https://www.dol.gov/agencies/whd/contact/complaints\" target=\"_blank\" rel=\"noopener\">complaints are confidential</a>. Your boss can&rsquo;t punish you for calling. Don&rsquo;t sit on it: you generally have <a href=\"https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa\" target=\"_blank\" rel=\"noopener\">two years</a> to recover unpaid wages, or three if the boss broke the law on purpose.</p>"
    }
   ],
   "faq": [
    {
-    "q": "What is net pay?",
-    "a": "Net pay is the amount actually deposited into your account after your employer subtracts every withholding and deduction from your gross wages. That includes federal income tax withholding, state and local income tax where applicable, FICA taxes for Social Security and Medicare, pre-tax benefit deductions such as health premiums and traditional 401(k) contributions, and post-tax items such as Roth contributions, union dues or a garnishment. It is commonly called take-home pay, and it is the number every budget should be built on."
-   },
-   {
-    "q": "How much of my paycheck goes to taxes?",
-    "a": "For a typical wage earner, roughly 25% to 35% of gross disappears between the offer and the deposit, though not all of it is tax. FICA alone is a fixed 7.65% — 6.2% for Social Security up to the annual wage base and 1.45% for Medicare with no cap. Federal income tax withholding varies with your Form W-4, and state income tax ranges from zero in nine states to double digits elsewhere. Some of the remaining gap is benefit deductions, which is money spent or relocated rather than taxed away."
-   },
-   {
-    "q": "Why is my take-home pay so much less than my salary?",
-    "a": "Because the salary figure is gross pay, quoted before anything is withheld. On a $52,000 salary paid biweekly, a stub with a $120 health premium, a 5% 401(k) deferral and a 4% state income tax nets roughly $1,395 per check — about 70% of the $2,000 gross, or around $36,300 a year. Of the roughly $605 taken out, only about $385 is actually tax. The rest went to a retirement account that is still yours and to health coverage you are receiving."
-   },
-   {
-    "q": "Does a 401(k) contribution reduce my Social Security tax?",
-    "a": "No, and this catches people every year. Traditional 401(k) elective deferrals reduce the wages your federal and state income tax withholding is calculated on, but they remain subject to Social Security and Medicare tax. Health premiums run through a Section 125 cafeteria plan behave differently — those reduce both income-tax wages and FICA wages. This is why the Social Security wages box on your W-2 is usually a larger number than the federal wages box."
-   },
-   {
     "q": "Should I budget on gross or net pay?",
-    "a": "Budget on net. Rent, car payments, subscriptions and every other recurring commitment are paid out of money that actually arrives, so the plan has to run on take-home. Use gross for a different set of questions: comparing job offers, filling in loan and rental applications, setting retirement contribution percentages, and negotiating salary. Comparing two offers on net pay actively penalizes the job with better benefits, because more of that compensation is being routed into the deductions."
+    "a": "Net, because that is what pays the rent. Paid every two weeks, you get 26 checks a year, so multiply one check by 26 and divide by 12 for a monthly number. Landlords and lenders usually ask for gross."
    },
    {
-    "q": "What is the Social Security wage base for 2026 and 2027?",
-    "a": "It is $184,500 for 2026 and $192,300 for 2027. Social Security tax of 6.2% applies only to wages up to that amount, so the most an employee can owe is $11,439 for 2026 and $11,922.60 for 2027. Medicare has no wage cap, and an additional 0.9% Medicare tax applies to wages above $200,000 for a single filer. Each employer applies the cap on its own, so if you hold two jobs that together exceed it, both will withhold and you claim the excess back as a credit when you file."
+    "q": "I have two jobs. Why might I owe taxes?",
+    "a": "Each job sets aside $8,600 as if it were your only one, so not enough may come out. <a href=\"https://www.irs.gov/pub/irs-pdf/fw4.pdf\" target=\"_blank\" rel=\"noopener\">Step 2 of the W-4</a> fixes that."
+   },
+   {
+    "q": "Does my boss have to give me a pay stub?",
+    "a": "<a href=\"https://www.dol.gov/agencies/whd/flsa/faq\" target=\"_blank\" rel=\"noopener\">Federal law doesn&rsquo;t require one</a>. It does require the boss to keep records of your hours and pay. Your state may require a stub, so ask your state labor office."
+   },
+   {
+    "q": "Can my job make me use direct deposit?",
+    "a": "It may, but <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1005\" target=\"_blank\" rel=\"noopener\">it can&rsquo;t pick the bank for you</a>."
+   },
+   {
+    "q": "Does the Social Security line ever stop?",
+    "a": "Only after you earn <a href=\"https://www.ssa.gov/oact/cola/cbb.html\" target=\"_blank\" rel=\"noopener\">$192,300 at a job in 2027</a>. Medicare has no limit."
    }
   ],
   "related": [
    {
-    "label": "Overdraft Fee",
-    "blurb": "What happens when the deposit lands after the bill",
-    "slug": "overdraft-fee"
-   },
-   {
     "label": "Wage Garnishment",
-    "blurb": "The post-tax deduction a court can add",
+    "blurb": "How a debt gets to your paycheck, and how to fight it",
     "slug": "wage-garnishment"
    },
    {
-    "label": "401(k)",
-    "blurb": "The deduction that is still your money",
-    "slug": "401k"
-   },
-   {
-    "label": "Debt-to-Income Ratio",
-    "blurb": "The test lenders run, and which pay figure they use",
-    "slug": "debt-to-income-ratio"
+    "label": "Overdraft Fee",
+    "blurb": "What happens when a bill lands before the check does",
+    "slug": "overdraft-fee"
    },
    {
     "label": "Emergency Fund",
-    "blurb": "What the net number has to make room for first",
+    "blurb": "Where the first few dollars left over can go",
     "slug": "emergency-fund"
+   },
+   {
+    "label": "SSI",
+    "blurb": "What a paycheck does to an SSI payment",
+    "slug": "ssi"
    }
   ],
   "next": [
-   "<li>Find your real percentage: divide the net on your last stub by the gross on the same stub. That is your number, and it beats every rule of thumb.</li>",
-   "<li>Build the month on it with the <a href=\"../budget-calculator.html\">budget calculator</a>, and split it across pay dates with the <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a>.</li>",
-   "<li>Check the W-4 with the IRS <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener\">Tax Withholding Estimator</a> if last year produced a large refund or a surprise bill.</li>",
+   "<li><a href=\"../paycheck-calculator.html\">Paycheck calculator</a>: put in your own pay and see an estimate.</li>",
+   "<li><a href=\"../budget-calculator.html\">Budget calculator</a> and <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a>: plan the month on what you really get.</li>",
    "<li>Working overtime? See <a href=\"../blog/no-tax-on-overtime-what-you-actually-get.html\">what the overtime tax break really gets you</a>.</li>",
-   "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, which builds the whole plan on take-home rather than on the headline salary.</li>"
+   "<li>The IRS <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener\">Tax Withholding Estimator</a> helps you fill out a W-4.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a> lists who to call if the check won&rsquo;t cover rent.</li>"
   ],
   "sources": [
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc751\" target=\"_blank\" rel=\"noopener\">Topic no. 751 &mdash; Social Security and Medicare withholding rates</a> (6.2% and 1.45% employee rates, the employer match, and the 0.9% Additional Medicare Tax above $200,000).</li>",
-   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/cbb.html\" target=\"_blank\" rel=\"noopener\">Contribution and Benefit Base</a> (taxable maximum of $184,500 for 2026 and $192,300 for 2027).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/publications/p15\" target=\"_blank\" rel=\"noopener\">Publication 15 (Circular E), Employer's Tax Guide</a> (treatment of Section 125 cafeteria plan contributions and of elective deferrals for FICA purposes).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/publications/p15t\" target=\"_blank\" rel=\"noopener\">Publication 15-T, Federal Income Tax Withholding Methods</a> (how the Form W-4 produces the federal withholding figure on a stub).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener\">Tax Withholding Estimator</a> (checking whether the W-4 on file is producing the right result).</li>",
-   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc608\" target=\"_blank\" rel=\"noopener\">Topic no. 608 &mdash; Excess Social Security and RRTA tax withheld</a> (claiming back over-withholding when two employers each apply the wage base).</li>"
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/publications/p15t\" target=\"_blank\" rel=\"noopener\">Publication 15-T for 2027</a>: the $8,600 figure, the tax table and the part-year method.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc751\" target=\"_blank\" rel=\"noopener\">Topic 751</a>: the Social Security and Medicare rates.</li>",
+   "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/taxtopics/tc753\" target=\"_blank\" rel=\"noopener\">Topic 753</a> and <a href=\"https://www.irs.gov/pub/irs-pdf/fw4.pdf\" target=\"_blank\" rel=\"noopener\">Form W-4 for 2027</a>: no W-4 on file, claiming exempt, children, and when a change takes effect.</li>",
+   "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/cbb.html\" target=\"_blank\" rel=\"noopener\">Contribution and Benefit Base</a>: the $192,300 limit for 2027.</li>",
+   "<li>U.S. Department of Labor, <a href=\"https://www.dol.gov/agencies/whd/fact-sheets/16-flsa-wage-deductions\" target=\"_blank\" rel=\"noopener\">Fact Sheet 16</a>: uniforms, tools and register shortages.</li>",
+   "<li>U.S. Department of Labor, <a href=\"https://www.dol.gov/agencies/whd/fact-sheets/30-cppa\" target=\"_blank\" rel=\"noopener\">Fact Sheet 30</a>: limits on garnishments and child support, and the rule against firing you.</li>",
+   "<li>U.S. Department of Labor, <a href=\"https://www.dol.gov/agencies/whd/contact/complaints\" target=\"_blank\" rel=\"noopener\">How to File a Complaint</a> and <a href=\"https://www.dol.gov/agencies/whd/compliance-assistance/handy-reference-guide-flsa\" target=\"_blank\" rel=\"noopener\">Handy Reference Guide</a>: the phone number, confidentiality and the time limits.</li>",
+   "<li>Administration for Children and Families, <a href=\"https://acf.gov/archive/ocse/outreach-material/processing-income-withholding-order-or-notice\" target=\"_blank\" rel=\"noopener\">Processing an Income Withholding Order</a>: support comes first, and how a second garnishment is figured.</li>",
+   "<li>Administration for Children and Families, <a href=\"https://acf.gov/css/parents\" target=\"_blank\" rel=\"noopener\">For Parents</a>: an order doesn&rsquo;t change by itself. <a href=\"https://www.ecfr.gov/current/title-45/subtitle-B/chapter-III/part-303/section-303.106\" target=\"_blank\" rel=\"noopener\">45 CFR 303.106</a>: past-due support.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/if-my-employer-offers-me-a-payroll-card-do-i-have-to-accept-it-en-407/\" target=\"_blank\" rel=\"noopener\">Do I have to accept a payroll card?</a>: your right to another choice, and the fees to look for.</li>"
   ],
   "toc": [
    {
-    "href": "#definition",
-    "label": "Gross vs. net"
+    "href": "#stub",
+    "label": "Line by line"
    },
    {
-    "href": "#stack",
-    "label": "The three buckets"
+    "href": "#tax",
+    "label": "The tax lines"
    },
    {
-    "href": "#example",
-    "label": "A worked pay stub"
+    "href": "#support",
+    "label": "Support and garnishments"
    },
    {
-    "href": "#fica",
-    "label": "FICA rates and caps"
+    "href": "#uniform",
+    "label": "Uniforms and tools"
    },
    {
-    "href": "#budget",
-    "label": "Which number goes where"
+    "href": "#card",
+    "label": "Pay card fees"
    },
    {
-    "href": "#errors",
-    "label": "Reading it for errors"
-   },
-   {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "href": "#wrong",
+    "label": "If a line is wrong"
    },
    {
     "href": "#faq",
@@ -11360,14 +11225,14 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Turn a gross salary into the number that actually lands, then split it across your pay dates. Free, no account.",
+   "blurb": "Put in your hourly pay and hours and see about what you will take home. Free, no account.",
    "href": "../paycheck-calculator.html",
    "label": "Paycheck calculator"
   },
-  "indexBlurb": "Why a $52,000 job deposits about $36,000",
+  "indexBlurb": "Why your paycheck is smaller than what they told you, line by line",
   "letter": "N",
-  "reviewed": "24 December 2026",
-  "modified": "2026-12-24",
+  "reviewed": "1 January 2027",
+  "modified": "2027-01-01",
   "generated": true
  },
  {
@@ -11375,189 +11240,150 @@ export const TERMS = [
   "group": "saving-interest",
   "term": "FDIC Insurance",
   "shortName": "FDIC Insurance",
-  "title": "FDIC Insurance: What Is Covered and What Is Not | Learn the Lingo",
-  "metaDesc": "FDIC insurance covers $250,000 per depositor, per bank, per ownership category. What that phrase actually means, what it will not cover, and how to insure more.",
-  "ogTitle": "FDIC Insurance &mdash; Learn the Lingo",
-  "ogDesc": "What actually happens to your money if your bank fails, why $250,000 is not the ceiling most people think it is, and the one place the promise quietly stops.",
+  "title": "FDIC Insurance: Is Money in an App, Card or Bank Safe?",
+  "metaDesc": "Money in an insured bank or credit union is covered up to $250,000. An app or prepaid card may not be. How to check yours in about 2 minutes.",
+  "ogTitle": "FDIC Insurance: Learn the Lingo",
+  "ogDesc": "Bank, credit union, prepaid card or app: how to tell in about 2 minutes whether your money is covered, and what happened when one company in the middle failed.",
   "eyebrow": "Saving &amp; Interest",
   "h1": "FDIC Insurance",
   "h1span": "",
-  "heroSub": "The federal guarantee sitting under your checking account &mdash; $250,000 per depositor, per bank, per ownership category, and every one of those three phrases is doing work.",
-  "aka": "federal deposit insurance &middot; deposit insurance &middot; SMDIA &middot; Member FDIC &middot; share insurance (at a credit union)",
-  "sourcedFrom": "the FDIC, 12 CFR Part 330, the FDI Act and the NCUA",
-  "termDescription": "FDIC insurance is federal deposit insurance provided by the Federal Deposit Insurance Corporation, which guarantees deposits at insured banks up to the standard maximum deposit insurance amount of $250,000 per depositor, per insured bank, for each account ownership category.",
+  "heroSub": "Federal protection for the money you keep at a bank, up to $250,000, if the bank fails. Credit unions have their own version. Apps and prepaid cards are where you need to check.",
+  "aka": "deposit insurance &middot; Member FDIC &middot; share insurance (at a credit union) &middot; pass-through insurance (through an app)",
+  "sourcedFrom": "the FDIC, the NCUA, the CFPB and federal rules",
+  "termDescription": "FDIC insurance is federal protection for deposits at an insured bank. If the bank fails, it covers up to $250,000 per depositor, per insured bank, for each account ownership category. It does not cover the failure of an app or other company that is not a bank.",
   "alternateName": [
-   "FDIC Insurance",
    "Federal Deposit Insurance",
    "Deposit Insurance",
-   "SMDIA"
+   "Member FDIC"
   ],
-  "articleHeadline": "FDIC Insurance: What It Covers, What It Does Not, and How to Insure More Than $250,000",
-  "articleDescription": "A plain-language explanation of FDIC deposit insurance: the $250,000 standard maximum deposit insurance amount, what \"per depositor, per insured bank, for each account ownership category\" actually means, worked coverage examples across single, joint and trust accounts, what the insurance refuses to cover, how quickly insured depositors are paid after a failure and what happens to uninsured balances, and why an app advertising FDIC insurance through a partner bank is making a narrower promise than it sounds.",
+  "articleHeadline": "FDIC Insurance: How to Tell if Your Bank, App, Prepaid Card or Credit Union Is Covered",
+  "articleDescription": "How to check in about two minutes whether money in a bank, credit union, prepaid card or payment app is insured, what the coverage limits are, what is never covered, and what happened to people whose app relied on a middle company that failed.",
   "shortVersion": [
-   "<strong>If your bank fails, the federal government makes you whole up to $250,000 &mdash; and you never had to sign up, pay a premium or file a claim.</strong>",
-   "The number most people remember is $250,000. The part they miss is the rest of the sentence: it is $250,000 <em>per depositor, per insured bank, for each account ownership category</em>. Two people at one bank can hold far more than $250,000 fully insured, and one person with everything in a single name can be uninsured well below what they assume. The difference is free to fix and takes an afternoon."
+   "<strong>In an insured bank or a federally insured credit union, yes: your money is covered up to $250,000 if the place fails, and you don&rsquo;t have to sign up. In an app or on a prepaid card, maybe. It depends on which bank holds the money and whether your account meets the rules.</strong>",
+   "Most of us will never have $250,000 to worry about. The question that matters in a hard month is smaller: if this app went dark on the day rent is due, could I get to my money?"
   ],
   "keyTakeaways": [
-   "<b>The limit is $250,000 and has been since 2008.</b> Its formal name is the standard maximum deposit insurance amount (SMDIA). Federal law lets the FDIC and NCUA boards jointly consider an inflation increase every five years, but that increase is discretionary and none has been made.",
-   "<b>The limit is per ownership category, not per account.</b> Every account you hold alone at one bank is added together and covered to $250,000 in total. A joint account is a different category with its own coverage. Ten separate checking accounts in your name do not buy ten limits.",
-   "<b>Joint accounts effectively double the coverage.</b> Each co-owner is insured up to $250,000 for their combined share of all qualifying joint accounts at that bank, so a $500,000 account owned equally by two people is fully insured.",
-   "<b>It covers deposits, and only deposits.</b> Checking, savings, money market deposit accounts and CDs are in. Stocks, bonds, mutual funds, Treasury securities, annuities, life insurance, crypto and the contents of a safe deposit box are out &mdash; even when the bank sold them to you.",
-   "<b>Nobody&rsquo;s taxes pay for it.</b> Banks fund the Deposit Insurance Fund through assessments. The coverage is separately backed by the full faith and credit of the United States, so it does not depend on the fund&rsquo;s balance.",
-   "<b>&ldquo;FDIC insured&rdquo; on an app is a narrower promise.</b> Pass-through coverage responds when the <em>partner bank</em> fails, not when the app or the middleware company between you and the bank fails &mdash; and only if the bank&rsquo;s records correctly show who owns what."
+   "<b>An app is not a bank</b> just because it has a card, a balance and the letters FDIC on the screen.",
+   "<b>Look for a bank&rsquo;s name.</b> No name, no way to check.",
+   "<b>The insurance is for a failed bank.</b> It doesn&rsquo;t pay when the app company goes under.",
+   "<b>Register your prepaid card.</b> Without your name on file, there may be no coverage.",
+   "<b>A few credit unions have only private insurance.</b> The federal government doesn&rsquo;t stand behind that."
   ],
   "sections": [
    {
-    "id": "definition",
-    "h2": "What FDIC insurance actually is",
-    "html": "<p>You have $4,000 in checking. On a Friday afternoon, the bank holding it fails. What happens to your $4,000?</p><p>Almost nothing happens to it. That is the whole point, and it is the least dramatic answer in American finance.</p><p><strong>FDIC insurance</strong> is federal deposit insurance provided by the Federal Deposit Insurance Corporation, an independent agency created by the Banking Act of 1933 after a four-year run of bank failures wiped out ordinary people&rsquo;s savings on a scale that is hard to picture now. If your bank carries the words <em>Member FDIC</em>, the coverage is already switched on. You did not apply for it. You do not pay a premium. If the bank fails, you do not file a claim &mdash; the FDIC comes to you.</p><p>The ceiling has a formal name: the <strong>standard maximum deposit insurance amount</strong>, or SMDIA. It is <b>$250,000</b>, defined at <a href=\"https://www.law.cornell.edu/uscode/text/12/1821\" target=\"_blank\" rel=\"noopener\">12 U.S.C. &sect; 1821(a)(1)(E)</a> and administered under <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330\" target=\"_blank\" rel=\"noopener\">12 CFR Part 330</a>. It has been $250,000 since 2008, when it was raised from $100,000 during the financial crisis and later made permanent. Federal law lets the FDIC and NCUA boards jointly <em>consider</em> an inflation adjustment every five years &mdash; the last consideration date was 1 April 2025 &mdash; but the adjustment is discretionary, and the limit today is still $250,000.</p><p><strong>Nobody&rsquo;s taxes pay for this.</strong> The FDIC receives no congressional appropriations; insured banks pay assessments into the Deposit Insurance Fund, and that fund pays depositors. Separately, and this is the part that matters when you are worried, the insurance carries <b>the full faith and credit of the United States government</b>. The promise does not depend on how much happens to be sitting in the fund on the day your bank goes down.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>Deposit insurance is the reason a bank failure is a paperwork event for you instead of a catastrophe &mdash; but only up to a limit, and the limit is measured in a way almost nobody reads carefully.</p></div>"
+    "id": "check",
+    "h2": "The 2-minute check",
+    "html": "<ol><li><b>Find the bank&rsquo;s name.</b> Look on the back of the card, at the bottom of the app&rsquo;s website, or in the account agreement. You want &ldquo;banking services provided by&rdquo; or something like it.</li><li><b>Look that bank up in <a href=\"https://banks.data.fdic.gov/bankfind-suite/bankfind\" target=\"_blank\" rel=\"noopener\">BankFind</a>,</b> the FDIC&rsquo;s own list. Type the bank&rsquo;s name, not the app&rsquo;s. You can also search by website, which helps you spot a fake bank.</li><li><b>Find the conditions.</b> Search the agreement for the word &ldquo;insured.&rdquo; Some apps cover your balance <a href=\"https://www.consumerfinance.gov/ask-cfpb/is-the-money-i-keep-in-my-payment-app-safe-en-2135/\" target=\"_blank\" rel=\"noopener\">only if you do something first</a>, like set up direct deposit, register the account or use their card.</li></ol><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"What the check tells you\"><table class=\"gls-tab\"><thead><tr><th>What you found</th><th>What it means</th></tr></thead><tbody><tr><td>You opened the account with the bank itself, and it is in BankFind</td><td>Insured, up to the limit</td></tr><tr><td>The app names a bank, the bank is in BankFind, and you meet the conditions</td><td>May be insured if that <b>bank</b> fails. Not if the app does</td></tr><tr><td>The app names a bank, but you don&rsquo;t meet the conditions</td><td>Treat it as not insured</td></tr><tr><td>No bank is named, or it isn&rsquo;t in BankFind</td><td>Treat it as not insured</td></tr></tbody></table></div><p>Stuck? Call the FDIC at <a href=\"tel:18772753342\">1-877-275-3342</a> and ask, &ldquo;Is this a bank you insure?&rdquo; They <a href=\"https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps\" target=\"_blank\" rel=\"noopener\">will help you figure it out</a>.</p><p>Don&rsquo;t go by a logo alone. Banks have until <a href=\"https://www.federalregister.gov/documents/2026/01/29/2026-01806/fdic-official-signs-advertisement-of-membership-false-advertising-misrepresentation-of-insured\" target=\"_blank\" rel=\"noopener\">April 1, 2027</a> to follow the FDIC&rsquo;s newest rules for its official sign on websites and apps.</p>"
    },
    {
-    "id": "limit",
-    "h2": "The phrase that decides everything",
-    "html": "<p>The FDIC&rsquo;s own wording is <em>$250,000 per depositor, per insured bank, for each account ownership category.</em> People remember the number and drop the three qualifiers, which is exactly backwards &mdash; the qualifiers are where the coverage is won or lost.</p><p><b>Per depositor.</b> The coverage belongs to a person, not to an account. Open six checking accounts in your own name at one bank and you have one $250,000 limit split six ways, not six limits.</p><p><b>Per insured bank.</b> Each separately chartered insured institution brings its own limit. Note the word <em>chartered</em>: two brand names owned by the same holding company can share a single charter, in which case they share a single limit. The FDIC&rsquo;s <a href=\"https://banks.data.fdic.gov/bankfind-suite/bankfind\" target=\"_blank\" rel=\"noopener\">BankFind</a> tool answers that question in about thirty seconds, and it is worth asking before you split a large balance between two names that turn out to be one bank.</p><p><b>For each account ownership category.</b> This is the one that does the real work. The regulation sorts deposits into categories by <em>how they are legally owned</em>, and each category gets its own separate $250,000 for you at that bank.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"FDIC account ownership categories and coverage\"><table class=\"gls-tab\"><thead><tr><th>Ownership category</th><th>Coverage at one bank</th><th>Rule</th></tr></thead><tbody><tr><td><strong>Single accounts</strong> (yours alone)</td><td>$250,000 total</td><td>12 CFR 330.6</td></tr><tr><td><strong>Joint accounts</strong></td><td>$250,000 per co-owner</td><td>12 CFR 330.9</td></tr><tr><td><strong>Trust accounts</strong></td><td>$250,000 per eligible beneficiary, capped at 5 &mdash; so $1,250,000 maximum per owner</td><td>12 CFR 330.10</td></tr><tr><td><strong>Certain retirement accounts</strong> (IRAs and similar self-directed plans)</td><td>$250,000 total</td><td>12 CFR 330.14</td></tr><tr><td><strong>Employee benefit plan accounts</strong></td><td>$250,000 per participant&rsquo;s non-contingent interest</td><td>12 CFR 330.14</td></tr><tr><td><strong>Business accounts</strong> (corporation, partnership, LLC)</td><td>$250,000 for the entity</td><td>12 CFR 330.11</td></tr><tr><td><strong>Government accounts</strong></td><td>Separate rules</td><td>12 CFR 330.15</td></tr></tbody></table></div><p>Two consequences fall straight out of that table. First, the account <em>type</em> is irrelevant &mdash; checking, savings, a money market deposit account and a CD all pour into the same bucket if they are owned the same way. Second, one household can carry well over a million dollars at a single bank with every dollar insured, using nothing but ownership structure that costs nothing to set up.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Not the same thing</span><p>A <b>money market deposit account</b> at a bank is a deposit and is insured. A <b>money market mutual fund</b> is a security and is not, even when you bought it through the same bank on the same afternoon. The names are one word apart on purpose, and that word is worth checking on your own statement.</p></div>"
+    "id": "apps",
+    "h2": "Cash App, Chime and apps like them",
+    "html": "<p>The FDIC is blunt about this: companies that aren&rsquo;t banks <a href=\"https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps\" target=\"_blank\" rel=\"noopener\">are never FDIC-insured</a> themselves. Money you send one isn&rsquo;t covered until the company puts it in an insured bank and other conditions are met, such as records showing whose money it is. Then the bank&rsquo;s coverage can reach through to you. That is called <b>pass-through insurance</b>.</p><p>In 2023 the CFPB listed <a href=\"https://www.consumerfinance.gov/archive/newsroom/consumer-advisory-your-money-is-at-greater-risk-when-you-hold-it-in-a-payment-app-instead-of-moving-it-to-an-account-with-deposit-insurance/\" target=\"_blank\" rel=\"noopener\">PayPal, Venmo and Cash App</a> as widely used payment apps that aren&rsquo;t banks, and warned that a balance left in an app like that may not be insured. In 2024 it described <a href=\"https://www.consumerfinance.gov/enforcement/actions/chime-financial-inc/\" target=\"_blank\" rel=\"noopener\">Chime</a> as a financial technology company that services accounts for two FDIC-insured partner banks.</p><p>Those descriptions have dates on them because this changes. A company can switch partner banks, or get a bank of its own. Your own agreement, read today, beats any list, including this one.</p>"
    },
    {
-    "id": "example",
-    "h2": "Worked example",
-    "html": "<div class=\"gls-eg\"><span class=\"gls-lbl\">Worked example</span><p><b>The setup.</b> Maria banks at one insured bank. She has a checking account in her name with $18,000, a savings account in her name with $212,000, and a savings account she shares equally with her brother holding $400,000. Nothing else. <em>The balances are ours; the coverage rules are the FDIC&rsquo;s.</em></p></div><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"Maria&rsquo;s accounts and insured amounts\"><table class=\"gls-tab\"><thead><tr><th>Account</th><th>Ownership category</th><th>Balance</th><th>Maria&rsquo;s insured share</th></tr></thead><tbody><tr><td>Checking &mdash; Maria only</td><td>Single</td><td>$18,000</td><td>$18,000</td></tr><tr><td>Savings &mdash; Maria only</td><td>Single</td><td>$212,000</td><td>$212,000</td></tr><tr><td>Savings &mdash; Maria and her brother</td><td>Joint</td><td>$400,000</td><td>$200,000 (her half)</td></tr></tbody></table></div><p>Her two <b>single</b> accounts are added together: $18,000 + $212,000 = <b>$230,000</b>. That is under $250,000, so both are covered in full.</p><p>The <b>joint</b> account sits in a different category, so it starts from zero rather than stacking on top of the $230,000. Each co-owner is insured up to $250,000 for their share, and each share here is $200,000. Maria&rsquo;s half is covered, her brother&rsquo;s half is covered, and the whole $400,000 is insured.</p><p class=\"gls-result\">Total on deposit at that bank: $230,000 + $400,000 = <b>$630,000, every dollar of it insured.</b></p><p>Now change one number and watch it break. Suppose her personal savings held <b>$262,000</b> instead of $212,000. Her single-category total becomes $18,000 + $262,000 = $280,000, and coverage stops at $250,000. <b>$30,000 of her own money is uninsured</b> &mdash; sitting there earning interest and doing nothing whatsoever to protect itself.</p><p>The fix costs nothing. Move $30,000 to a second insured bank and it is covered. Or leave the money where it is and change how it is owned &mdash; the same $30,000 inside a different ownership category at the same bank is fully insured, at the same rate, with the same debit card.</p>"
+    "id": "middle",
+    "h2": "When the company in the middle fails",
+    "html": "<p>Synapse was a company most people had never heard of. It sat between apps and the banks holding their customers&rsquo; money. It filed for bankruptcy on April 22, 2024. According to <a href=\"https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/\" target=\"_blank\" rel=\"noopener\">the CFPB</a>, its records didn&rsquo;t match the banks&rsquo; records, and the banks were holding $60 million to $90 million less than Synapse&rsquo;s records said people had.</p><p>People couldn&rsquo;t touch their money for weeks or months. Many still hadn&rsquo;t gotten all of it back when the CFPB sued in 2025. It was the middle company that went bankrupt, and deposit insurance only pays when an insured bank fails.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Was this you?</span><p>The CFPB has set aside about <b>$85.7 million</b> for people hurt by this, in <a href=\"https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/civil-penalty-fund/\" target=\"_blank\" rel=\"noopener\">three rounds</a>, the latest on November 27, 2026. It is for people who <a href=\"https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf\" target=\"_blank\" rel=\"noopener\">had an account as of May 17, 2024</a> with an app that used Synapse. On January 1, 2027, Synapse wasn&rsquo;t yet on the CFPB&rsquo;s <a href=\"https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/payments-by-case/\" target=\"_blank\" rel=\"noopener\">list of payments by case</a>, which tells you who to contact. Check back there, and keep your old statements.</p></div><p>The lesson isn&rsquo;t &ldquo;never use an app.&rdquo; The FDIC says to be especially careful where you keep money you need for everyday living. One way to do that: let the app move money, and keep rent and groceries in an account in your own name at an insured bank or credit union.</p>"
    },
    {
-    "id": "more",
-    "h2": "How to insure more than $250,000",
-    "html": "<p>If you are above the limit, you have three honest options and one trap.</p><h3>1. Use a second bank</h3><p>The simplest and the most reliable. A separately chartered insured bank brings a fresh $250,000 per category. Confirm the charter on BankFind first &mdash; two brands, one charter, one limit.</p><h3>2. Use a different ownership category</h3><p>A joint account with a spouse or an adult child insures each co-owner up to $250,000 for their share, so two names on one account cover $500,000. Coverage aggregates across <em>all</em> qualifying joint accounts at that bank, though, so three joint accounts do not buy three limits &mdash; each person still has one $250,000 joint limit at that institution.</p><h3>3. Use the trust category</h3><p>Since 1 April 2024 the FDIC merged revocable and irrevocable trusts into one <b>trust accounts</b> category with a single calculation: $250,000 per eligible beneficiary, counting a maximum of five beneficiaries. That is <b>$1,250,000</b> per owner, per bank, at the ceiling. A payable-on-death designation on an ordinary savings account is enough to put it in this category, and naming a beneficiary is usually a form you can complete in the app.</p><div class=\"gls-box\"><span class=\"gls-lbl\">Run your own numbers</span><p>The FDIC publishes a free calculator called <a href=\"https://edie.fdic.gov/\" target=\"_blank\" rel=\"noopener\">EDIE</a> that computes your exact coverage account by account. It is the authority, it is free, and it does not ask who you bank with.</p></div><h3>The trap: assuming size means safety</h3><p>Being uninsured is not a small-bank problem. In 2023 the second, third and fourth largest bank failures in U.S. history all involved institutions where the overwhelming majority of deposits sat above the limit. Insured depositors were made whole in every case. That is what the insurance is for &mdash; and it is also the reminder that the limit is the limit, not a suggestion, and that a household above it is carrying a risk it is not being paid to carry.</p>"
+    "id": "prepaid",
+    "h2": "Prepaid cards",
+    "html": "<p>Money on a prepaid card usually sits in one big pooled account at a bank. It can be insured if <a href=\"https://www.consumerfinance.gov/ask-cfpb/is-the-money-on-my-prepaid-card-fdic-insured-en-529/\" target=\"_blank\" rel=\"noopener\">the bank knows which part is yours</a>, which usually means you registered the card. Look in the fee disclosure for the words &ldquo;Your funds are eligible for FDIC insurance.&rdquo;</p><p>Even then, it <a href=\"https://www.fdic.gov/deposit/deposits/prepaid.html\" target=\"_blank\" rel=\"noopener\">doesn&rsquo;t help</a> if the card is lost or stolen, or if the card company goes bankrupt.</p>"
    },
    {
-    "id": "notcovered",
-    "h2": "What it will not cover",
-    "html": "<p>FDIC insurance covers <em>deposits</em>. That word is doing all the limiting, and the bank lobby you bought the product in has nothing to do with it.</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"What FDIC insurance covers and does not cover\"><table class=\"gls-tab\"><thead><tr><th>Covered</th><th>Not covered</th></tr></thead><tbody><tr><td>Checking accounts</td><td>Stocks and bonds</td></tr><tr><td>Savings accounts</td><td>Mutual funds, including money market mutual funds</td></tr><tr><td>Money market deposit accounts</td><td>U.S. Treasury securities</td></tr><tr><td>Certificates of deposit</td><td>Annuities and life insurance policies</td></tr><tr><td>Cashier&rsquo;s checks and money orders issued by the bank</td><td>Crypto assets</td></tr><tr><td>Negotiable order of withdrawal accounts</td><td>The contents of a safe deposit box</td></tr></tbody></table></div><p>Read the right-hand column again. Every one of those can be sold to you inside an insured bank, by an employee of that bank, and none of them is insured by the FDIC. The market risk you took is yours. That is not a loophole &mdash; deposit insurance was never designed to guarantee investment returns &mdash; but the sales environment blurs it constantly, which is why federal rules require non-deposit products to be disclosed as not insured.</p><h3>Credit unions are not FDIC insured, and that is fine</h3><p>A federally insured credit union is covered by the <b>National Credit Union Administration</b> through the National Credit Union Share Insurance Fund, at the same <b>$250,000</b> per owner, per category, and also backed by the full faith and credit of the United States. Different agency, different fund, same protection. What you want to see is a statement that the credit union is <em>federally insured by NCUA</em>; the equivalent lookup is the NCUA&rsquo;s research tool.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">One weak signal to stop relying on</span><p>&ldquo;Member FDIC&rdquo; on a website is an advertising statement, and it is easy to type. The FDIC&rsquo;s separate <em>official digital sign</em> requirement &mdash; the one designed to make insured status visible online &mdash; was rewritten in a final rule published in January 2026 and does not reach its compliance date until <b>1 April 2027</b>. Until then, the reliable check is not a logo. It is looking the institution up in FDIC BankFind or the NCUA&rsquo;s credit union locator yourself.</p></div>"
+    "id": "credit-unions",
+    "h2": "Credit unions",
+    "html": "<p>Credit unions aren&rsquo;t FDIC-insured, and that&rsquo;s fine. Most have the same protection from another federal agency, the <a href=\"https://ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">National Credit Union Administration (NCUA)</a>, with the same $250,000 limit and the same federal backing. Federally insured ones have to show the NCUA sign in branches and on their website.</p><p>Check yours in the <a href=\"https://mapping.ncua.gov/\" target=\"_blank\" rel=\"noopener\">NCUA&rsquo;s Credit Union Locator</a>. If it isn&rsquo;t there, ask who insures it. A few state-chartered credit unions use private insurance instead. For questions, call the NCUA at <a href=\"tel:18007551030\">1-800-755-1030</a>, option 1, weekdays 8 a.m. to 5 p.m. Eastern.</p>"
    },
    {
-    "id": "failure",
-    "h2": "What actually happens when a bank fails",
-    "html": "<p>Bank failures are announced on Friday afternoons on purpose, so the machinery has a weekend to run.</p><p>Most of the time the FDIC arranges a <b>purchase and assumption</b>: a healthy bank buys the failed one and assumes its deposits. Your account survives under a new name. Cards keep working, direct deposit keeps landing, and in the ordinary case you notice a letter and a logo change.</p><p>When no buyer is found, the FDIC runs a <b>deposit payoff</b> &mdash; it pays insured depositors directly, by check or by opening an account at another institution. The FDIC&rsquo;s stated goal is to make insured deposit payments <b>within two business days of the failure</b>, and payments in a payoff usually begin within a few days of the closing. Accounts held in a trust or fiduciary capacity can take longer, because the FDIC has to establish who the beneficiaries are before it can compute the coverage.</p><h3>What happens to the uninsured part</h3><p>Nothing quick, and nothing guaranteed. A depositor above the limit receives a <b>Receiver&rsquo;s Certificate</b> &mdash; a claim on the failed bank&rsquo;s estate &mdash; and is paid <em>dividends</em> as the receiver sells off assets, over months or years, at whatever recovery rate the assets support.</p><p>Depositors are not at the back of that line. Under <a href=\"https://www.law.cornell.edu/uscode/text/12/1821\" target=\"_blank\" rel=\"noopener\">12 U.S.C. &sect; 1821(d)(11)</a>, the receiver pays administrative expenses first, then <b>deposit liabilities</b>, then general and senior creditors, then subordinated debt, then shareholders. Uninsured depositors sit in that second tier, ahead of bondholders and stockholders. Better than most creditors, and still nowhere near as good as being under the limit on Friday morning.</p><p class=\"gls-result\">Insured: your money, in days, in full. Uninsured: a certificate, a queue and a recovery rate. That is the entire argument for spending an afternoon on ownership categories.</p>"
-   },
-   {
-    "id": "fintech",
-    "h2": "Why &ldquo;FDIC insured&rdquo; on an app is a different promise",
-    "html": "<p>A great many payment and savings apps are not banks. They hold your money at a partner bank that is insured, and describe the arrangement as &ldquo;FDIC insured through&rdquo; that bank. The mechanism is real &mdash; it is called <b>pass-through insurance</b>, and it lives at <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/subpart-A/section-330.5\" target=\"_blank\" rel=\"noopener\">12 CFR 330.5</a> and <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/subpart-A/section-330.7\" target=\"_blank\" rel=\"noopener\">330.7</a>. It is also narrower than the marketing sounds, in two specific ways.</p><p><b>It responds to the bank failing, not the app failing.</b> If the partner bank goes under, your money is insured as though you had deposited it there yourself. If the app collapses, or the middleware company sitting between the app and the bank collapses, the FDIC has not insured anything &mdash; no insured bank failed.</p><p><b>It only works if the records are right.</b> Pass-through coverage requires that the fiduciary relationship be disclosed in the bank&rsquo;s deposit account records and that each owner&rsquo;s interest be ascertainable from those records. Fail that test and the whole pooled account is insured as if it belonged to the named account holder &mdash; the fintech &mdash; capped at a single $250,000 for everybody in it.</p><p>That is not hypothetical. When <b>Synapse Financial Technologies</b> failed in 2024, customers of apps that relied on its ledger were locked out of their money for months while the records were reconstructed. No insured bank had failed, so deposit insurance never came into play. The FDIC proposed a rule in October 2024 to tighten recordkeeping for exactly these custodial accounts; as of 2026 it has <b>not been finalized</b>, and its status on the regulatory agenda is long-term.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">The question to ask an app</span><p>&ldquo;Which insured bank holds my money, and is my name on the account at that bank?&rdquo; Then look the bank up in BankFind yourself. If the answer is vague, or the app cannot name the institution, treat the balance the way you would treat cash in a company&rsquo;s hands &mdash; because legally, that is closer to what it is.</p></div>"
-   },
-   {
-    "id": "mistakes",
-    "h2": "What trips people up",
-    "html": "<p><b>Thinking the limit is per account.</b> It is per depositor, per category. Splitting $400,000 across four savings accounts in your own name at one bank leaves $150,000 uninsured, exactly as if it were in one account.</p><p><b>Thinking two brands are two banks.</b> A holding company can run several consumer brands on one charter. One charter, one set of limits. Check BankFind.</p><p><b>Assuming a brokerage sweep is the same thing.</b> Cash swept from a brokerage into partner banks may be insured at those banks, and the securities in the account are protected by SIPC against the broker&rsquo;s failure &mdash; which is a different agency covering a different risk and does not insure against investments losing value.</p><p><b>Forgetting the interest.</b> Coverage is measured on principal <em>and</em> accrued interest at the moment of failure. A CD sitting at exactly $250,000 is slightly uninsured the day after it pays.</p><p><b>Letting a beneficiary designation lapse.</b> The trust category is the cheapest coverage available, and it hinges on named eligible beneficiaries. A payable-on-death form that was never completed is $250,000 of unused protection.</p><p><b>Confusing FDIC with the deposit rate.</b> Insurance says nothing about whether a bank is paying you a fair <a href=\"apy.html\">APY</a>. Both matter. They are unrelated.</p>"
+    "id": "limits",
+    "h2": "The limits, and what is never covered",
+    "html": "<p>The $250,000 is <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits\" target=\"_blank\" rel=\"noopener\">per person, per insured bank, for each type of ownership</a>. At one bank:</p><div class=\"gls-tabwrap\" tabindex=\"0\" role=\"region\" aria-label=\"FDIC coverage at one bank by type of ownership\"><table class=\"gls-tab\"><thead><tr><th>How the money is owned</th><th>Covered up to</th></tr></thead><tbody><tr><td>In your name only, all accounts added together</td><td>$250,000</td></tr><tr><td>Joint accounts, for each owner</td><td>$250,000</td></tr><tr><td>Accounts with named beneficiaries or in a trust, for each owner</td><td>$250,000 per beneficiary, $1,250,000 at most</td></tr><tr><td>IRAs and some other retirement accounts</td><td>$250,000</td></tr></tbody></table></div><p>Credit unions follow the same limits. Their rule for trust accounts <a href=\"https://ncua.gov/newsroom/press-release/2026/new-simplified-share-insurance-coverage-trust-accounts-effective-december-1st\" target=\"_blank\" rel=\"noopener\">changed on December 1, 2026</a> to match.</p><p>The same brochure lists what is <b>never</b> covered, even if a bank sold it to you: stocks, bonds, mutual funds, crypto, life insurance, annuities, and what is in a safe deposit box. Treasury bills aren&rsquo;t FDIC-insured either, but the U.S. government backs them directly.</p><div class=\"gls-box gls-warn\"><span class=\"gls-lbl\">Close to the limit?</span><p>The FDIC&rsquo;s free calculator, <a href=\"https://edie.fdic.gov/\" target=\"_blank\" rel=\"noopener\">EDIE</a>, shows what is covered at your bank. Anything over the limit is not insured.</p></div>"
    }
   ],
   "faq": [
    {
-    "q": "How much money does the FDIC insure?",
-    "a": "Up to $250,000 per depositor, per insured bank, for each account ownership category. That figure is the standard maximum deposit insurance amount, or SMDIA, and it has been $250,000 since 2008. Federal law lets the FDIC and NCUA boards jointly consider an inflation adjustment every five years, most recently on 1 April 2025, but the adjustment is discretionary and the limit remains $250,000."
+    "q": "Does FDIC insurance cover me if I get scammed or someone steals my card?",
+    "a": "No. It covers a bank failing, <a href=\"https://www.fdic.gov/consumer-resource-center/2026-12/review-your-banking-needs-year-ahead\" target=\"_blank\" rel=\"noopener\">not fraud or theft</a>. Call your bank or card company right away. Other rules may protect you there."
    },
    {
-    "q": "Is the $250,000 limit per account or per person?",
-    "a": "Per person, per bank, within each ownership category. All the accounts you own by yourself at one bank are added together and covered to $250,000 in total, whether that is one checking account or six. Opening more accounts in the same name does not add coverage. What does add coverage is a different ownership category, such as a joint account or an account with a payable-on-death beneficiary, or moving money to a separately chartered bank."
+    "q": "If my bank fails, how fast do I get my money?",
+    "a": "Usually a healthy bank takes over and you can use your insured money there right away. Direct deposits move with it, Social Security included. If no bank steps in, the FDIC pays by check, and <a href=\"https://www.fdic.gov/bank-failures/payment-depositors\" target=\"_blank\" rel=\"noopener\">its goal is two business days</a>. It typically also tries to find a nearby bank to handle Social Security deposits for a while. Since the FDIC opened in 1934, nobody has lost a penny of insured deposits."
    },
    {
-    "q": "How do I insure more than $250,000 at one bank?",
-    "a": "Three ways. Add a co-owner: each co-owner of a qualifying joint account is insured up to $250,000 for their share, so two people can cover $500,000. Use the trust category: naming eligible beneficiaries, including through a payable-on-death designation, covers $250,000 per beneficiary up to five, for a maximum of $1,250,000 per owner. Or use a second, separately chartered insured bank. The FDIC&rsquo;s free EDIE calculator will compute your exact coverage before you move anything."
+    "q": "Do I have to be a U.S. citizen to be covered?",
+    "a": "No. The FDIC says you don&rsquo;t have to be a citizen or even live in the United States. The bank is what has to be insured."
    },
    {
-    "q": "How long does it take to get your money if your bank fails?",
-    "a": "For insured deposits, days. Most failures are resolved by a healthy bank assuming the deposits, in which case your account simply continues under a new name. Where the FDIC pays depositors directly, its stated goal is to make insured deposit payments within two business days of the failure, and payments usually begin within a few days of the closing. Accounts held in trust or fiduciary capacity can take longer because the FDIC has to establish the beneficiaries first."
-   },
-   {
-    "q": "What happens to deposits above the insured limit?",
-    "a": "They are not covered by the insurance, but they are not worthless either. The depositor receives a Receiver&rsquo;s Certificate and is paid dividends as the failed bank&rsquo;s assets are sold off, over months or years, at whatever the assets recover. Federal law puts deposit liabilities ahead of general creditors, subordinated debt and shareholders in the payout order, so uninsured depositors are near the front of the line &mdash; but partial recovery, paid slowly, is the realistic expectation."
-   },
-   {
-    "q": "Are credit unions FDIC insured?",
-    "a": "No, and they do not need to be. Federally insured credit unions are covered by the National Credit Union Administration through the National Credit Union Share Insurance Fund, at the same $250,000 per owner, per ownership category, and also backed by the full faith and credit of the United States. Different agency, different fund, equivalent protection. Look for wording that the credit union is federally insured by NCUA, and verify it in the NCUA&rsquo;s own credit union locator rather than taking a logo at face value."
+    "q": "What if my two banks merge into one?",
+    "a": "Money from the bank that was taken over stays separately insured for at least six months. A CD can stay separate longer. That gives you time to move some if the two together put you over the limit."
    }
   ],
   "related": [
    {
-    "label": "Deductible",
-    "blurb": "The other number that decides how bad a bad week gets",
-    "slug": "deductible"
+    "label": "Overdraft Fee",
+    "blurb": "The other thing to check on a new account: what happens when you run short.",
+    "slug": "overdraft-fee"
    },
    {
     "label": "Emergency Fund",
-    "blurb": "The cash this insurance is protecting",
+    "blurb": "The money you most need to be able to reach.",
     "slug": "emergency-fund"
    },
    {
+    "label": "DDA Closure",
+    "blurb": "What it means when a bank closes your account.",
+    "slug": "dda-closure"
+   },
+   {
     "label": "APY",
-    "blurb": "What that insured account is actually paying you",
+    "blurb": "What an insured savings account is paying you.",
     "slug": "apy"
-   },
-   {
-    "label": "Net Worth",
-    "blurb": "Where the insured balance sits in the bigger picture",
-    "slug": "net-worth"
-   },
-   {
-    "label": "Secured Credit Card",
-    "blurb": "The deposit that does double duty",
-    "slug": "secured-credit-card"
-   },
-   {
-    "label": "Sinking Fund",
-    "blurb": "Saving for a known bill without touching the emergency money",
-    "slug": "sinking-fund"
    }
   ],
   "next": [
-   "<li>Open your banking app and write down which legal institution holds each balance, then look each one up in <a href=\"https://banks.data.fdic.gov/bankfind-suite/bankfind\" target=\"_blank\" rel=\"noopener\">FDIC BankFind</a>. Ten minutes, once.</li>",
-   "<li>If any single-name balance is near $250,000, run it through <a href=\"https://edie.fdic.gov/\" target=\"_blank\" rel=\"noopener\">EDIE</a> before you move a dollar &mdash; the fix is often a beneficiary form, not a transfer.</li>",
-   "<li>Size the cash this is protecting with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and read <a href=\"../blog/how-to-save-your-first-1000.html\">How to Save Your First $1,000</a>.</li>",
-   "<li>Check what the insured account is actually paying with <a href=\"apy.html\">APY</a>, then read <a href=\"../blog/savings-account-losing-to-inflation.html\">Is your savings account losing to inflation?</a></li>",
-   "<li>If a past account closure is keeping you out of the banking system entirely, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>"
+   "<li><a href=\"../blog/second-chance-bank-accounts.html\">Second-chance bank accounts</a>, if an old closed account is why you use an app.</li>",
+   "<li><a href=\"../emergency-fund-calculator.html\">Emergency fund calculator</a>: how much to keep where you can reach it.</li>",
+   "<li><a href=\"../letters-and-scripts.html\">Letters and scripts</a> for when you have to call a company or put it in writing.</li>",
+   "<li><a href=\"../need-help-today.html\">Get Help</a>, if your money is stuck and a bill is due.</li>"
   ],
   "sources": [
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits\" target=\"_blank\" rel=\"noopener\">Your Insured Deposits</a> (ownership categories, what is and is not covered, worked coverage examples).</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance\" target=\"_blank\" rel=\"noopener\">Deposit Insurance At A Glance</a> (the $250,000 limit stated as per depositor, per insured bank, for each account ownership category).</li>",
-   "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/12/1821\" target=\"_blank\" rel=\"noopener\">12 U.S.C. &sect; 1821</a> (&sect; 1821(a)(1)(E) defines the standard maximum deposit insurance amount as $250,000; &sect; 1821(a)(1)(F) sets the five-year inflation consideration; &sect; 1821(d)(11) sets the depositor preference payout order).</li>",
-   "<li>eCFR, <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330\" target=\"_blank\" rel=\"noopener\">12 CFR Part 330 &mdash; Deposit Insurance Coverage</a> (&sect; 330.6 single accounts, &sect; 330.9 joint ownership accounts, &sect; 330.10 trust accounts, &sect; 330.14 retirement and benefit plan accounts).</li>",
-   "<li>Federal Register, <a href=\"https://www.federalregister.gov/documents/2022/01/28/2022-01607/simplification-of-deposit-insurance-rules\" target=\"_blank\" rel=\"noopener\">Simplification of Deposit Insurance Rules</a>, 87 FR 4455 (the single trust category effective 1 April 2024, $250,000 per beneficiary capped at five).</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/bank-failures/payment-depositors\" target=\"_blank\" rel=\"noopener\">Payment to Depositors</a> (the two-business-day goal, purchase and assumption versus deposit payoff, the Receiver&rsquo;s Certificate for uninsured balances).</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/about/what-we-do\" target=\"_blank\" rel=\"noopener\">What We Do</a> (no congressional appropriations; funded by assessments on insured institutions).</li>",
-   "<li>eCFR, <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/subpart-A/section-330.5\" target=\"_blank\" rel=\"noopener\">12 CFR 330.5</a> and <a href=\"https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/subpart-A/section-330.7\" target=\"_blank\" rel=\"noopener\">12 CFR 330.7</a> (recordkeeping conditions for pass-through coverage on custodial and agency accounts).</li>",
-   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/news/press-releases/2024/fdic-proposes-deposit-insurance-recordkeeping-rule-banks-third-party\" target=\"_blank\" rel=\"noopener\">FDIC Proposes Deposit Insurance Recordkeeping Rule for Banks&rsquo; Third-Party Accounts</a> (October 2024 proposal naming the Synapse failure; the rule remains unfinalized as of 2026).</li>",
-   "<li>Federal Register, <a href=\"https://www.federalregister.gov/documents/2026/01/29/2026-01806/fdic-official-signs-advertisement-of-membership-false-advertising-misrepresentation-of-insured\" target=\"_blank\" rel=\"noopener\">FDIC Official Signs and Advertisement of Membership</a>, final rule published 29 January 2026 (digital sign compliance date of 1 April 2027).</li>",
-   "<li>National Credit Union Administration, <a href=\"https://ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">Share Insurance Coverage</a> ($250,000 through the NCUSIF, backed by the full faith and credit of the United States).</li>"
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/consumer-resource-center/2024-06/banking-third-party-apps\" target=\"_blank\" rel=\"noopener\">Banking With Third-Party Apps</a>: what is and isn&rsquo;t covered when a company that isn&rsquo;t a bank holds your money.</li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/consumer-resource-center/2026-12/review-your-banking-needs-year-ahead\" target=\"_blank\" rel=\"noopener\">Review Your Banking Needs for the Year Ahead</a> (December 2026): nonbank money isn&rsquo;t automatically insured, and fraud isn&rsquo;t covered.</li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/resources/deposit-insurance/brochures/insured-deposits\" target=\"_blank\" rel=\"noopener\">Your Insured Deposits</a>: limits, what is never covered, citizenship and bank mergers.</li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/bank-failures/payment-depositors\" target=\"_blank\" rel=\"noopener\">Payment to Depositors</a>: how fast you are paid, and what happens to direct deposits.</li>",
+   "<li>Federal Deposit Insurance Corporation, <a href=\"https://www.fdic.gov/deposit/deposits/prepaid.html\" target=\"_blank\" rel=\"noopener\">Prepaid Cards and Deposit Insurance Coverage</a></li>",
+   "<li>Federal Register, <a href=\"https://www.federalregister.gov/documents/2026/01/29/2026-01806/fdic-official-signs-advertisement-of-membership-false-advertising-misrepresentation-of-insured\" target=\"_blank\" rel=\"noopener\">FDIC Official Signs final rule</a>: the April 1, 2027 date.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/is-the-money-i-keep-in-my-payment-app-safe-en-2135/\" target=\"_blank\" rel=\"noopener\">Is the money I keep in my payment app safe?</a> and <a href=\"https://www.consumerfinance.gov/ask-cfpb/is-the-money-on-my-prepaid-card-fdic-insured-en-529/\" target=\"_blank\" rel=\"noopener\">Is the money on my prepaid card FDIC-insured?</a></li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/archive/newsroom/consumer-advisory-your-money-is-at-greater-risk-when-you-hold-it-in-a-payment-app-instead-of-moving-it-to-an-account-with-deposit-insurance/\" target=\"_blank\" rel=\"noopener\">Consumer advisory on payment apps</a> (June 2023, archived) and <a href=\"https://www.consumerfinance.gov/enforcement/actions/chime-financial-inc/\" target=\"_blank\" rel=\"noopener\">Chime Financial order</a> (May 2024).</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/\" target=\"_blank\" rel=\"noopener\">Synapse Financial Technologies case</a> and <a href=\"https://www.consumerfinance.gov/enforcement/payments-harmed-consumers/civil-penalty-fund/\" target=\"_blank\" rel=\"noopener\">Civil Penalty Fund</a>: what happened, and the money set aside.</li>",
+   "<li>National Credit Union Administration, <a href=\"https://ncua.gov/consumers/share-insurance-coverage\" target=\"_blank\" rel=\"noopener\">Share Insurance Coverage</a>: federal and private coverage at credit unions.</li>",
+   "<li>National Credit Union Administration, <a href=\"https://ncua.gov/newsroom/press-release/2026/new-simplified-share-insurance-coverage-trust-accounts-effective-december-1st\" target=\"_blank\" rel=\"noopener\">New trust account coverage, December 1, 2026</a></li>"
   ],
   "toc": [
    {
-    "href": "#definition",
-    "label": "What it is"
+    "href": "#check",
+    "label": "The 2-minute check"
    },
    {
-    "href": "#limit",
-    "label": "The three qualifiers"
+    "href": "#apps",
+    "label": "Cash App, Chime, others"
    },
    {
-    "href": "#example",
-    "label": "Worked example"
+    "href": "#middle",
+    "label": "When the middle fails"
    },
    {
-    "href": "#more",
-    "label": "Insuring more"
+    "href": "#prepaid",
+    "label": "Prepaid cards"
    },
    {
-    "href": "#notcovered",
-    "label": "What it will not cover"
+    "href": "#credit-unions",
+    "label": "Credit unions"
    },
    {
-    "href": "#failure",
-    "label": "When a bank fails"
-   },
-   {
-    "href": "#fintech",
-    "label": "Apps and pass-through"
-   },
-   {
-    "href": "#mistakes",
-    "label": "What trips people up"
+    "href": "#limits",
+    "label": "Limits and exclusions"
    },
    {
     "href": "#faq",
@@ -11565,14 +11391,15 @@ export const TERMS = [
    }
   ],
   "tool": {
-   "blurb": "Work out how much cash you should actually be holding, then make sure all of it is sitting somewhere insured. Free, no account.",
+   "blurb": "Work out how much cash to keep where you can reach it, then make sure that place is insured. Free, no account.",
    "href": "../emergency-fund-calculator.html",
    "label": "Emergency fund calculator"
   },
-  "indexBlurb": "What happens to your money if the bank fails",
+  "indexBlurb": "Whether your money is safe in a bank, a credit union, a prepaid card or an app",
   "letter": "F",
-  "reviewed": "15 August 2026",
-  "generated": true
+  "reviewed": "1 January 2027",
+  "generated": true,
+  "modified": "2027-01-01"
  },
  {
   "slug": "deductible",
@@ -11819,7 +11646,7 @@ export const TERMS = [
    {
     "id": "definition",
     "h2": "What the deadline does",
-    "html": "<p>Every state sets a time limit for going to court over an unpaid debt. That limit is the statute of limitations. Once it runs out, the debt is called <b>time-barred</b>.</p><p>People hear &ldquo;expired&rdquo; and think the debt is gone. It is not. What expired is the right to win a lawsuit over it. The CFPB puts it this way: a debt <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">generally does not expire until it is paid</a>, but the time to take you to court does.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>After the deadline, they can still ask. They cannot take you to court and win, as long as you show up and say the deadline has passed.</p></div><p>Debt collectors have a federal rule on top of state law. Under <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/26/\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a>, a debt collector may not sue you, or threaten to sue you, over a time-barred debt. The one exception is filing a claim in a bankruptcy case.</p>"
+    "html": "<p>Every state sets a time limit for going to court over an unpaid debt. That limit is the statute of limitations. Once it runs out, the debt is called <b>time-barred</b>.</p><p>People hear &ldquo;expired&rdquo; and think the debt is gone. It is not. What expired is the right to win a lawsuit over it. The CFPB puts it this way: a debt <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">generally does not expire until it is paid</a>, but the time to take you to court does.</p><div class=\"gls-box\"><span class=\"gls-lbl\">The one-sentence version</span><p>After the deadline, they can still ask. They cannot take you to court and win, as long as you show up and say the deadline has passed.</p></div><p>Debt collectors have a federal rule on top of state law. Under <a href=\"https://www.ecfr.gov/current/title-12/section-1006.26\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a>, a debt collector may not sue you, or threaten to sue you, over a time-barred debt. The one exception is filing a claim in a bankruptcy case.</p>"
    },
    {
     "id": "restart",
@@ -11909,7 +11736,7 @@ export const TERMS = [
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/can-debt-collectors-collect-a-debt-thats-several-years-old-en-1423/\" target=\"_blank\" rel=\"noopener\">Can debt collectors collect a debt that&rsquo;s several years old?</a> &mdash; the three-to-six-year range, when the clock starts, restarting it, and what happens if you do not appear in court.</li>",
-   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1006/26/\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a> &mdash; the definition of time-barred debt and the ban on suing over it.</li>",
+   "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/section-1006.26\" target=\"_blank\" rel=\"noopener\">Regulation F, 12 CFR 1006.26</a> &mdash; the definition of time-barred debt and the ban on suing over it.</li>",
    "<li>Federal Trade Commission, <a href=\"https://consumer.ftc.gov/articles/debt-collection-faqs\" target=\"_blank\" rel=\"noopener\">Debt Collection FAQs</a> &mdash; reviving a debt, credit report timing, and getting a settlement in writing.</li>",
    "<li>New York State Senate, <a href=\"https://www.nysenate.gov/legislation/laws/CVP/214-I\" target=\"_blank\" rel=\"noopener\">CPLR 214-i</a> &mdash; three years for consumer credit, and no revival by payment.</li>",
    "<li><a href=\"https://texas.public.law/statutes/tex._fin._code_section_392.307\" target=\"_blank\" rel=\"noopener\">Texas Finance Code &sect; 392.307</a> &mdash; debt buyers may not sue on expired debt, and a payment does not revive it.</li>",
