@@ -168,10 +168,10 @@
 
   function copyLink(btn) {
     var done = function () {
-      var was = btn.textContent;
+      var was = btn.innerHTML;
       btn.textContent = '✓ Link copied';
       btn.classList.add('is-copied');
-      setTimeout(function () { btn.textContent = was; btn.classList.remove('is-copied'); }, 2200);
+      setTimeout(function () { btn.innerHTML = was; btn.classList.remove('is-copied'); }, 2200);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(SHARE_URL).then(done, function () { fallbackCopy(done); });
@@ -192,13 +192,27 @@
     document.body.removeChild(ta);
   }
 
+  /* Line icons in the button's own color, like the footer. No emoji (2026-12-31). */
+  var ICO = {
+    copy:  '<path d="M10 14a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l1-1"/>',
+    text:  '<path d="M4 5h16v11H10l-5 4v-4H4z"/>',
+    x:     '<path d="M4 4l16 16M20 4L4 20"/>',
+    fb:    '<path d="M14 21v-8h3l1-4h-4V7c0-1 1-2 2-2h2V2h-3c-3 0-5 2-5 5v2H7v4h3v8"/>',
+    email: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    up:    '<path d="M3 17l6-6 4 4 8-9M15 6h6v6"/>',
+    doc:   '<path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/>',
+    mind:  '<circle cx="12" cy="12" r="9"/><path d="M16 8l-2 6-6 2 2-6z"/>',
+    globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4 4 4 14 0 18M12 3c-4 4-4 14 0 18"/>'
+  };
+  function ico(k) { return '<svg class="hfy-si" viewBox="0 0 24 24" aria-hidden="true">' + ICO[k] + '</svg>'; }
+
   function shareButtons(compact) {
     return '' +
-      '<button type="button" class="hfy-share-btn hfy-share-copy" data-share="copy">🔗 Copy link</button>' +
-      '<a class="hfy-share-btn" href="' + shareHref('sms') + '">💬 Text it</a>' +
-      '<a class="hfy-share-btn" href="' + shareHref('x') + '" target="_blank" rel="noopener">𝕏 Post</a>' +
-      '<a class="hfy-share-btn" href="' + shareHref('fb') + '" target="_blank" rel="noopener">📘 Facebook</a>' +
-      (compact ? '' : '<a class="hfy-share-btn" href="' + shareHref('email') + '">✉️ Email</a>');
+      '<button type="button" class="hfy-share-btn hfy-share-copy" data-share="copy">' + ico('copy') + 'Copy link</button>' +
+      '<a class="hfy-share-btn" href="' + shareHref('sms') + '">' + ico('text') + 'Text it</a>' +
+      '<a class="hfy-share-btn" href="' + shareHref('x') + '" target="_blank" rel="noopener">' + ico('x') + 'Post on X</a>' +
+      '<a class="hfy-share-btn" href="' + shareHref('fb') + '" target="_blank" rel="noopener">' + ico('fb') + 'Facebook</a>' +
+      (compact ? '' : '<a class="hfy-share-btn" href="' + shareHref('email') + '">' + ico('email') + 'Email</a>');
   }
 
   /* Where to follow us, on its own line under the share buttons (2026-12-26).
@@ -288,10 +302,10 @@
 
   function catalogueHTML() {
     var courses = [
-      { href: '/technical-analysis.html',  ico: '📈', title: 'Technical Analysis',    desc: 'Charts, indicators, patterns, and a complete trading system with defined rules.', price: 'Free' },
-      { href: '/fundamental-analysis.html',ico: '📊', title: 'Fundamental Analysis',  desc: 'Financial statements, business quality, and calculating intrinsic value.',        price: 'Free' },
-      { href: '/trading-psychology.html',  ico: '🧠', title: 'Trading Psychology',    desc: 'Cognitive biases, emotional discipline, and the mental game of money.',          price: 'Free' },
-      { href: '/economics.html',           ico: '🌍', title: 'Economics for Traders', desc: 'Growth, inflation, rates, and the indicators that actually move markets.',       price: 'Free' }
+      { href: '/technical-analysis.html',  ico: ico('up'), title: 'Technical Analysis',    desc: 'Charts, indicators, patterns, and a complete trading system with defined rules.', price: 'Free' },
+      { href: '/fundamental-analysis.html',ico: ico('doc'), title: 'Fundamental Analysis',  desc: 'Financial statements, business quality, and calculating intrinsic value.',        price: 'Free' },
+      { href: '/trading-psychology.html',  ico: ico('mind'), title: 'Trading Psychology',    desc: 'Cognitive biases, emotional discipline, and the mental game of money.',          price: 'Free' },
+      { href: '/economics.html',           ico: ico('globe'), title: 'Economics for Traders', desc: 'Growth, inflation, rates, and the indicators that actually move markets.',       price: 'Free' }
     ];
     var cards = courses.map(function (c) {
       return '<a class="hfy-oc-card" href="' + c.href + '">' +

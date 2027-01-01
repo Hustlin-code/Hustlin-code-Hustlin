@@ -278,6 +278,15 @@
 }
 .gls-tabwrap:focus-visible{outline:2px solid var(--amber-mid);outline-offset:2px}
 .gls-tabwrap table.gls-tab{margin:0;min-width:520px}
+/* Phones (2026-12-31): a formula wraps instead of running off the side. Tables with three columns or
+   fewer fit the screen. Wider ones still slide, and now say so. */
+@media screen and (max-width:540px){
+  .gls-formula{padding:18px 16px}
+  .gls-formula code{white-space:pre-wrap;overflow-wrap:break-word;font-size:.88rem;line-height:1.75}
+  .gls-tabwrap:not(:has(th:nth-child(4))) table.gls-tab{min-width:0}
+  .gls-tabwrap:not(:has(th:nth-child(4))) :is(th,td){padding:10px 8px}
+  .gls-tabwrap:has(table.gls-tab th:nth-child(4))::before{content:"Slide the table sideways to see it all";display:block;position:sticky;left:0;width:max-content;max-width:100%;font-size:.8rem;font-weight:700;color:#7A4E00;padding:0 0 6px}
+}
 
 table.gls-tab{
   width:100%;border-collapse:collapse;margin:0 0 22px;

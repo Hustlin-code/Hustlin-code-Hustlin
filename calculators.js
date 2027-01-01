@@ -111,7 +111,7 @@
   window.cyhAdd = function (host, ph, label, amt) {
     var d = document.createElement('div');
     d.className = 'cyh-row';
-    d.innerHTML = '<input type="text" placeholder="' + escA(ph) + '" value="' + escA(label) + '">' +
+    d.innerHTML = '<input type="text" placeholder="' + escA(ph) + '" aria-label="' + escA(ph) + '" value="' + escA(label) + '">' +
                   '<input type="number" placeholder="0" aria-label="Amount" value="' + escA(amt) + '">' +
                   '<button type="button" class="cyh-x" title="Remove" aria-label="Remove this line">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
@@ -127,6 +127,13 @@
     return t;
   };
 
+  /* Buttons under an answer that say where to go next (2026-12-31). Two at most. */
+  function nextLinks(list) {
+    return '<span class="cyh-go">' + list.map(function (l) {
+      return '<a href="/' + l[0] + '">' + l[1] + ' →</a>';
+    }).join('') + '</span>';
+  }
+
   /* ---------- 01 budget ---------- */
   function cyhBudget() {
     var inc = sumRows('cyh-inc'), exp = sumRows('cyh-exp'), br = inc - exp;
@@ -140,18 +147,21 @@
     var m = '';
     if (inc > 0 && br < 0) {
       m = '<b>You are short ' + money(Math.abs(br)) + ' a month.</b> This is a gap, not a verdict. ' +
-          'Two levers exist and you usually need both: cut one category without misery, and raise income. ' +
-          'Before anything else call <a href="tel:211"><b>211</b></a> — it connects you to local emergency assistance for rent, ' +
-          'utilities and food that most people have never heard of.';
+          'Before anything else call <a href="tel:211"><b>211</b></a>. It connects you to local emergency help with rent, ' +
+          'utilities and food. After that, two things close the gap and you usually need both: cut one cost, and bring in more.' +
+          nextLinks([['which-bill-first-calculator.html', 'Which bill to pay first'], ['need-help-today.html', 'Get help with a bill']]);
     } else if (inc > 0 && rate < 10) {
       m = '<b>' + Math.round(rate) + '% breathing room.</b> Thin, but positive — and positive is the whole ' +
-          'game right now. Send it to a $1,000 buffer first. Once that exists, everything else gets easier.';
+          'game right now. Send it to a $1,000 buffer first. Once that exists, everything else gets easier.' +
+          nextLinks([['emergency-fund-calculator.html', 'Plan your $1,000 buffer']]);
     } else if (inc > 0 && rate < 20) {
       m = '<b>' + Math.round(rate) + '% breathing room.</b> That is a working budget. Fund the buffer, then ' +
-          'point the rest at your highest-interest debt — run it through Calculator 06 below.';
+          'point the rest at your highest-interest debt.' +
+          nextLinks([['debt-payoff-calculator.html', 'See how fast it clears a debt']]);
     } else if (inc > 0) {
       m = '<b>' + Math.round(rate) + '% breathing room.</b> Strong. At this rate the constraint is no longer ' +
-          'cash flow, it is where you put it. Stage 4 covers index funds; Calculator 11 shows what this becomes.';
+          'cash flow, it is where you put it. Stage 4 covers index funds.' +
+          nextLinks([['compound-interest-calculator.html', 'See what it can grow to'], ['stage-4-invest.html', 'Read Stage 4: Invest']]);
     }
     show($('cyh-budmsg'), m);
   }

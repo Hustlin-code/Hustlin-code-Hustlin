@@ -481,8 +481,9 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
 .persona:hover{border-color:var(--amber);box-shadow:var(--sh-sm);transform:translateX(4px)}
 .p-icon{
   width:42px;height:42px;border-radius:var(--r-sm);flex-shrink:0;
-  background:rgba(232,160,32,.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;
+  background:#0B0B0B;display:flex;align-items:center;justify-content:center;
 }
+.p-icon svg{width:23px;height:23px;fill:none;stroke:#F0C030;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .p-name{font-size:.92rem;font-weight:700;color:var(--text-dark);margin-bottom:3px}
 .p-desc{font-size:.82rem;color:var(--text-muted);line-height:1.5}
 .fw-panel{background:var(--dark);border-radius:var(--r-lg);padding:44px 38px}
@@ -1773,7 +1774,9 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .hfy-oc-card:hover{
   transform:translateY(-3px);border-color:var(--amber-mid);box-shadow:var(--sh-sm);
 }
-.hfy-oc-ico{font-size:1.5rem;line-height:1}
+.hfy-oc-ico{line-height:1}
+.hfy-si{width:1.15em;height:1.15em;flex:0 0 auto;margin-right:.4em;vertical-align:-.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hfy-oc-ico .hfy-si{width:26px;height:26px;margin:0;stroke:#7A4E00}
 .hfy-oc-price{
   font-family:var(--f-mono);font-size:.72rem;font-weight:700;
   letter-spacing:.04em;color:var(--amber-ink);
