@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270101-1057">
+<link rel="stylesheet" href="styles.css?v=20270101-1227">
 <style>
 /* ── INDEX PAGE ONLY ── rewritten 2026-12-26 for people having a hard time.
    Order of need: what is going on today → why being broke costs more → things
@@ -138,9 +138,10 @@
   .hp-hero{padding-top:calc(108px + 44px)}
   .hp-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr);gap:36px 52px}
   .hp-hero-copy{grid-column:1;grid-row:1}
-  .hp-show{grid-column:2;grid-row:1}
-  .hp-pick{grid-column:1/-1;grid-row:2}
-  .hp-show:not([hidden]) + .hp-pick .hp-pick-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  /* Computers (2027-01-01, Adam's yes): the help list sits beside the headline, on the first screen; the show is the full-width row under them, video on the left. */
+  .hp-pick{grid-column:2;grid-row:1}
+  .hp-show{grid-column:1/-1;grid-row:2;display:flow-root}
+  .hp-show .hp-show-video{float:left;width:min(560px,48%);margin:0 40px 8px 0}
   .hp-show[hidden] + .hp-pick{grid-column:2;grid-row:1}
 }
 @media(max-width:1003px){.hp-hero-grid{gap:32px}}
@@ -935,11 +936,11 @@
       </div>
       <p class="hp-safe">In danger right now? Call <a href="tel:911">911</a>. Thinking about ending your life, or worried about someone? Call or text <a href="tel:988">988</a>, any hour. Stressed, down or worn out? <a href="money-and-mental-health.html">Start here</a>.</p>
     </div>
-    <!-- HUSTLIN' WEEKLY: the newest episode only. Big, at the top (Adam, 2026-12-27): beside the
-         headline on wide screens, right after the Get Help button and 911/988 line on phones, and
-         before the help list. Hidden until an episode is out; the help list then moves up beside the
-         headline. Nothing here is edited each week: module-video.js fills it from its SHOWS list,
-         and older episodes are on show.html. Plays from assets/show/, never YouTube. -->
+    <!-- HUSTLIN' WEEKLY: the newest episode only. Since 2027-01-01 (site walk, Adam's yes) the help list
+         comes first: on phones the order is headline, Get Help buttons, help list, then this; on computers the
+         help list is beside the headline and this is the row under them. Hidden until an episode is out.
+         Nothing here is edited each week: module-video.js fills it from its SHOWS list, and older episodes
+         are on show.html. Plays from assets/show/, never YouTube. -->
     <div class="hp-show" id="hp-show" hidden>
       <p class="hp-eyebrow">Hustlin' Weekly &middot; New every Sunday</p>
       <h2 class="hp-show-h" id="hp-show-title"></h2>
@@ -1397,8 +1398,8 @@
 <!-- course-access.js / course-buy.js removed 2026-12-16: nothing on this page
      is for sale any more. The nav loads supabase + auth itself, and only for
      readers who are signed in (2026-12-23). -->
-<script src="module-video.js?v=20270101-1057" defer></script>
-<script src="app.js?v=20270101-1057"></script>
+<script src="module-video.js?v=20270101-1227" defer></script>
+<script src="app.js?v=20270101-1227"></script>
 
 </body>
 </html>

@@ -3886,3 +3886,6 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
 /* 2027-01-01: the show link in the Blog panel is for computers and tablets; phones have it as its own row in the Learn menu. The bottom tab says "Calculators", which needs a smaller letter on the narrowest phones. */
 @media screen and (max-width:720px){.nav[data-sheet] .nav-desk-only{display:none}}
 @media screen and (max-width:350px){.hfy-tabs a{font-size:11px}}
+
+/* 2027-01-01: the trail at the top of a page and the gold tag line on lessons and guides are the way back, so on phones their links get a finger-size tap area. Inline padding does not move the line. */
+@media screen and (max-width:720px){[class*="crumb"] a,.pg-type a{padding:13px 6px;margin:0 -6px}}

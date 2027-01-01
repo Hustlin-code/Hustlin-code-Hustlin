@@ -172,7 +172,7 @@ export const TERMS = [
    "<li>Size the account first with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, then go find it a yield.</li>",
    "<li>Read <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a>, which is the part APY cannot do for you.</li>",
    "<li>If banks have turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
-   "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, where the savings habit gets built, or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, where the savings habit gets built, or browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1030/section-1030.2\" target=\"_blank\" rel=\"noopener\">Regulation DD &sect; 1030.2 &mdash; Definitions</a> (definitions of annual percentage yield, interest and interest rate).</li>",
@@ -375,7 +375,7 @@ export const TERMS = [
    "<li>See the same math pointed at a balance you owe with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>, then read <a href=\"../blog/debt-avalanche-vs-snowball.html\">avalanche vs snowball</a>.</li>",
    "<li>Build the balance that does the compounding: <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> and <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a>.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> for the debt side and <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> for the long horizon.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/\" target=\"_blank\" rel=\"noopener\">How does compound interest work?</a> (definition and the $1,000 at 5% two-year example).</li>",
@@ -586,7 +586,7 @@ export const TERMS = [
    "<li>Watch what compounding does across years in the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>.</li>",
    "<li>Sort your balances by rate and see the payoff order change in the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>.</li>",
    "<li>Learn where rates come from &mdash; the Fed, the yield curve and inflation &mdash; in Stage 3 of <a href=\"../economics.html\">Economics for Traders</a>.</li>",
-   "<li>Work through debt triage in <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, then browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Work through debt triage in <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, then browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/releases/h15/\" target=\"_blank\" rel=\"noopener\">H.15 Selected Interest Rates</a>, released 10 August 2026 (Treasury constant maturities and inflation-indexed yields for 7 August 2026), and the release of 23 December 2026 (effective federal funds rate 4.14%).</li>",
@@ -797,7 +797,7 @@ export const TERMS = [
    "<li>Check where your balances sit with the <a href=\"../credit-utilization-calculator.html\">credit utilization calculator</a>, then read <a href=\"../blog/credit-utilization-explained.html\">credit utilization explained</a>.</li>",
    "<li>Learn how the Fed sets the rate the prime is pegged to in Stage 3 of <a href=\"../economics.html\">Economics for Traders</a>: Rates, Central Banks &amp; Bonds.</li>",
    "<li>Work through debt triage in <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, then credit itself in <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/releases/h15/\" target=\"_blank\" rel=\"noopener\">H.15 Selected Interest Rates</a>, released 23 December 2026 (bank prime loan 7.25%, effective federal funds 4.14% and primary credit 4.25% for 16&ndash;22 December 2026; footnote 7 definition of the prime rate; Treasury constant maturities).</li>",
@@ -998,7 +998,7 @@ export const TERMS = [
    "<li>See what a carried card balance costs with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>.</li>",
    "<li>Read <a href=\"apr.html\">APR</a> next &mdash; it is the finance charge converted into the number lenders advertise.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> for debt triage, then <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> for credit itself.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/4/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.4 &mdash; Finance charge</a> (the general definition, the included charges at (b), the exclusions at (c), insurance conditions at (d) and security interest charges at (e)).</li>",
@@ -1195,7 +1195,7 @@ export const TERMS = [
    "<li>Read <a href=\"apr.html\">APR</a> next &mdash; the rate a grace period lets you ignore entirely.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> for getting a carried balance back to zero, then <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> for using a card without paying for it.</li>",
    "<li>Compare payoff strategies in <a href=\"../blog/debt-avalanche-vs-snowball.html\">avalanche vs snowball</a> &mdash; getting to zero is what turns the grace period back on.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/rules-policy/regulations/1026/5/\" target=\"_blank\" rel=\"noopener\">Regulation Z &sect; 1026.5(b)(2)(ii)</a> (the 21-day statement rule and the definition of a grace period).</li>",
@@ -1394,7 +1394,7 @@ export const TERMS = [
    "<li>See what a car note really costs with the <a href=\"../auto-loan-calculator.html\">auto loan calculator</a>, where short terms and long terms diverge fast.</li>",
    "<li>Attack the expensive debt first using the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a> before you prepay anything cheap.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> for debt triage, then <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> for the question of prepaying versus investing.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-negative-amortization-en-103/\" target=\"_blank\" rel=\"noopener\">What is negative amortization?</a> (definition quoted on this page).</li>",
@@ -1589,7 +1589,7 @@ export const TERMS = [
    "<li>Read <a href=\"apr.html\">APR</a> next, because points are the single biggest reason a mortgage APR sits above its interest rate.</li>",
    "<li>See what the lower rate does to the schedule over in <a href=\"amortization.html\">amortization</a>, where the same loan is worked out month by month.</li>",
    "<li>Work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> for the wider question of when a guaranteed return beats a possible one.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/\" target=\"_blank\" rel=\"noopener\">What are (discount) points and lender credits and how do they work?</a> (cost of a point, fractional points, the reduction per point not being standardized, and comparing costs over several timeframes).</li>",
@@ -1793,7 +1793,7 @@ export const TERMS = [
    "<li>Read <a href=\"../blog/credit-utilization-explained.html\">credit utilization explained</a> for the statement-date detail that decides what the bureaus see.</li>",
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> for the basics, then <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> for disputes, collections and rebuilding after bankruptcy.</li>",
    "<li>If a bank has already turned you down, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
-   "<li>Put a payoff order on what you owe with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>, or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Put a payoff order on what you owe with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>, or browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Consumer Financial Protection Bureau, <a href=\"https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-score-en-315/\" target=\"_blank\" rel=\"noopener\">What is a credit score?</a> and <a href=\"https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/understand-your-credit-score/\" target=\"_blank\" rel=\"noopener\">Understand your credit score</a> (the definition as a prediction of repayment; ranges differing by company; the three nationwide bureaus and why you hold more than one score).</li>",
@@ -2006,7 +2006,7 @@ export const TERMS = [
    "<li>Read <a href=\"../blog/credit-utilization-explained.html\">credit utilization explained</a> for the statement-timing walkthrough in full.</li>",
    "<li>If the balance is the real problem, compare routes out with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a> and <a href=\"../blog/debt-avalanche-vs-snowball.html\">avalanche vs snowball</a>.</li>",
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a>, where the score factors are introduced, then <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a> for disputes and rebuilding.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Fair Isaac Corporation, <a href=\"https://www.fico.com/en/resource-access/download/4292\" target=\"_blank\" rel=\"noopener\">FICO Score Fact Sheet</a> (amounts owed approximately 30% of a FICO Score; the 300&ndash;850 range; FICO Scores used in 90% of U.S. lending decisions; scores change only when credit report information changes).</li>",
@@ -2214,7 +2214,7 @@ export const TERMS = [
    "<li>Build the layer underneath it with the <a href=\"../life-just-happened-fund-calculator.html\">Life Just Happened Fund calculator</a>, so registration and deductibles stop draining the main fund.</li>",
    "<li>Read <a href=\"../blog/how-to-save-your-first-1000.html\">how to save your first $1,000</a> for the 30-day sprint version of this.</li>",
    "<li>If a bank has turned you down before, start with <a href=\"../blog/second-chance-bank-accounts.html\">second-chance bank accounts and ChexSystems</a>.</li>",
-   "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> and <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> &mdash; all five stages are free with no account &mdash; or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> and <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a> &mdash; all five stages are free with no account &mdash; or browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm\" target=\"_blank\" rel=\"noopener\">Report on the Economic Well-Being of U.S. Households in 2025 &mdash; Executive Summary</a> and <a href=\"https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm\" target=\"_blank\" rel=\"noopener\">Savings and Investments</a> (63% could cover $400; 55% had three months set aside; 30% could not cover three months by any means).</li>",
@@ -2422,7 +2422,7 @@ export const TERMS = [
    "<li>See what $7,500 a year turns into over twenty or thirty years with the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
    "<li>Work through <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a>, where the Roth gets opened, and <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a>, where it gets filled.</li>",
    "<li><a href=\"../stage-5-wealth.html\">Stage 5 &middot; Build Wealth</a> covers conversions, custodial Roths and what heirs actually receive.</li>",
-   "<li>Build the cash cushion first with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, or browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Build the cash cushion first with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, or browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Internal Revenue Service, <a href=\"https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500\" target=\"_blank\" rel=\"noopener\">IR-2025-111 &mdash; 401(k) limit increases to $24,500 for 2026, IRA limit increases to $7,500</a>, 13 November 2025 (the 2026 IRA limit, the $1,100 catch-up, the Roth phase-out ranges, and the $24,500 deferral limit).</li>",
@@ -2629,7 +2629,7 @@ export const TERMS = [
    "<li>Run a nominal rate forward with the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>, then subtract inflation to see the real number.</li>",
    "<li>Check what a rising price level does to a fixed monthly plan in the <a href=\"../budget-calculator.html\">budget calculator</a>.</li>",
    "<li>Work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a>, where real returns start to matter, or go deeper in <a href=\"../economics.html\">Economics for Traders</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Bureau of Labor Statistics, <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener\">Consumer Price Index &mdash; June 2026 (USDL-26-1191)</a> and <a href=\"https://www.bls.gov/news.release/cpi.t01.htm\" target=\"_blank\" rel=\"noopener\">Table 1</a>, released 14 July 2026 (all items +3.5%, all items less food and energy +2.6%, shelter +3.3%, energy +15.7%; the 12-month percent change basis).</li>",
@@ -2841,7 +2841,7 @@ export const TERMS = [
    "<li>Answer the question a recession forecast is actually asking with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>.</li>",
    "<li>Read <a href=\"../blog/why-unrelated-stocks-move-together.html\">why unrelated stocks move together</a>, which is what a macro signal does when it lands.</li>",
    "<li>Go deeper on the bond market and the curve in <a href=\"../economics.html\">Economics for Traders</a>, or work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Federal Reserve Bank of San Francisco, <a href=\"https://www.frbsf.org/research-and-insights/publications/economic-letter/2018/03/economic-forecasts-with-yield-curve/\" target=\"_blank\" rel=\"noopener\">Economic Forecasts with the Yield Curve (Economic Letter 2018-07, Bauer &amp; Mertens)</a> (every U.S. recession in 60 years preceded by a negative term spread; the single mid-1960s false positive; the 6-to-24-month lag).</li>",
@@ -3055,7 +3055,7 @@ export const TERMS = [
    "<li>Work the concept properly in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>: stage 1 builds the levels, stage 3 turns them into chart patterns.</li>",
    "<li>Read <a href=\"../blog/why-unrelated-stocks-move-together.html\">why unrelated stocks move together</a>, which is what a level looks like when the whole market moves at once.</li>",
    "<li>Before risking anything, size the cushion with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> or run the numbers in <a href=\"../calculate-your-hustle.html\">Calculate Your Hustle</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Routledge / Taylor &amp; Francis, <a href=\"https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821\" target=\"_blank\" rel=\"noopener\"><i>Technical Analysis of Stock Trends</i>, 11th Edition (Edwards, Magee and Bassetti)</a>, 2019 (first written by Robert D. Edwards and John Magee in 1948; chapter 13 &ldquo;Support and Resistance&rdquo; and chapter 30 &ldquo;Use of Support and Resistance&rdquo;).</li>",
@@ -3263,7 +3263,7 @@ export const TERMS = [
    "<li>Work through indicators properly in Stage 4 of the <a href=\"../technical-analysis.html\">Technical Analysis course</a>, where RSI sits alongside the tools it is meant to be paired with.</li>",
    "<li>Work through the risk side of the same decision &mdash; how much is on the line, and why &mdash; in Stage 3 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>.</li>",
    "<li>Size the buffer underneath any of this with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, then see what patient money does in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>J. Welles Wilder Jr., <a href=\"https://archive.org/details/newconceptsintec00wild\" target=\"_blank\" rel=\"noopener\">New Concepts in Technical Trading Systems</a> (Trend Research, Greensboro NC, 1978; ISBN 0-89459-027-8), via the Internet Archive &mdash; title page, copyright and the table of contents listing Section VI, &ldquo;The Relative Strength Index.&rdquo; The book is the origin of RSI. Note: the scanned copy is lending-restricted, and Section VI itself could not be read for this page.</li>",
@@ -3463,7 +3463,7 @@ export const TERMS = [
    "<li>Price it with the <a href=\"../step-up-in-basis-calculator.html\">step-up in basis calculator</a> &mdash; the same asset inherited and gifted side by side, with the tax difference in dollars.</li>",
    "<li>If you are already dealing with a death, read the <a href=\"../death-of-a-spouse.html\">death of a spouse guide</a>, which covers the paperwork order.</li>",
    "<li>If you are deciding which accounts to draw down and which to leave, read <a href=\"../retirement-withdrawal.html\">the retirement withdrawal guide</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/1014\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 1014 &mdash; Basis of property acquired from a decedent</a> &mdash; the fair-market-value-at-death rule in subsection (a), the community property rule in (b)(6), the exclusion of income in respect of a decedent in (c), and the one-year rule in (e).</li>",
@@ -3679,7 +3679,7 @@ export const TERMS = [
    "<li>Run a monthly contribution forward in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>, then set the return to zero and look at the difference.</li>",
    "<li>If banking itself is the current obstacle, <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> covers getting an account open with a thin or damaged record.</li>",
    "<li>Once the account exists and is funded, <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> covers what to actually do with money inside it.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/529A\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 529A &mdash; Qualified ABLE programs</a> &mdash; the contribution limit in (b)(2)(B), one account per beneficiary in (b)(1)(B), two investment changes in (b)(4), the pledging ban in (b)(5), the state lifetime cap in (b)(6), the ABLE to Work conditions in (b)(7), the 10% additional tax in (c)(3), monthly SSA reporting in (d)(4), eligibility and the age-46 onset test in (e)(1) and (e)(2), qualified disability expenses in (e)(5), and the Medicaid claim in (f).</li>",
@@ -3892,7 +3892,7 @@ export const TERMS = [
    "<li>List every debt with its dates and balances in the <a href=\"../debt-overview-calculator.html\">debt overview calculator</a> so you can see which clock is closest to running out.</li>",
    "<li>If a charge-off followed a split, <a href=\"../recovering-from-divorce.html\">Recovering From Divorce</a> covers joint debt and who is left holding it.</li>",
    "<li>See what a revolving balance costs before it gets here with the <a href=\"../debt-payoff-calculator.html\">debt payoff calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/15/1681c\" target=\"_blank\" rel=\"noopener\">15 U.S.C. &sect; 1681c &mdash; Requirements relating to information contained in consumer reports</a> &mdash; the seven-year limit on charged-off and collection accounts in (a)(4), the ten-year limit on bankruptcies in (a)(1), and the 180-day start rule quoted on this page in (c)(1).</li>",
@@ -4104,7 +4104,7 @@ export const TERMS = [
    "<li>Run the <a href=\"../step-up-in-basis-calculator.html\">step-up in basis calculator</a> to see the same asset priced with the basis you can prove against a date-of-death reset.</li>",
    "<li>If you are sorting out an estate, the <a href=\"../death-of-a-spouse.html\">death of a spouse guide</a> covers the order the paperwork has to happen in.</li>",
    "<li>If you are dividing accounts, the <a href=\"../recovering-from-divorce.html\">divorce guide</a> covers joint assets and joint debt.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/1012\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 1012 &mdash; Cost</a> &mdash; the rule that basis is cost, and the account-by-account and dividend-reinvestment provisions in subsections (c) and (d).</li>",
@@ -4316,7 +4316,7 @@ export const TERMS = [
    "<li>Point the trend at something with the <a href=\"../financial-freedom-calculator.html\">financial freedom calculator</a> &mdash; the number where work becomes optional.</li>",
    "<li>If the arithmetic feels late, read <a href=\"../starting-late.html\">starting late</a>, which runs it honestly at 30, 40 and 50.</li>",
    "<li>Then <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a>, on what compounding actually does to the asset side &mdash; free, no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/publications/files/scf23.pdf\" target=\"_blank\" rel=\"noopener\">Changes in U.S. Family Finances from 2019 to 2022: Evidence from the Survey of Consumer Finances</a> &mdash; the definition quoted on this page, the 2022 median of $192,900 and mean of $1,063,700, the medians and means by age, and the bottom-quartile figures of &minus;$5,300 (2022) and &minus;$15,700 (2019). All in 2022 dollars.</li>",
@@ -4527,7 +4527,7 @@ export const TERMS = [
    "<li>Work through <a href=\"../stage-5-wealth.html\">Stage 5 &middot; Build Wealth</a>, where housing sits alongside taxes and income streams &mdash; free, no account.</li>",
    "<li>Fix the credit file before you shop, in <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a>. On the rate card above it is worth more than a bigger down payment.</li>",
    "<li>If you are buying later than you meant to, <a href=\"../starting-late.html\">Starting Late</a> runs the honest arithmetic at 30, 40 and 50.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/12/4902\" target=\"_blank\" rel=\"noopener\">12 U.S.C. &sect; 4902 &mdash; Termination of private mortgage insurance</a> &mdash; borrower cancellation at 80% and its four conditions in (a), automatic termination at 78% in (b), the midpoint final termination in (c), the 30-day and 45-day clocks in (e) and (f), and the high risk carve-out with its 77% floor in (g).</li>",
@@ -4739,7 +4739,7 @@ export const TERMS = [
    "<li>Put a number on the tax at stake with the <a href=\"../step-up-in-basis-calculator.html\">step-up in basis calculator</a>.</li>",
    "<li>If you have inherited retirement accounts and now have to draw them down, read <a href=\"../retirement-withdrawal.html\">the retirement withdrawal guide</a>.</li>",
    "<li>If collectors are calling about accounts that are genuinely yours, <a href=\"../after-financial-collapse.html\">the after-collapse guide</a> covers validation and what they can and cannot do.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Federal Trade Commission, <a href=\"https://consumer.ftc.gov/articles/debts-and-deceased-relatives\" target=\"_blank\" rel=\"noopener\">Debts and Deceased Relatives</a> &mdash; that debts are owed by and paid from the estate, that family members usually do not pay from their own money, and the short list of situations creating personal liability.</li>",
@@ -4950,7 +4950,7 @@ export const TERMS = [
    "<li>Run your own numbers in the <a href=\"../retirement-withdrawal-calculator.html\">retirement withdrawal calculator</a>, then test shrinking the balance early with the <a href=\"../roth-conversion-calculator.html\">Roth conversion calculator</a>.</li>",
    "<li>Work through <a href=\"../stage-5-wealth.html\">Stage 5 &middot; Build Wealth</a>, which covers the tax side of retirement accounts alongside housing and income streams.</li>",
    "<li>Starting from behind at 45 or 55? <a href=\"../starting-late.html\">Starting late</a> has the honest arithmetic, including what a small balance means for this rule.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Cornell Legal Information Institute, <a href=\"https://www.law.cornell.edu/uscode/text/26/401\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 401(a)(9) &mdash; Required distributions</a> &mdash; the authority for the whole rule: the required beginning date in (C), the two conflicting applicable-age clauses in (C)(v), the eligible designated beneficiary categories in (E)(ii) and the ten-year rule in (H).</li>",
@@ -5160,7 +5160,7 @@ export const TERMS = [
    "<li>Work through <a href=\"../stage-3-rebuild.html\">Stage 3 &middot; Rebuild</a>, where the credit file, the records and the order to do things in are laid out &mdash; free, no account.</li>",
    "<li>If the deposit account is the thing blocking you, start at <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> or the <a href=\"../starting-over-after-prison.html\">starting over after prison guide</a>.</li>",
    "<li>If this follows a bankruptcy or a collapse, <a href=\"../after-financial-collapse.html\">the after-financial-collapse guide</a> covers collectors, timelines and what to rebuild first.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-12/chapter-X/part-1026/subpart-G/section-1026.52\" target=\"_blank\" rel=\"noopener\">12 CFR &sect; 1026.52 &mdash; Limitations on fees</a> &mdash; the first-year cap of 25 percent of the opening credit limit in (a)(1), and the exclusion of late payment, over-the-limit and returned-payment fees in (a)(2).</li>",
@@ -5371,7 +5371,7 @@ export const TERMS = [
    "<li>Size the other side of the pair with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, so the two stop competing for the same dollars.</li>",
    "<li>If the monthly total came out impossible, start with the <a href=\"../budget-calculator.html\">budget calculator</a> and the <a href=\"../paycheck-split-calculator.html\">paycheck split calculator</a> instead.</li>",
    "<li>Work through <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>, where bills, debt triage and a first cushion sit together &mdash; free, no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Electronic Code of Federal Regulations, <a href=\"https://www.ecfr.gov/current/title-17/section-229.202\" target=\"_blank\" rel=\"noopener\">17 CFR &sect; 229.202 &mdash; (Item 202) Description of registrant's securities</a> &mdash; paragraph (b)(1) requires a registrant describing debt securities to disclose provisions with respect to maturity, interest, conversion, redemption, amortization, sinking fund or retirement. This is the documented, non-metaphorical meaning of the term.</li>",
@@ -5588,7 +5588,7 @@ export const TERMS = [
    "<li>Work through <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a> for banking, income and the next 30 days on a fixed check.</li>",
    "<li>Put your own numbers in the <a href=\"../budget-calculator.html\">budget calculator</a> and see what a part-time job actually leaves you.</li>",
    "<li>If you are rebuilding after incarceration, the <a href=\"../starting-over-after-prison.html\">starting over after prison guide</a> covers how ID, banking and benefits sequence together.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Social Security Administration, <a href=\"https://www.ssa.gov/oact/cola/SSI.html\" target=\"_blank\" rel=\"noopener\">SSI Federal Payment Amounts</a> &mdash; the 2027 federal benefit rate of $1,029 for an eligible individual and $1,544 for an eligible couple, and the 3.6% cost-of-living adjustment behind them. The 2026 figures and the 2027 SGA limits are in <a href=\"https://www.ssa.gov/news/en/cola/factsheets/2027.html\" target=\"_blank\" rel=\"noopener\">SSA's 2027 fact sheet</a>.</li>",
@@ -5804,7 +5804,7 @@ export const TERMS = [
    "<li>Work through indicators properly in Stage 4 of the <a href=\"../technical-analysis.html\">Technical Analysis course</a>, where bands sit next to the tools they are meant to be paired with.</li>",
    "<li>Build a printable pre-trade checklist before any of this reaches an order screen &mdash; that is Stage 5 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>.</li>",
    "<li>Size the cushion underneath it with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, then see what patient money does in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>John Bollinger, <a href=\"https://www.bollingerbands.com/bollinger-band-rules\" target=\"_blank\" rel=\"noopener\">22 Bollinger Bands Rules</a> &mdash; the originator&rsquo;s own published rule list, and the source for every rule quoted verbatim on this page: Rule 1 (a relative definition of high and low), Rule 2, Rule 4, Rule 6 (tags are not signals), Rule 7 (walking the bands), Rule 8 (closes outside are initially continuation signals), Rule 9 (20 and 2 are defaults), Rule 11 (2.1 at 50 periods), Rule 12 (why a simple average), Rule 14 (make no statistical assumptions; 90% not 95%), Rules 15 and 17 (%b), Rules 18 and 19 (BandWidth and the Squeeze), and Rule 22 (no continuous advice).</li>",
@@ -6014,7 +6014,7 @@ export const TERMS = [
    "<li>Work breakouts on real charts in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>: stage 2 covers trend and volume, stage 3 turns levels into chart patterns.</li>",
    "<li>Check whether an earnings date is about to make the level irrelevant before you trust it &mdash; companies publish their reporting dates on their investor-relations pages.</li>",
    "<li>Run the position arithmetic before the chart argument &mdash; the <a href=\"../calculate-your-hustle.html\">calculator hub</a> is free, and <a href=\"../stage-4-invest.html\">stage 4 of the free course</a> covers what compounding does while nobody is watching a chart.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>William Brock, Josef Lakonishok and Blake LeBaron, <a href=\"https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1992.tb04681.x\" target=\"_blank\" rel=\"noopener\">&ldquo;Simple Technical Trading Rules and the Stochastic Properties of Stock Returns,&rdquo; <i>The Journal of Finance</i> 47(5), pp. 1731&ndash;1764</a>, December 1992 &mdash; the trading range break rule, the Dow Jones sample period 1897&ndash;1986, and the finding that the returns are not consistent with the random walk, AR(1), GARCH-M and exponential GARCH null models.</li>",
@@ -6229,7 +6229,7 @@ export const TERMS = [
    "<li>Chase a divergence to its source in the economy itself &mdash; industrial production, retail sales and the indicators around them are Stage 4 of <a href=\"../economics.html\">Economics for Traders</a>.</li>",
    "<li>Learn to read trend, volume and confirmation properly in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>: stage 2 is Trend &amp; Volume, stage 5 covers advanced methods.</li>",
    "<li>Before risking money on any of it, make sure the foundation is there &mdash; <a href=\"../stage-4-invest.html\">Stage 4: Invest</a> is free with no account, and the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> sizes the cushion first.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>S&amp;P Dow Jones Indices, <a href=\"https://www.spglobal.com/spdji/en/documents/methodologies/methodology-dj-averages.pdf\" target=\"_blank\" rel=\"noopener\">Dow Jones Averages Methodology</a> &mdash; the 26 May 1896 (40.94) and 26 October 1896 (51.72) launch dates, 30 and 20 constituents, price weighting, the Averages Committee of three S&amp;P DJI and two <i>Wall Street Journal</i> representatives, the statement that stock selection is not governed by quantitative rules, the note that the industrial average includes constituents from a variety of sectors, the trademark holder, and the licensing requirement to display index data.</li>",
@@ -6439,7 +6439,7 @@ export const TERMS = [
    "<li>Put two expense ratios side by side over thirty years with the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a> &mdash; free, no account.</li>",
    "<li>See the compounding underneath it on its own with the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>.</li>",
    "<li>Work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> in the free Financial Literacy course &mdash; all five stages, no account needed.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.sec.gov/newsroom/press-releases/2019-190\" target=\"_blank\" rel=\"noopener\">SEC Adopts New Rule to Modernize Regulation of Exchange-Traded Funds</a>, 26 September 2019 (the adoption date, the purpose of Rule 6c-11 under the Investment Company Act of 1940, the open-end scope, the exclusion of UITs, leveraged and inverse, share-class and non-transparent ETFs, and the premium, discount and bid-ask spread disclosures).</li>",
@@ -6654,7 +6654,7 @@ export const TERMS = [
    "<li>Work the level-drawing methods properly in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>: stage 1 builds the levels, stage 5 covers the advanced methods this one belongs to.</li>",
    "<li>Understand why a chart covered in lines feels so convincing &mdash; that is Stage 2, Bias &amp; Belief, of <a href=\"../trading-psychology.html\">Trading Psychology</a>.</li>",
    "<li>Before any of this matters, see what compounding does on its own in <a href=\"../stage-4-invest.html\">Stage 4: Invest</a> or run it in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>University of St Andrews, MacTutor History of Mathematics Archive, <a href=\"https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/\" target=\"_blank\" rel=\"noopener\">Leonardo Pisano Fibonacci</a> &mdash; the dates (c. 1170 to c. 1250), <i>Liber Abaci</i> published 1202, its purpose of introducing the Hindu-Arabic decimal system and Arabic numerals to Europe, the rabbit problem in the third section, and the sequence itself.</li>",
@@ -6864,7 +6864,7 @@ export const TERMS = [
    "<li>Work through bias and belief properly in Stage 2 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>, where this sits next to the rest of the inner game.</li>",
    "<li>Change what a loss <em>is</em> rather than how it feels &mdash; size a cushion with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>.</li>",
    "<li>See what patient money does without any of these decisions in <a href=\"../stage-4-invest.html\">Stage 4 of Financial Literacy</a>, free and no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Daniel Kahneman and Amos Tversky, <a href=\"https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf\" target=\"_blank\" rel=\"noopener\">&ldquo;Prospect Theory: An Analysis of Decision under Risk&rdquo;</a>, <em>Econometrica</em> 47(2), March 1979, pp. 263&mdash;291 &mdash; the origin paper. Source for reference dependence (&ldquo;the carriers of value are changes in wealth or welfare, rather than final states&rdquo;), for the reference point corresponding to the current asset position, for &ldquo;losses loom larger than gains,&rdquo; and for the value function being steeper for losses. Also checked for, and confirmed not to contain, the phrase &ldquo;loss aversion.&rdquo;</li>",
@@ -7075,7 +7075,7 @@ export const TERMS = [
    "<li>Work through indicators properly in Stage 4 of the <a href=\"../technical-analysis.html\">Technical Analysis course</a>, where MACD sits beside the tools it is meant to be paired with rather than stacked on.</li>",
    "<li>Build a printable pre-trade checklist before any indicator gets a vote &mdash; Stage 5 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>.</li>",
    "<li>Size the cushion underneath all of this with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, then see what patient money does over the same years in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li><em>Technical Analysis of STOCKS &amp; COMMODITIES</em>, <a href=\"https://traders.com/documentation/feedbk_docs/2003/09/Abstracts_new/Interview/interview.html\" target=\"_blank\" rel=\"noopener\">interview with Gerald Appel, &ldquo;Monitoring The Markets&rdquo;</a>, September 2003 &mdash; the inventor in his own words. The source for &ldquo;MACD was originally invented in about 1977,&rdquo; for his design goal of an indicator &ldquo;that would not create so many whipsaws as to be confusing,&rdquo; and for the two statements this page leans on hardest: that the original description &ldquo;had no particular references to divergences&rdquo; and &ldquo;used different combinations of time frames than we use nowadays.&rdquo;</li>",
@@ -7291,7 +7291,7 @@ export const TERMS = [
    "<li>Work through the balance sheet before the price multiple in Stages 3 and 4 of <a href=\"../fundamental-analysis.html\">Fundamental Analysis</a>, which is where enterprise value stops being trivia.</li>",
    "<li>Start with what compounding actually does in <a href=\"../stage-4-invest.html\">Stage 4 of the free Financial Literacy course</a> &mdash; all five stages are free and an account is optional.</li>",
    "<li>Run the arithmetic on your own money with the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a> or take stock with the <a href=\"../net-worth-calculator.html\">net worth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization\" target=\"_blank\" rel=\"noopener\">Investor.gov glossary: Market Capitalization</a> &mdash; the definition quoted on this page, establishing the formula as current public market price of one share multiplied by total outstanding shares. Note that the SEC's entry gives no size tiers and no dollar ranges.</li>",
@@ -7509,7 +7509,7 @@ export const TERMS = [
    "<li>See what the same market looks like without any chart on it at all &mdash; growth, inflation, rates and labor &mdash; in <a href=\"../economics.html\">Economics for Traders</a>.</li>",
    "<li>Work the part no indicator handles in the <a href=\"../trading-psychology.html\">Trading Psychology course</a>, which ends on a pre-trade checklist you run before every trade.</li>",
    "<li>Start with the slow engine instead: <a href=\"../stage-4-invest.html\">Stage 4 of the free course</a> and the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>StockCharts.com, <a href=\"https://chartschool.stockcharts.com/table-of-contents/technical-indicators-and-overlays/technical-overlays/moving-averages-simple-and-exponential\" target=\"_blank\" rel=\"noopener\">ChartSchool: Moving Averages &mdash; Simple and Exponential</a> &mdash; the source for the SMA definition and its 5-day rolling example, the three-step EMA calculation, the multiplier formula 2 &divide; (time periods + 1) with 18.18% for 10 periods and 9.52% for 20, the statement that exponential averages have less lag and turn before simple ones, the golden cross and death cross definitions, the whipsaw warning on crossover systems, the popularity of the 50-day and 200-day, and the line that trading ranges render moving averages ineffective.</li>",
@@ -7723,7 +7723,7 @@ export const TERMS = [
    "<li>Work through risk and loss properly in Stage 3 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>, where size is treated as a decision rather than a formula.</li>",
    "<li>Find out what number a loss actually comes out of with the <a href=\"../net-worth-calculator.html\">net worth calculator</a>, then size the buffer underneath it in the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>.</li>",
    "<li>See what patient money does without any of this in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>, or start at the beginning with <a href=\"../stage-4-invest.html\">Stage 4: Invest</a> &mdash; free, no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15\" target=\"_blank\" rel=\"noopener\">Investor Bulletin: Stop, Stop-Limit, and Trailing Stop Orders</a> &mdash; the source for &ldquo;when the stop price is reached, a stop order becomes a market order&rdquo; and &ldquo;the stop price is not the guaranteed execution price for a stop order,&rdquo; which is why the risk figure this page calculates is an estimate rather than a cap.</li>",
@@ -7938,7 +7938,7 @@ export const TERMS = [
    "<li>Work through the record-keeping side of this in Stage 3 and Stage 5 of the <a href=\"../trading-psychology.html\">Trading Psychology course</a>, where the ratio meets the person who has to sit through the losing streak.</li>",
    "<li>See where targets actually come from &mdash; levels and chart patterns &mdash; in Stages 1 and 3 of the <a href=\"../technical-analysis.html\">Technical Analysis course</a>.</li>",
    "<li>Size the buffer underneath any of it with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and see what unglamorous money does in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders\" target=\"_blank\" rel=\"noopener\">Types of Orders</a> (investor.gov) &mdash; the source for the mechanism behind slippage on the risk leg: &ldquo;When the stop price is reached, a stop order becomes a market order,&rdquo; and a market order does not guarantee an execution price.</li>",
@@ -8153,7 +8153,7 @@ export const TERMS = [
    "<li>Work the state of mind that moves a stop after it is set in the <a href=\"../trading-psychology.html\">Trading Psychology course</a>, Stage 3: Risk &amp; Loss.</li>",
    "<li>See where the round numbers and levels that stops cluster around come from in Stage 1 of the <a href=\"../technical-analysis.html\">Technical Analysis course</a>.</li>",
    "<li>Build the buffer that decides whether a bad fill is survivable with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a>, and get the debt triage done first in <a href=\"../stage-2-stabilize.html\">Stage 2: Stabilize</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy, <a href=\"https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-15\" target=\"_blank\" rel=\"noopener\">Investor Bulletin: Stop, Stop-Limit, and Trailing Stop Orders</a> (13 July 2017) &mdash; the source for the core mechanic on this page: &ldquo;When the stop price is reached, a stop order becomes a market order,&rdquo; &ldquo;The stop price is not the guaranteed execution price for a stop order,&rdquo; the stop-limit definition and its warning that it &ldquo;may not be executed if the stock's price moves away from the specified limit price,&rdquo; the trailing-stop definition, and the note that these order types &ldquo;may not be available through all brokerage firms.&rdquo;</li>",
@@ -8369,7 +8369,7 @@ export const TERMS = [
    "<li>Check whether a volume spike is news or a calendar entry &mdash; companies publish their earnings dates on their investor-relations pages.</li>",
    "<li>Work volume properly in the <a href=\"../technical-analysis.html\">Technical Analysis course</a> &mdash; stage 2 is Trend &amp; Volume, stage 3 turns it into chart patterns.</li>",
    "<li>See what compounding actually does in <a href=\"../stage-4-invest.html\">Stage 4: Invest</a> &mdash; free, no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/consolidated-tape\" target=\"_blank\" rel=\"noopener\">Investor.gov glossary: Consolidated Tape</a> &mdash; the definition used on this page, and the fact that price and volume are reported as separate data on sales of exchange-listed stocks.</li>",
@@ -8581,7 +8581,7 @@ export const TERMS = [
    "<li>Read the companion page on <a href=\"inflation.html\">inflation</a> itself &mdash; the year-over-year formula, the full weight table, CPI against PCE, and what a nominal return looks like after prices.</li>",
    "<li>Go deeper on how price indexes are constructed and what central banks do with them in <a href=\"../economics.html\">Economics for Traders</a>.</li>",
    "<li>See what a rising index does to taxes, housing and income streams in <a href=\"../stage-5-wealth.html\">Stage 5 &middot; Build Wealth</a>, or how COLAs land on a fixed benefit in the <a href=\"../disability-wealth-guide.html\">Disability Wealth Guide</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Bureau of Labor Statistics, <a href=\"https://www.bls.gov/news.release/cpi.nr0.htm\" target=\"_blank\" rel=\"noopener\">Consumer Price Index &mdash; July 2026 (USDL-26-1378)</a>, released 12 August 2026 &mdash; establishes the index level of 333.918 (1982&ndash;84=100), all items +3.4% over twelve months, all items less food and energy +2.5%, the seasonally adjusted one-month change of +0.1%, and shelter +3.2%. The July 2025 level of 323.048 used in the worked escalator example is from the same series via <a href=\"https://fred.stlouisfed.org/series/CPIAUCNS\" target=\"_blank\" rel=\"noopener\">FRED, CPI-U All Items Not Seasonally Adjusted</a>; the percent change and dollar figures derived from those two levels are our own arithmetic.</li>",
@@ -8797,7 +8797,7 @@ export const TERMS = [
    "<li>Work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> &mdash; free, no account &mdash; for what owning a slice of a company actually means.</li>",
    "<li>See what reinvested payouts do over decades with the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a> or the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
    "<li>Go deeper on payout ratios, cash flow and valuation in the <a href=\"../fundamental-analysis.html\">Fundamental Analysis</a> course.</li>",
-   "<li>Read <a href=\"free-cash-flow.html\">free cash flow</a> next, then browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Read <a href=\"free-cash-flow.html\">free cash flow</a> next, then browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates-when-are-you-entitled-stock-and\" target=\"_blank\" rel=\"noopener\">Ex-Dividend Dates: When Are You Entitled to Stock and Cash Dividends</a> &mdash; who receives the dividend, how the ex-date is placed relative to the record date, the due-bill process, and the statement that the price may fall by the dividend amount on the ex-date.</li>",
@@ -9013,7 +9013,7 @@ export const TERMS = [
    "<li>Learn how rates, central banks and bonds fit together in <a href=\"../economics.html\">Economics for Traders</a> &mdash; that's Stage 3 of five.</li>",
    "<li>See why a rate change does nothing to a fixed loan you already hold with the <a href=\"../mortgage-calculator.html\">mortgage calculator</a> &mdash; free, no account.</li>",
    "<li>Work through what compounding actually does in <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a>, free with no account.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>Board of Governors of the Federal Reserve System, <a href=\"https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf\" target=\"_blank\" rel=\"noopener\">Statement and Implementation Note issued December 9, 2026</a> &mdash; the target range of 4 to 4-1/4 percent, IORB at 4.15%, the ON RRP offering rate at 4.0% with a $160 billion per-counterparty limit, and the primary credit rate at 4.25%; and the <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a1.htm\" target=\"_blank\" rel=\"noopener\">Implementation Note issued December 10, 2025</a> &mdash; the Desk directive to purchase Treasury bills to maintain ample reserves.</li>",
@@ -9230,7 +9230,7 @@ export const TERMS = [
    "<li>Work through the statements line by line in the balance sheet and cash flow stage of <a href=\"../fundamental-analysis.html\">Fundamental Analysis</a>, which is where the three statements stop being separate documents.</li>",
    "<li>Start with what compounding actually does in <a href=\"../stage-4-invest.html\">Stage 4 of the free Financial Literacy course</a> &mdash; all five stages are free and an account is optional.</li>",
    "<li>Run the same arithmetic on your own operation with the <a href=\"../business-cash-flow-calculator.html\">business cash flow calculator</a>, or on your own savings with the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, Division of Corporation Finance, <a href=\"https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures\" target=\"_blank\" rel=\"noopener\">Non-GAAP Financial Measures Compliance &amp; Disclosure Interpretations</a> &mdash; Question 102.07 is the spine of this page: that free cash flow is &ldquo;typically calculated as cash flows from operating activities&hellip; less capital expenditures,&rdquo; that &ldquo;this measure does not have a uniform definition and its title does not describe how it is calculated,&rdquo; that it must not imply residual cash available for discretionary expenditures given mandatory debt service, and that it &ldquo;must not be presented on a per share basis.&rdquo;</li>",
@@ -9447,7 +9447,7 @@ export const TERMS = [
    "<li>Strip it back to the bare mechanism with the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>.</li>",
    "<li>Work through <a href=\"../stage-4-invest.html\">Stage 4 &middot; Invest</a> in the free Financial Literacy course &mdash; all five stages, no account needed.</li>",
    "<li>Starting at 40 or 50 with a shorter runway? Read <a href=\"../starting-late.html\">Starting Late</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-1\" target=\"_blank\" rel=\"noopener\">Mutual Funds and Exchange-Traded Funds (ETFs)</a> (index funds following a passive strategy &ldquo;designed to achieve approximately the same return as a particular index before fees&rdquo;; a fund pursuing its objective &ldquo;primarily by investing in the securities of companies that are included in a selected index&rdquo;; and passive management usually meaning less trading, fewer transaction costs, lower realized capital gains and lower fees).</li>",
@@ -9663,7 +9663,7 @@ export const TERMS = [
    "<li>Learn where the denominator comes from before you trust it: the income statement, then the cash flow statement, in Stages 2 to 4 of <a href=\"../fundamental-analysis.html\">Fundamental Analysis</a>.</li>",
    "<li>Start with what compounding actually does in <a href=\"../stage-4-invest.html\">Stage 4 of the free Financial Literacy course</a> &mdash; all five stages are free and an account is optional.</li>",
    "<li>Run the growth arithmetic on your own money with the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a> or the <a href=\"../compound-interest-calculator.html\">compound interest calculator</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Securities and Exchange Commission, <a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/price-earnings-pe-ratio\" target=\"_blank\" rel=\"noopener\">Investor.gov glossary: Price-Earnings (P/E) Ratio</a> &mdash; the formula quoted on this page, current stock price divided by current earnings per share, with EPS built from the earnings of the past 12 months and the common share count. Note that the SEC's entry supplies no threshold and no &ldquo;good&rdquo; number.</li>",
@@ -9879,7 +9879,7 @@ export const TERMS = [
    "<li>Start on the next thirty days in <a href=\"../stage-1-survive.html\">Stage 1 &middot; Survive</a>, then bills and the first cushion in <a href=\"../stage-2-stabilize.html\">Stage 2 &middot; Stabilize</a>. All five stages are free, no account.</li>",
    "<li>If a downturn already landed on you, read <a href=\"../after-financial-collapse.html\">after financial collapse</a> or <a href=\"../starting-over-after-prison.html\">starting over after prison</a>.</li>",
    "<li>Go deeper on the business cycle, central banks and indicators in <a href=\"../economics.html\">Economics for Traders</a>.</li>",
-   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>National Bureau of Economic Research, <a href=\"https://www.nber.org/research/business-cycle-dating/business-cycle-dating-procedure-frequently-asked-questions\" target=\"_blank\" rel=\"noopener\">Business Cycle Dating Procedure: Frequently Asked Questions</a> &mdash; the definition of a recession, the depth / diffusion / duration test, the rejection of the two-consecutive-quarters rule, the six monthly measures, equal weight to real GDI, the absence of a fixed announcement timing rule, the 4-to-21-month lag, and the statement that depressions are not separately identified.</li>",
@@ -10926,7 +10926,7 @@ export const TERMS = [
    "<li>Understand the number a wash sale changes in <a href=\"../learn-the-lingo/cost-basis.html\">Cost Basis</a>.</li>",
    "<li>See what a deferred deduction is worth over years in the <a href=\"../investment-growth-calculator.html\">investment growth calculator</a>.</li>",
    "<li>See how the signals people trade on are built, and where they fail, in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>.</li>",
-   "<li>Browse every term we have written in <a href=\"../learn-the-lingo.html\">Learn the Lingo</a>.</li>"
+   "<li>Browse every term we have written in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [
    "<li>U.S. Code, <a href=\"https://www.law.cornell.edu/uscode/text/26/1091\" target=\"_blank\" rel=\"noopener\">26 U.S.C. &sect; 1091, Loss from wash sales of stock or securities</a> &mdash; the disallowance itself, the 30-days-before-and-after period, the basis rule at (d), short sales and securities futures at (e), and cash settlement at (f).</li>",

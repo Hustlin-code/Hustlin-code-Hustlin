@@ -732,8 +732,19 @@ for (const c of CALCS) {
      richer cross-link block generated below, and two link rows on one
      page is noise. */
   html = html.replace(/\n\s*<div class="cyh-link">[\s\S]*?<\/div>\s*(?=<\/section>)/, '\n');
+  /* The heading inside the card is the menu's name for the calculator (2027-01-01),
+     the same words as the menu, the list, the trail and the page heading. Done here
+     so every source of a section (this file, calc-widgets-business.mjs, the saved
+     ones) gets it. Built inline: MENU_NAME is declared further down. */
+  { const label = Object.fromEntries(CALC_MENU.flatMap(([, rows]) => rows))[c.slug];
+    if (label) html = html.replace(/<h2>[^<]*<\/h2>/, `<h2>${label}</h2>`); }
   SECTIONS[c.id] = html;
 }
+
+/* The name people see at the top of a calculator page is the menu's name for it
+   (2027-01-01), so "Paycheck and income tax" reads the same in the menu, the list,
+   the trail and the heading. c.h1 stays the name for Google (title, schema). */
+const MENU_NAME = Object.fromEntries(CALC_MENU.flatMap(([, rows]) => rows));
 
 /* ---------- sidebar (identical on every page) ---------------------- */
 function sidebar(currentSlug) {
@@ -885,9 +896,9 @@ ${NAV_BLOCK}
 <div class="cyh-wrap">
 
 <section class="cyh-hero cyh-hero-sm">
-  <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculators</a> / ${esc(c.h1)}</p>
+  <p class="cyh-crumb"><a href="index.html">Hustlin'</a> / <a href="calculate-your-hustle.html">Calculators</a> / ${esc(MENU_NAME[c.slug] || c.h1)}</p>
   <p class="cyh-eye">Free &middot; No Account &middot; Nothing Saved to a Server</p>
-  <h1 class="cyh-h1">${esc(c.h1.replace(/ (Calculator|Planner)$/, ''))} <em>${/ Planner$/.test(c.h1) ? 'Planner' : 'Calculator'}.</em></h1>
+  <h1 class="cyh-h1">${esc((MENU_NAME[c.slug] || c.h1).replace(/ (calculator|planner)$/i, ''))} <em>${/ planner$/i.test(MENU_NAME[c.slug] || c.h1) ? 'planner' : 'calculator'}.</em></h1>
   <p class="cyh-lede">${c.lede}</p>
   <div class="cyh-badges">
     <span class="cyh-badge">Free</span>
