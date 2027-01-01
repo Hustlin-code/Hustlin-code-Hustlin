@@ -26,7 +26,7 @@
   /* VIDEOS:START */
   var VIDEOS = {
     "fl-1-m1": {
-      "id": "cyP4E-k3RQ4",
+      "id": "h14YJLoYS68",
       "t": "Opening a Bank Account When You've Been Locked Out"
     },
     "fl-1-m2": {
@@ -99,7 +99,8 @@
       "t": "Opening a Bank Account When You've Been Locked Out",
       "old": [
         "cyP4E-k3RQ4"
-      ]
+      ],
+      "gone": true
     },
     "fl-1-m2": {
       "file": "FL-S1-M04",

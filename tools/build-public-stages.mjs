@@ -37,7 +37,8 @@
  *    1. Inserts the "PUBLIC COPY" banner comment.
  *    2. www.hustlin.org -> hustlin.org  (canonical host has no www).
  *    3. Points og:url at the static page, not the gated learn.html route.
- *    4. Adds canonical + Article/Organization/Breadcrumb/FAQPage JSON-LD. The
+ *    4. Adds canonical + Article/Organization/Breadcrumb JSON-LD (no FAQPage
+ *       since 2027-01-01: Google wants no code for questions readers can't see). The
  *       master has none: it is served inside learn.html, which is noindex, so
  *       schema there would be pointless.
  *    4b. Adds the visible byline and the Person author (2026-08-12). Neither is
@@ -112,8 +113,8 @@ const ALL_STAGES = [
 ];
 
 /* Per-page SEO copy. HAND-MAINTAINED — nothing derives these from the content.
-   If you change a stage's topics or module list, update its description,
-   dateModified and FAQ entries here. */
+   If you change a stage's topics or module list, update its description
+   and dateModified here. */
 const SEO = {
   1: {
     headline: 'Stage 1: Survive - Banking, Credit, and Your First Budget',
@@ -121,26 +122,6 @@ const SEO = {
       'Free: second-chance banking, ChexSystems, credit scores, zero-based budgeting, the paperwork that unlocks everything, and getting to work with no car.',
     datePublished: '2026-01-01',
     dateModified: '2026-12-29',
-    faq: [
-      ['Can I open a bank account if I have been denied before?',
-       'Yes. Being reported to ChexSystems does not lock you out of banking permanently. ' +
-       'Second-chance checking accounts exist specifically for this, and many credit unions ' +
-       'and online banks do not screen through ChexSystems at all. Stage 1 walks through the ' +
-       'specific options and what each one costs.'],
-      ['What is ChexSystems and how long does a record last?',
-       'ChexSystems is a reporting agency banks use to screen new account applications, mostly ' +
-       'for unpaid overdrafts and accounts closed for cause. Records generally stay for five ' +
-       'years. You are entitled to a free report and can dispute entries that are wrong.'],
-      ['How do I start building credit from zero?',
-       'The usual routes are a secured credit card backed by a deposit, a credit-builder loan, ' +
-       'or being added as an authorized user on someone else’s account. What matters most ' +
-       'afterwards is paying on time every time and keeping balances low relative to the limit.'],
-      ['What is zero-based budgeting?',
-       'Zero-based budgeting means giving every dollar of income a job until nothing is ' +
-       'unassigned — income minus all allocations equals zero. It is not about spending ' +
-       'everything; savings and debt payments are jobs too. It works well on an irregular income ' +
-       'because you budget the money you actually have rather than money you expect.'],
-    ],
   },
   2: {
     headline: 'Stage 2: Stabilize - Emergency Fund, Debt Avalanche, and Side Income',
@@ -148,32 +129,6 @@ const SEO = {
       'Free: the $1,000 emergency fund, the debt avalanche, your rights with collectors, a resume from nothing, the GED, and side income without a car.',
     datePublished: '2026-03-01',
     dateModified: '2026-12-29',
-    faq: [
-      ['What is the debt avalanche method?',
-       'The avalanche method means paying minimums on every debt, then putting every spare dollar ' +
-       'at the debt with the highest interest rate. Mathematically it costs you the least in total ' +
-       'interest. The snowball method targets the smallest balance first instead, which is slower ' +
-       'but can be easier to stick with — Stage 2 covers when each one makes sense.'],
-      ['How big should my emergency fund actually be?',
-       'The first target is a small, reachable one — around $1,000 — because its job is to ' +
-       'stop a flat tire from becoming new credit card debt. A full three-to-six month fund comes ' +
-       'later, after high-interest debt is cleared. Starting with the larger number is why most ' +
-       'people never start at all.'],
-      ['What are my rights when a debt collector contacts me?',
-       'In the US, the Fair Debt Collection Practices Act limits when and how collectors may ' +
-       'contact you, bars harassment and false statements, and gives you the right to request ' +
-       'written validation of the debt. You can also require them to stop contacting you. Stage 2 ' +
-       'covers what to say and what to put in writing.'],
-      ['Should I consolidate my debt or do a balance transfer?',
-       'Both move debt rather than reduce it, and both help only if the new rate is genuinely ' +
-       'lower and you stop adding to the old balances. A 0% balance transfer can be worth it if ' +
-       'you can clear it inside the promotional window; consolidation loans are worth checking for ' +
-       'fees and a longer term that quietly raises total interest paid.'],
-      ['Can I negotiate my bills down?',
-       'Frequently, yes — particularly on internet, phone, insurance and medical bills. ' +
-       'Medical bills in particular are often reduced or put on an interest-free plan simply for ' +
-       'asking. Stage 2 covers who to ask, what to say, and which bills have the most room.'],
-    ],
   },
   3: {
     headline: 'Stage 3: Rebuild - Credit Repair, Compound Interest, and Your First Investments',
@@ -181,68 +136,13 @@ const SEO = {
       'Free: disputing credit errors, what compound interest really does, a first brokerage account, index funds, Roth vs traditional, and paying off 22% debt.',
     datePublished: '2026-04-01',
     dateModified: '2026-12-24',
-    faq: [
-      ['How do I dispute an error on my credit report?',
-       'Get your reports from all three bureaus, identify the specific inaccurate item, and file a ' +
-       'dispute with the bureau in writing with supporting documents. The bureau generally has 30 ' +
-       'days to investigate. Disputing errors is free — you never need to pay a repair company ' +
-       'to do it for you.'],
-      ['Roth IRA or traditional IRA — which should I open first?',
-       'The core trade-off is when you pay tax. A Roth is funded with after-tax money and grows ' +
-       'tax-free; a traditional IRA may give you a deduction now and is taxed on withdrawal. If ' +
-       'you expect to be in a higher tax bracket later, a Roth is often favored — which is ' +
-       'commonly the case for someone early in their earning years.'],
-      ['What is the difference between an index fund and an ETF?',
-       'Both can track the same index and hold the same underlying assets. The practical ' +
-       'differences are how they trade — ETFs trade throughout the day like a stock, index ' +
-       'mutual funds price once daily — and their minimums and fee structures. For a ' +
-       'long-term buy-and-hold investor the distinction matters far less than the expense ratio.'],
-      ['What does employer matching actually mean?',
-       'Many employers contribute to your retirement account in proportion to what you put in, up ' +
-       'to a limit. Contributing at least enough to capture the full match is the closest thing to ' +
-       'guaranteed return available, because it is additional compensation you forfeit by not ' +
-       'contributing.'],
-      ['How long does it take to rebuild credit after collections or bankruptcy?',
-       'Most negative marks fall off after seven years, and a Chapter 7 bankruptcy after ten — ' +
-       'but their impact fades well before they disappear. Consistent on-time payments and low ' +
-       'balances start moving a score within months, and rebuilding usually begins long before the ' +
-       'record clears.'],
-    ],
   },
   4: {
     headline: 'Stage 4: Invest - Index Funds, Dividends, and How the Market Works',
     description:
       'Free: what a share actually is, why markets exist, index funds, dollar-cost averaging, risk, and real returns on stocks, bonds, gold, cash and crypto.',
     datePublished: '2026-05-01',
-    dateModified: '2026-12-24',
-    faq: [
-      ['How does the stock market actually work?',
-       'A share of stock is a small ownership stake in a real business. The market is simply where ' +
-       'those stakes change hands, and a price is whatever a buyer and a seller agree on at that ' +
-       'moment. Over short periods prices swing on sentiment; over long periods they track how much ' +
-       'the underlying businesses actually earn.'],
-      ['Should I buy an S&P 500 fund or a total market fund?',
-       'The S&P 500 holds roughly the 500 largest US companies; a total-market fund holds those ' +
-       'plus thousands of mid- and small-cap companies. Their long-run returns have been very ' +
-       'close because the largest companies dominate both. Either is a reasonable core holding — ' +
-       'the expense ratio and whether you keep buying matter far more than the choice between them.'],
-      ['What is dollar-cost averaging and does it beat timing the market?',
-       'Dollar-cost averaging means investing a fixed amount on a fixed schedule regardless of ' +
-       'price. It does not guarantee a better return than investing a lump sum, but it removes the ' +
-       'decision that most often destroys returns — trying to guess the right moment. Missing a ' +
-       'small number of the market’s best days, which cluster near the worst ones, ' +
-       'disproportionately damages long-run results.'],
-      ['How much money do I need to start investing?',
-       'Far less than most people assume. Most major brokerages have no account minimum and support ' +
-       'fractional shares, so a first contribution can be a few dollars. The amount matters much ' +
-       'less than starting early and contributing consistently, because time in the market is the ' +
-       'variable you control that compounds.'],
-      ['What is diversification and why does it matter?',
-       'Diversification means spreading money across many holdings so that no single company or ' +
-       'sector can sink you. A broad index fund is diversified by construction — one purchase buys ' +
-       'hundreds or thousands of companies. Concentrating in one stock is a bet on one outcome; ' +
-       'diversifying is a bet that the economy as a whole keeps producing.'],
-    ],
+    dateModified: '2027-01-01',
   },
   5: {
     headline: 'Stage 5: Build Wealth - Compound Growth, Tax Strategy, and Legacy',
@@ -250,33 +150,6 @@ const SEO = {
       'Free: staying invested through crashes, the Dow since 1896, state income tax differences, buying a house, giving back, and your financial freedom number.',
     datePublished: '2026-06-01',
     dateModified: '2026-12-24',
-    faq: [
-      ['What is my financial freedom number?',
-       'It is the amount of invested assets that could cover your annual expenses indefinitely. A ' +
-       'common starting estimate is annual spending multiplied by 25, which corresponds to ' +
-       'withdrawing about 4% a year. It is a planning benchmark rather than a guarantee, and it ' +
-       'moves with your actual spending, so lowering expenses lowers the target on both sides.'],
-      ['Why does staying invested through a crash matter so much?',
-       'Because recoveries are concentrated into a small number of days that arrive without ' +
-       'warning, usually while the news is still bad. An investor who sells to avoid the worst days ' +
-       'almost always misses the best ones too. The Dow’s history since 1896 spans wars, ' +
-       'depressions and crashes, and the long-run direction has been up for those who stayed in.'],
-      ['Is a 20% down payment on a house actually necessary?',
-       'It is not required for many loan programs, but it changes the arithmetic. Twenty percent ' +
-       'typically removes private mortgage insurance, lowers the loan balance and often earns a ' +
-       'better rate — which compounds into a materially smaller total cost over the life of the ' +
-       'mortgage.'],
-      ['What estate documents does an ordinary person actually need?',
-       'For most people the essentials are a will, named beneficiaries on every retirement and ' +
-       'bank account, and up-to-date powers of attorney. Beneficiary designations matter more than ' +
-       'people expect, because they generally override whatever a will says. Complex situations ' +
-       'call for an attorney.'],
-      ['How do wealthy households lower their tax bill legally?',
-       'Mostly through the ordinary mechanics of the tax code rather than anything exotic: holding ' +
-       'investments longer than a year for lower long-term capital gains rates, using ' +
-       'tax-advantaged accounts to their limits, harvesting losses, and giving through charitable ' +
-       'accounts. These tools are available at ordinary incomes too, which is what Stage 5 covers.'],
-    ],
   },
 };
 
@@ -287,7 +160,7 @@ function banner(stage) {
      PUBLIC COPY - generated from "Financial Literacy Course/${stage.file}"
      Stages 1-${PUBLIC.length} are free to anonymous users, so this ships as a static,
      indexable page. Paths de-nested to root, gated stages routed to the
-     gated shell, canonical + Article/FAQ schema added.
+     gated shell, canonical + Article schema added.
      EDIT THE MASTER IN THE COURSE FOLDER, then regenerate this file:
        node tools/build-public-stages.mjs
      =================================================================== -->`;
@@ -296,16 +169,6 @@ function banner(stage) {
 function seoHead(stage) {
   const meta = SEO[stage.n];
   const url = `${SITE}/${stage.file}`;
-  const faq = meta.faq
-    .map(
-      ([q, a]) => `        {
-          "@type": "Question",
-          "name": ${JSON.stringify(q)},
-          "acceptedAnswer": { "@type": "Answer", "text": ${JSON.stringify(a)} }
-        }`
-    )
-    .join(',\n');
-
   return `<link rel="canonical" href="${url}">
 
 <script type="application/ld+json">
@@ -347,12 +210,6 @@ function seoHead(stage) {
         { "@type": "ListItem", "position": 1, "name": "Hustlin'",           "item": "${SITE}/" },
         { "@type": "ListItem", "position": 2, "name": "Financial Literacy", "item": "${SITE}/financial-literacy.html" },
         { "@type": "ListItem", "position": 3, "name": ${JSON.stringify(`Stage ${stage.n}: ${stage.name}`)}, "item": "${url}" }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-${faq}
       ]
     }
   ]
