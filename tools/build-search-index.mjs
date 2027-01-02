@@ -39,7 +39,7 @@ function kind(f) {
   if (f.startsWith('economics')) return 'Economics';
   if (f.startsWith('fundamental-analysis')) return 'Fundamental Analysis';
   if (f.startsWith('trading-psychology')) return 'Trading Psychology';
-  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|car-repair-help|bitcoin-and-crypto)/.test(f)) return 'Get help';
+  if (/^(need-help-today|letters-and-scripts|handouts|my-plan|deadline-finder|program-kit|for-schools(?:-[a-z0-9-]+)?|money-calendar|what-changed|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|car-repair-help|bitcoin-and-crypto)/.test(f)) return 'Get help';
   if (/-help\.html$/.test(f)) return 'Get help';
   if (f === 'how-bitcoin-works.html') return 'Lesson';
   if (f === 'free-stuff-and-deals.html' || f === 'deals-calendar.html') return 'Deals';

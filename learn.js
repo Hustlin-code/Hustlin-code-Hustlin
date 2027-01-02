@@ -99,7 +99,7 @@
   var COURSE_THEMES = {
     ta:    { '--amber': '#2FA7FF', '--amber-lt': '#7DD8FF' },
     fund:  { '--amber': '#2DA02D', '--amber-lt': '#6EDB72' },
-    psych: { '--amber': '#7C5CE6', '--amber-lt': '#A98FF3' },
+    psych: { '--amber': '#8A6DEE', '--amber-lt': '#A98FF3' },
     econ:  { '--amber': '#E07B39', '--amber-lt': '#F2A76B' }
   };
   (function applyCourseTheme() {

@@ -900,11 +900,6 @@ ${NAV_BLOCK}
   <p class="cyh-eye">Free &middot; No Account &middot; Nothing Saved to a Server</p>
   <h1 class="cyh-h1">${esc((MENU_NAME[c.slug] || c.h1).replace(/ (calculator|planner)$/i, ''))} <em>${/ planner$/i.test(MENU_NAME[c.slug] || c.h1) ? 'planner' : 'calculator'}.</em></h1>
   <p class="cyh-lede">${c.lede}</p>
-  <div class="cyh-badges">
-    <span class="cyh-badge">Free</span>
-    <span class="cyh-badge">No Signup</span>
-    <span class="cyh-badge">Runs In Your Browser</span>
-  </div>
 </section>
 
 <div class="cyh-body">

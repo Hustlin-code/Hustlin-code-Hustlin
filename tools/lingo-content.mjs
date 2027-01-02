@@ -3022,7 +3022,7 @@ export const TERMS = [
   "next": [
    "<li>Work the concept properly in the <a href=\"../technical-analysis.html\">Technical Analysis course</a>: stage 1 builds the levels, stage 3 turns them into chart patterns.</li>",
    "<li>Read <a href=\"../blog/why-unrelated-stocks-move-together.html\">why unrelated stocks move together</a>, which is what a level looks like when the whole market moves at once.</li>",
-   "<li>Before risking anything, size the cushion with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> or run the numbers in <a href=\"../calculate-your-hustle.html\">Calculate Your Hustle</a>.</li>",
+   "<li>Before risking anything, size the cushion with the <a href=\"../emergency-fund-calculator.html\">emergency fund calculator</a> or run the numbers in <a href=\"../calculate-your-hustle.html\">the calculators</a>.</li>",
    "<li>Browse every definition in <a href=\"../learn-the-lingo.html\">Money Words</a>.</li>"
   ],
   "sources": [

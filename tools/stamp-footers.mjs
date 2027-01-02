@@ -97,7 +97,7 @@ const NO_FOOTER = new Set([
   // exists only so old inbound links do not 404. Same reasoning as
   // auth-callback.html above: a full marketing footer on a page nobody reads
   // for more than a fraction of a second is pure page weight.
-  'markets.html', 'library.html',
+  'markets.html', 'library.html', 'symbol-check.html',
   'markets-economic.html',
   'markets-fundamental.html',
   'markets-technical.html',

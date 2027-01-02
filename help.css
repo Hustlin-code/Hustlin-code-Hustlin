@@ -340,3 +340,15 @@
 .nh-src summary{cursor:pointer;padding:12px 0;font-weight:700;font-size:.95rem;color:#3d3a33}
 .nh-src[open] summary{margin-bottom:4px}
 @media print{.nh-src>summary{display:none}}
+/* UI review, second pass (2027-01-01). Printing from the browser's own Print while one part is open printed every part:
+   32 pages on Get Help. Now it prints the open part only. Pages with print-ready sheets (.hs) keep their own buttons. */
+@supports selector(:has(*)){@media print{
+  main.nh-pick:not(:has(.hs)):has([data-pick]:target,[data-pick] :target) [data-pick]:not(:target):not(:has(:target)),
+  main.nh-pick:not(:has(.hs)):has([data-pick]:target,[data-pick] :target) .nh-list{display:none!important}
+}}
+@media print{
+  /* A long part used to jump to a new page and leave the first one almost empty. */
+  .nh-card{break-inside:auto}
+  .nh-card li,.nh-card .nh-say,.nh-card .nh-calls{break-inside:avoid}
+  .hfy-toc,#on-page,.nh-up,.hfy-fb,.hz-mail,.hfy-tabs,.ls-bar{display:none!important}
+}

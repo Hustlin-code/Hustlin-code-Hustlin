@@ -13,11 +13,108 @@
   var me = document.querySelector('script[src*="mobile.js"]'), base = me ? me.src.replace(/mobile\.js.*$/, '') : '/';
   var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
-  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan)$/.test(page)) on('help');
+  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan|program-kit|work-with-us)$|-help$/.test(page)) on('help');
   else if (page === 'free-stuff-and-deals' || page === 'deals-calendar') on('deals');
   else if (/calculator$|^calculate-your-hustle$/.test(page)) on('tools');
   else if (page === 'search') on('search');
-  else if (/^stage-\d|^learn$|^(financial-literacy|economics|fundamental-analysis|technical-analysis|trading-psychology|blog|learn-the-lingo|show|library)$/.test(page) || /\/(blog|learn-the-lingo|economics|fundamental-analysis|technical-analysis|trading-psychology)\//.test(location.pathname)) on('learn');
+  else if (/^stage-\d|^learn$|^(financial-literacy|economics|fundamental-analysis|technical-analysis|trading-psychology|blog|learn-the-lingo|show|library|after-financial-collapse|death-of-a-spouse|disability-wealth-guide|how-to-use-ai|recovering-from-divorce|retirement-withdrawal|start-a-business|starting-late|starting-over-after-prison|bitcoin-and-crypto|how-bitcoin-works)$/.test(page) || /\/(blog|learn-the-lingo|economics|fundamental-analysis|technical-analysis|trading-psychology)\//.test(location.pathname)) on('learn');
+
+  /* ON THIS PAGE (2027-01-01). Long pages get a list of their own parts: money words (up to 1040px wide; wider
+     screens have it at the side), blog posts, and help pages whose parts are all open. Built from the headings,
+     so nothing has to be kept in step. Never on a page that already has a list of tiles. */
+  var es = /^es/.test(document.documentElement.lang);
+  function links(rows) {
+    var ul = document.createElement('ul');
+    rows.forEach(function (r) { var li = document.createElement('li'), a = document.createElement('a'); a.href = '#' + r[0]; a.textContent = r[1]; li.appendChild(a); ul.appendChild(li); });
+    return ul;
+  }
+  function fold(rows, title, cls) {
+    var d = document.createElement('details'), s = document.createElement('summary');
+    d.className = 'hfy-toc ' + cls; d.setAttribute('data-no-listen', ''); s.textContent = title;
+    var ul = links(rows); d.appendChild(s); d.appendChild(ul);
+    ul.addEventListener('click', function () { d.open = false; });
+    return d;
+  }
+  function words(e) { return e.textContent.replace(/\s+/g, ' ').trim(); }
+  function each(sel, from) { return Array.prototype.slice.call((from || document).querySelectorAll(sel)); }
+  function toc() {
+    var rail = document.querySelector('.gls-rail .gls-toc'), key = document.querySelector('.gls-body .gls-key') || document.querySelector('.gls-body .gls-def'), rows, post, main, cards;
+    if (rail && key) {
+      rows = each('a[href^="#"]', rail).map(function (a) { return [a.getAttribute('href').slice(1), words(a)]; });
+      if (rows.length > 3) key.parentNode.insertBefore(fold(rows, 'On this page: ' + rows.length + ' parts', 'hfy-toc-gls'), key.nextSibling);
+      return;
+    }
+    post = /\/blog\//.test(location.pathname) && document.querySelector('.pw .pmeta');
+    if (post) {
+      rows = each('h2', post.parentNode).filter(function (h) { return h.parentNode === post.parentNode; }).map(function (h, i) {
+        if (!h.id) h.id = 'part-' + (i + 1);
+        h.setAttribute('data-toc', ''); return [h.id, words(h)];
+      });
+      if (rows.length > 3) post.parentNode.insertBefore(fold(rows, 'In this post: ' + rows.length + ' parts', 'hfy-toc-post'), post.nextSibling);
+      return;
+    }
+    main = document.querySelector('main.nh-body');
+    if (!main || main.matches('.nh-pick,.nh-split') || main.querySelector('.nh-tiles')) return;
+    cards = each('.nh-card[id]', main).filter(function (c) { return c.querySelector('h2') && c.offsetParent; });
+    if (cards.length > 5) {
+      var box = document.createElement('div'), h = document.createElement('h2'), ul = links(cards.map(function (c) { return [c.id, words(c.querySelector('h2'))]; }));
+      box.id = 'on-page'; box.setAttribute('data-toc', ''); box.setAttribute('data-no-listen', ''); box.className = 'nh-noprint';
+      h.className = 'nh-h2'; h.textContent = es ? 'En esta p\u00e1gina' : 'On this page';
+      ul.className = 'nh-tiles'; each('a', ul).forEach(function (a) { a.className = 'nh-tile'; });
+      box.appendChild(h); box.appendChild(ul);
+      /* A card with the numbers to call stays first. */
+      var first = cards[0]; first.parentNode.insertBefore(box, first.id === 'call' ? first.nextSibling : first);
+      cards.forEach(function (c) {
+        c.setAttribute('data-toc', '');
+        if (c === first || c.querySelector('.nh-up')) return;
+        var p = document.createElement('p'), a = document.createElement('a'); p.className = 'nh-up nh-noprint'; p.setAttribute('data-no-listen', '');
+        a.href = '#on-page'; a.textContent = es ? 'Volver a la lista' : 'Back to the list'; p.appendChild(a); c.appendChild(p);
+      });
+    }
+  }
+
+  /* No emoji as icons (STYLE-JOB). Lessons, guides and posts put one in front of some labels and source links. The
+     words are not touched: the emoji is wrapped and hidden, so the recordings and the videos still match the text. */
+  var EMO = /^\s*(?:(?:[\ud83c-\ud83e][\udc00-\udfff]|[\u231a-\u23ff\u2600-\u27bf\u2b00-\u2bff])[\ufe0f\u200d\u20e3]*)+\s*/;
+  function calm() {
+    each('.res-link,.tip-lbl,.warn-lbl,.example-lbl,.drill-lbl,.next-mod-done,.pt').forEach(function (e) {
+      var t = e.firstChild, m = t && t.nodeType === 3 && EMO.exec(t.nodeValue);
+      if (!m || m[0].length === t.nodeValue.length && e.childNodes.length === 1) return;
+      var s = document.createElement('span'); s.className = 'hfy-emo'; s.setAttribute('aria-hidden', 'true'); s.textContent = m[0];
+      t.nodeValue = t.nodeValue.slice(m[0].length); e.insertBefore(s, t);
+    });
+  }
+  function dress() { try { toc(); calm(); } catch (e) { /* the page reads fine without them */ } }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dress); else dress();
+  /* The signed-in viewer and the end-of-module lines arrive later. */
+  window.addEventListener('load', function () { setTimeout(function () {
+    calm();
+    /* The Listen button comes first, then the list, whichever script got there first. */
+    var d = document.querySelector('.hfy-toc-post'), n = d && d.nextElementSibling;
+    if (n && n.classList.contains('ls-bar')) n.parentNode.insertBefore(n, d);
+  }, 400); });
+  if (page === 'learn' && window.MutationObserver) { var wait; new MutationObserver(function () { clearTimeout(wait); wait = setTimeout(calm, 200); }).observe(document.body, { childList: true, subtree: true }); }
+
+  /* A wide table in a lesson, guide or post slides sideways on phones. Say so, but only when it is really too wide. */
+  if (window.IntersectionObserver) {
+    var wide = new IntersectionObserver(function (seen) {
+      seen.forEach(function (x) {
+        var t = x.target, box = t.scrollWidth > t.clientWidth + 8 ? t : t.parentElement;
+        if (!x.isIntersecting || t.getAttribute('data-slide') || !(box.scrollWidth > box.clientWidth + 8) || !/auto|scroll/.test(getComputedStyle(box).overflowX)) return;
+        var p = document.createElement('p'); p.className = 'hfy-slide'; p.setAttribute('data-no-listen', ''); p.textContent = 'Slide the table sideways to see it all';
+        t.setAttribute('data-slide', '1'); box.tabIndex = 0; box.parentNode.insertBefore(p, box);
+      });
+    }, { rootMargin: '500px 0px' });
+    window.addEventListener('load', function () { each('.mod-body table,.pw table').forEach(function (t) { wide.observe(t); }); });
+  }
+
+  /* Search page: the suggestions fill the box and go away once something is typed. */
+  var tr = document.getElementById('sr-try'), sq = document.getElementById('sr-q');
+  if (tr && sq) {
+    var see = function () { tr.hidden = !!sq.value.trim(); };
+    tr.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; sq.value = b.textContent; sq.dispatchEvent(new Event('input', { bubbles: true })); sq.focus(); });
+    sq.addEventListener('input', see); setTimeout(see, 300);
+  }
 
   /* A number pad with a decimal point. Boxes that can go below zero keep the full keyboard, because the pad has no minus sign. */
   document.addEventListener('focusin', function (e) {

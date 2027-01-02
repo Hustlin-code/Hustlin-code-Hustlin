@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270101-1657">
+<link rel="stylesheet" href="styles.css?v=20270101-1858">
 <script>
 /* Carry the course color through the auth flow. Someone who taps "Create
    Free Account" inside a blue Technical Analysis lesson should not land on a
@@ -61,7 +61,7 @@
 <div class="auth-wrap">
   <a class="auth-logo" href="index.html"><img src="assets/hustlin-logo.webp" alt="Hustlin'" width="1423" height="572" decoding="async"></a>
   <div class="auth-card">
-    <h1>Create Account</h1>
+    <h1>Create an account</h1>
     <div class="auth-sub">Optional. Saves your progress across devices — every course is free without one.</div>
     <form id="signup-form">
       <div class="auth-field">
@@ -73,20 +73,20 @@
         <input type="password" id="password" required minlength="10" autocomplete="new-password" aria-describedby="pw-hint">
         <div id="pw-hint" style="font-size:.76rem;color:#B8B8B8;margin-top:6px">At least 10 characters</div>
       </div>
-      <button type="submit" class="btn-a auth-submit" id="submit-btn">Create Account</button>
+      <button type="submit" class="btn-a auth-submit" id="submit-btn">Create account</button>
       <div class="auth-msg" id="msg"></div>
     </form>
     <div class="auth-or"><span>or</span></div>
     <button type="button" class="btn-google" id="google-btn"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Continue with Google</button>
 
-    <div class="auth-alt">Already have an account? <a href="login.html">Sign in</a></div>
+    <div class="auth-alt">Already have an account? <a href="login.html">Log in</a></div>
   </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js" integrity="sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT" crossorigin="anonymous"></script>
-<script src="supabase-config.js?v=20270101-1657"></script>
-<script src="app.js?v=20270101-1657"></script>
-<script src="auth.js?v=20270101-1657"></script>
+<script src="supabase-config.js?v=20270101-1858"></script>
+<script src="app.js?v=20270101-1858"></script>
+<script src="auth.js?v=20270101-1858"></script>
 <script>
 function getRedirect(){
   // Same-site pages only. safeRedirect lives in auth.js.
@@ -114,12 +114,12 @@ document.getElementById('signup-form').addEventListener('submit', async function
     // Email confirmation is on — no session yet.
     msg.className = 'auth-msg ok';
     msg.textContent = 'Account created! Check your email for a confirmation link, then sign in.';
-    btn.textContent = 'Create Account';
+    btn.textContent = 'Create account';
   }catch(err){
     msg.className = 'auth-msg err';
     msg.textContent = err.message || 'Could not create account.';
     btn.disabled = false;
-    btn.textContent = 'Create Account';
+    btn.textContent = 'Create account';
   }
 });
 

@@ -21,10 +21,10 @@
    page has to start below it or the hero slides underneath the logo bar. */
 .cyh-wrap{padding-top:108px}
 @media(max-width:900px){.cyh-wrap{padding-top:76px}}
-.cyh-hero{background:radial-gradient(ellipse at 50% 0%,#1a1a1a 0%,#060606 70%);padding:74px 22px 66px;text-align:center}
+.cyh-hero{background:radial-gradient(ellipse at 50% 0%,#1a1a1a 0%,#060606 70%);padding:40px 22px 40px;text-align:center}
 .cyh-eye{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
-.cyh-h1{font-weight:800;font-size:clamp(34px,6.2vw,62px);line-height:1.06;color:#fff;margin:0 0 20px;letter-spacing:-.02em}
-.cyh-h1 em{font-style:italic;color:var(--gold)}
+.cyh-h1{font-weight:800;font-size:clamp(28px,3.4vw,40px);line-height:1.12;color:#fff;margin:0 0 20px;letter-spacing:-.02em}
+.cyh-h1 em{font-style:normal;color:var(--gold)}
 .cyh-lede{font-size:17px;line-height:1.65;color:#c2c2c2;max-width:620px;margin:0 auto 30px}
 .cyh-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .cyh-badge{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(240,192,48,.35);border-radius:999px;padding:7px 15px}
@@ -52,7 +52,7 @@
 .cyh-row-debt{grid-template-columns:minmax(0,1fr) 100px 76px 88px 34px}
 .cyh-row input{font-family:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
 .cyh-row input:focus{outline:none;border-color:var(--gold)}
-.cyh-x{background:none;border:none;color:#b8b2a4;font-size:20px;cursor:pointer;padding:0;line-height:1}
+.cyh-x{background:none;border:none;color:#6F6A5E;font-size:20px;cursor:pointer;padding:0;line-height:1}
 .cyh-x:hover{color:var(--red)}
 .cyh-add{background:none;border:1px dashed var(--line);color:var(--mut);font-family:inherit;font-size:13px;font-weight:600;padding:9px 14px;border-radius:9px;cursor:pointer;width:100%;margin-top:4px}
 .cyh-add:hover{border-color:var(--gold);color:var(--ink)}
@@ -203,8 +203,8 @@
 .cyh-faq details[open] summary::after{content:"–"}
 .cyh-faq details p{margin:11px 0 2px}
 
-.cyh-crumb{font-size:12.5px;color:#8B8577;margin:0 0 10px;font-family:'Space Mono',monospace}
-.cyh-crumb a{color:#c9bd9c;text-decoration:none}
+.cyh-crumb{font-size:.78rem;color:rgba(255,255,255,.6);margin:0 0 12px}
+.cyh-crumb a{color:rgba(255,255,255,.75);text-decoration:none}
 .cyh-crumb a:hover{color:#F0C030}
 
 .cyh-ratebox{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;background:#FAF7F0;
@@ -225,7 +225,7 @@
    pushed them below the fold on a laptop for no gain.
    =================================================================== */
 .cyh-hero-sm{padding:38px 22px 34px}
-.cyh-hero-sm .cyh-h1{font-size:clamp(30px,4.4vw,44px);margin-bottom:14px}
+.cyh-hero-sm .cyh-h1{font-size:clamp(28px,3.4vw,40px);margin-bottom:14px}
 .cyh-hero-sm .cyh-lede{font-size:16px;margin-bottom:20px}
 .cyh-hero-sm .cyh-eye{margin-bottom:10px}
 .cyh-hero-sm .cyh-badges{gap:8px}
@@ -282,3 +282,13 @@ main#calc{scroll-margin-top:126px}
 .cyh-hero .cyh-badges{justify-content:flex-start}
 .cyh-more{margin:14px 0 6px}
 .cyh-more summary{cursor:pointer;padding:12px 0;font-weight:700;color:#3d3a33}
+/* 2027-01-01 UI review: finger-size "Learn it" and "Goes with it" links on phones. */
+@media(max-width:720px){.cyh-link a{min-height:44px;display:inline-flex;align-items:center}}
+/* UI review, second pass (2027-01-01). Tablets: the list on the calculators page ran down one thin column with most of the screen empty. */
+@supports selector(:has(*)){@media screen and (min-width:600px) and (max-width:940px){
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side-inner{columns:2;column-gap:28px}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side a{break-inside:avoid}
+  .cyh-shell:has(.cyh-hub):not(:has(.cyh-tool:target,.cyh-tool :target)) .cyh-side-group{break-after:avoid}
+}}
+/* A clear ring on the box a keyboard is in. */
+.cyh-row input:focus-visible,.cyh-field input:focus-visible,.cyh-field select:focus-visible{outline:3px solid #7A4E00;outline-offset:1px}

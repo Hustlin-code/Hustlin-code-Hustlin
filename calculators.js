@@ -254,7 +254,7 @@
   window.cyhAddSF = function (label, amt) {
     var host = $('cyh-sf'), d = document.createElement('div');
     d.className = 'cyh-row';
-    d.innerHTML = '<input type="text" placeholder="Annual expense" value="' + escA(label) + '">' +
+    d.innerHTML = '<input type="text" placeholder="Annual expense" aria-label="Expense name" value="' + escA(label) + '">' +
                   '<input type="number" placeholder="0" aria-label="Amount" value="' + escA(amt) + '">' +
                   '<button type="button" class="cyh-x" title="Remove" aria-label="Remove this line">×</button>';
     d.querySelector('.cyh-x').onclick = function () { d.remove(); cyhAll(); };
@@ -274,7 +274,7 @@
   window.cyhAddDebt = function (name, bal, apr, min) {
     var host = $('cyh-debt'), d = document.createElement('div');
     d.className = 'cyh-row cyh-row-debt';
-    d.innerHTML = '<input type="text" placeholder="Debt name" value="' + escA(name) + '">' +
+    d.innerHTML = '<input type="text" placeholder="Debt name" aria-label="Debt name" value="' + escA(name) + '">' +
                   '<input type="number" placeholder="Balance" aria-label="Balance" value="' + escA(bal) + '">' +
                   '<input type="number" placeholder="APR%" aria-label="APR percent" step="0.1" value="' + escA(apr) + '">' +
                   '<input type="number" placeholder="Min pay" aria-label="Minimum payment" value="' + escA(min) + '">' +

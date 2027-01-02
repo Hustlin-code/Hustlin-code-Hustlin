@@ -41,11 +41,10 @@
    move with it or the clipping comes straight back. */
 .gls-hero{
   min-height:0;
-  padding:124px 40px 40px;
+  padding:140px 40px 40px;
 }
-@media(max-width:900px){.gls-hero{padding:92px 24px 32px}}
-@media(max-width:600px){.gls-hero{padding:92px 18px 28px}}
-@media(max-width:480px){.gls-hero{padding:78px 18px 24px}}
+@media(max-width:900px){.gls-hero{padding:108px 24px 32px}}
+@media(max-width:600px){.gls-hero{padding:94px 18px 28px}}
 
 .gls-hero .hero-wrap{grid-template-columns:minmax(0,1fr);max-width:1100px}
 
@@ -63,7 +62,7 @@
 }
 /* The abbreviation after the full name — "Annual Percentage Rate (APR)".
    Dimmed so the searched-for string still reads as the primary label. */
-.gls-hero .hero-h1 span{color:rgba(255,255,255,.42);font-weight:700}
+.gls-hero .hero-h1 span{color:rgba(255,255,255,.62);font-weight:700}
 .gls-hero .breadcrumb{margin-bottom:12px}
 .gls-hero .hero-sub{font-size:.95rem;line-height:1.6;max-width:720px;margin-bottom:0}
 
@@ -522,3 +521,9 @@ p.gls-rev b{color:var(--text-dark);font-weight:700}
   .gls-idx-letter{margin-bottom:4px}
   .gls-idx-rows a{padding:10px 0}
 }
+
+/* 2027-01-01 UI review. Links and plain text inside the two black boxes were dark on black. Boxes to type in are finger-size on phones. */
+.gls-body .gls-def a,.gls-body .gls-formula a,.gls-body .gls-formula .gls-where a{color:#F0C030}
+.gls-body .gls-def a:hover,.gls-body .gls-formula a:hover{color:#FFE668}
+.gls-body p.gls-formula{color:#fff}
+@media(max-width:720px){.gls-try-f input,.gls-try select{min-height:44px;padding:8px 10px}}

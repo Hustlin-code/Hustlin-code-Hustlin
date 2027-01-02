@@ -62,16 +62,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270101-1657">
+<link rel="stylesheet" href="styles.css?v=20270101-1858">
 <style>
 /* ─ Page-specific additions only ─ */
 
 /* Psych course accent: violet (site = gold, TA = blue, FA = green) */
-:root{ --amber: #7C5CE6; --amber-lt: #A78BFA; }
+:root{ --amber: #8A6DEE; --amber-lt: #A78BFA; }
 .nav{border-bottom-color:rgba(124,92,230,.45)}
 .hfy-account-btn:hover{border-color:rgba(124,92,230,.4)}
 .btn-a:hover{box-shadow:0 8px 24px rgba(124,92,230,.38)}
-.hero-h1 em{text-shadow:1px 1px 0 #5b3fb8,2px 2px 0 #452e8c,3px 3px 0 #2e1f5e,4px 4px 0 #1a1235,5px 6px 3px rgba(0,0,0,.75),0 0 26px rgba(124,92,230,.55),0 0 50px rgba(124,92,230,.25)}
+/* 2027-01-01: clean site font and no outline, like every other page top. The course color stays. */
+.hero-h1{font-family:var(--f-body);font-weight:800;letter-spacing:-.015em;-webkit-text-stroke:0;text-shadow:none}
+.hero-h1 em{font-style:normal;color:var(--amber);-webkit-text-stroke:0;text-shadow:none}
 .callout-sec::before{background:radial-gradient(ellipse at 50% 0%,rgba(124,92,230,.08) 0%,transparent 60%)}
 
 /* Breadcrumb */
@@ -108,7 +110,7 @@
 /* Hero progress stat */
 .stat-highlight{background:rgba(124,92,230,.08);border:1px solid rgba(124,92,230,.4);border-radius:12px;padding:10px 16px 12px;position:relative;box-shadow:0 0 20px rgba(124,92,230,.1)}
 .stat-highlight .stat-val,.stat-highlight .stat-val span{color:var(--amber)}
-.stat-highlight .stat-lbl{color:rgba(124,92,230,.75);font-weight:700}
+.stat-highlight .stat-lbl{color:#A78BFA;font-weight:700}
 .stat-bar-track{width:100%;height:4px;background:rgba(124,92,230,.15);border-radius:4px;margin-top:8px;overflow:hidden}
 .stat-bar-fill{height:100%;width:0%;background:linear-gradient(90deg,#5b3fb8,var(--amber));border-radius:4px;transition:width .6s ease}
 @media(max-width:600px){.stat-highlight{padding:8px 12px 10px}}
@@ -333,6 +335,7 @@
           <a href="money-calendar.html">Money Calendar</a>
           <a href="handouts.html">Pages to print</a>
           <a href="program-kit.html">Free class kit</a>
+          <a href="for-schools.html">Free school lessons</a>
           <a href="what-changed.html">What Changed This Month</a>
         </div>
         <a class="nav-panel-all" href="need-help-today.html">All of Get Help &rarr;</a>
@@ -373,14 +376,14 @@
       <a class="nav-top" href="financial-literacy.html#guides">Guides</a>
       <div class="nav-panel">
         <p class="nav-panel-h">Start where you are. All free.</p>
-        <a href="starting-over-after-prison.html"><b>Coming Home After Prison</b><span>ID, a bank account, work, child support</span></a>
-        <a href="recovering-from-divorce.html"><b>Recovering from Divorce</b><span>Untangling shared money and debt</span></a>
-        <a href="after-financial-collapse.html"><b>After Financial Collapse</b><span>After bankruptcy, or losing it all</span></a>
-        <a href="starting-late.html"><b>Starting Late</b><span>What still works at 30, 40, 50</span></a>
-        <a href="disability-wealth-guide.html"><b>Living With a Disability</b><span>Saving without losing SSI or SSDI</span></a>
-        <a href="death-of-a-spouse.html"><b>After Losing a Spouse</b><span>What to do now, and what can wait</span></a>
-        <a href="retirement-withdrawal.html"><b>Spending It Down</b><span>Making what you saved last</span></a>
-        <a href="start-a-business.html"><b>Starting a Business</b><span>First customer, paperwork, real grants</span></a>
+        <a href="starting-over-after-prison.html"><b>Coming home after prison</b><span>ID, a bank account, work, child support</span></a>
+        <a href="recovering-from-divorce.html"><b>Recovering from divorce</b><span>Untangling shared money and debt</span></a>
+        <a href="after-financial-collapse.html"><b>After financial collapse</b><span>After bankruptcy, or losing it all</span></a>
+        <a href="starting-late.html"><b>Starting late</b><span>What still works at 30, 40, 50</span></a>
+        <a href="disability-wealth-guide.html"><b>Living with a disability</b><span>Saving without losing SSI or SSDI</span></a>
+        <a href="death-of-a-spouse.html"><b>After losing a spouse</b><span>What to do now, and what can wait</span></a>
+        <a href="retirement-withdrawal.html"><b>Spending it down</b><span>Making what you saved last</span></a>
+        <a href="start-a-business.html"><b>Starting a business</b><span>First customer, paperwork, real grants</span></a>
         <a href="how-to-use-ai.html"><b>New to AI?</b><span>What to type, what to leave out</span></a>
         <a class="nav-panel-all" href="financial-literacy.html#guides">All guides &rarr;</a>
       </div>
@@ -817,15 +820,13 @@
       <div class="breadcrumb">
         <a href="index.html">Hustlin'</a>
         <span class="breadcrumb-sep">/</span>
-        <span>Trading Psychology Course</span>
-      </div>
-      <div class="free-pill">
-        <span class="free-pill-dot"></span>
-        All 5 Stages · Free · No account
+        <a href="financial-literacy.html">Courses</a>
+        <span class="breadcrumb-sep">/</span>
+        <span>Trading Psychology</span>
       </div>
       <h1 class="hero-h1">
-        Same Strategy.<br>
-        <em>Different Results.</em>
+        Same strategy.<br>
+        <em>Different results.</em>
       </h1>
 <!-- PAGE-TYPE:START — generated by tools/stamp-page-type.mjs. DO NOT EDIT BY HAND. --><p class="pg-type">The Market Track &middot; Course 4 of 4 &middot; 5 stages &middot; 40 modules</p><!-- PAGE-TYPE:END -->
       <p class="hero-sub">
@@ -840,8 +841,6 @@
         <a class="btn-b" href="#roadmap">See all 5 stages ↓</a>
       </div>
       <div class="hero-stats">
-        <div><div class="stat-val">$<span>0</span></div><div class="stat-lbl">Free, no account</div></div>
-        <div><div class="stat-val"><span>40</span></div><div class="stat-lbl">Modules</div></div>
         <div class="stat-highlight">
           <div class="stat-val"><span id="hero-pct">0</span>%</div>
           <div class="stat-lbl">Your progress</div>
@@ -901,7 +900,7 @@
 <section class="sec roadmap" id="roadmap">
   <div class="sec-inner">
     <p class="sec-eye">The Full Course</p>
-    <h2 class="sec-h2">Five Stages. Forty Modules. One Decision at a Time.</h2>
+    <h2 class="sec-h2">Five stages. Forty modules. One decision at a time.</h2>
     <p class="sec-sub">All five stages are free and open right now. No account, no payment, no subscription.</p>
     <div class="stages" style="margin-top:44px">
       <a class="s-card" data-stage-card="ps1" href="trading-psychology/stage-1-the-inner-game.html">
@@ -942,7 +941,7 @@
 <section class="sec">
   <div class="sec-inner">
     <p class="sec-eye">What You'll Be Able To Do</p>
-    <h2 class="sec-h2">Behavior, Not Affirmations.</h2>
+    <h2 class="sec-h2">Behavior, not affirmations.</h2>
     <p class="sec-sub">This course does not tell you to stay calm and trust the process. It gives you measurable procedures, written in advance, that work when your judgment is already compromised — because that is when they are needed.</p>
     <div class="able-grid">
       <div class="able"><div class="able-dot">1</div><div class="able-txt"><strong>Grade a decision separately from its result.</strong> Score your own compliance weekly, so a profitable mistake stops looking like a good week.</div></div>
@@ -961,7 +960,7 @@
 <section class="sec" style="background:#f8f3e7">
   <div class="sec-inner">
     <p class="sec-eye">A Sample of What's Inside</p>
-    <h2 class="sec-h2">The Arithmetic Behind the Feeling.</h2>
+    <h2 class="sec-h2">The arithmetic behind the feeling.</h2>
     <p class="sec-sub">Nine of the ideas worked through across the course. Each one comes with the numbers, a worked example, and a countermeasure you can actually run.</p>
     <table class="ratio-tbl">
       <thead><tr><th>Concept</th><th>The number</th><th>Why it matters</th></tr></thead>
@@ -987,7 +986,7 @@
   <div class="sec-inner">
     <div class="fw-head">
       <p class="sec-eye">Who This Is For</p>
-      <h2 class="sec-h2">You Probably Already Know What To Do.</h2>
+      <h2 class="sec-h2">You probably already know what to do.</h2>
       <p class="sec-sub">Most traders can describe good practice accurately. The gap between describing it and doing it is what this course is about — and it's free.</p>
     </div>
     <div class="fw-grid">
@@ -1077,7 +1076,7 @@
 <section class="sec" style="background:var(--dark)">
   <div class="sec-inner" style="text-align:center">
     <p class="sec-eye" style="color:var(--amber)">Get Started</p>
-    <h2 class="sec-h2" style="color:#fff;margin-bottom:26px">Close the Gap <span style="color:var(--amber)">Yourself.</span></h2>
+    <h2 class="sec-h2" style="color:#fff;margin-bottom:26px">Close the gap <span style="color:var(--amber)">yourself.</span></h2>
     <div class="buy-panel">
       <div class="buy-price">Free</div>
       <div class="buy-sub">No account · no card · no catch</div>
@@ -1102,7 +1101,7 @@
 <section class="sec">
   <div class="sec-inner">
     <p class="sec-eye">Questions</p>
-    <h2 class="sec-h2">Straight Answers.</h2>
+    <h2 class="sec-h2">Straight answers.</h2>
     <div class="faq">
       <details>
         <summary>Do I need to have been trading already?</summary>
@@ -1171,6 +1170,7 @@
         <a href="economics.html">Economics for Traders</a>
         <a href="technical-analysis.html">Technical Analysis</a>
         <a href="trading-psychology.html">Trading Psychology</a>
+        <a href="show.html">Hustlin' Weekly Show</a>
         <a href="index.html#courses"><strong>Every Course — Free</strong></a>
       </div>
     </div>
@@ -1185,7 +1185,6 @@
         <a href="deadline-finder.html">Deadline Finder</a>
         <a href="money-calendar.html">Money Calendar</a>
         <a href="what-changed.html">What Changed This Month</a>
-        <a href="show.html">Hustlin' Weekly Show</a>
         <a href="unwanted-house-guest.html">Unwanted House Guest</a>
         <a href="veterans.html">Help for Veterans</a>
         <a href="addiction-help.html">Addiction Help</a>
@@ -1200,6 +1199,7 @@
       <div class="hfy-ft-links" style="margin-bottom:26px">
         <a href="work-with-us.html"><strong>Start Here</strong></a>
         <a href="program-kit.html">Free Class Kit</a>
+        <a href="for-schools.html">Free School Lessons</a>
         <a href="handouts.html">Printable Handouts</a>
       </div>
       <div class="hfy-ft-col-title">Company</div>
@@ -1324,10 +1324,10 @@
 <!-- FOOTER:END -->
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js" integrity="sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT" crossorigin="anonymous"></script>
-<script src="supabase-config.js?v=20270101-1657"></script>
-<script src="app.js?v=20270101-1657"></script>
-<script src="rewards.js?v=20270101-1657"></script>
-<script src="auth.js?v=20270101-1657"></script>
+<script src="supabase-config.js?v=20270101-1858"></script>
+<script src="app.js?v=20270101-1858"></script>
+<script src="rewards.js?v=20270101-1858"></script>
+<script src="auth.js?v=20270101-1858"></script>
 <script>
 // Render nav stage states + roadmap cards
 HFY.initNavOnly();

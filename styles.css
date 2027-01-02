@@ -885,7 +885,7 @@ a.persona:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
   display:flex;align-items:center;justify-content:center;
   font-size:.68rem;transition:all .2s;
 }
-.act-box.done{background:var(--green);border-color:var(--green);color:#fff}
+.act-box.done{background:#1B6E1B;border-color:#1B6E1B;color:#fff}
 .act-txt{font-size:.88rem;color:var(--text-body);line-height:1.5}
 .tip{
   background:rgba(45,160,45,.06);border:1px solid rgba(45,160,45,.22);
@@ -1854,8 +1854,8 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
   font-family:var(--f-mono);font-size:.7rem;font-weight:700;
   color:#fff;white-space:nowrap;
 }
-.tr-bar-total{background:var(--green)}
-.tr-bar-price{background:var(--amber-mid)}
+.tr-bar-total{background:#1F7A1F}
+.tr-bar-price{background:#8A620A}
 .tr-row-last .tr-bar{height:23px}
 
 .tr-chart-foot{
@@ -1871,7 +1871,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .tr-foot-stat b{font-family:var(--f-mono);font-size:1.02rem;font-weight:700;color:var(--text-dark)}
 .tr-foot-stat span{font-size:.72rem;color:var(--text-muted);line-height:1.4}
 .tr-foot-win{border-color:rgba(45,160,45,.45);background:rgba(45,160,45,.06)}
-.tr-foot-win b{color:var(--green)}
+.tr-foot-win b{color:#1B6E1B}
 .tr-foot-gap{border-color:rgba(240,192,48,.5);background:rgba(240,192,48,.09)}
 .tr-foot-gap b{color:var(--amber-ink)}
 
@@ -2361,7 +2361,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
   }
   .hero-sub{font-size:.92rem;line-height:1.62;margin-bottom:20px;max-width:none}
 
-  .breadcrumb{font-size:.72rem;margin-bottom:12px;gap:5px}
+  .breadcrumb{margin-bottom:12px;gap:5px}
   .eyebrow{font-size:.66rem;padding:4px 11px;margin-bottom:14px}
 
   /* Four stats on one flex row: at 1.9rem the values alone are wider than
@@ -2487,7 +2487,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .scenario-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .scenario-ico{font-size:1.4rem}
 .scenario-name{font-weight:800;font-size:1rem;color:#1c1c1c}
-.scenario-tag{font-size:.78rem;color:rgba(28,28,28,.55)}
+.scenario-tag{font-size:.82rem;color:#5B5548}
 .scenario-body p{font-size:.88rem;line-height:1.75;color:#1c1c1c;margin-bottom:0}
 
 /* Numbered priority stack — order of operations, not a checklist */
@@ -2500,7 +2500,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
   flex-shrink:0;width:32px;height:32px;border-radius:50%;
   background:rgba(240,192,48,.12);border:1px solid rgba(240,192,48,.35);
   display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:.85rem;color:var(--amber);
+  font-weight:800;font-size:.85rem;color:#7A4E00;
 }
 .stack-txt strong{color:#1c1c1c;display:block;margin-bottom:3px;font-size:.92rem}
 .stack-txt p{font-size:.85rem;color:rgba(28,28,28,.62);line-height:1.7}
@@ -2525,7 +2525,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
   flex-shrink:0;width:20px;height:20px;border-radius:5px;
   border:1.5px solid rgba(0,0,0,.2);margin-top:2px;
   display:flex;align-items:center;justify-content:center;
-  font-size:.7rem;color:var(--amber);
+  font-size:.75rem;font-weight:700;color:#7A4E00;
 }
 .plan-txt{font-size:.88rem;line-height:1.65;color:#1c1c1c}
 .plan-txt strong{color:#1c1c1c}
@@ -3329,14 +3329,14 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
    which is inside the comfortable range for dense legal prose and is
    deliberately narrower than the blog's .pw.
    ───────────────────────────────────────────────────────────────── */
-.policy-hero{background:#060606;padding:100px 40px 60px;border-bottom:1px solid rgba(255,255,255,.07)}
+.policy-hero{background:#060606;padding:140px 40px 40px;border-bottom:1px solid rgba(255,255,255,.07)}
 .policy-hero-inner{max-width:800px;margin:0 auto}
 .policy-eyebrow{
   font-family:var(--f-body);font-size:.72rem;font-weight:700;letter-spacing:.1em;
   text-transform:uppercase;color:var(--amber);margin-bottom:12px;
 }
 .policy-title{
-  font-family:var(--f-display);font-size:clamp(2rem,4vw,3rem);font-weight:800;
+  font-family:var(--f-body);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;
   color:#fff;letter-spacing:-.02em;margin-bottom:10px;
 }
 .policy-meta{font-family:var(--f-body);font-size:.88rem;color:rgba(255,255,255,.5)}
@@ -3395,7 +3395,7 @@ html.hfy-gate-pending .course-layout{visibility:hidden}
 .ct-mail{font-family:var(--f-mono);font-weight:700}
 
 @media(max-width:560px){
-  .policy-hero{padding:80px 18px 40px}
+  .policy-hero{padding:94px 18px 30px}
   .policy-body{padding:40px 20px 60px}
   .policy-body h2{font-size:1.22rem;margin:36px 0 12px}
 }
@@ -3889,3 +3889,70 @@ body:not(:has(.hero)) .stage-content:not(#hfy-stage-root):not(.stage-content *){
 
 /* 2027-01-01: the trail at the top of a page and the gold tag line on lessons and guides are the way back, so on phones their links get a finger-size tap area. Inline padding does not move the line. */
 @media screen and (max-width:720px){[class*="crumb"] a,.pg-type a{padding:13px 6px;margin:0 -6px}}
+
+/* ── UI REVIEW, 2027-01-01 (evening) ── whole site opened at 375 and 1280 wide. Adam: "make any suggested changes". */
+/* Green and red words on cream were too pale to read. Same hues, darker. The dark panels keep the bright green. */
+.cat-pct,.mtg-time,.ms-prog-lbl span:last-child,.steps-n{color:#1B6E1B}
+.mod-body table td[style*="var(--green)"],.mod-body .chk-dot[style*="var(--green)"]{color:#1B6E1B!important}
+.mod-body table td[style*="#2DA02D"]{color:#1B6E1B!important}
+.mod-body table td[style*="#B07800"]{color:#7A4E00!important}
+.mod-body div[style*="color:#f0c030"][style*="rgba(245,197,32,.1)"]{color:#7A4E00!important}
+.del-btn{color:#B91C1C}
+/* A wide table on a phone slides sideways, and now says so (mobile.js adds the line only where it is true). */
+.hfy-slide{font-size:.8rem;font-weight:700;line-height:1.5;color:#7A4E00;margin:14px 0 -8px}
+/* Holiday week: the drawings hang over the first line of a page, so that line moves down a little. */
+@media(min-width:901px){body:has(.hol-strip) :is(.nh-hero,.gls-hero){padding-top:160px}}
+/* "On this page": mobile.js builds it on long pages, so a new page gets it by itself. Folded on posts and money words, tiles on help pages. */
+.hfy-toc{border:1px solid #D9B54A;border-radius:12px;background:#FFF6D8;margin:0 0 24px;color:#141414}
+.hfy-toc summary{cursor:pointer;min-height:48px;padding:12px 16px;box-sizing:border-box;font-weight:800;font-size:1rem;line-height:1.5;color:#5C3A00}
+.hfy-toc summary:focus-visible{outline:3px solid #7A4E00;outline-offset:2px;border-radius:12px}
+details.hfy-toc ul{list-style:none;margin:0;padding:0 16px 10px}
+details.hfy-toc ul li{margin:0;padding:0;border-top:1px solid rgba(122,78,0,.18)}
+details.hfy-toc ul li::before{content:none}
+.hfy-toc li a{display:block;padding:11px 0;line-height:1.4;font-weight:600;color:#5C3A00;text-decoration:none}
+.hfy-toc li a:hover{text-decoration:underline}
+@media(min-width:1041px){.hfy-toc-gls{display:none}}
+@media print{.hfy-toc{display:none}}
+[data-toc]{scroll-margin-top:126px}
+@media(max-width:900px){[data-toc]{scroll-margin-top:92px}}
+.nh-body .sw-share a{color:#0A0A0A!important;text-decoration:none!important}
+/* Emoji in front of lesson labels and source links (mobile.js wraps them). The words and the box color already say it. */
+.hfy-emo{display:none}
+@media screen and (max-width:720px){
+  .warn-lbl,.drill-lbl,.example-lbl,.prog-wrap a,.mod-body table th,.ptab th,.gls-tab th{font-size:12px!important}
+  .mod-body table th{letter-spacing:0}
+  .stages:has(.s-name-txt){grid-template-columns:1fr}
+  a.cyh-xlink{display:inline-flex!important;align-items:center;min-height:44px}
+}
+.sfw-try[hidden]{display:none}
+/* ── UI REVIEW, SECOND PASS, 2027-01-01 (night). Adam asked for a second look on a stronger model. ── */
+/* Tablets (721 to 900 wide): the "Free, no account" pill on lessons and guides was hidden on phones and computers but still showed in between. */
+@media(max-width:900px){.stage-banner:has(.pg-type) .s-badge{display:none}}
+/* Headlines break into even lines, so one word is never left alone on the last line. */
+.hero-h1,.hp-h1,.hp-h2,.cyh-h1,.policy-title,.sec-h2,.stage-banner h1,.nh-hero h1,.hp-show-h{text-wrap:balance}
+/* Boxes you type in show a clear ring when a keyboard lands on them. Before, only a thin gold line changed. */
+.bi-label:focus-visible,.bi-amt:focus-visible,.f-inp:focus-visible,.d-inp:focus-visible,.sf-inp:focus-visible{outline:3px solid #7A4E00;outline-offset:1px}
+.e-inp:focus-visible,.auth-field input:focus-visible{outline:3px solid #F0C030!important;outline-offset:1px}
+/* Faint words inside the dark boxes of a few lessons (Stage 4's penny table, chart notes). Colors only; the lesson's words are not touched. */
+.mod-body [style*="color:rgba(255,255,255,.4"],.mod-body [style*="color:rgba(255,255,255,.25)"]{color:rgba(255,255,255,.72)!important}
+.mod-body [style*="color:rgba(239,68,68,.7)"],.mod-body [style*="color:rgba(239,68,68,.6)"]{color:#FF8A8A!important}
+.mod-body [style*="color:rgba(45,160,45,.8)"]{color:#5EDD5E!important}
+.mod-body [style*="color:#8a8a8a"]{color:#6B6047!important}
+/* Emoji faces used as icons beside the example people in two guides. The names already say who they are. */
+.scenario-ico{display:none}
+/* Phone footer: less empty room between its parts and tighter small print (about 120px shorter on every page). Same words. */
+@media screen and (max-width:720px){.hfy-ft-top{padding-bottom:20px}.hfy-ft-bottom{padding:14px 0 10px}.hfy-ft-tm,.hfy-ft-disc{line-height:1.55}}
+/* PRINTING a lesson, guide, post, money word or calculator from the browser's own Print. Before, the menu and the black
+   page top printed too, and with "background graphics" off the white headline vanished. Help pages have their own rules in help.css. */
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.hfy-skip,.hfy-footer,.hfy-tabs,.hol-strip,.hol-note,.ls-bar,.hfy-fb,.hfy-toc,#on-page,.hz-mail,.hfy-sharebar,#hfyShareMount,.stg-bar,.course-sidebar,.cyh-side,.cyh-bar,.gls-rail,.hfy-slide,.nh-up,.sfw,ins.adsbygoogle,.google-auto-placed{display:none!important}
+  .course-layout,.cyh-shell,.gls-shell{display:block!important}
+  .hero,.cyh-hero,.policy-hero,.hp-hero{padding-top:20px!important;padding-bottom:20px!important;min-height:0!important}
+  .sec.stage-content{padding-top:12px!important}
+  .mod-body table{display:table!important;overflow:visible!important}
+  .mod-body :is(h2,h3),.pw :is(h2,h3),.gls-body :is(h2,h3){break-after:avoid}
+  .cyh-wrap{padding-top:0!important}
+  .mv-frame,.hv{display:none!important}
+  a[href]{text-decoration:underline}
+}

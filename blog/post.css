@@ -48,11 +48,10 @@
    entire purpose is to be read is the worst possible trade. */
 .post-hero{
   min-height:0;
-  padding:124px 40px 44px;
+  padding:140px 40px 44px;
 }
-@media(max-width:900px){.post-hero{padding:92px 24px 36px}}
-@media(max-width:600px){.post-hero{padding:92px 18px 32px}}
-@media(max-width:480px){.post-hero{padding:78px 18px 28px}}
+@media(max-width:900px){.post-hero{padding:108px 24px 36px}}
+@media(max-width:600px){.post-hero{padding:94px 18px 32px}}
 
 .post-hero .hero-wrap{grid-template-columns:minmax(0,1fr);max-width:860px}
 
@@ -97,6 +96,8 @@
 .pw p strong,.pw p b{color:var(--text-dark);font-weight:700}
 .pw a{color:var(--amber-ink);text-decoration:underline;text-underline-offset:2px}
 .pw a:hover{color:var(--orange)}
+/* The chrome button inside a post: the line above was turning its words dark brown on black. */
+.pw a.btn-a,.pw a.btn-a:hover{color:#FFD43A;text-decoration:none}
 
 .plead{font-size:1.08rem;line-height:1.7;color:var(--text-dark)}
 

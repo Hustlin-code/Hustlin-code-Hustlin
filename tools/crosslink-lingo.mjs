@@ -126,7 +126,7 @@ const SKIP_FILES = new Set([
   /* Action pages: someone here is copying a letter or dialing a number. A
      glossary link inside a letter would be copied out with it. */
   'need-help-today.html', 'letters-and-scripts.html', 'handouts.html', 'search.html',
-  'my-plan.html', 'deadline-finder.html', 'program-kit.html',
+  'my-plan.html', 'deadline-finder.html', 'program-kit.html', 'for-schools.html',
   'money-calendar.html', 'what-changed.html', 'unwanted-house-guest.html', 'veterans.html', 'addiction-help.html', 'money-and-mental-health.html', 'bitcoin-and-crypto.html', 'how-bitcoin-works.html', 'car-repair-help.html', 'free-stuff-and-deals.html', 'deals-calendar.html', 'ayuda-hoy.html', 'hojas-para-imprimir.html',
 ]);
 const SKIP_FILE_RE = [
@@ -149,7 +149,7 @@ const SKIP_REASON = [
   [/^blog\.html$/, 'index page - excerpts should link their own post'],
   [/^(sinking-fund-calculator|chexsystems-explained)\.html$/, 'redirect stub'],
   [/^(?!car-repair-|addiction-)[a-z-]+-help\.html$/, 'state help page - no glossary links'],
-  [/^(need-help-today|letters-and-scripts|handouts|search|my-plan|deadline-finder|program-kit|money-calendar|what-changed|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|bitcoin-and-crypto|how-bitcoin-works|car-repair-help|free-stuff-and-deals|deals-calendar|ayuda-hoy|hojas-para-imprimir)\.html$/, 'action page - no glossary links'],
+  [/^(need-help-today|letters-and-scripts|handouts|search|my-plan|deadline-finder|program-kit|for-schools|money-calendar|what-changed|unwanted-house-guest|veterans|addiction-help|money-and-mental-health|bitcoin-and-crypto|how-bitcoin-works|car-repair-help|free-stuff-and-deals|deals-calendar|ayuda-hoy|hojas-para-imprimir)\.html$/, 'action page - no glossary links'],
   [/\.template\.html$/, 'template, stamped into pages elsewhere'],
 ];
 

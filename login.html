@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270101-1657">
+<link rel="stylesheet" href="styles.css?v=20270101-1858">
 <script>
 /* Carry the course color through the auth flow — see signup.html for the
    full note. Reads the course out of the redirect target we were given and
@@ -46,7 +46,7 @@
 .auth-alt{text-align:center;margin-top:20px;font-size:.86rem;color:rgba(255,255,255,.4)}
 .auth-alt a{color:var(--amber);text-decoration:underline}
 .auth-forgot{text-align:right;margin-top:8px}
-.auth-forgot a{font-size:.8rem;color:rgba(255,255,255,.45);text-decoration:underline;transition:color .2s}
+.auth-forgot a{font-size:.88rem;display:inline-block;padding:8px 0;color:rgba(255,255,255,.75);text-decoration:underline;transition:color .2s}
 .auth-forgot a:hover{color:var(--amber)}
 .auth-or{display:flex;align-items:center;gap:12px;margin:22px 0 18px}
 .auth-or::before,.auth-or::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.12)}
@@ -61,7 +61,7 @@
 <div class="auth-wrap">
   <a class="auth-logo" href="index.html"><img src="assets/hustlin-logo.webp" alt="Hustlin'" width="1423" height="572" decoding="async"></a>
   <div class="auth-card">
-    <h1>Sign In</h1>
+    <h1>Log in</h1>
     <div class="auth-sub">Pick up your progress on any device.</div>
     <form id="login-form">
       <div class="auth-field">
@@ -73,7 +73,7 @@
         <input type="password" id="password" required autocomplete="current-password">
         <div class="auth-forgot"><a href="forgot-password.html">Forgot password?</a></div>
       </div>
-      <button type="submit" class="btn-a auth-submit" id="submit-btn">Sign In</button>
+      <button type="submit" class="btn-a auth-submit" id="submit-btn">Log in</button>
       <div class="auth-msg" id="msg"></div>
     </form>
     <div class="auth-or"><span>or</span></div>
@@ -84,9 +84,9 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.106.1/dist/umd/supabase.js" integrity="sha384-8A8NbbMug1jd/CYs7b0nSc6FPM4L9GKg/VzKxg6hst+UgTcWTQr0ry7knxGrSOtT" crossorigin="anonymous"></script>
-<script src="supabase-config.js?v=20270101-1657"></script>
-<script src="app.js?v=20270101-1657"></script>
-<script src="auth.js?v=20270101-1657"></script>
+<script src="supabase-config.js?v=20270101-1858"></script>
+<script src="app.js?v=20270101-1858"></script>
+<script src="auth.js?v=20270101-1858"></script>
 <script>
 function getRedirect(){
   // Same-site pages only. safeRedirect lives in auth.js.
@@ -96,7 +96,7 @@ function getRedirect(){
 if(new URLSearchParams(window.location.search).get('reset') === '1'){
   const msg = document.getElementById('msg');
   msg.className = 'auth-msg ok';
-  msg.textContent = 'Password updated. Sign in with your new password.';
+  msg.textContent = 'Password updated. Log in with your new password.';
 }
 document.getElementById('login-form').addEventListener('submit', async function(e){
   e.preventDefault();
@@ -114,9 +114,9 @@ document.getElementById('login-form').addEventListener('submit', async function(
     window.location.href = getRedirect();
   }catch(err){
     msg.className = 'auth-msg err';
-    msg.textContent = err.message || 'Sign in failed. Check your email and password.';
+    msg.textContent = err.message || 'Log in failed. Check your email and password.';
     btn.disabled = false;
-    btn.textContent = 'Sign In';
+    btn.textContent = 'Log in';
   }
 });
 

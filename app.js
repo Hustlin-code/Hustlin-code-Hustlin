@@ -645,7 +645,7 @@ window.HFY = (function(){
   // Help pages never show ads (Adam's yes, 2026-12-31): a payday loan or rehab
   // ad could land beside the warning. "-help" covers addiction, car repair and
   // every state page, new ones included.
-  const NO_ADS_HELP = /^(need-help-today|ayuda-hoy|money-and-mental-health|veterans|unwanted-house-guest|my-plan|letters-and-scripts|handouts|hojas-para-imprimir|[a-z-]+-help)$/;
+  const NO_ADS_HELP = /^(need-help-today|ayuda-hoy|money-and-mental-health|veterans|unwanted-house-guest|my-plan|letters-and-scripts|handouts|hojas-para-imprimir|for-schools(?:-[a-z0-9-]+)?|[a-z-]+-help)$/;
 
   function adsAllowed(){
     const page = window.location.pathname.split('/').pop() || '';
