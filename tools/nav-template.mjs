@@ -122,10 +122,15 @@ export const LINGO_GROUPS = GROUPS
    manifest's own order. No counts, so an ordinary new post leaves the menu alone.
    The first post in a new category changes the menu: run stamp-nav,
    stamp-post-shell, build-calculators and build-lingo after it. */
-export const BLOG_CATS = CATEGORIES
-  .filter((c) => POSTS.some((p) => p.category === c.key && !p.archived))
+/* Two groups since 2027-01-02 (Adam's yes): one list of 12 was hard to scan. BLOG_AHEAD names the categories in the
+   second group, "getting ahead"; every other category, a new one included, goes in the first, "this month". */
+const BLOG_AHEAD = ['debt', 'credit', 'saving', 'taxes', 'markets'];
+const blogRows = (ahead) => CATEGORIES
+  .filter((c) => BLOG_AHEAD.includes(c.key) === ahead && POSTS.some((p) => p.category === c.key && !p.archived))
   .map((c) => `          <a href="blog.html#cat-${c.key}">${c.name.replace(/&/g, '&amp;')}</a>`)
   .join('\n');
+export const BLOG_CATS = blogRows(false);
+export const BLOG_CATS_AHEAD = blogRows(true);
 
 /* The Calculators panel's rows (2026-12-31). The list used to be typed in
    nav.template.html and had lost 13 of the 30 calculators, tax refund and payday
@@ -205,7 +210,8 @@ export function fillCounts(s) {
        - a literal $ in the markup would otherwise be read as a capture group. */
     .replace(/^\{\{LINGO_GROUPS\}\}$/m, () => LINGO_GROUPS)
     .replace(/^\{\{CALC_GROUPS\}\}$/m, () => CALC_GROUPS)
-    .replace(/^\{\{BLOG_CATS\}\}$/m, () => BLOG_CATS);
+    .replace(/^\{\{BLOG_CATS\}\}$/m, () => BLOG_CATS)
+    .replace(/^\{\{BLOG_CATS_AHEAD\}\}$/m, () => BLOG_CATS_AHEAD);
 }
 
 /** nav.template.html, resolved, written from the repo root. */

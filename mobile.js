@@ -93,7 +93,34 @@
       t.nodeValue = t.nodeValue.slice(m[0].length); e.insertBefore(s, t);
     });
   }
-  function dress() { try { toc(); calm(); } catch (e) { /* the page reads fine without them */ } }
+  /* MONEY WORDS ON PHONES (Adam's yes, 2027-01-01 night): the short version and key points stay open, and each part
+     after them is closed until tapped, so a page is about 5 to 8 screens in place of 20 to 40. Nothing is removed. A link
+     to a part opens it, the Listen button and Print open them all, and so does "Open every part". */
+  function parts() {
+    var body = document.querySelector('.gls-body');
+    if (!body || body.querySelector('.hfy-part') || !window.matchMedia || !window.matchMedia('(max-width:720px)').matches) return;
+    var heads = each('h2', body).filter(function (h) { return h.parentNode === body; });
+    if (heads.length < 3) return;
+    var faq = body.querySelector('section.gls-faq > h2');
+    if (faq) heads.push(faq);
+    heads.forEach(function (h) {
+      var d = document.createElement('details'), s = document.createElement('summary'), n = h.nextSibling, next;
+      d.className = 'hfy-part'; h.parentNode.insertBefore(d, h); s.appendChild(h); d.appendChild(s);
+      while (n && !(n.nodeType === 1 && (n.tagName === 'H2' || n.tagName === 'SECTION'))) { next = n.nextSibling; d.appendChild(n); n = next; }
+    });
+    function all() { each('details.hfy-part', body).forEach(function (d) { d.open = true; }); }
+    function show() {
+      var t, d; try { t = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return; }
+      d = t && t.closest('details.hfy-part'); if (!d) return;
+      d.open = true; if (!t.closest('summary')) t.scrollIntoView();
+    }
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'hfy-part-all'; b.setAttribute('data-no-listen', ''); b.textContent = 'Open every part';
+    b.addEventListener('click', function () { all(); b.hidden = true; });
+    body.insertBefore(b, body.querySelector('details.hfy-part'));
+    show(); window.addEventListener('hashchange', show); window.addEventListener('beforeprint', all);
+    document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.ls-bar')) all(); }, true);
+  }
+  function dress() { try { toc(); calm(); parts(); } catch (e) { /* the page reads fine without them */ } }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', dress); else dress();
   /* The signed-in viewer and the end-of-module lines arrive later. */
   window.addEventListener('load', function () { setTimeout(function () {
