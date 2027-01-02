@@ -131,6 +131,12 @@ const PAGES = [
     text: 'Did you serve? Who to call for rent, a VA claim, health care or a debt, and how to get claim help for free.',
   },
   {
+    file: 'military.html',
+    lead: 'Somebody you know is serving.',
+    sub: 'Free, no account. Send it to one person.',
+    text: 'Serving now? Who to call when money is short, the loan caps that protect you, free money counseling and what to do before you get out.',
+  },
+  {
     file: 'addiction-help.html',
     lead: 'Somebody you know might need this.',
     sub: 'Free and private. Send it to one person.',

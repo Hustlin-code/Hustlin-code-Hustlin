@@ -98,6 +98,10 @@ const NO_FOOTER = new Set([
   // auth-callback.html above: a full marketing footer on a page nobody reads
   // for more than a fraction of a second is pure page weight.
   'markets.html', 'library.html', 'symbol-check.html',
+  // Student practice page (2027-01-01, Adam's yes). It stands alone on purpose:
+  // no shared footer, because the footer loads feedback, Listen and the email
+  // box, and nothing on that page may send anything. CLAUDE.md, "For Schools".
+  'for-schools-practice.html',
   'markets-economic.html',
   'markets-fundamental.html',
   'markets-technical.html',

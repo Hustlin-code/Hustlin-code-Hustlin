@@ -3655,10 +3655,10 @@ div.buy-sub{color:#A3A3A3 !important}
 
 /* ── BIG PANELS: GET HELP AND CALCULATORS (2026-12-31) ──
    Three columns, so nothing falls off the bottom of a laptop screen. Get Help
-   opens with three doors: My Plan, Veterans, Programs and classes. */
+   opens with four doors: My Plan, Veterans, Serving now, Programs and classes. */
 .nav-panel-big{width:730px}
 .nav-panel-calc{left:-270px}
-.nav-doors{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+.nav-doors{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
 .nav-panel .nav-doors a.nav-panel-star{margin:0}
 .nav-panel .nav-doors a.nav-door{background:#1a1a1a}
 .nav-panel .nav-doors a.nav-door:hover{background:rgba(240,192,48,.14)}
@@ -3673,7 +3673,7 @@ div.buy-sub{color:#A3A3A3 !important}
 @media(max-width:1100px){
   .nav-panel-big{width:auto;left:auto}
   .nav-doors{grid-template-columns:1fr 1fr;margin:6px 0 16px}
-  .nav-doors > :first-child{grid-column:1/-1}
+  .nav-doors > :first-child,.nav-doors > :last-child{grid-column:1/-1}
   .nav-grid{grid-template-columns:1fr}
   .nav-flow{columns:auto}
   .nav-grp,.nav-flow .nav-grp{display:grid;grid-template-columns:1fr 1fr;gap:0 8px;padding-bottom:12px}
@@ -3956,3 +3956,7 @@ details.hfy-toc ul li::before{content:none}
   .mv-frame,.hv{display:none!important}
   a[href]{text-decoration:underline}
 }
+
+/* UI REVIEW, third pass, 2027-01-01 (screen readers). A gold link inside a white sentence on black
+   gets a thin line, so color is not the only sign that it is a link. */
+.hp-box p a.lingo-x,.stage-banner p a.lingo-x,.nh-sub a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

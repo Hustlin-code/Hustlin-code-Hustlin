@@ -35,7 +35,13 @@ const LEGAL = /^(terms|privacy|dmca|disclaimer|cookie)[^/]*(\/.*)?$|^(ads\.txt|r
 const SKIP_DIR = /^(_.*|\.git|\.github|node_modules|assets|__pycache__)$/;
 const DAYS = 60, MAX_BYTES = 5 << 20;
 const [mode, a1, a2] = process.argv.slice(2);
-const out = (line, code = 0) => { console.log(line); process.exit(code); };
+// 2027-01-01: on Windows, process.exit() right after fetch() crashed Node ("Assertion failed:
+// !(handle->flags & UV_HANDLE_CLOSING)") AFTER the line was printed, so a ship failed with
+// "CLOUD FIX: NONE". out() now sets the exit code and stops the script by throwing STOP;
+// Node then ends by itself. Never call process.exit() in this file.
+const STOP = Symbol('stop');
+process.on('uncaughtException', (e) => { if (e === STOP) return; console.error(e); process.exitCode = 1; });
+const out = (line, code = 0) => { console.log(line); process.exitCode = code; throw STOP; };
 const unix = (p) => p.split(sep).join('/');
 
 function readList(root) {

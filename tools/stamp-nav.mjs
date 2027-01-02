@@ -118,6 +118,9 @@ const NO_NAV_BY_DESIGN = new Set([
   'Markets/screeners.html', 'Markets/calendar.html', 'Markets/heatmaps.html',
   'Markets/news.html',
   'symbol-check.html',
+  // Student practice page (2027-01-01, Adam's yes): stands alone on purpose, its
+  // own small header, no shared scripts. CLAUDE.md, "For Schools".
+  'for-schools-practice.html',
   // noindex,follow since 2026-12-16 (Adam): an unlinked reading list, not a public page.
   'library.html',
   // Merged into second-chance-bank-accounts.html 2026-12-24; redirect stub.

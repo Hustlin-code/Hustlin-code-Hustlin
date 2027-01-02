@@ -13,7 +13,7 @@
   var me = document.querySelector('script[src*="mobile.js"]'), base = me ? me.src.replace(/mobile\.js.*$/, '') : '/';
   var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
-  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan|program-kit|work-with-us)$|-help$/.test(page)) on('help');
+  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|military|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan|program-kit|work-with-us)$|-help$/.test(page)) on('help');
   else if (page === 'free-stuff-and-deals' || page === 'deals-calendar') on('deals');
   else if (/calculator$|^calculate-your-hustle$/.test(page)) on('tools');
   else if (page === 'search') on('search');
@@ -94,6 +94,24 @@
     if (n && n.classList.contains('ls-bar')) n.parentNode.insertBefore(n, d);
   }, 400); });
   if (page === 'learn' && window.MutationObserver) { var wait; new MutationObserver(function () { clearTimeout(wait); wait = setTimeout(calm, 200); }).observe(document.body, { childList: true, subtree: true }); }
+
+  /* Screen readers (2027-01-01). (1) One "main" region on every page: where a page has none, everything
+     between the menu and the footer is put inside one that takes up no room, so nothing moves (the
+     account pages, which do not load this file, carry role="main" in their own markup).
+     (2) An empty corner cell in a table heading is a plain cell. (3) A small heading that opens a card
+     before any larger one is read as the larger kind. Nothing here changes what a page looks like. */
+  (function () {
+    if (!document.querySelector('main,[role="main"]')) {
+      var st = document.getElementById('hfy-content'), ft = document.querySelector('footer.hfy-footer');
+      if (st && ft && st.parentNode === ft.parentNode) {
+        var mn = document.createElement('main'); mn.id = 'hfy-main'; mn.style.display = 'contents';
+        st.parentNode.insertBefore(mn, st.nextSibling);
+        while (mn.nextSibling && mn.nextSibling !== ft) mn.appendChild(mn.nextSibling);
+      }
+    }
+    each('th').forEach(function (t) { if (!t.children.length && !t.textContent.trim()) t.setAttribute('role', 'cell'); });
+    each('.nh-first > h3').forEach(function (h) { h.setAttribute('aria-level', '2'); });
+  })();
 
   /* A wide table in a lesson, guide or post slides sideways on phones. Say so, but only when it is really too wide. */
   if (window.IntersectionObserver) {
