@@ -52,7 +52,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20270102-0058">
+<link rel="stylesheet" href="styles.css?v=20270102-0328">
 <style>
 /* Cleaner headline — swap the heavy embossed "Impact" poster font (the
    shared .hero-h1 default) for the site's normal clean display font,
@@ -73,6 +73,38 @@
   -webkit-text-stroke:0;
   text-shadow:none;
 }
+/* The words in the page top line up with the sections under them. */
+@media(min-width:1004px){.wwu-hero .hero-wrap{max-width:1400px}}
+/* A link that lands on a part shows its heading under the fixed menu. */
+#inquire,#your-name{scroll-margin-top:64px}
+@media(max-width:900px){#inquire,#your-name{scroll-margin-top:24px}}
+/* Your name and logo, and the words for a website (2027-01-02) */
+.pb{background:#FFFDF6}
+.pb-grid{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center}
+.pb-img{width:100%;height:auto;display:block}
+.pb-steps{margin:22px 0 26px;padding-left:1.3em;color:#3B362B;font-size:1rem;line-height:1.65;max-width:560px}
+.pb-steps li{margin-bottom:10px;padding-left:4px}
+.pb-steps li::marker{font-weight:800;color:#7A4E00}
+.pb-more{margin-top:22px;border-top:1px solid #E4DFD3;max-width:600px}
+.pb-more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-weight:700;color:#5C3A00;list-style:none}
+.pb-more summary::-webkit-details-marker{display:none}
+.pb-more summary::after{content:"+";font-size:1.5rem;line-height:1;color:#7A4E00}
+.pb-more[open] summary::after{content:"\2212"}
+.pb-more summary:focus-visible,.pb-btn:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
+.pb-more p{margin:0 0 12px;color:#3B362B;font-size:1rem;line-height:1.6}
+.pb-side{display:flex;flex-direction:column;gap:20px}
+.pb-copy h3{margin:0 0 6px;font-size:1.15rem;color:#1E1B14}
+.pb-copy #pb-blurb{margin-top:14px;padding:14px 16px;background:#FFF6D8;border-left:4px solid #F0C030;border-radius:0 8px 8px 0}
+.pb-copy{background:#fff;border:1px solid var(--border);border-radius:var(--r-md);padding:26px}
+.pb-copy p{margin:0;color:#1E1B14;font-size:1rem;line-height:1.65}
+.pb-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:18px}
+.pb-row a{color:#7A4E00;font-weight:700;text-underline-offset:3px;padding:12px 0}
+.pb-btn{min-height:48px;padding:10px 20px;border:0;border-radius:12px;background:#F0C030;color:#0A0A0A;font:700 1rem/1.2 var(--f-body);cursor:pointer}
+.pb-copy .pb-said:not(:empty){margin-top:10px;font-weight:700;color:#1B6E1B}
+#partner-form .f-inp{font-family:var(--f-body)}
+.pf-err{margin:14px 0 0;color:#A31515;font-weight:700;line-height:1.5}
+.pf-err:empty{display:none}
+@media(max-width:900px){.pb-grid{grid-template-columns:1fr;gap:28px}.pb-grid>div{order:-1}.pb-img{max-width:520px;margin:0 auto}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1249156793457835"
      crossorigin="anonymous"></script>
@@ -172,7 +204,7 @@
           <a class="nav-panel-star" href="my-plan.html"><b>My Plan</b><span>More than one problem? Get one page of steps, in order.</span></a>
           <a class="nav-panel-star nav-door" href="veterans.html"><b>Veterans</b><span>Claims, housing, health care and who helps free.</span></a>
           <a class="nav-panel-star nav-door" href="military.html"><b>Serving now</b><span>Active duty, Guard, Reserve and family.</span></a>
-          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>Programs and classes</b><span>Helping other people? Free class kit and handouts.</span></a>
+          <a class="nav-panel-star nav-door" href="work-with-us.html"><b>For Programs</b><span>Free kit and handouts, with your logo.</span></a>
         </div>
         <p class="nav-panel-h">What is happening?</p>
         <div class="nav-grid">
@@ -701,12 +733,11 @@
         you're already <em>showing up for.</em>
       </h1>
       <p class="hero-sub" style="max-width:640px">
-        A free money class, pages to print, and a way to reach us. For reentry programs, shelters, libraries, job centers, churches, and anyone else helping people through a hard month.
+        A free money class and pages to print, with your program's name and logo on them if you want. For reentry programs, shelters, libraries, job centers, churches, schools, and anyone else helping people through a hard month.
       </p>
       <div class="cta-row">
         <a class="btn-a" href="program-kit.html">Get the free class kit <span>→</span></a>
-        <a class="btn-b" href="handouts.html">See the one-page handouts →</a>
-        <a class="btn-b" href="for-schools.html">Teach high school? 20 free lessons →</a>
+        <a class="btn-b" href="#your-name">Add your name and logo →</a>
       </div>
     </div>
   </div>
@@ -740,19 +771,65 @@
           <div class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M16 4a4 4 0 0 1 0 8M18 15c3 1 4 3 4 6"/></svg></div>
           <div><div class="p-name">Churches and small groups</div><div class="p-desc">The full class, plus a fair way to help with a bill.</div></div>
         </a>
+        <a class="persona" href="for-schools.html">
+          <div class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 2 3 3 6 3s6-1 6-3v-5M22 9v6"/></svg></div>
+          <div><div class="p-name">High schools</div><div class="p-desc">20 one-period lessons, with student pages and answer keys.</div></div>
+        </a>
         <a class="persona" href="program-kit.html#weeks">
           <div class="p-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-6 9 6zM5 9v9M10 9v9M14 9v9M19 9v9M3 21h18"/></svg></div>
-          <div><div class="p-name">Credit unions, schools and everyone else</div><div class="p-desc">Pick the weeks that fit your people.</div></div>
+          <div><div class="p-name">Credit unions and everyone else</div><div class="p-desc">Pick the weeks that fit your people.</div></div>
         </a>
       </div>
+      <div class="pb-side">
       <div class="fw-panel" id="handouts">
         <div class="fw-quote">No class? <em>Hand out one page.</em></div>
         <div class="fw-body">Our <a href="handouts.html">printable handouts</a> cover one problem each: who to call, behind on rent, a lost job, a debt collector and more. Leave a stack at the front desk.</div>
         <div class="fw-checks">
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">Free to copy and hand out, whole and unchanged</div></div>
           <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">No permission, contract or login needed</div></div>
-          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">We can add your local phone numbers to "Who to call," free</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt">We can add your local phone numbers, free</div></div>
+          <div class="fw-check"><div class="chk-dot">✓</div><div class="chk-txt"><a href="#your-name" style="color:#F0C030;text-underline-offset:2px">We can add your name and logo</a>, too</div></div>
         </div>
+      </div>
+      <div class="pb-copy" id="your-website">
+        <h3>Have a website or newsletter?</h3>
+        <p>These words are ready to paste into your list of local help.</p>
+        <p id="pb-blurb">Hustlin' (hustlin.org) is a free website for people having a hard month or starting over. It tells you who to call about rent, power, food, debt and work, and what to say. It also has free money lessons in plain words. You don't need an account.</p>
+        <div class="pb-row">
+          <button class="pb-btn" type="button" id="pb-copy">Copy the words</button>
+          <a href="assets/handouts/program-kit-poster.pdf">Print the poster with a QR code</a>
+        </div>
+        <p class="pb-said" id="pb-said" role="status"></p>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── YOUR NAME AND LOGO (2027-01-02). Rules: project doc claude/PARTNER-BRANDING.md ─── -->
+<section class="sec pb" id="your-name">
+  <div class="sec-inner">
+    <div class="pb-grid">
+      <img class="pb-img" src="assets/partner-sample.webp" width="1240" height="1120" loading="lazy" decoding="async" alt="A class kit cover and a one-page handout, each with a box at the bottom that says Shared by Your Program, with room for a logo, address and phone number.">
+      <div>
+        <div class="sec-eye">Your name and logo</div>
+        <h2 class="sec-h2">Put your name on it.</h2>
+        <p class="sec-sub">People trust a page from a place they know. Tell us who you are, and we'll add your name, logo and phone number to the pages you hand out. We don't charge for it.</p>
+        <ol class="pb-steps">
+          <li><strong>Ask.</strong> Use the form below and tell us which pages you want.</li>
+          <li><strong>Send your logo.</strong> We'll write back, and you reply with the picture.</li>
+          <li><strong>Check it, then print.</strong> You get a PDF to look over first. Plan on about two weeks.</li>
+        </ol>
+        <a class="btn-a" href="#inquire" data-want="logo">Ask for your name and logo <span>→</span></a>
+        <details class="pb-more">
+          <summary>Who can ask, and what stays the same</summary>
+          <p><strong>Who can ask:</strong> reentry programs, shelters, libraries, job centers, churches, nonprofits, schools and public agencies. Banks, credit unions and other businesses can ask too. We look at those one at a time.</p>
+          <p><strong>Who we'd say no to:</strong> payday and title lenders, credit repair companies, and anyone who would use the pages to sell something.</p>
+          <p><strong>School lessons:</strong> your school, district or youth program's name can go on them. A company's can't.</p>
+          <p><strong>What stays:</strong> the words, the sources, the date we checked them, our name and hustlin.org.</p>
+          <p><strong>What "Shared by" means:</strong> you hand it out. It doesn't mean you wrote it, or that either of us vouches for the other.</p>
+          <p><strong>Please:</strong> send only a logo you're allowed to use, and never sell the pages. If a phone number or fact on them changes, we'll write to you with a new copy.</p>
+        </details>
       </div>
     </div>
   </div>
@@ -762,51 +839,68 @@
 <section class="sec tools" id="inquire">
   <div class="sec-inner">
     <div class="sec-eye">Talk to us</div>
-    <h2 class="sec-h2">Tell us about your program.</h2>
-    <p class="sec-sub">You don't have to write to us to use any of this. But if you want your local numbers added, found something wrong, or need a topic we haven't covered, tell us here.</p>
+    <h2 class="sec-h2">Tell us what you need.</h2>
+    <p class="sec-sub">You don't have to write to us to use any of this. Write if you want your name, logo or local numbers added, if something is wrong, or if there's a topic we haven't covered.</p>
     <div class="tool-card">
-      <form id="partner-form" onsubmit="return false">
-        <input type="hidden" name="_subject" value="New B2B Partner Inquiry — Hustlin' For You">
+      <form id="partner-form" action="https://formspree.io/f/xvzeknrv" method="POST">
+        <input type="hidden" name="_subject" value="For Programs form: hustlin.org">
         <input type="hidden" name="form_type" value="Partner Inquiry">
         <div class="bud-grid">
           <div class="bud-col" style="flex:1">
             <div class="f-grp">
               <label class="f-lbl" for="pf-org">Organization name</label>
-              <input class="f-inp" type="text" name="organization" id="pf-org" required>
+              <input class="f-inp" type="text" name="organization" id="pf-org" autocomplete="organization" required>
             </div>
             <div class="f-grp">
               <label class="f-lbl" for="pf-name">Your name</label>
-              <input class="f-inp" type="text" name="contact_name" id="pf-name" required>
+              <input class="f-inp" type="text" name="contact_name" id="pf-name" autocomplete="name" required>
             </div>
             <div class="f-grp">
               <label class="f-lbl" for="pf-email">Email</label>
-              <input class="f-inp" type="email" name="email" id="pf-email" required>
+              <input class="f-inp" type="email" name="email" id="pf-email" autocomplete="email" required>
             </div>
           </div>
           <div class="bud-col" style="flex:1">
             <div class="f-grp">
+              <label class="f-lbl" for="pf-want">What do you need?</label>
+              <select class="f-inp" name="request" id="pf-want" required>
+                <option value="">Pick one</option>
+                <option value="Name and logo">Our name and logo on the pages</option>
+                <option value="Local numbers">Our local phone numbers on the pages</option>
+                <option value="Name, logo and local numbers">Name, logo and local numbers</option>
+                <option value="How it went">To tell you how it went</option>
+                <option value="Something wrong">To tell you something is wrong</option>
+                <option value="Something else">Something else</option>
+              </select>
+            </div>
+            <div class="f-grp">
               <label class="f-lbl" for="pf-type">What kind of organization is this?</label>
-              <select class="f-inp" name="org_type" id="pf-type">
-                <option>Reentry / Reintegration Program</option>
-                <option>Shelter</option>
+              <select class="f-inp" name="org_type" id="pf-type" required>
+                <option value="">Pick one</option>
+                <option>Reentry program</option>
+                <option>Shelter or housing program</option>
                 <option>Library</option>
-                <option>Credit Union / Community Bank</option>
-                <option>Job Center / Workforce Development</option>
-                <option>Nonprofit / Case Management</option>
-                <option>School / Church / Community Group</option>
-                <option>Other</option>
+                <option>Job center</option>
+                <option>Church or small group</option>
+                <option>School, district or youth program</option>
+                <option>Other nonprofit</option>
+                <option>Public agency</option>
+                <option>Credit union or bank</option>
+                <option>Other business</option>
+                <option>Something else</option>
               </select>
             </div>
           </div>
         </div>
         <div class="f-grp">
-          <label class="f-lbl" for="pf-message">Anything else we should know?</label>
-          <textarea class="f-inp" name="message" id="pf-message" rows="4" style="resize:vertical;font-family:var(--f-body)"></textarea>
+          <label class="f-lbl" for="pf-message">Which pages do you want, and is there anything else we should know?</label>
+          <textarea class="f-inp" name="message" id="pf-message" rows="4" placeholder="Like: the Library Kit, and “Who to call” for our front desk" style="resize:vertical;font-family:var(--f-body)"></textarea>
         </div>
-        <button class="btn-a" type="submit" onclick="submitPartnerForm()" style="margin-top:8px">Send <span>→</span></button>
-        <div class="e-disc" style="text-align:left;margin-top:12px;color:#6B6047">We'll respond directly, usually within a few days. No spam, no auto-added mailing lists.</div>
+        <button class="btn-a" type="submit" style="margin-top:8px">Send <span>→</span></button>
+        <p class="pf-err" id="pf-err" role="alert"></p>
+        <div class="e-disc" style="text-align:left;margin-top:12px;color:#6B6047">We read every one and write back, usually within a few days. We won't put you on a mailing list. Please leave out private details about the people you help.</div>
       </form>
-      <div class="ok-msg" id="pf-ok" style="margin-top:16px"><span>✓</span><span>Got it — we'll be in touch soon.</span></div>
+      <div class="ok-msg" id="pf-ok" role="status" tabindex="-1" style="margin-top:16px"><span>✓</span><span>Got it. We'll write back by email, usually within a few days. If you asked for your logo, have the picture ready to send.</span></div>
     </div>
   </div>
 </section>
@@ -865,6 +959,7 @@
         <a href="program-kit.html">Free Class Kit</a>
         <a href="for-schools.html">Free School Lessons</a>
         <a href="handouts.html">Printable Handouts</a>
+        <a href="work-with-us.html#your-name">Add Your Name and Logo</a>
       </div>
       <div class="hfy-ft-col-title">Company</div>
       <div class="hfy-ft-links">
@@ -911,7 +1006,7 @@
   </div>
 
   <div class="hfy-ft-bottom">
-    <div class="hfy-ft-copy">© 2026 Hustlin' · hustlin.org · All rights reserved</div>
+    <div class="hfy-ft-copy">© 2026–2027 Hustlin' · hustlin.org · All rights reserved</div>
     
   </div>
 
@@ -987,37 +1082,34 @@
 </footer>
 <!-- FOOTER:END -->
 
-<script src="app.js?v=20270102-0058"></script>
+<script src="app.js?v=20270102-0328"></script>
 <script>
-const PARTNER_FORM_ENDPOINT = 'https://formspree.io/f/xvzeknrv';
-
-async function submitPartnerForm(){
-  const org = document.getElementById('pf-org');
-  const name = document.getElementById('pf-name');
-  const email = document.getElementById('pf-email');
-  if(!org.value.trim() || !name.value.trim() || !email.value.includes('@')){
-    [org,name,email].forEach(el=>{ if(!el.value.trim() || (el===email && !el.value.includes('@'))) el.style.borderColor = '#EF4444'; });
-    return;
-  }
-  const btn = document.querySelector('#partner-form button[type=submit]');
-  const original = btn.innerHTML;
-  btn.textContent = 'Sending…';
-  btn.disabled = true;
-  try{
-    const res = await fetch(PARTNER_FORM_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Accept': 'application/json' },
-      body: new FormData(document.getElementById('partner-form'))
-    });
-    if(!res.ok) throw new Error('Submission failed');
-    document.getElementById('partner-form').style.display = 'none';
-    document.getElementById('pf-ok').classList.add('show');
-  } catch(err){
-    btn.innerHTML = original;
-    btn.disabled = false;
-    alert('Something went wrong sending that — try again in a moment.');
-  }
-}
+/* The For Programs form, the "Copy the words" button, and links that pick "What do you need?" for you. */
+(function(){
+  var form = document.getElementById('partner-form'), want = document.getElementById('pf-want');
+  var err = document.getElementById('pf-err'), ok = document.getElementById('pf-ok');
+  function pick(){ if (!want.value) want.value = 'Name and logo'; }
+  if (/[?&]want=logo(&|$)/.test(location.search)) pick();
+  document.querySelectorAll('[data-want="logo"]').forEach(function(a){ a.addEventListener('click', pick); });
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    var btn = form.querySelector('button[type=submit]'), was = btn.innerHTML;
+    err.textContent = ''; btn.textContent = 'Sending…'; btn.disabled = true;
+    try {
+      var res = await fetch(form.action, { method:'POST', headers:{ 'Accept':'application/json' }, body:new FormData(form) });
+      if (!res.ok) throw new Error('not sent');
+      form.style.display = 'none'; ok.classList.add('show'); ok.focus();
+    } catch (x) {
+      btn.innerHTML = was; btn.disabled = false;
+      err.textContent = 'That didn\u2019t send. Your words are still here. Try again, or write to info@hustlin.org.';
+    }
+  });
+  var copy = document.getElementById('pb-copy'), said = document.getElementById('pb-said'), blurb = document.getElementById('pb-blurb');
+  copy.addEventListener('click', function(){
+    function mark(){ var r = document.createRange(); r.selectNodeContents(blurb); var g = getSelection(); g.removeAllRanges(); g.addRange(r); said.textContent = 'The words are selected. Copy them from there.'; }
+    try { navigator.clipboard.writeText(blurb.textContent.trim()).then(function(){ said.textContent = 'Copied. Paste it where you need it.'; }, mark); } catch (x) { mark(); }
+  });
+})();
 </script>
 </body>
 </html>
