@@ -292,3 +292,13 @@ main#calc{scroll-margin-top:126px}
 }}
 /* A clear ring on the box a keyboard is in. */
 .cyh-row input:focus-visible,.cyh-field input:focus-visible,.cyh-field select:focus-visible{outline:3px solid #7A4E00;outline-offset:1px}
+
+/* STYLE CHECK, 2027-01-02. Reading text 16px on phones (it was 15.5 and 14); small labels 12px at the least. */
+.cyh-num,.cyh-side-title,.cyh-side-group,.cyh-tbl th,.cyh-eye{font-size:max(.75rem,12px)}
+@media screen and (max-width:720px){
+  .cyh-art p,.cyh-art li,.cyh-faq details p,.cyh-faq summary,.cyh-note p{font-size:1rem}
+  .cyh-msg,.cyh-msg li,.cyh-formula{font-size:.94rem}
+  .cyh-x{min-width:44px}
+}
+/* How-it-works text under each calculator: 16px on computers too (it was 15.5). */
+.cyh-art p,.cyh-art li,.cyh-faq details p,.cyh-faq summary{font-size:1rem}

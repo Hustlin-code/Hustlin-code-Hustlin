@@ -207,3 +207,11 @@ table.ptab td em{color:var(--text-muted)}
   table.ptab.ptab-tight th{font-size:.58rem;letter-spacing:.02em}
   table.ptab.ptab-tight th,table.ptab.ptab-tight td{padding:8px 4px}
 }
+
+/* STYLE CHECK, 2027-01-02. Reading text 16px on phones (lists and boxes were 15); small labels 12px at the least. */
+.pmeta,.pbox .pt,.psrc .pt,.pw th,.ptab th{font-size:max(.75rem,12px)!important}
+@media screen and (max-width:720px){
+  .pw ul li,.pw ol li,.pbox p{font-size:1rem}
+  .pw td,.pw td strong{font-size:max(.8rem,13px)}
+  .pw table li,.pw td li{font-size:inherit}
+}

@@ -3960,3 +3960,35 @@ details.hfy-toc ul li::before{content:none}
 /* UI REVIEW, third pass, 2027-01-01 (screen readers). A gold link inside a white sentence on black
    gets a thin line, so color is not the only sign that it is a link. */
 .hp-box p a.lingo-x,.stage-banner p a.lingo-x,.nh-sub a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+/* STYLE CHECK, 2027-01-02 (Adam: "run the UI and style job on the entire site"). Sizes and tap areas only; no words changed.
+   1. READING SIZE ON PHONES. Lesson, guide and course-page text was 13 to 15px on a phone while computers had 17px.
+      The main text is 16px now and the boxes inside a lesson 15px. Tables keep their size so they stay on the screen. */
+@media screen and (max-width:720px){
+  .mod-body p,.mod-body li,.stack-txt p,.faq-body,.fw-body,.able-txt,.chk-txt{font-size:1rem}
+  .tip-txt,.warn-txt,.example-txt,.act-txt,.p-desc,.guide-disc p,.ff-d,.fg-tx span,.s-tag{font-size:.94rem}
+  .mod-body table p,.mod-body table li{font-size:inherit}
+  .stack-txt strong{font-size:1.02rem}
+  .faq .faq-body{font-size:1rem}
+  /* 2. Small labels were under 12px. */
+  .prog-wrap>div[style]{font-size:.75rem!important}
+  .prog-txt,.mod-body table.fin-table caption,.mod-body .fin-note,.fin-table caption,.fin-note,.formula .f-lbl,.ef-result>div,.ef-bar-row>div,.data-pull .dp-lbl,.verified-note,.verified-note a,.auth-or span,td.mono{font-size:.75rem}
+  /* 3. Links people tap with a thumb. "X" in the share bar was 12px wide; lists of links stood 20px tall. */
+  .hfy-follow a{min-width:44px;text-align:center}
+  .nh-up a{display:inline-block;padding:12px 0}
+  .nh-card p>strong:only-child>a,.nh-card li>strong:first-child>a{display:inline-block;padding:10px 0}
+  details.nh-src .nh-note a,.sf-first li>a,.stack-txt a,.faq-body a,.hfy-learn-alt a{display:inline-block;padding:9px 0}
+}
+/* Computers and tablets: the same labels, 12px at the least (footer column names, table headings, lesson box labels). */
+.hfy-footer .hfy-ft-col-title,.hfy-footer .hfy-ft-tm,.hfy-footer .hfy-ft-tm a,.hfy-footer .hfy-ft-disc,.hfy-share-qr span,.mod-body table th,.mod-body table.fin-table th,.mod-body table.fin-table caption,.mod-body .fin-note,.pw table th,table.gls-tab th,.hfy-prog .hfy-prog-eyebrow,.j-info .j-desc,.prog-wrap>div[style],.fl-share-qr span,.tip-lbl,.warn-lbl,.example-lbl,.drill-lbl,.next-mod-btn-label,.res-src-lbl,.sh-eyebrow,.prog-lbl,.prog-wrap>div,.prog-wrap>div a,.fin-table caption,.fin-note,.formula .f-lbl,.mod-body th,.pw th,.hfy-prog-eyebrow,.s-num,.s-lock-caption,.ff-tag,.policy-eyebrow,.j-desc,.ab-ct,.follow-bar-lbl,.verified-note,.verified-note a,.auth-or span,.ef-result>div,.data-pull .dp-lbl,.res-item .res-lbl,.fl-share-qr span,td.mono{font-size:max(.75rem,12px)!important}
+/* Two faint spots on black: the "Your progress" label on Fundamental Analysis and the line beside the share code on the course page. */
+.hero-stats .stat-highlight .stat-lbl{color:#6FD46F}
+.fl-share .fl-share-qr span{color:rgba(255,255,255,.72)}
+/* For Schools: the page's own tiles list its parts, so the typed line above them that said the same thing is hidden. */
+.hfy-dup-toc{display:none}
+/* Money Words on phones: the numbered sources sit under one line to tap, like "Sources and dates checked" on Get Help. */
+.hfy-src-fold>summary{cursor:pointer;min-height:48px;padding:12px 0;box-sizing:border-box;font-weight:700;color:#5C3A00}
+.hfy-src-fold>summary:focus-visible{outline:3px solid #7A4E00;outline-offset:2px}
+@media print{.hfy-src-fold>summary{display:none}}
+/* The questions on the four market course pages: the answers were 14px on computers too. Now 16px everywhere. */
+.faq .faq-body{font-size:1rem}

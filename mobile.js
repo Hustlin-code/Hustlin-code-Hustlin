@@ -13,7 +13,7 @@
   var me = document.querySelector('script[src*="mobile.js"]'), base = me ? me.src.replace(/mobile\.js.*$/, '') : '/';
   var page = location.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
   function on(tab) { var a = document.querySelector('.hfy-tabs [data-tab="' + tab + '"]'); if (a) { a.classList.add('is-on'); if (a.pathname.replace(/\.html$/, '').split('/').pop() === page) a.setAttribute('aria-current', 'page'); } }
-  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|military|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan|program-kit|work-with-us)$|-help$/.test(page)) on('help');
+  if (/^(need-help-today|letters-and-scripts|addiction-help|veterans|military|money-and-mental-health|unwanted-house-guest|car-repair-help|deadline-finder|handouts|money-calendar|what-changed|ayuda-hoy|my-plan|program-kit|work-with-us|for-schools)$|-help$|^for-schools-/.test(page)) on('help');
   else if (page === 'free-stuff-and-deals' || page === 'deals-calendar') on('deals');
   else if (/calculator$|^calculate-your-hustle$/.test(page)) on('tools');
   else if (page === 'search') on('search');
@@ -39,6 +39,14 @@
   function each(sel, from) { return Array.prototype.slice.call((from || document).querySelectorAll(sel)); }
   function toc() {
     var rail = document.querySelector('.gls-rail .gls-toc'), key = document.querySelector('.gls-body .gls-key') || document.querySelector('.gls-body .gls-def'), rows, post, main, cards;
+    var src = document.querySelector('.gls-src > ol');
+    if (src && !src.closest('details') && window.matchMedia && window.matchMedia('(max-width:720px)').matches) {
+      var sd = document.createElement('details'), ss = document.createElement('summary');
+      sd.className = 'hfy-src-fold'; ss.textContent = 'Show the ' + src.children.length + ' sources'; src.parentNode.insertBefore(sd, src); sd.appendChild(ss); sd.appendChild(src);
+    }
+    /* The calculator that goes with a money word sits in the side list, which only computers show. Phones and tablets get a copy under the key points. */
+    var tool = key && document.querySelector('.gls-rail .gls-tool');
+    if (tool && !document.querySelector('.hfy-tool-m')) { tool = tool.cloneNode(true); tool.className += ' hfy-tool-m'; tool.setAttribute('data-no-listen', ''); key.parentNode.insertBefore(tool, key.nextSibling); }
     if (rail && key) {
       rows = each('a[href^="#"]', rail).map(function (a) { return [a.getAttribute('href').slice(1), words(a)]; });
       if (rows.length > 3) key.parentNode.insertBefore(fold(rows, 'On this page: ' + rows.length + ' parts', 'hfy-toc-gls'), key.nextSibling);
@@ -62,6 +70,7 @@
       h.className = 'nh-h2'; h.textContent = es ? 'En esta p\u00e1gina' : 'On this page';
       ul.className = 'nh-tiles'; each('a', ul).forEach(function (a) { a.className = 'nh-tile'; });
       box.appendChild(h); box.appendChild(ul);
+      each('p > strong:first-child', main).forEach(function (b) { if (/^On this page:?$/.test(words(b))) b.parentNode.className += ' hfy-dup-toc'; });
       /* A card with the numbers to call stays first. */
       var first = cards[0]; first.parentNode.insertBefore(box, first.id === 'call' ? first.nextSibling : first);
       cards.forEach(function (c) {
@@ -77,7 +86,7 @@
      words are not touched: the emoji is wrapped and hidden, so the recordings and the videos still match the text. */
   var EMO = /^\s*(?:(?:[\ud83c-\ud83e][\udc00-\udfff]|[\u231a-\u23ff\u2600-\u27bf\u2b00-\u2bff])[\ufe0f\u200d\u20e3]*)+\s*/;
   function calm() {
-    each('.res-link,.tip-lbl,.warn-lbl,.example-lbl,.drill-lbl,.next-mod-done,.pt').forEach(function (e) {
+    each('.res-link,.tip-lbl,.warn-lbl,.example-lbl,.drill-lbl,.next-mod-done,.pt,.dp-lbl').forEach(function (e) {
       var t = e.firstChild, m = t && t.nodeType === 3 && EMO.exec(t.nodeValue);
       if (!m || m[0].length === t.nodeValue.length && e.childNodes.length === 1) return;
       var s = document.createElement('span'); s.className = 'hfy-emo'; s.setAttribute('aria-hidden', 'true'); s.textContent = m[0];

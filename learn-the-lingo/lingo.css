@@ -527,3 +527,15 @@ p.gls-rev b{color:var(--text-dark);font-weight:700}
 .gls-body .gls-def a:hover,.gls-body .gls-formula a:hover{color:#FFE668}
 .gls-body p.gls-formula{color:#fff}
 @media(max-width:720px){.gls-try-f input,.gls-try select{min-height:44px;padding:8px 10px}}
+
+/* STYLE CHECK, 2027-01-02. Labels at 12px at the least on every screen; reading text 16px on phones (it was 15). */
+.gls-lbl,.gls-def .gls-lbl,.gls-key .gls-lbl,.gls-box .gls-lbl,.gls-formula .gls-lbl,.gls-eg .gls-lbl,.gls-src .gls-lbl,.gls-toc .gls-lbl,.gls-tool .gls-lbl,.gls-aka,p.gls-rev,table.gls-tab th{font-size:max(.75rem,12px)!important}
+@media screen and (max-width:720px){
+  .gls-body p,.gls-body li,.gls-box p,.gls-eg p,.gls-faq p,.gls-key li{font-size:1rem}
+  .gls-body table p,.gls-body table li,.gls-src ol li{font-size:.9rem}
+  .gls-body td>a,.gls-body td>b>a{display:inline-block;padding:8px 0}
+}
+/* The copy of the "Run the numbers" box that mobile.js puts under the key points. Computers keep the one at the side. */
+.hfy-tool-m{margin:0 0 24px}
+@media(min-width:1041px){.hfy-tool-m{display:none}}
+@media print{.hfy-tool-m{display:none}}
